@@ -50,8 +50,13 @@
     });
     const lines = builtinLines();
     const title = builtinTitle();
+    // \bword\b can only match a line that contains the word, so a plain search first spares building
+    // and running 300 patterns at start-up for the handful of words the song really has.
+    const lower = lines.map((l) => l.toLowerCase());
     vocab().forEach((v) => {
-      const re = new RegExp(`\\b${String(v.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+      const plain = String(v.word).toLowerCase();
+      if (/^[ -~]*$/.test(plain) && !lower.some((l) => l.indexOf(plain) !== -1)) return;
+      const re =new RegExp(`\\b${String(v.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
       const line = lines.find((l) => re.test(l));
       if (line) map[String(v.word).toLowerCase()] = { id: 'builtin', title, line };
     });
