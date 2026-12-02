@@ -17,11 +17,22 @@ test('every local script in index.html is deferred, except the inline theme and 
   for (const tag of external) assert.match(tag, /^<script defer src="/, tag);
 });
 
-test('the page script starts on DOMContentLoaded, and opens on the song tab that ui_shell.js shows', () => {
+test('the page script starts on DOMContentLoaded, and opens on the home screen that ui_shell.js shows', () => {
   const start = HTML.indexOf("document.addEventListener('DOMContentLoaded', () => {\n    const A = window.ShirAmiram;");
   assert.ok(start > 0, 'page script waits for DOMContentLoaded');
   const tail = HTML.slice(HTML.lastIndexOf('</script>\n</body>') - 80);
-  assert.match(tail, /showTab\('song'\);\n {4}paint\(\);\n {2}\}\);\n<\/script>/);
+  assert.match(tail, /showTab\('home'\);\n {4}paint\(\);\n {2}\}\);\n<\/script>/);
+  // The HTML itself already shows that screen, so the first paint is the home screen and nothing is
+  // swapped when the scripts start: home visible and pressed, every other screen hidden.
+  const shown = [...HTML.matchAll(/<section id="([\w-]+)" class="tab-content(?! hidden)[^"]*"/g)].map((m) => m[1]);
+  assert.deepEqual(shown, ['home']);
+  assert.match(HTML, /<nav [^>]*aria-label="מסכים" data-single="true">/);
+  const tabs = [...HTML.matchAll(/<button type="button" class="tab-btn [^"]*" data-tab="([\w-]+)" aria-pressed="(true|false)"( hidden)?/g)];
+  assert.equal(tabs.length, 11);
+  for (const [, id, pressed, hidden] of tabs) {
+    assert.equal(pressed, String(id === 'home'), `${id} pressed`);
+    assert.equal(Boolean(hidden), id !== 'home', `${id} hidden`);
+  }
 });
 
 function runDeferred(file, readyState, deferred) {
