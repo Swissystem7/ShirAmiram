@@ -1594,7 +1594,14 @@
       };
     }
 
-    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; renderSongs(); init30SongKaraoke(c.songs); if (typeof renderQuiz==='function') renderQuiz(); }).catch(()=>{ $('content-status').textContent='לא ניתן לטעון data/imports/content_v2.json — פתחו דרך שרת סטטי.'; });
+    // The song list, the karaoke picker and the quiz are filled from the content one per task, in the same
+    // order as before: together they were one long task on a phone, and their screens are hidden at start-up.
+    const contentFailed = () => { $('content-status').textContent='לא ניתן לטעון data/imports/content_v2.json — פתחו דרך שרת סטטי.'; };
+    function fillFromContent(steps, i) {
+      try { steps[i](); } catch (e) { contentFailed(); return; }
+      if (i + 1 < steps.length) setTimeout(() => fillFromContent(steps, i + 1), 0);
+    }
+    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => { if (typeof renderQuiz==='function') renderQuiz(); }], 0), 0); }).catch(contentFailed);
     $('btn-recommend').addEventListener('click', renderSongs);
     $('btn-suno').addEventListener('click', ()=>{
       const targets=$('target-words').value.split(',').map(s=>s.trim().toLowerCase()).filter(Boolean);
