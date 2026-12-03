@@ -56,24 +56,24 @@
   </header>
 
   <!-- Tabs -->
-  <nav class="flex bg-stage-800 p-2 gap-2" aria-label="מסכים">
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="home" aria-pressed="false" hidden>בית</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="song" aria-pressed="true">שיר</button>
+  <nav class="flex bg-stage-800 p-2 gap-2" aria-label="מסכים" data-single="true">
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="home" aria-pressed="true">בית</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="song" aria-pressed="false" hidden>שיר</button>
     <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="vocab" aria-pressed="false" hidden>אוצר מילים</button>
     <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="practice" aria-pressed="false" hidden aria-label="מרכז תרגול">תרגול</button>
     <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="quiz" aria-pressed="false" hidden>מבחן</button>
     <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="flashcards" aria-pressed="false" hidden aria-label="כרטיסיות SRS">כרטיסיות</button>
     <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="alias" aria-pressed="false" hidden>משחק מילים</button>
     <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="dashboard" aria-pressed="false" hidden>מדד אמיר"ם</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="songs" aria-pressed="false" aria-label="שירים והמלצות">שירים</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="suno" aria-pressed="false" aria-label="Suno Studio">Suno</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="karaoke" aria-pressed="false" aria-label="קריוקי קולי">קריוקי</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="songs" aria-pressed="false" hidden aria-label="שירים והמלצות">שירים</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="suno" aria-pressed="false" hidden aria-label="Suno Studio">Suno</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="karaoke" aria-pressed="false" hidden aria-label="קריוקי קולי">קריוקי</button>
   </nav>
 
   <!-- Content -->
   <main class="flex-1 p-4 overflow-auto">
     <!-- Home (approved design, 20.11.2026). Filled from the learner's own progress by src/home_screen.js. -->
-    <section id="home" class="tab-content hidden" aria-labelledby="home-title">
+    <section id="home" class="tab-content" aria-labelledby="home-title">
       <div class="home-top">
         <div class="home-hello">
           <span class="home-avatar" aria-hidden="true">ש</span>
@@ -110,7 +110,7 @@
     </section>
 
     <!-- Song Tab -->
-    <section id="song" class="tab-content">
+    <section id="song" class="tab-content hidden">
       <!-- Now playing (approved design, 20.11.2026). The title is a display name for the built-in original lyrics. -->
       <div id="song-hero" class="song-hero">
         <div class="player-bar">
@@ -2152,8 +2152,8 @@
       });
     })();
 
-    // ui_shell.js opens on the song tab right after this; starting there avoids hiding and re-showing it.
-    showTab('song');
+    // The HTML already shows the home screen, where ui_shell.js opens; starting there avoids a screen swap.
+    showTab('home');
     paint();
   });
 </script>
