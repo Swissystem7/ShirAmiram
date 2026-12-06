@@ -685,15 +685,15 @@
       <hr class="my-4 border-stage-800">
       <h2 class="font-bold mb-2">שמע מקומי ותזמון</h2>
       <p class="text-sm mb-2">לא מסופק קובץ שמע או תזמון מומצא. בחרו קובץ שמע שלכם וקובץ LRC/JSON שלכם.</p>
-      <input id="audio-file" type="file" accept="audio/*" class="block mb-2">
+      <input id="audio-file" type="file" accept="audio/*" class="block mb-2" aria-label="קובץ שמע משלכם">
       <audio id="local-audio" controls class="w-full mb-2"><track kind="captions" srclang="en" label="Lyrics"></audio>
-      <input id="timing-file" type="file" accept=".lrc,.json,text/plain,application/json" class="block mb-2">
+      <input id="timing-file" type="file" accept=".lrc,.json,text/plain,application/json" class="block mb-2" aria-label="קובץ תזמון משלכם (LRC או JSON)">
       <div id="timed-lines" dir="ltr" class="text-left space-y-1"></div>
       <hr class="my-4 border-stage-800">
       <h2 class="font-bold mb-2">Suno — ייצוא בלבד</h2>
       <p class="text-sm mb-2">יצירת שיר בפועל ב-Suno היא ידנית/ממתינה. הכפתור רק מייצא מילים מקוריות ללימוד אוצר מילים ופרומפט — בלי שימוש בקרדיטים ובלי API לא רשמי.</p>
       <button id="btn-suno" type="button" class="song-link bg-neon-pink rounded">צור ייצוא Suno ממילות היעד</button>
-      <textarea id="suno-out" dir="ltr" rows="8" class="w-full mt-2 p-2 bg-stage-900 rounded text-left" readonly></textarea>
+      <textarea id="suno-out" dir="ltr" rows="8" aria-label="ייצוא Suno: מילים ופרומפט" class="w-full mt-2 p-2 bg-stage-900 rounded text-left" readonly></textarea>
     </section>
  
     <!-- Suno Studio Tab -->

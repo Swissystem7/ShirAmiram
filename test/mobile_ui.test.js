@@ -105,3 +105,21 @@ test('7. PWA: service worker registered from the UI with a guarded feature check
   assert.match(html, /'serviceWorker' in navigator/);
   assert.match(html, /navigator\.serviceWorker\.register\('\.\/sw\.js'\)/);
 });
+
+test('8. every form control in index.html has an accessible name', () => {
+  const body = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<script\b[\s\S]*?<\/script>/g, '');
+  const labelled = new Set([...body.matchAll(/<label\b[^>]*\bfor="([^"]+)"/g)].map((m) => m[1]));
+  const missing = [];
+  for (const m of body.matchAll(/<(input|select|textarea)\b[^>]*>/g)) {
+    const tag = m[0];
+    if (/type="hidden"/.test(tag)) continue;
+    if (/\baria-label(ledby)?="[^"]+"/.test(tag)) continue;
+    const id = (tag.match(/\bid="([^"]+)"/) || [])[1];
+    if (id && labelled.has(id)) continue;
+    // A control nested in its <label> is named by the label text.
+    const before = body.slice(0, m.index);
+    if (before.lastIndexOf('<label') > before.lastIndexOf('</label>')) continue;
+    missing.push(id || tag.slice(0, 60));
+  }
+  assert.deepEqual(missing, []);
+});
