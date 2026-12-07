@@ -111,7 +111,9 @@
       btn.innerHTML = svg(theme === 'dark' ? UI_ICONS.sun : UI_ICONS.moon);
       btn.setAttribute('aria-label', label);
       btn.title = label;
-      btn.setAttribute('aria-pressed', String(theme === 'dark'));
+      // The label already names the action ("light mode"); aria-pressed on top of it made screen
+      // readers announce "light mode, pressed" while the page was dark.
+      btn.removeAttribute('aria-pressed');
     }
   }
 
@@ -207,18 +209,29 @@
     var heroWords = doc.getElementById('hero-words');
     if (heroWords && words) heroWords.textContent = words + ' מילים מסומנות';
 
+    // paint runs on every timer tick and seek input. Write only what changed: rebuilding the buttons
+    // or setting the same width again costs a style and layout pass (and wakes the polish observer).
+    var a = doc.getElementById('hero-bar-fill'), b = doc.getElementById('mini-bar-fill'), t = doc.getElementById('hero-time');
+    var last = { key: null, pct: null, time: null };
     function paint() {
       var on = play.getAttribute('aria-pressed') === 'true';
       var started = !!timer && timer.textContent !== '00:00';
       var label = on ? 'השהיה' : (started ? 'להמשיך ללמוד' : 'להתחיל לשיר');
-      heroPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play) + '<span>' + label + '</span>';
-      miniPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play);
-      miniPlay.setAttribute('aria-label', on ? 'השהיה' : 'ניגון');
+      var key = (on ? 'on:' : 'off:') + label;
+      if (key !== last.key) {
+        last.key = key;
+        heroPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play) + '<span>' + label + '</span>';
+        miniPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play);
+        miniPlay.setAttribute('aria-label', on ? 'השהיה' : 'ניגון');
+      }
       var pct = seek ? Number(seek.value) || 0 : 0;
-      var a = doc.getElementById('hero-bar-fill'), b = doc.getElementById('mini-bar-fill'), t = doc.getElementById('hero-time');
-      if (a) a.style.width = pct + '%';
-      if (b) b.style.width = pct + '%';
-      if (t && timer) t.textContent = timer.textContent;
+      if (pct !== last.pct) {
+        last.pct = pct;
+        if (a) a.style.width = pct + '%';
+        if (b) b.style.width = pct + '%';
+      }
+      var time = timer ? timer.textContent : null;
+      if (t && timer && time !== last.time) { last.time = time; t.textContent = time; }
     }
     function placeMini() {
       var song = doc.getElementById('song');
@@ -431,7 +444,13 @@
     });
   }
 
-  function init() { initTheme(); initNav(); initScreens(); initFreshness(); }
+  function initStatus() {
+    // The offline badge appears when the connection drops; as a status region screen readers say so too.
+    var badge = doc.getElementById('offline-badge');
+    if (badge && !badge.hasAttribute('role')) badge.setAttribute('role', 'status');
+  }
+
+  function init() { initTheme(); initNav(); initScreens(); initStatus(); initFreshness(); }
   // Loaded with defer the document is already 'interactive', but init must still wait for the page's
   // own DOMContentLoaded start-up in index.html, as it did when the scripts were not deferred.
   var deferred = !!(doc.currentScript && doc.currentScript.defer);
