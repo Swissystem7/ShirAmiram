@@ -106,8 +106,26 @@ test('7. PWA: service worker registered from the UI with a guarded feature check
   assert.match(html, /navigator\.serviceWorker\.register\('\.\/sw\.js'\)/);
 });
 
+// Drop every `open … close…>` block, matching case-insensitively. An unterminated
+// block drops the rest of the input, as a browser would treat it.
+function stripBlocks(src, open, close) {
+  const lower = src.toLowerCase();
+  let out = '';
+  let i = 0;
+  for (;;) {
+    const start = lower.indexOf(open, i);
+    if (start === -1) return out + src.slice(i);
+    out += src.slice(i, start);
+    const closeAt = lower.indexOf(close, start + open.length);
+    if (closeAt === -1) return out;
+    const end = lower.indexOf('>', closeAt + close.length - 1);
+    if (end === -1) return out;
+    i = end + 1;
+  }
+}
+
 test('8. every form control in index.html has an accessible name', () => {
-  const body = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<script\b[\s\S]*?<\/script>/g, '');
+  const body = stripBlocks(stripBlocks(html, '<!--', '-->'), '<script', '</script');
   const labelled = new Set([...body.matchAll(/<label\b[^>]*\bfor="([^"]+)"/g)].map((m) => m[1]));
   const missing = [];
   for (const m of body.matchAll(/<(input|select|textarea)\b[^>]*>/g)) {
