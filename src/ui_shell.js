@@ -207,18 +207,29 @@
     var heroWords = doc.getElementById('hero-words');
     if (heroWords && words) heroWords.textContent = words + ' מילים מסומנות';
 
+    // paint runs on every timer tick and seek input. Write only what changed: rebuilding the buttons
+    // or setting the same width again costs a style and layout pass (and wakes the polish observer).
+    var a = doc.getElementById('hero-bar-fill'), b = doc.getElementById('mini-bar-fill'), t = doc.getElementById('hero-time');
+    var last = { key: null, pct: null, time: null };
     function paint() {
       var on = play.getAttribute('aria-pressed') === 'true';
       var started = !!timer && timer.textContent !== '00:00';
       var label = on ? 'השהיה' : (started ? 'להמשיך ללמוד' : 'להתחיל לשיר');
-      heroPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play) + '<span>' + label + '</span>';
-      miniPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play);
-      miniPlay.setAttribute('aria-label', on ? 'השהיה' : 'ניגון');
+      var key = (on ? 'on:' : 'off:') + label;
+      if (key !== last.key) {
+        last.key = key;
+        heroPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play) + '<span>' + label + '</span>';
+        miniPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play);
+        miniPlay.setAttribute('aria-label', on ? 'השהיה' : 'ניגון');
+      }
       var pct = seek ? Number(seek.value) || 0 : 0;
-      var a = doc.getElementById('hero-bar-fill'), b = doc.getElementById('mini-bar-fill'), t = doc.getElementById('hero-time');
-      if (a) a.style.width = pct + '%';
-      if (b) b.style.width = pct + '%';
-      if (t && timer) t.textContent = timer.textContent;
+      if (pct !== last.pct) {
+        last.pct = pct;
+        if (a) a.style.width = pct + '%';
+        if (b) b.style.width = pct + '%';
+      }
+      var time = timer ? timer.textContent : null;
+      if (t && timer && time !== last.time) { last.time = time; t.textContent = time; }
     }
     function placeMini() {
       var song = doc.getElementById('song');
