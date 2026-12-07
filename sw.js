@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, stale-while-revalidate assets)
-const CACHE_NAME = 'shiramiram-cache-v14';
+const CACHE_NAME = 'shiramiram-cache-v15';
 
 const STATIC_ASSETS = [
   './',
@@ -80,7 +80,9 @@ const STATIC_ASSETS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(STATIC_ASSETS);
+      // Fetch past the browser HTTP cache (GitHub Pages sends max-age=600): otherwise a new release
+      // could precache last release's files, and offline would serve that mixed copy until the next one.
+      return cache.addAll(STATIC_ASSETS.map((url) => new Request(url, { cache: 'reload' })));
     }).then(() => self.skipWaiting())
   );
 });
@@ -113,8 +115,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       new Promise((resolve) => {
         let settled = false;
+        // A link such as ./?tab=quiz or ./index.html#x is still the one page: offline, answer it
+        // with the cached page instead of a browser error.
         const fromCache = () =>
-          caches.match(event.request).then((hit) => hit || caches.match('./index.html'));
+          caches.match(event.request, { ignoreSearch: true }).then((hit) => hit || caches.match('./index.html'));
         const timer = setTimeout(() => {
           fromCache().then((hit) => {
             if (hit && !settled) { settled = true; resolve(hit); }
@@ -122,7 +126,9 @@ self.addEventListener('fetch', (event) => {
         }, 3000);
         fetch(event.request, { cache: 'no-cache' }).then((response) => {
           clearTimeout(timer);
-          store(event.request, response);
+          // Keep one copy of the page: a query string must not add another cache entry for each link.
+          const url = new URL(event.request.url);
+          store(url.search ? url.origin + url.pathname : event.request, response);
           if (!settled) { settled = true; resolve(response); }
         }).catch(() => {
           clearTimeout(timer);
