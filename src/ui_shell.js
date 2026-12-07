@@ -111,7 +111,9 @@
       btn.innerHTML = svg(theme === 'dark' ? UI_ICONS.sun : UI_ICONS.moon);
       btn.setAttribute('aria-label', label);
       btn.title = label;
-      btn.setAttribute('aria-pressed', String(theme === 'dark'));
+      // The label already names the action ("light mode"); aria-pressed on top of it made screen
+      // readers announce "light mode, pressed" while the page was dark.
+      btn.removeAttribute('aria-pressed');
     }
   }
 
@@ -442,7 +444,13 @@
     });
   }
 
-  function init() { initTheme(); initNav(); initScreens(); initFreshness(); }
+  function initStatus() {
+    // The offline badge appears when the connection drops; as a status region screen readers say so too.
+    var badge = doc.getElementById('offline-badge');
+    if (badge && !badge.hasAttribute('role')) badge.setAttribute('role', 'status');
+  }
+
+  function init() { initTheme(); initNav(); initScreens(); initStatus(); initFreshness(); }
   // Loaded with defer the document is already 'interactive', but init must still wait for the page's
   // own DOMContentLoaded start-up in index.html, as it did when the scripts were not deferred.
   var deferred = !!(doc.currentScript && doc.currentScript.defer);
