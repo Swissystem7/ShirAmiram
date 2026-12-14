@@ -122,6 +122,11 @@
 		return "לומדים מאז " + HE_MONTHS[Number(p[1]) - 1] + " " + p[0];
 	}
 
+	// Rebuilding the same markup still costs a style and layout pass, so leave identical HTML alone.
+	function setHTML(el, html) {
+		if (el && el.innerHTML !== html) el.innerHTML = html;
+	}
+
 	var api = {
 		greetingFor: greetingFor,
 		titleFor: titleFor,
@@ -130,6 +135,7 @@
 		songChips: songChips,
 		topSongs: topSongs,
 		sinceLabel: sinceLabel,
+		setHTML: setHTML,
 	};
 	if (typeof module !== "undefined" && module.exports) module.exports = api;
 	root.ShirAmiramHome = api;
@@ -209,8 +215,9 @@
 				}),
 			),
 		);
-		el.innerHTML = week
-			.map(function (d) {
+		setHTML(
+			el,
+			week.map(function (d) {
 				var state = d.today
 					? "today"
 					: d.future
@@ -244,7 +251,8 @@
 					"</span></span>"
 				);
 			})
-			.join("");
+			.join(""),
+		);
 	}
 
 	function renderHome() {
@@ -274,12 +282,15 @@
 		var A = root.ShirAmiram;
 		if (A && A.formatTime && A.LOOP_SEC)
 			$("home-duration").textContent = A.formatTime(A.LOOP_SEC);
-		$("home-chips").innerHTML = songChips(words)
-			.reverse()
-			.map(function (c) {
-				return "<span>" + c + "</span>";
-			})
-			.join("");
+		setHTML(
+			$("home-chips"),
+			songChips(words)
+				.reverse()
+				.map(function (c) {
+					return "<span>" + c + "</span>";
+				})
+				.join(""),
+		);
 		$("home-learned").textContent = String(counts.learned);
 		$("home-goal").textContent = "מתוך " + total + " מילות אמיר״ם";
 		$("home-ring").style.setProperty(
@@ -320,7 +331,7 @@
 		$("me-week-total").textContent = sum + (sum === 1 ? " תרגול" : " תרגולים");
 		weekBars($("me-week"), week, { blocks: true });
 		var top = topSongs(songs, 2);
-		$("me-top-songs").innerHTML = top
+		var topHTML = top
 			.map(function (s, i) {
 				var esc = function (v) {
 					return String(v).replace(/[&<>"]/g, function (c) {
@@ -342,14 +353,20 @@
 				);
 			})
 			.join("");
+		setHTML($("me-top-songs"), topHTML);
 	}
 
+	// Runs fn now and again each time the screen opens (hidden -> shown). Other class changes on a
+	// screen that is already open do not re-render it.
 	function whenShown(id, fn) {
 		var sec = $(id);
 		if (!sec) return;
 		if (root.MutationObserver) {
+			let wasHidden = sec.classList.contains("hidden");
 			new root.MutationObserver(function () {
-				if (!sec.classList.contains("hidden")) fn();
+				var hidden = sec.classList.contains("hidden");
+				if (wasHidden && !hidden) fn();
+				wasHidden = hidden;
 			}).observe(sec, { attributes: true, attributeFilter: ["class"] });
 		}
 		fn();
@@ -446,20 +463,21 @@
 			slot = $("me-theme-slot");
 		if (toggle && slot) slot.appendChild(toggle);
 		whenShown("home", renderHome);
-		whenShown("song", function () {
-			doc.body.classList.toggle(
-				"is-player",
-				!$("song").classList.contains("hidden"),
-			);
-		});
 		var song = $("song");
-		if (song && root.MutationObserver)
-			new root.MutationObserver(function () {
+		if (song) {
+			const syncPlayer = function () {
 				doc.body.classList.toggle(
 					"is-player",
 					!song.classList.contains("hidden"),
 				);
-			}).observe(song, { attributes: true, attributeFilter: ["class"] });
+			};
+			if (root.MutationObserver)
+				new root.MutationObserver(syncPlayer).observe(song, {
+					attributes: true,
+					attributeFilter: ["class"],
+				});
+			syncPlayer();
+		}
 		whenShown("dashboard", function () {
 			if (!$("dashboard").classList.contains("hidden")) renderProfile();
 		});
