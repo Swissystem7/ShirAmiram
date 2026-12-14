@@ -24,7 +24,6 @@ const ALLOWLIST = [
   'src/distractor_generator.js',
   'src/error_analytics.js',
   'src/exam_generator.js',
-  'src/export_summary_formatter.js',
   'src/flashcard_generator.js',
   'src/idiom_context_builder.js',
   'src/idiom_phrasal_matcher.js',
@@ -41,24 +40,19 @@ const ALLOWLIST = [
   'src/quiz_generator.js',
   'src/reading_speed_calculator.js',
   'src/restatement_generator.js',
-  'src/review_calendar_grid.js',
   'src/review_session_builder.js',
   'src/simulation.js',
-  'src/song_recommender.js',
   'src/song_segmenter.js',
   'src/spaced_batch_evaluator.js',
   'src/spaced_scheduler.js',
   'src/spelling_bee_validator.js',
   'src/streak_encouragement.js',
-  'src/study_session_optimizer.js',
-  'src/study_streak_badges.js',
   'src/synonym_cluster_engine.js',
   'src/universal_speech.js',
   'src/user_level_tracker.js',
   'src/vocab_matcher.js',
   'src/vocab_taxonomy.js',
-  'src/word_family_builder.js',
-  'src/xp_engine.js'
+  'src/word_family_builder.js'
 ];
 
 function localScripts(page) {

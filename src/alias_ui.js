@@ -89,6 +89,16 @@
   function show(id) {
     SCREENS.forEach((s) => { const el = $(s); if (el) el.hidden = s !== id; });
     root.scrollTo(0, 0);
+    // The button that changed the screen is now hidden, so keyboard and screen-reader focus would
+    // fall back to the page top. Move it to the new screen's heading (the guess screen focuses its input).
+    const active = doc.activeElement;
+    if (id === 'alias-play' || !active || !active.closest || !active.closest('[hidden]')) return;
+    const screen = $(id);
+    // The explain screen has no heading; its word card is the place to start reading.
+    const heading = screen && (screen.querySelector('h2, h3') || screen.querySelector('.explain-card') || screen);
+    if (!heading) return;
+    if (!heading.hasAttribute('tabindex')) heading.setAttribute('tabindex', '-1');
+    heading.focus({ preventScroll: true });
   }
 
   function el(tag, cls, text, attrs) {
@@ -453,12 +463,10 @@
     const status = el('p', 'alias-sentence-status', '', { 'aria-live': 'polite' });
     btn.addEventListener('click', () => {
       const text = ta.value.trim();
-      const words = text.split(/[^A-Za-z'-]+/).filter(Boolean);
-      const uses = words.some((w) => G.checkAnswer(w.replace(/(s|ed|ing|ly)$/i, ''), item.word).correct || G.checkAnswer(w, item.word).correct
-        || w.toLowerCase().startsWith(String(item.word).toLowerCase().replace(/e$/, '')));
-      if (G.hasHebrew(text)) { status.textContent = 'כתבו את המשפט באנגלית.'; return; }
-      if (words.length < 4) { status.textContent = 'משפט קצר מדי. נסו לפחות ארבע מילים.'; return; }
-      if (!uses) { status.textContent = `המשפט צריך לכלול את המילה ${item.word}.`; return; }
+      const verdict = G.checkSentence(text, item.word);
+      if (verdict === 'hebrew') { status.textContent = 'כתבו את המשפט באנגלית.'; return; }
+      if (verdict === 'short') { status.textContent = 'משפט קצר מדי. נסו לפחות ארבע מילים.'; return; }
+      if (verdict === 'missing') { status.textContent = `המשפט צריך לכלול את המילה ${item.word}.`; return; }
       store.sentences[key] = text.slice(0, 300);
       G.save(store);
       status.textContent = 'נשמר. המשפט יופיע במסך המילים החלשות.';

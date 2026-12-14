@@ -55,6 +55,32 @@
     return /[֐-׿]/.test(String(text || ''));
   }
 
+  /** True when one English word of the sentence is the target word or a simple inflection of it. */
+  function sentenceUsesWord(words, target) {
+    const word = normalize(target);
+    if (!word) return false;
+    // "use" keeps a prefix rule off: "us" would also match "usual"; "used"/"using" are caught below.
+    const stem = word.replace(/e$/, '');
+    return words.some((w) => {
+      const lower = String(w).toLowerCase();
+      const bare = lower.replace(/(es|s|ed|d|ing|ly)$/, '');
+      if ([lower, bare, `${bare}e`].some((c) => checkAnswer(c, word).correct)) return true;
+      return stem.length >= 3 && lower.startsWith(stem);
+    });
+  }
+
+  /**
+   * Checks a learner's own English sentence for a word.
+   * Returns 'ok', 'hebrew', 'short' (under four words) or 'missing' (the word is not in it).
+   */
+  function checkSentence(text, target) {
+    const t = String(text || '').trim();
+    if (hasHebrew(t)) return 'hebrew';
+    const words = t.split(/[^A-Za-z'-]+/).filter(Boolean);
+    if (words.length < 4) return 'short';
+    return sentenceUsesWord(words, target) ? 'ok' : 'missing';
+  }
+
   // ---------- Scoring and SRS quality ----------
   /** clueIndex is 0..3 for the clue on screen when the word was guessed; null for a miss or skip. */
   function pointsFor(clueIndex) {
@@ -392,7 +418,7 @@
     STORAGE_KEY, WORD_MS, CLUE_POINTS, CLUE_QUALITY, MISS_QUALITY, STREAK_BONUS, STREAK_BONUS_FROM,
     GAME_SIZE, MIX, MAX_NEW_PER_DAY, MAX_PER_SONG, STRONG_DAYS_TO_LEAVE,
     EXPLAIN_MS, EXPLAIN_POINTS, PARTY_TABOO_POINTS, EXPLAIN_QUALITY,
-    normalize, levenshtein, checkAnswer, hasHebrew, pointsFor, streakBonus, qualityFor, qualityToResult,
+    normalize, levenshtein, checkAnswer, hasHebrew, checkSentence, pointsFor, streakBonus, qualityFor, qualityToResult,
     blankOut, buildClues, categorize, buildDeck, shuffle, rng,
     explainPoints, explainQuality, buildExplainCard,
     emptyState, normalizeState, applyWeak, canUpdateSrs, markSrsDay, newCountToday, markNew,

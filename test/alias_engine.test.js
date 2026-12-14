@@ -218,3 +218,36 @@ test('the page wires the game into flashcards, practice, analytics and the offli
   const shell = require('../src/ui_shell.js');
   assert.equal(shell.groupForTab('alias').id, 'practice');
 });
+
+test('checkSentence accepts the word and its simple forms in an English sentence of four words or more', () => {
+  assert.equal(G.checkSentence('I want to achieve more', 'achieve'), 'ok');
+  assert.equal(G.checkSentence('She achieved a lot today', 'achieve'), 'ok');
+  assert.equal(G.checkSentence('He is achieving his goals', 'achieve'), 'ok');
+  assert.equal(G.checkSentence('We used the old map', 'use'), 'ok');
+  assert.equal(G.checkSentence('They are using a map', 'use'), 'ok');
+  assert.equal(G.checkSentence('It happened very quickly yesterday', 'quick'), 'ok');
+  assert.equal(G.checkSentence('I want to acieve more', 'achieve'), 'ok', 'one typo is fine, as in the game');
+});
+
+test('checkSentence reports Hebrew, short and missing-word sentences', () => {
+  assert.equal(G.checkSentence('I want to להשיג more', 'achieve'), 'hebrew');
+  assert.equal(G.checkSentence('achieve it now', 'achieve'), 'short');
+  assert.equal(G.checkSentence('   ', 'achieve'), 'short');
+  assert.equal(G.checkSentence('This is my usual day', 'use'), 'missing', 'a two-letter stem does not match by prefix');
+  assert.equal(G.checkSentence('I like to read books', 'achieve'), 'missing');
+  assert.equal(G.checkSentence('I like to read books', ''), 'missing');
+});
+
+test('alias_ui moves focus to the new game screen when the button that changed it is hidden', () => {
+  const ui = fs.readFileSync(path.join(root, 'src', 'alias_ui.js'), 'utf8');
+  const show = ui.slice(ui.indexOf('function show('), ui.indexOf('function el('));
+  assert.match(show, /activeElement/);
+  assert.match(show, /closest\('\[hidden\]'\)/);
+  assert.match(show, /setAttribute\('tabindex', '-1'\)/);
+  assert.match(ui, /G\.checkSentence\(/);
+  for (const id of ['alias-start', 'alias-results', 'alias-review']) {
+    const at = html.indexOf(`id="${id}"`);
+    assert.match(html.slice(at, at + 300), /<h2/, `${id} has a heading to take focus`);
+  }
+  assert.match(html, /class="explain-card"/);
+});
