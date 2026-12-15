@@ -19,10 +19,8 @@ const ALLOWLIST = [
   'src/cloze_generator.js',
   'src/cognate_detector.js',
   'src/collocation_matcher.js',
-  'src/contextual_clue_analyzer.js',
   'src/daily_summary_card.js',
   'src/distractor_generator.js',
-  'src/error_analytics.js',
   'src/exam_generator.js',
   'src/flashcard_generator.js',
   'src/idiom_context_builder.js',
@@ -33,7 +31,6 @@ const ALLOWLIST = [
   'src/lyrics_analyzer.js',
   'src/lyrics_annotator.js',
   'src/mastery_certificate_engine.js',
-  'src/phonetic_rhyme_matcher.js',
   'src/playlist_generator.js',
   'src/prefix_suffix_engine.js',
   'src/question_builder.js',
@@ -44,14 +41,12 @@ const ALLOWLIST = [
   'src/simulation.js',
   'src/song_segmenter.js',
   'src/spaced_batch_evaluator.js',
-  'src/spaced_scheduler.js',
   'src/spelling_bee_validator.js',
   'src/streak_encouragement.js',
   'src/synonym_cluster_engine.js',
   'src/universal_speech.js',
   'src/user_level_tracker.js',
   'src/vocab_matcher.js',
-  'src/vocab_taxonomy.js',
   'src/word_family_builder.js'
 ];
 
