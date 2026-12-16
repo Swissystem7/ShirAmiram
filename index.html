@@ -850,7 +850,14 @@
     let vocabBuilt = false;
     function showTab(id) {
       const quizWasHidden = $('quiz').classList.contains('hidden');
+      const from = document.activeElement;
       document.querySelectorAll('.tab-content').forEach((sec) => { sec.classList.toggle('hidden', sec.id !== id); });
+      // A button that opened this screen may now be hidden: move keyboard focus to the new screen instead of the page top.
+      const target = $(id);
+      if (target && from && from.closest && from.closest('.tab-content.hidden')) {
+        if (!target.hasAttribute('tabindex')) { target.setAttribute('tabindex', '-1'); target.style.outline = 'none'; }
+        target.focus({ preventScroll: true });
+      }
       document.querySelectorAll('.tab-btn[data-tab]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
       if (id === 'quiz' && quizWasHidden) quizShownAt = Date.now();
       if (id === 'vocab' && !vocabBuilt) { vocabBuilt = true; renderVocab(); }
