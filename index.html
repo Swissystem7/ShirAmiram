@@ -1372,6 +1372,7 @@
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'quiz-opt';
+          btn.dir = 'auto';
           btn.textContent = optText;
           btn.addEventListener('click', () => {
             let right = false;
@@ -1379,7 +1380,7 @@
             if (item.source_sentence && typeof opt === 'object') {
               const res = window.ShirAmiramRestatements.evaluateAnswer(item, optIdx);
               right = res.isCorrect;
-              fb.textContent = right ? '✅ נכון מאוד! הניסוח שומר על משמעות זהה.' : '❌ לא נכון. (' + (res.error_type || 'עיוות משמעות') + ')';
+              fb.textContent = right ? '✅ נכון מאוד! הניסוח שומר על משמעות זהה.' : '❌ לא נכון: ' + (window.ShirAmiramRestatements.errorTypeLabel ? ShirAmiramRestatements.errorTypeLabel(res.error_type) : 'עיוות משמעות') + '.';
             } else if (typeof item.correct_index === 'number') {
               const evalRes = (window.AmiramReading && typeof window.AmiramReading.evaluateAnswer === 'function')
                 ? window.AmiramReading.evaluateAnswer(item, optIdx)

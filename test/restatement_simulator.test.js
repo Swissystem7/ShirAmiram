@@ -111,3 +111,19 @@ test('question ids are unique and every grammar target has a Hebrew category nam
   const cats = Restatements.getGrammarCategories(items);
   cats.forEach(c => assert.ok(/[\u0590-\u05FF]/.test(c.name), `No Hebrew name for ${c.key}`));
 });
+
+test('errorTypeLabel gives a Hebrew label for every distractor error type, never the raw code', () => {
+  items.forEach(i => i.options.filter(o => !o.is_correct).forEach(o => {
+    const label = Restatements.errorTypeLabel(o.error_type);
+    assert.ok(/[\u0590-\u05FF]/.test(label), `No Hebrew label for ${o.error_type}`);
+    assert.ok(!/[a-z_]/.test(label), `Raw code leaked for ${o.error_type}`);
+  }));
+  assert.equal(Restatements.errorTypeLabel('reversed_meaning'), 'היפוך המשמעות');
+  assert.equal(Restatements.errorTypeLabel(null), 'עיוות משמעות');
+});
+
+test('quiz answer buttons pick their own text direction so English options keep the period at the end', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /btn\.className = 'quiz-opt';\s*btn\.dir = 'auto';/);
+  assert.doesNotMatch(html, /'❌ לא נכון\. \(' \+ \(res\.error_type/);
+});

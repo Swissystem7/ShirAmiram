@@ -98,10 +98,11 @@
 		if (!fbEl || !item) return;
 		const line = clueLine(item.question || item.q || item.sentence || item.source_sentence);
 		if (!line) return;
-		const p = root.document.createElement("p");
-		p.className = "text-xs text-indigo-300 mt-1";
-		p.textContent = line;
-		fbEl.after(p);
+		// A div, not a p: the theme styles every ".quiz-q p" as the big question text.
+		const el = root.document.createElement("div");
+		el.className = "quiz-clue text-xs text-indigo-300 mt-1";
+		el.textContent = line;
+		fbEl.after(el);
 	}
 
 	if (root.document) {
