@@ -868,5 +868,353 @@
       }
     ],
     "explanation_he": "המבנה However + Adjective + S + V שקול ל-No matter how persuasive (לא משנה עד כמה המודל משכנע בתאוריה, בדיקה מעשית נותרה הכרחית)."
+  },
+  {
+    "id": 31,
+    "difficulty": "A_foundational",
+    "grammar_target": "cause_effect",
+    "source_sentence": "Because the main bridge was closed for repairs, drivers had to take a longer route into the city.",
+    "options": [
+      {
+        "text": "The repairs on the main bridge forced drivers to use a longer way into the city.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "Drivers took a longer route into the city, so the main bridge was closed for repairs.",
+        "is_correct": false,
+        "error_type": "causal_distortion"
+      },
+      {
+        "text": "Although the main bridge was closed, drivers used their usual short route into the city.",
+        "is_correct": false,
+        "error_type": "opposite_outcome"
+      },
+      {
+        "text": "Drivers will take a longer route into the city if the bridge is ever repaired.",
+        "is_correct": false,
+        "error_type": "tense_condition_error"
+      }
+    ],
+    "explanation_he": "Because מציגה סיבה ותוצאה: הסגירה של הגשר היא הסיבה, והדרך הארוכה היא התוצאה. התשובה הנכונה שומרת על אותו כיוון בעזרת forced. המסיח השני הופך את הסיבה והתוצאה."
+  },
+  {
+    "id": 32,
+    "difficulty": "A_foundational",
+    "grammar_target": "comparison",
+    "source_sentence": "The new phone is lighter than the old model, but its battery lasts just as long.",
+    "options": [
+      {
+        "text": "The battery life of the new phone equals that of the old model, even though the new phone weighs less.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "The old model is lighter than the new phone, and its battery lasts longer.",
+        "is_correct": false,
+        "error_type": "reversed_comparison"
+      },
+      {
+        "text": "The new phone is lighter because its battery is weaker than the old model's.",
+        "is_correct": false,
+        "error_type": "causal_fabrication"
+      },
+      {
+        "text": "The new phone is heavier, yet its battery lasts as long as the old model's.",
+        "is_correct": false,
+        "error_type": "opposite_fact"
+      }
+    ],
+    "explanation_he": "lighter than היא השוואה, ו-just as long פירושו 'באותה מידה בדיוק'. התשובה הנכונה אומרת שחיי הסוללה שווים, והטלפון החדש קל יותר. שימו לב למסיח שממציא קשר סיבתי שלא נאמר במשפט."
+  },
+  {
+    "id": 33,
+    "difficulty": "A_foundational",
+    "grammar_target": "time_sequence",
+    "source_sentence": "Dana finished the homework before going out to play basketball with friends.",
+    "options": [
+      {
+        "text": "Dana went out to play basketball with friends only after completing the homework.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "Dana played basketball with friends and then sat down to do the homework.",
+        "is_correct": false,
+        "error_type": "reversed_chronology"
+      },
+      {
+        "text": "Dana played basketball with friends instead of doing the homework.",
+        "is_correct": false,
+        "error_type": "cancellation_shift"
+      },
+      {
+        "text": "Dana did the homework while playing basketball with friends.",
+        "is_correct": false,
+        "error_type": "simultaneous_distortion"
+      }
+    ],
+    "explanation_he": "before קובעת סדר זמנים: קודם שיעורי הבית, אחר כך כדורסל. התשובה הנכונה מביעה את אותו סדר בעזרת only after. מסיחים נפוצים הופכים את הסדר או מציגים את שני הדברים כמתרחשים בו-זמנית."
+  },
+  {
+    "id": 34,
+    "difficulty": "A_foundational",
+    "grammar_target": "condition_negation",
+    "source_sentence": "Unless you book a table in advance, you will not get a seat at the restaurant on Friday night.",
+    "options": [
+      {
+        "text": "You will get a seat at the restaurant on Friday night only if you book a table in advance.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "If you book a table in advance, you will not get a seat on Friday night.",
+        "is_correct": false,
+        "error_type": "false_condition"
+      },
+      {
+        "text": "Booking a table in advance is not necessary for a seat on Friday night.",
+        "is_correct": false,
+        "error_type": "unnecessary_error"
+      },
+      {
+        "text": "You did not get a seat on Friday night because you booked a table too late.",
+        "is_correct": false,
+        "error_type": "past_factual_error"
+      }
+    ],
+    "explanation_he": "Unless פירושה 'אלא אם כן' (if not). המשמעות: בלי הזמנה מראש אין מקום. התשובה הנכונה אומרת זאת בעזרת only if. המסיח השלישי טוען שההזמנה לא נחוצה, ההפך מהמשפט."
+  },
+  {
+    "id": 35,
+    "difficulty": "B_intermediate",
+    "grammar_target": "concession_contrast",
+    "source_sentence": "Despite having little experience, the new manager handled the crisis calmly and effectively.",
+    "options": [
+      {
+        "text": "The new manager dealt with the crisis well, even though the manager had little experience.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "Because the new manager had little experience, the crisis was handled badly.",
+        "is_correct": false,
+        "error_type": "concession_distortion"
+      },
+      {
+        "text": "The new manager handled the crisis calmly thanks to many years of experience.",
+        "is_correct": false,
+        "error_type": "opposite_fact"
+      },
+      {
+        "text": "The new manager would have handled the crisis well with more experience.",
+        "is_correct": false,
+        "error_type": "tense_hypothetical_loss"
+      }
+    ],
+    "explanation_he": "Despite מציגה ניגוד: למרות ניסיון מועט, המנהל התמודד היטב. התשובה הנכונה מחליפה את Despite ב-even though בלי לשנות משמעות. המסיח הראשון הופך את הניגוד לסיבה, וזו טעות נפוצה."
+  },
+  {
+    "id": 36,
+    "difficulty": "B_intermediate",
+    "grammar_target": "hypothetical_conditional",
+    "source_sentence": "If the company had invested in new technology, it would not have lost so many customers.",
+    "options": [
+      {
+        "text": "The company lost many customers because it did not invest in new technology.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "The company invested in new technology and therefore kept its customers.",
+        "is_correct": false,
+        "error_type": "past_success_error"
+      },
+      {
+        "text": "If the company invests in new technology, it will not lose customers.",
+        "is_correct": false,
+        "error_type": "tense_error"
+      },
+      {
+        "text": "The company lost many customers even though it invested in new technology.",
+        "is_correct": false,
+        "error_type": "factual_inversion"
+      }
+    ],
+    "explanation_he": "מבנה If + had + V3 ... would have מתאר עבר שלא קרה (תנאי שלישי). המשמעות בפועל: החברה לא השקיעה, ולכן איבדה לקוחות. התשובה הנכונה מנסחת את העובדות במפורש. המסיח השלישי עובר לתנאי עתידי ומאבד את משמעות העבר."
+  },
+  {
+    "id": 37,
+    "difficulty": "B_intermediate",
+    "grammar_target": "proportionate_change",
+    "source_sentence": "The more students read in English, the richer their vocabulary becomes.",
+    "options": [
+      {
+        "text": "Students' English vocabulary grows as they read more in English.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "The more students read in English, the poorer their vocabulary becomes.",
+        "is_correct": false,
+        "error_type": "inverted_correlation"
+      },
+      {
+        "text": "Students with a rich vocabulary are the only ones who read in English.",
+        "is_correct": false,
+        "error_type": "diluted_exclusivity"
+      },
+      {
+        "text": "Reading in English has no effect on the size of students' vocabulary.",
+        "is_correct": false,
+        "error_type": "no_effect_error"
+      }
+    ],
+    "explanation_he": "המבנה The more ... the ... מבטא שינוי יחסי: ככל שקוראים יותר, אוצר המילים עשיר יותר. התשובה הנכונה שומרת על אותו קשר חיובי בעזרת as. המסיח הראשון הופך את הכיוון של הקשר."
+  },
+  {
+    "id": 38,
+    "difficulty": "B_intermediate",
+    "grammar_target": "modals_speculation",
+    "source_sentence": "The office lights are off, so the employees must have gone home already.",
+    "options": [
+      {
+        "text": "Since the office lights are off, it is almost certain that the employees have already left.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "The employees should go home already because the office lights are off.",
+        "is_correct": false,
+        "error_type": "obligation_error"
+      },
+      {
+        "text": "The employees went home, so somebody turned the office lights off.",
+        "is_correct": false,
+        "error_type": "causal_distortion"
+      },
+      {
+        "text": "The office lights are off, but the employees cannot have left yet.",
+        "is_correct": false,
+        "error_type": "opposite_conclusion"
+      }
+    ],
+    "explanation_he": "must have + V3 היא הסקה בוודאות גבוהה על העבר, לא חובה. התשובה הנכונה מבטאת זאת ב-almost certain. המסיח should go הופך את ההסקה להוראה, וזו טעות קלאסית."
+  },
+  {
+    "id": 39,
+    "difficulty": "C_advanced",
+    "grammar_target": "negative_inversion",
+    "source_sentence": "Never before had the city experienced such a severe water shortage.",
+    "options": [
+      {
+        "text": "The city had not faced a water shortage this severe at any earlier time.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "The city has often suffered from water shortages as severe as this one.",
+        "is_correct": false,
+        "error_type": "habitual_distortion"
+      },
+      {
+        "text": "The city will never again experience such a severe water shortage.",
+        "is_correct": false,
+        "error_type": "future_opposite"
+      },
+      {
+        "text": "The water shortage in the city was less severe than in previous years.",
+        "is_correct": false,
+        "error_type": "minimization"
+      }
+    ],
+    "explanation_he": "היפוך אחרי Never before מדגיש שזה קרה לראשונה: מעולם לפני כן לא היה מחסור כה חמור. התשובה הנכונה אומרת זאת בסדר מילים רגיל. המסיח השלישי מעביר את ה-never לעתיד."
+  },
+  {
+    "id": 40,
+    "difficulty": "C_advanced",
+    "grammar_target": "concession_degree",
+    "source_sentence": "However carefully the experiment was planned, a few unexpected problems still arose.",
+    "options": [
+      {
+        "text": "Even though the experiment was planned with great care, some problems that nobody expected occurred.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "Because the experiment was planned carefully, no unexpected problems arose.",
+        "is_correct": false,
+        "error_type": "opposite_outcome"
+      },
+      {
+        "text": "The experiment was planned carelessly, which caused a few unexpected problems.",
+        "is_correct": false,
+        "error_type": "contrast_distortion"
+      },
+      {
+        "text": "A few unexpected problems arose, so the experiment was planned again more carefully.",
+        "is_correct": false,
+        "error_type": "unsupported_narrative"
+      }
+    ],
+    "explanation_he": "However + תואר פירושו 'לא משנה עד כמה': גם תכנון זהיר מאוד לא מנע בעיות. התשובה הנכונה מבטאת את הוויתור ב-Even though. המסיח השני הופך את הוויתור לסיבה ומשנה את התוצאה."
+  },
+  {
+    "id": 41,
+    "difficulty": "C_advanced",
+    "grammar_target": "scarcity_restriction",
+    "source_sentence": "Seldom do film critics agree with the general public about which movies are the best.",
+    "options": [
+      {
+        "text": "Film critics and the general public rarely share the same opinion about the best movies.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "Film critics usually agree with the general public about the best movies.",
+        "is_correct": false,
+        "error_type": "direct_opposite"
+      },
+      {
+        "text": "Film critics never disagree with the general public about movies.",
+        "is_correct": false,
+        "error_type": "extreme_generalization"
+      },
+      {
+        "text": "The general public seldom watches the movies that film critics like.",
+        "is_correct": false,
+        "error_type": "subject_swap"
+      }
+    ],
+    "explanation_he": "Seldom פירושה 'לעיתים רחוקות', והיא גוררת היפוך (do critics agree). התשובה הנכונה מחליפה את Seldom ב-rarely. שימו לב למסיח עם never, שהוא הכללה קיצונית ומשנה את המשמעות."
+  },
+  {
+    "id": 42,
+    "difficulty": "C_advanced",
+    "grammar_target": "hypothetical_inversion",
+    "source_sentence": "Had the warning been issued earlier, many residents could have left the area in time.",
+    "options": [
+      {
+        "text": "Many residents were unable to leave the area in time because the warning came late.",
+        "is_correct": true,
+        "error_type": null
+      },
+      {
+        "text": "The warning was issued early, so many residents left the area in time.",
+        "is_correct": false,
+        "error_type": "past_success_error"
+      },
+      {
+        "text": "If the warning is issued earlier, residents will leave the area in time.",
+        "is_correct": false,
+        "error_type": "tense_error"
+      },
+      {
+        "text": "Many residents refused to leave the area even though the warning came early.",
+        "is_correct": false,
+        "error_type": "motive_fabrication"
+      }
+    ],
+    "explanation_he": "Had בתחילת המשפט מחליפה את If had: זה תנאי שלישי על עבר שלא קרה. בפועל האזהרה ניתנה מאוחר, ותושבים רבים לא הספיקו לצאת. התשובה הנכונה מנסחת את העובדות במפורש."
   }
 ]
