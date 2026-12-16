@@ -34,7 +34,6 @@ const ALLOWLIST = [
   'src/playlist_generator.js',
   'src/question_builder.js',
   'src/quiz_generator.js',
-  'src/reading_speed_calculator.js',
   'src/restatement_generator.js',
   'src/review_session_builder.js',
   'src/simulation.js',
