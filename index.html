@@ -455,6 +455,7 @@
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="A" aria-pressed="false">רמה A</button>
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="B" aria-pressed="false">רמה B</button>
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="C" aria-pressed="false">רמה C</button>
+        <button type="button" id="srs-recall-toggle" class="tab-btn px-3 py-1 rounded" aria-pressed="false" aria-label="שליפה פעילה: להקליד את המילה לפני שהופכים">שליפה פעילה</button>
       </fieldset>
 
       <div class="flex items-center justify-between mb-3 text-sm opacity-90">
@@ -490,6 +491,12 @@
           </div>
         </div>
       </div>
+
+      <form id="srs-recall" class="flex gap-2 mb-2 hidden" autocomplete="off">
+        <input id="srs-recall-input" type="text" dir="ltr" placeholder="type the word" aria-label="הקלידו את המילה באנגלית" autocapitalize="off" spellcheck="false" class="flex-1 p-2 bg-stage-900 rounded text-neon-pink">
+        <button type="submit" id="srs-recall-check" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 rounded font-bold" style="min-height:44px">בדיקה</button>
+      </form>
+      <p id="srs-recall-fb" class="text-sm mb-2 hidden" role="status" aria-live="polite"></p>
 
       <div class="flex gap-2 mb-4">
         <button id="srs-btn-flip" type="button" class="flex-1 py-3 bg-indigo-600 hover:bg-indigo-500 rounded font-bold transition shadow" style="min-height:44px">הצג תשובה / הפוך כרטיסייה</button>
@@ -1775,6 +1782,32 @@
       let srsIndex = 0;
       let srsLevel = 'all';
       let isFlipped = false;
+      const RECALL_KEY = 'shiramiram:srs:recall';
+      let recallMode = false;
+      try { recallMode = localStorage.getItem(RECALL_KEY) === '1'; } catch (e) { recallMode = false; }
+      const SPACED = window.ShirAmiramSpacedScheduler;
+      const MAX_BOX = SRS.MAX_BOX || 5;
+
+      // Estimated recall for a card that is past its review date (spaced_scheduler retention curve).
+      function retentionLabel(prog) {
+        if (!SPACED || !prog || !prog.lastReviewedAt || !prog.dueAt) return '';
+        const due = Date.parse(prog.dueAt);
+        const last = Date.parse(prog.lastReviewedAt);
+        if (!Number.isFinite(due) || !Number.isFinite(last) || Date.now() <= due) return '';
+        const score = SPACED.calculateRetentionScore({ nextReviewMs: due, lastReviewedMs: last });
+        return ' · זכירה משוערת ' + Math.round(score * 100) + '%';
+      }
+
+      function normWord(w) {
+        return String(w || '').trim().toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ');
+      }
+
+      function setRecallUi() {
+        const t = $('srs-recall-toggle');
+        if (t) t.setAttribute('aria-pressed', String(recallMode));
+        const f = $('srs-recall');
+        if (f) f.classList.toggle('hidden', !recallMode || !srsSession.length);
+      }
 
       function speakCurrentWord() {
         if (!srsSession.length) return;
@@ -1800,6 +1833,7 @@
         flipCard(false);
         const total = srsSession.length;
         if (!total) {
+          setRecallUi();
           $('srs-counter').textContent = 'אין כרטיסיות להצגה';
           $('srs-card-word').textContent = 'מצוין!';
           $('srs-card-pos').textContent = '';
@@ -1814,10 +1848,23 @@
         const prog = srsState.cards[String(card.id || card.word)] || SRS.initProgress(card.id || card.word);
         
         $('srs-counter').textContent = 'כרטיסייה ' + (srsIndex + 1) + ' מתוך ' + total;
-        $('srs-box-badge').textContent = 'קופסה ' + (prog.box || 1);
+        $('srs-box-badge').textContent = 'קופסה ' + (prog.box || 1) + ' מתוך ' + MAX_BOX + retentionLabel(prog);
         $('srs-card-level').textContent = card.level ? ('רמה ' + card.level.replace('A_foundational', 'A').replace('B_intermediate', 'B').replace('C_advanced', 'C')) : 'רמה A';
-        $('srs-card-word').textContent = card.word;
+        // Active recall: the front shows the Hebrew meaning, and the word is typed before the card is turned.
+        const wordEl = $('srs-card-word');
+        if (recallMode) {
+          wordEl.textContent = card.hebrew_translation || card.translation || '?';
+          wordEl.dir = 'rtl';
+        } else {
+          wordEl.textContent = card.word;
+          wordEl.dir = 'ltr';
+        }
         $('srs-card-pos').textContent = card.part_of_speech || '';
+        const recallInput = $('srs-recall-input');
+        if (recallInput) { recallInput.value = ''; recallInput.disabled = false; }
+        const recallFb = $('srs-recall-fb');
+        if (recallFb) { recallFb.textContent = ''; recallFb.classList.add('hidden'); }
+        setRecallUi();
         
         // Cloze sentence
         const sent = card.sample_sentence || '';
@@ -1861,7 +1908,32 @@
         }
       }
 
+      function checkRecall(ev) {
+        if (ev) ev.preventDefault();
+        if (!recallMode || !srsSession.length) return;
+        const card = srsSession[srsIndex];
+        const input = $('srs-recall-input');
+        if (!input || input.disabled) return;
+        const right = normWord(input.value) !== '' && normWord(input.value) === normWord(card.word);
+        input.disabled = true;
+        const fb = $('srs-recall-fb');
+        if (fb) {
+          fb.textContent = right ? '✅ נכון! ' + card.word : '❌ המילה היא: ' + card.word;
+          fb.classList.remove('hidden');
+        }
+        flipCard(true);
+        const next = $(right ? 'srs-btn-good' : 'srs-btn-again');
+        if (next) next.focus();
+      }
+
       // Event listeners
+      if ($('srs-recall')) $('srs-recall').addEventListener('submit', checkRecall);
+      if ($('srs-recall-toggle')) $('srs-recall-toggle').addEventListener('click', () => {
+        recallMode = !recallMode;
+        try { localStorage.setItem(RECALL_KEY, recallMode ? '1' : '0'); } catch (e) { /* private mode */ }
+        renderCurrentCard();
+        if (recallMode && $('srs-recall-input')) $('srs-recall-input').focus();
+      });
       if ($('srs-card')) $('srs-card').addEventListener('click', () => flipCard());
       if ($('srs-btn-flip')) $('srs-btn-flip').addEventListener('click', () => flipCard());
       if ($('srs-btn-speak')) $('srs-btn-speak').addEventListener('click', (e) => { e.stopPropagation(); speakCurrentWord(); });

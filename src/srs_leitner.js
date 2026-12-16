@@ -16,8 +16,10 @@
     2: 1,
     3: 3,
     4: 7,
-    5: 14
+    5: 14,
+    6: 30
   };
+  const MAX_BOX = 6;
 
   /**
    * Initialize progress record for a new word.
@@ -48,7 +50,7 @@
   function calculateNextState(current, result, now = new Date()) {
     const nowDate = now instanceof Date ? now : new Date(now);
     const prev = current || initProgress(current?.wordId || 'unknown', nowDate);
-    const curBox = Math.max(1, Math.min(5, prev.box || 1));
+    const curBox = Math.max(1, Math.min(MAX_BOX, prev.box || 1));
     let nextBox = curBox;
     let intervalDays = 0;
 
@@ -62,11 +64,11 @@
         intervalDays = Math.max(1, Math.floor((BOX_INTERVALS_DAYS[curBox] || 1) / 2));
         break;
       case 'good':
-        nextBox = Math.min(5, curBox + 1);
+        nextBox = Math.min(MAX_BOX, curBox + 1);
         intervalDays = BOX_INTERVALS_DAYS[nextBox];
         break;
       case 'easy':
-        nextBox = Math.min(5, curBox + 2);
+        nextBox = Math.min(MAX_BOX, curBox + 2);
         intervalDays = BOX_INTERVALS_DAYS[nextBox];
         break;
       default:
@@ -221,6 +223,8 @@
 
   return {
     STORAGE_KEY,
+    MAX_BOX,
+    BOX_INTERVALS_DAYS,
     initProgress,
     calculateNextState,
     createSession,
