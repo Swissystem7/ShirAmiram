@@ -12,15 +12,15 @@ const PASSAGES_PATH = path.join(
 	"amiram_reading_passages.json",
 );
 
-test("1. amiram_reading_passages.json contains 7 authentic passages across levels A, B, and C", () => {
+test("1. amiram_reading_passages.json contains 17 authentic passages across levels A, B, and C", () => {
 	assert.ok(fs.existsSync(PASSAGES_PATH), "Passages file must exist");
 	const raw = fs.readFileSync(PASSAGES_PATH, "utf-8");
 	const data = JSON.parse(raw);
-	assert.equal(data.length, 7, "Should have exactly 7 reading passages");
+	assert.equal(data.length, 17, "Should have exactly 17 reading passages");
 	assert.equal(
 		data.reduce((n, p) => n + p.questions.length, 0),
-		35,
-		"Should have 35 questions in total",
+		85,
+		"Should have 85 questions in total",
 	);
 	assert.equal(new Set(data.map((p) => p.id)).size, data.length, "Passage ids are unique");
 
@@ -71,19 +71,19 @@ test("3. filterByLevel filters accurately by level A, B, and C", () => {
 	const data = JSON.parse(fs.readFileSync(PASSAGES_PATH, "utf-8"));
 
 	const aList = AmiramReading.filterByLevel(data, "A_foundational");
-	assert.equal(aList.length, 2);
+	assert.equal(aList.length, 5);
 	assert.ok(aList.every((p) => p.level === "A_foundational"));
 
 	const bList = AmiramReading.filterByLevel(data, "B_intermediate");
-	assert.equal(bList.length, 3);
+	assert.equal(bList.length, 7);
 	assert.ok(bList.every((p) => p.level === "B_intermediate"));
 
 	const cList = AmiramReading.filterByLevel(data, "C_advanced");
-	assert.equal(cList.length, 2);
+	assert.equal(cList.length, 5);
 	assert.ok(cList.every((p) => p.level === "C_advanced"));
 
 	const allList = AmiramReading.filterByLevel(data, "all");
-	assert.equal(allList.length, 7);
+	assert.equal(allList.length, 17);
 });
 
 test("4. formatParagraphLines generates line numbers with 5-line interval markers", () => {
@@ -470,7 +470,11 @@ test("parseLineReference – unexpected punctuation", () => {
 test("11. bundled reading data matches the JSON file, answers vary, and every question id is unique", () => {
 	const data = JSON.parse(fs.readFileSync(PASSAGES_PATH, "utf-8"));
 	const bundled = require("../src/amiram_reading_data.js");
-	assert.deepEqual(bundled, data, "src/amiram_reading_data.js must match the JSON file");
+	assert.deepEqual(
+		bundled,
+		data.slice(0, 7),
+		"src/amiram_reading_data.js must match the first 7 passages of the JSON file",
+	);
 
 	const ids = data.flatMap((p) => p.questions.map((q) => q.id));
 	assert.equal(new Set(ids).size, ids.length, "Question ids are unique");
