@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, stale-while-revalidate assets)
-const CACHE_NAME = 'shiramiram-cache-v17';
+const CACHE_NAME = 'shiramiram-cache-v18';
 
 const STATIC_ASSETS = [
   './',
@@ -55,6 +55,7 @@ const STATIC_ASSETS = [
   './src/suno_generator.js',
   './src/audio_player.js',
   './src/exam_simulator.js',
+  './src/amirnet_timed.js',
   './src/srs_leitner.js',
   './src/spaced_scheduler.js',
   './src/contextual_clue_analyzer.js',
