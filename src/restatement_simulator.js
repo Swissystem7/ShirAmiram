@@ -44,7 +44,30 @@
    * @param {Object} [options]
    * @returns {Array} Selected restatement questions
    */
+  function shuffleCopy(arr, random) {
+    const out = arr.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      const t = out[i]; out[i] = out[j]; out[j] = t;
+    }
+    return out;
+  }
+
+  // The bank lists the right option first in every item, so each session gets
+  // a shuffled copy of the options. Pass shuffleOptions: false to keep the order.
+  function withShuffledOptions(list, options) {
+    if (options.shuffleOptions === false) return list;
+    const random = typeof options.random === 'function' ? options.random : Math.random;
+    return list.map(q => (q && Array.isArray(q.options)
+      ? Object.assign({}, q, { options: shuffleCopy(q.options, random) })
+      : q));
+  }
+
   function createSession(items = [], options = {}) {
+    return withShuffledOptions(pickSession(items, options), options);
+  }
+
+  function pickSession(items = [], options = {}) {
     if (!Array.isArray(items) || items.length === 0) return [];
 
     const mode = options.mode || 'all';
