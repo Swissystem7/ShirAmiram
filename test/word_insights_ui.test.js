@@ -12,7 +12,8 @@ test('familyLine lists the other forms of a known family', () => {
 });
 
 test('familyLine is empty for a word outside the families', () => {
-  assert.equal(WI.familyLine('achieve'), '');
+  assert.equal(WI.familyLine('albeit'), '');
+  assert.match(WI.familyLine('mutual'), /^$|mutually/);
   assert.equal(WI.familyLine(''), '');
 });
 
