@@ -67,6 +67,7 @@
 		for (const text of lines) {
 			const div = root.document.createElement("div");
 			div.className = "word-insight text-xs text-slate-400 mt-0.5";
+			div.dir = "rtl"; // Hebrew line inside the left-to-right word cell
 			div.textContent = text;
 			cells[0].appendChild(div);
 		}
