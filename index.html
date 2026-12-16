@@ -851,11 +851,11 @@
     function showTab(id) {
       const quizWasHidden = $('quiz').classList.contains('hidden');
       document.querySelectorAll('.tab-content').forEach((sec) => { sec.classList.toggle('hidden', sec.id !== id); });
-      document.querySelectorAll('.tab-btn').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
+      document.querySelectorAll('.tab-btn[data-tab]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
       if (id === 'quiz' && quizWasHidden) quizShownAt = Date.now();
       if (id === 'vocab' && !vocabBuilt) { vocabBuilt = true; renderVocab(); }
     }
-    document.querySelectorAll('.tab-btn').forEach((btn) => { btn.addEventListener('click', () => showTab(btn.dataset.tab)); });
+    document.querySelectorAll('.tab-btn[data-tab]').forEach((btn) => { btn.addEventListener('click', () => showTab(btn.dataset.tab)); });
 
     // Vocabulary table: the search box, level buttons and category buttons work together
     let CONTENT = null;
