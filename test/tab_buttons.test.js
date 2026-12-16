@@ -12,3 +12,10 @@ test('only buttons with data-tab switch screens', () => {
   assert.equal((html.match(/querySelectorAll\('\.tab-btn\[data-tab\]'\)/g) || []).length, 2);
   assert.match(html, /id="srs-recall-toggle" class="tab-btn/);
 });
+
+test('the timed exam moves keyboard focus to the next question', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const go = html.slice(html.indexOf('function amirnetGo'), html.indexOf('function amirnetTick'));
+  assert.match(go, /next\.querySelector\('\.quiz-opt'\)/);
+  assert.match(go, /focus\(\{ preventScroll: true \}\)/);
+});

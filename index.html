@@ -1236,6 +1236,9 @@
       quizShownAt = Date.now();
       updateQuizProgress();
       amirnetShow(i);
+      // Keep keyboard focus in the exam: the answered option is now hidden.
+      const first = next.querySelector('.quiz-opt');
+      if (first) first.focus({ preventScroll: true });
     }
     function amirnetTick() {
       if (!amirnetExam || amirnetSec < 0) return;
