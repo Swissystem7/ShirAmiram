@@ -84,3 +84,21 @@ test('5. getGrammarCategories surfaces distinct Hebrew category names', () => {
     assert.ok(/[\u0590-\u05FF]/.test(c.name));
   });
 });
+
+test('createSession shuffles a copy of the options so the right answer is not always first', () => {
+  const firsts = new Set();
+  let seed = 7;
+  const random = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  const session = Restatements.createSession(items, { mode: 'A', random });
+  session.forEach(q => {
+    assert.equal(q.options.length, 4);
+    assert.equal(q.options.filter(o => o.is_correct).length, 1);
+    const idx = q.options.findIndex(o => o.is_correct);
+    firsts.add(idx);
+    assert.equal(Restatements.evaluateAnswer(q, idx).isCorrect, true);
+  });
+  assert.ok(firsts.size >= 3, 'right answer should land in several positions');
+  assert.ok(items.every(q => q.options[0].is_correct), 'bank itself is not mutated');
+  const kept = Restatements.createSession(items, { mode: 'A', shuffleOptions: false });
+  assert.ok(kept.every(q => q.options[0].is_correct));
+});
