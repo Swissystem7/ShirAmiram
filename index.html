@@ -805,6 +805,7 @@
   <script defer src="src/vocab_taxonomy.js"></script>
   <script defer src="src/phonetic_rhyme_matcher.js"></script>
   <script defer src="src/error_analytics.js"></script>
+  <script defer src="src/quiz_insights_ui.js"></script>
   <script defer src="src/analytics.js"></script>
   <script defer src="src/speech.js"></script>
   <script defer src="src/restatement_simulator.js"></script>
@@ -1389,6 +1390,7 @@
             }
 
             const sim = examType === 'amirnet';
+            if (window.ShirAmiramQuizInsights) ShirAmiramQuizInsights.onAnswer(item, optText, answer, right, sim ? null : fb);
             if (sim) {
               amirnetRight[i] = right;
               div.querySelectorAll('.quiz-opt').forEach((b) => { b.disabled = true; });
