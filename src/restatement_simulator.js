@@ -134,9 +134,27 @@
     }));
   }
 
+  // Hebrew label for a distractor's error_type code (shown after a wrong answer instead of the raw code).
+  const ERROR_TYPE_FAMILIES = [
+    [/no_selection/, 'לא נבחרה תשובה'],
+    [/revers|opposite|invert|inversion|contradiction|negation|concession|contrast|failure|success|habitual|no_effect|outcome|conclusion|evaluation|cancel|abandon|repeal/, 'היפוך המשמעות'],
+    [/tense|time|chronolog|temporal|simultaneous|duration/, 'שינוי בזמן או בסדר האירועים'],
+    [/caus|cause|post_hoc|spurious|motive|purpose|reason|culpability|influence/, 'קשר סיבה ותוצאה שגוי'],
+    [/condition|guarantee|prerequisite|permission|obligation|unnecessary|recommendation|advice/, 'תנאי, חובה או היתר שגויים'],
+    [/generaliz|exaggerat|extreme|minimiz|exclusivity|consensus|hierarchy|equality|asymmetry/, 'הגזמה, הכללה או מידה שגויה'],
+    [/unsupported|past_factual|fabricat|narrative|subject_swap|places|location|lexical|shift/, 'מידע שלא נאמר במשפט'],
+  ];
+  function errorTypeLabel(code) {
+    if (!code) return 'עיוות משמעות';
+    const c = String(code).toLowerCase();
+    for (const [re, label] of ERROR_TYPE_FAMILIES) if (re.test(c)) return label;
+    return 'עיוות משמעות';
+  }
+
   return {
     GRAMMAR_CATEGORY_NAMES,
     createSession,
+    errorTypeLabel,
     evaluateAnswer,
     getGrammarCategories
   };

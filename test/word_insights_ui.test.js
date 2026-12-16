@@ -33,3 +33,8 @@ test('affixLine shows a prefix only when the rest is a known word', () => {
   assert.match(WI.affixLine('rebuild', 'verb', known), /re- = שוב \/ מחדש/);
   assert.equal(WI.affixLine('reason', 'noun', known), '');
 });
+
+test('word insight lines are marked right-to-left inside the English word cell', () => {
+  const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'src', 'word_insights_ui.js'), 'utf8');
+  assert.match(src, /div\.dir = "rtl";/);
+});
