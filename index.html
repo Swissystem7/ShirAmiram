@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ShirAmiram • שיראמיר״ם</title>
-  <meta name="description" content="שיראמיר״ם: לומדים את אוצר המילים של אמיר״ם דרך מילים של שירים, עם תרגול, מבחנים וכרטיסיות. עובד בדפדפן, גם בלי רשת.">
+  <title>ShirAmiram • שיראמיר״ם | הכנה לאמירנט (אמיר״ם)</title>
+  <meta name="description" content="שיראמיר״ם: הכנה לאמירנט (אמיר״ם) דרך מילים של שירים, עם אוצר מילים, סימולציית אמירנט מתוזמנת לפי פרקים, מבחנים וכרטיסיות. עובד בדפדפן, גם בלי רשת.">
+  <meta property="og:title" content="ShirAmiram • שיראמיר״ם | הכנה לאמירנט (אמיר״ם)">
+  <meta property="og:description" content="לומדים לאמירנט (אמיר״ם) דרך שירים: אוצר מילים, ניסוח מחדש, הבנת הנקרא וסימולציה מתוזמנת.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="preload" href="fonts/rubik-hebrew.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -250,7 +254,9 @@
         <button type="button" id="exam-type-cloze" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-indigo-600 text-white" aria-pressed="true" aria-label="השלמת משפטים (Cloze)">השלמה</button>
         <button type="button" id="exam-type-restatement" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false" aria-label="שחבור וניסוח מחדש (Restatements)">שחבור</button>
         <button type="button" id="exam-type-reading" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false" aria-label="הבנת הנקרא (Reading Comprehension)">קריאה</button>
+        <button type="button" id="exam-type-amirnet" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false" aria-label="סימולציית אמירנט מתוזמנת לפי פרקים">אמירנט מתוזמן</button>
       </fieldset>
+      <div id="amirnet-bar" class="hidden mb-3 p-2 bg-stage-900 rounded-lg border border-indigo-500/30 text-sm" aria-live="polite"><span id="amirnet-section"></span> · <span id="amirnet-clock" class="font-bold" dir="ltr"></span></div>
 
       <!-- Reading Comprehension Modes Bar -->
       <fieldset id="reading-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="מצב הבנת הנקרא">
@@ -785,6 +791,7 @@
   <script defer src="src/suno_generator.js"></script>
   <script defer src="src/audio_player.js"></script>
   <script defer src="src/exam_simulator.js"></script>
+  <script defer src="src/amirnet_timed.js"></script>
   <script defer src="src/srs_leitner.js"></script>
   <script defer src="src/spaced_scheduler.js"></script>
   <script defer src="src/contextual_clue_analyzer.js"></script>
@@ -1116,13 +1123,13 @@
 
     function setExamType(type) {
       examType = type;
-      $('exam-type-cloze').setAttribute('aria-pressed', String(type === 'cloze'));
-      $('exam-type-restatement').setAttribute('aria-pressed', String(type === 'restatement'));
-      if ($('exam-type-reading')) $('exam-type-reading').setAttribute('aria-pressed', String(type === 'reading'));
-
-      $('exam-type-cloze').className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === 'cloze' ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
-      $('exam-type-restatement').className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === 'restatement' ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
-      if ($('exam-type-reading')) $('exam-type-reading').className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === 'reading' ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
+      ['cloze', 'restatement', 'reading', 'amirnet'].forEach(t => {
+        const b = $('exam-type-' + t);
+        if (!b) return;
+        b.setAttribute('aria-pressed', String(type === t));
+        b.className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === t ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
+      });
+      if ($('amirnet-bar')) $('amirnet-bar').classList.toggle('hidden', type !== 'amirnet');
 
       $('cloze-mode-bar').classList.toggle('hidden', type !== 'cloze');
       $('restatement-mode-bar').classList.toggle('hidden', type !== 'restatement');
@@ -1134,6 +1141,7 @@
     if ($('exam-type-cloze')) $('exam-type-cloze').addEventListener('click', () => setExamType('cloze'));
     if ($('exam-type-restatement')) $('exam-type-restatement').addEventListener('click', () => setExamType('restatement'));
     if ($('exam-type-reading')) $('exam-type-reading').addEventListener('click', () => setExamType('reading'));
+    if ($('exam-type-amirnet')) $('exam-type-amirnet').addEventListener('click', () => setExamType('amirnet'));
 
     function setReadingMode(mode) {
       readingMode = mode;
@@ -1179,7 +1187,65 @@
     if ($('quiz-mode-amiram-b')) $('quiz-mode-amiram-b').addEventListener('click', () => setQuizMode('amiram-b'));
     if ($('quiz-mode-amiram-c')) $('quiz-mode-amiram-c').addEventListener('click', () => setQuizMode('amiram-c'));
 
+    // Timed Amirnet chapters (src/amirnet_timed.js): each chapter has its own clock, no carry-over.
+    let amirnetExam = null, amirnetSec = -1, amirnetStart = 0, amirnetTimer = 0, amirnetRight = [];
+    function amirnetPool() {
+      const AM = window.ShirAmiramAmirnet;
+      if (!AM || !window.ShirAmiramExam || !Array.isArray(AMIRAM_VOCAB)) return [];
+      try {
+        amirnetExam = AM.buildExam({
+          cloze: AMIRAM_VOCAB.filter(w => w && w.word && w.sample_sentence),
+          restatement: AMIRAM_RESTATEMENTS,
+          reading: AMIRAM_READING_PASSAGES
+        }, { mapCloze: w => window.ShirAmiramExam.buildQuestion(w, AMIRAM_VOCAB) });
+      } catch (e) { amirnetExam = null; return []; }
+      return amirnetExam.questions;
+    }
+    function amirnetShow(i) {
+      if (!amirnetExam) return;
+      const k = window.ShirAmiramAmirnet.sectionIndexOf(amirnetExam, i);
+      if (k < 0 || k === amirnetSec) return;
+      amirnetSec = k;
+      amirnetStart = Date.now();
+      const sec = amirnetExam.sections[k];
+      $('amirnet-section').textContent = 'פרק ' + (k + 1) + ' מתוך ' + amirnetExam.sections.length + ': ' + sec.nameHe;
+      $('reading-passage-container').classList.toggle('hidden', !sec.passage);
+      if (sec.passage) renderReadingPassage(sec.passage);
+      amirnetTick();
+    }
+    function amirnetGo(i) {
+      const cur = $('quiz-container').querySelector('.quiz-q:not(.hidden)');
+      const next = $('quiz-container').querySelector('[data-q-index="' + i + '"]');
+      if (!next) return amirnetFinish();
+      if (cur) cur.classList.add('hidden');
+      next.classList.remove('hidden');
+      quizIndex = i;
+      quizShownAt = Date.now();
+      updateQuizProgress();
+      amirnetShow(i);
+    }
+    function amirnetTick() {
+      if (!amirnetExam || amirnetSec < 0) return;
+      const AM = window.ShirAmiramAmirnet;
+      const sec = amirnetExam.sections[amirnetSec];
+      const left = AM.remainingSec(sec, amirnetStart, Date.now());
+      $('amirnet-clock').textContent = AM.formatClock(left);
+      if (left === 0) amirnetGo(sec.start + sec.questions.length);
+    }
+    function amirnetFinish() {
+      clearInterval(amirnetTimer);
+      if (!amirnetExam) return;
+      const g = window.ShirAmiramAmirnet.grade(amirnetExam, amirnetRight);
+      amirnetSec = -1;
+      $('quiz-container').innerHTML = '<div class="p-3 bg-stage-800 rounded-xl"><p class="font-bold mb-2">סיום הסימולציה: ' + g.correct + ' מתוך ' + g.total + ' נכונות, ציון תרגול משוער ' + g.practiceScore + '</p>'
+        + g.perSection.map((p, k) => '<p class="text-sm">פרק ' + (k + 1) + ' (' + esc(p.nameHe) + '): ' + p.correct + '/' + p.total + '</p>').join('')
+        + '<p class="text-xs text-slate-400 mt-2">הערכה לתרגול בלבד, לא ציון אמירנט רשמי.</p></div>';
+      $('amirnet-clock').textContent = '';
+      $('reading-passage-container').classList.add('hidden');
+    }
+
     function pickQuizPool() {
+      if (examType === 'amirnet') return amirnetPool();
       if (examType === 'reading') {
         if (Array.isArray(AMIRAM_READING_PASSAGES) && AMIRAM_READING_PASSAGES.length > 0) {
           let pool = AMIRAM_READING_PASSAGES;
@@ -1221,6 +1287,8 @@
       if (fill) fill.style.width = (y ? Math.round(x / y * 100) : 0) + '%';
     }
     function renderQuiz() {
+      clearInterval(amirnetTimer);
+      amirnetExam = null; amirnetSec = -1; amirnetRight = [];
       score = 0;
       quizPool = pickQuizPool();
       quizIndex = 0;
@@ -1313,6 +1381,18 @@
               fb.textContent = right ? '✅ נכון!' : '❌ לא נכון. התשובה היא: ' + answer;
             }
 
+            const sim = examType === 'amirnet';
+            if (sim) {
+              amirnetRight[i] = right;
+              div.querySelectorAll('.quiz-opt').forEach((b) => { b.disabled = true; });
+              btn.classList.add('selected');
+              fb.textContent = 'התשובה נשמרה';
+              if (typeof window.recordQuizAttempt === 'function') {
+                window.recordQuizAttempt(A.quizCardKey(item, amirnetExam.sections[amirnetSec].type, AMIRAM_VOCAB, i), right);
+              }
+              setTimeout(() => { if (amirnetExam && quizIndex === i) amirnetGo(i + 1); }, 400);
+              return;
+            }
             btn.classList.add('selected', right ? 'is-right' : 'is-wrong');
             fb.dataset.result = right ? 'ok' : 'bad';
             fb.className = 'quiz-fb mt-2 text-sm ' + (right ? 'text-green-400' : 'text-red-400');
@@ -1349,6 +1429,11 @@
         div.appendChild(fb);
         $('quiz-container').appendChild(div);
       });
+      if (examType === 'amirnet') {
+        if (!amirnetExam) { $('quiz-container').textContent = 'אין מספיק שאלות לסימולציה כרגע.'; return; }
+        amirnetShow(0);
+        amirnetTimer = setInterval(amirnetTick, 1000);
+      }
     }
     $('quiz-reset').addEventListener('click', renderQuiz);
     renderQuiz();
