@@ -32,7 +32,6 @@ const ALLOWLIST = [
   'src/lyrics_annotator.js',
   'src/mastery_certificate_engine.js',
   'src/playlist_generator.js',
-  'src/prefix_suffix_engine.js',
   'src/question_builder.js',
   'src/quiz_generator.js',
   'src/reading_speed_calculator.js',
@@ -47,7 +46,6 @@ const ALLOWLIST = [
   'src/universal_speech.js',
   'src/user_level_tracker.js',
   'src/vocab_matcher.js',
-  'src/word_family_builder.js'
 ];
 
 function localScripts(page) {
