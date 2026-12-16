@@ -19,3 +19,11 @@ test('the timed exam moves keyboard focus to the next question', () => {
   assert.match(go, /next\.querySelector\('\.quiz-opt'\)/);
   assert.match(go, /focus\(\{ preventScroll: true \}\)/);
 });
+
+test('opening a screen from a button inside the old screen moves focus to the new screen', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const show = html.slice(html.indexOf('function showTab'), html.indexOf("document.querySelectorAll('.tab-btn[data-tab]').forEach((btn)"));
+  assert.match(show, /const from = document\.activeElement/);
+  assert.match(show, /from\.closest\('\.tab-content\.hidden'\)/);
+  assert.match(show, /target\.focus\(\{ preventScroll: true \}\)/);
+});
