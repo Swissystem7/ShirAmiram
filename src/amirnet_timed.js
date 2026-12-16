@@ -96,7 +96,10 @@
         used.cloze += s.count;
         if (typeof o.mapCloze === 'function') questions = questions.map(o.mapCloze);
       } else {
-        questions = rest.slice(used.restatement, used.restatement + s.count);
+        // The restatement bank lists the right option first, so shuffle a copy of the options.
+        questions = rest.slice(used.restatement, used.restatement + s.count).map(function (q) {
+          return q && Array.isArray(q.options) ? Object.assign({}, q, { options: shuffled(q.options, random) }) : q;
+        });
         used.restatement += s.count;
       }
       var section = {

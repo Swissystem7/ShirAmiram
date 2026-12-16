@@ -85,3 +85,16 @@ test('sectionIndexOf and grade count per chapter; unanswered is wrong', () => {
   assert.equal(g.practiceScore, Math.round(50 + 3 / 23 * 100));
   assert.equal(AM.grade(exam, []).practiceScore, 50);
 });
+
+test('restatement options are shuffled, so the right answer is not always first', () => {
+  const firsts = new Set();
+  for (let seed = 1; seed <= 20; seed++) {
+    const exam = AM.buildExam(pools, { random: seeded(seed) });
+    exam.sections.filter((s) => s.type === 'restatement').forEach((s) => s.questions.forEach((q) => {
+      assert.equal(q.options.filter((o) => o.is_correct).length, 1);
+      firsts.add(q.options.findIndex((o) => o.is_correct));
+    }));
+  }
+  assert.ok(firsts.size >= 3);
+  assert.ok(RESTATEMENTS.every((q) => q.options[0].is_correct));
+});
