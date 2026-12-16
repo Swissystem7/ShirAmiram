@@ -18,7 +18,8 @@
 
 	function wordsIn(text) {
 		const t = typeof text === "string" ? text.trim() : "";
-		return t ? t.split(/\s+/).length : 0;
+		// Count only tokens with letters, so the passage line numbers are left out.
+		return t ? t.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length : 0;
 	}
 
 	function paceLineHe(words, seconds) {

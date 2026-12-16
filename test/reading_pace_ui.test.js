@@ -7,6 +7,7 @@ const RP = require('../src/reading_pace_ui.js');
 
 test('wordsIn counts words and handles empty input', () => {
   assert.equal(RP.wordsIn(' The quick  brown fox '), 4);
+  assert.equal(RP.wordsIn('5 The fox 10 ran'), 3);
   assert.equal(RP.wordsIn(''), 0);
   assert.equal(RP.wordsIn(undefined), 0);
 });
