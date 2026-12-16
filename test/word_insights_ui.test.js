@@ -20,6 +20,10 @@ test('affixLine shows a suffix only when it fits the part of speech', () => {
   assert.match(WI.affixLine('careful', 'adjective', new Set()), /-ful = מלא ב…/);
   assert.equal(WI.affixLine('never', 'adverb', new Set()), '');
   assert.equal(WI.affixLine('careful', 'noun', new Set()), '');
+  assert.equal(WI.affixLine('element', 'noun', new Set()), '');
+  assert.equal(WI.affixLine('legal', 'adjective', new Set()), '');
+  assert.equal(WI.affixLine('factor', 'noun', new Set()), '');
+  assert.match(WI.affixLine('environment', 'noun', new Set()), /-ment/);
 });
 
 test('affixLine shows a prefix only when the rest is a known word', () => {

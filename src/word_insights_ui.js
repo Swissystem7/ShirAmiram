@@ -10,9 +10,10 @@
 })(typeof self !== "undefined" ? self : this, (root, WF, PS) => {
 	const POS_HE = { noun: "שם עצם", verb: "פועל", adjective: "שם תואר", adverb: "תואר הפועל" };
 	const HE_POS = { "שם עצם": "noun", פועל: "verb", "שם תואר": "adjective", "תואר הפועל": "adverb" };
-	// A suffix is shown only when it matches the word's part of speech, so "never" is not read as nev+er.
+	// A suffix is shown only when it matches the word's part of speech and leaves a stem of 4+ letters,
+	// so "never", "legal" or "element" are not split. -er/-or are left out: too many false splits (factor, labor).
 	const SUFFIX_POS = {
-		ness: "noun", ment: "noun", tion: "noun", sion: "noun", ity: "noun", er: "noun", or: "noun",
+		ness: "noun", ment: "noun", tion: "noun", sion: "noun", ity: "noun",
 		able: "adjective", ible: "adjective", less: "adjective", ful: "adjective", ous: "adjective", ive: "adjective", al: "adjective",
 		ly: "adverb",
 	};
@@ -40,7 +41,7 @@
 		const lower = word.toLowerCase().trim();
 		const bits = [];
 		if (d.prefix && known && known.has(lower.slice(d.prefix.length))) bits.push(`${d.prefix}- = ${d.prefixMeaning}`);
-		if (d.suffix && pos && SUFFIX_POS[d.suffix] === pos) bits.push(`-${d.suffix} = ${d.suffixMeaning}`);
+		if (d.suffix && pos && SUFFIX_POS[d.suffix] === pos && d.baseRoot.length >= 4) bits.push(`-${d.suffix} = ${d.suffixMeaning}`);
 		return bits.length ? `תחילית/סיומת: ${bits.join(" · ")}` : "";
 	}
 
