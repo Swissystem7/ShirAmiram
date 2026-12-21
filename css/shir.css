@@ -1636,3 +1636,18 @@
 :root[data-theme] #home > .home-review {
 	margin-top: 16px;
 }
+
+/* Privacy and terms links at the end of the home screen; the bottom margin keeps them, and the review card,
+   above the fixed bottom navigation. */
+.home-legal {
+	margin: 24px 0 calc(84px + env(safe-area-inset-bottom, 0px));
+	text-align: center;
+	font-size: .8125rem;
+	color: var(--ink-2);
+}
+.home-legal a {
+	display: inline-block;
+	min-height: 44px;
+	padding: 12px 8px;
+	color: inherit;
+}
