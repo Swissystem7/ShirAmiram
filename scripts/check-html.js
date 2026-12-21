@@ -41,8 +41,12 @@ function attr(tag, name) {
   return m ? (m[2] ?? m[3] ?? m[4]) : null;
 }
 
+// /_vercel/* (e.g. /_vercel/insights/script.js for Web Analytics) is served by the Vercel platform,
+// not from a file in this repository.
+const PLATFORM = /^\/_vercel\//;
+
 function isLocal(ref) {
-  return ref && !/^([a-z][a-z0-9+.-]*:|\/\/|#|\{|\$)/i.test(ref) && !/[{}$`+]/.test(ref);
+  return ref && !PLATFORM.test(ref) && !/^([a-z][a-z0-9+.-]*:|\/\/|#|\{|\$)/i.test(ref) && !/[{}$`+]/.test(ref);
 }
 
 function lineOf(text, index) {

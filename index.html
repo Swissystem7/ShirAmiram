@@ -43,6 +43,10 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0B0C10">
+  <!-- Vercel Web Analytics: no cookies, no personal data; only utm_* query params are kept (Swissystem Studio MEASUREMENT.md) -->
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.va('beforeSend',function(e){try{var u=new URL(e.url);Array.from(u.searchParams.keys()).forEach(function(k){if(k.indexOf('utm_')!==0)u.searchParams.delete(k)});u.hash='';e.url=u.toString()}catch(_){}return e});</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script>window.addEventListener('beforeinstallprompt',function(){window.va&&window.va('event',{name:'pwa_prompt_shown',data:{app:'shiramiram'}})});window.addEventListener('appinstalled',function(){window.va&&window.va('event',{name:'pwa_installed',data:{app:'shiramiram'}})});</script>
 </head>
 <body class="min-h-screen flex flex-col">
   <!-- Header -->
@@ -111,6 +115,7 @@
         <p><b id="home-due">0</b> <span id="home-due-label">מילים מחכות לחזרה</span></p>
         <button id="home-practice" type="button" style="min-height:44px;min-width:44px">בואו נתרגל</button>
       </div>
+      <p class="home-legal" style="margin-top:24px;margin-bottom:calc(84px + env(safe-area-inset-bottom, 0px));text-align:center;font-size:.8125rem;color:var(--ink-2)"><a href="privacy.html" style="display:inline-block;min-height:44px;padding:12px 8px;color:inherit">מדיניות פרטיות</a> · <a href="terms.html" style="display:inline-block;min-height:44px;padding:12px 8px;color:inherit">תנאי שימוש</a></p>
     </section>
 
     <!-- Song Tab -->

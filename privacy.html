@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מדיניות פרטיות • שיראמיר״ם</title>
+  <meta name="description" content="מדיניות הפרטיות של שיראמיר״ם: בלי חשבונות, בלי עוגיות, הנתונים נשמרים במכשיר שלך.">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0B0C10">
+  <style>
+    :root{--bg:#0B110C;--surface:#161C17;--ink:#F5F8F5;--ink-2:#A6AFA8;--line:#263027;--accent:#78B685;--mark:#F7A973;color-scheme:dark}
+    :root[data-theme="light"]{--bg:#F5F8F5;--surface:#FCFEFC;--ink:#161C17;--ink-2:#5F6560;--line:#DCDFDC;--accent:#106A31;--mark:#D36D00;color-scheme:light}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:'Rubik','Heebo',system-ui,sans-serif;line-height:1.65}
+    main{max-width:720px;margin:0 auto;padding:24px 16px 48px;overflow-wrap:anywhere}
+    h1{font-size:1.6rem;margin:8px 0 4px}
+    h2{font-size:1.15rem;margin:28px 0 8px;color:var(--accent)}
+    p,li{font-size:1rem}
+    .meta{color:var(--ink-2);font-size:.875rem;margin:0 0 16px}
+    .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin:16px 0}
+    code{direction:ltr;unicode-bidi:embed;font-size:.85em;background:var(--line);padding:1px 5px;border-radius:6px}
+    a{color:var(--accent)}
+    a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+    .back{display:inline-block;min-height:44px;padding:12px 0;font-weight:700}
+    nav.legal{margin-top:32px;border-top:1px solid var(--line);padding-top:8px}
+    nav.legal a{display:inline-block;min-height:44px;padding:12px 8px 12px 0}
+  </style>
+  <script>try{if(localStorage.getItem('shiramiram-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.va('beforeSend',function(e){try{var u=new URL(e.url);Array.from(u.searchParams.keys()).forEach(function(k){if(k.indexOf('utm_')!==0)u.searchParams.delete(k)});u.hash='';e.url=u.toString()}catch(_){}return e});</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<main>
+  <a class="back" href="./">חזרה לשיראמיר״ם</a>
+  <h1>מדיניות פרטיות</h1>
+  <p class="meta">שיראמיר״ם (ShirAmiram) • Swissystem Studio • עודכן 21.12.2026</p>
+
+  <div class="card">
+    <p><strong>בקצרה:</strong> אין הרשמה ואין חשבונות. ההתקדמות שלך נשמרת רק בדפדפן שבמכשיר שלך. לספירת ביקורים אנחנו משתמשים ב-Vercel Web Analytics, בלי עוגיות ובלי מידע אישי. אין פרסומות, ואנחנו לא מוכרים ולא משתפים מידע.</p>
+  </div>
+
+  <h2>מי אחראי על האפליקציה</h2>
+  <p>שיראמיר״ם היא אפליקציית לימוד של Swissystem Studio, בבעלות אבירן סויסה (Aviran Swissa). יצירת קשר: <a href="https://github.com/Swissystem7/swissystem7.github.io/issues" rel="noopener">github.com/Swissystem7/swissystem7.github.io/issues</a>.</p>
+
+  <h2>מה נשמר במכשיר שלך</h2>
+  <p>האפליקציה שומרת נתונים ב-<code>localStorage</code> של הדפדפן, במכשיר שלך בלבד. הנתונים לא נשלחים אלינו ולא לשרת אחר:</p>
+  <ul>
+    <li>התקדמות, רצף ימים ומילים שלמדת (<code>shiramiram:progress:v1</code>)</li>
+    <li>כרטיסיות החזרה וההגדרה של מצב זכירה (<code>shiramiram:srs:v1</code>, <code>shiramiram:srs:recall</code>)</li>
+    <li>סטטיסטיקת תרגול וטעויות במבחנים (<code>shiramiram:analytics:v1</code>, <code>shiramiram:mistakes</code>)</li>
+    <li>משחק המילים (<code>shiramiram:alias:v1</code>)</li>
+    <li>מילים שלחצת עליהן בשיר, עד 100 האחרונות (<code>shiramiram:karaoke:events:v1</code>)</li>
+    <li>הגדרות הקראה, ערכת צבע ויעד דקות יומי (<code>shiramiram:speech:settings:v1</code>, <code>shiramiram-theme</code>, <code>shiramiram:plan-minutes</code>)</li>
+  </ul>
+  <p>בנוסף, Service Worker שומר עותק של קובצי האפליקציה בדפדפן כדי שתעבוד גם בלי רשת. הוא שומר קבצים של האפליקציה, לא מידע עליך.</p>
+
+  <h2>מדידת שימוש (Vercel Web Analytics)</h2>
+  <p>כדי לדעת כמה אנשים פותחים את האפליקציה, סורקים קוד QR ומתקינים אותה, האתר משתמש ב-Vercel Web Analytics:</p>
+  <ul>
+    <li>בלי עוגיות, ובלי שם, אימייל, טלפון או חשבון.</li>
+    <li>נספרים צפיות בעמודים ואירועים כלליים: סריקת QR (<code>qr_scan</code>), הצגת הצעת התקנה (<code>pwa_prompt_shown</code>) והתקנה (<code>pwa_installed</code>).</li>
+    <li>מכתובת העמוד נשלחים רק הנתיב ופרמטרי קמפיין שמתחילים ב-<code>utm_</code> (למשל מאיפה הגעת: QR, האתר הראשי). כל פרמטר אחר והחלק שאחרי <code>#</code> נמחקים לפני השליחה.</li>
+    <li>לפי Vercel, מבקר מזוהה רק בקוד מגובב (hash) שמתחלף כל יום, כך שאי אפשר לעקוב אחריך לאורך זמן.</li>
+    <li>תשובות המבחנים, המילים וההתקדמות שלך לא נשלחים.</li>
+  </ul>
+
+  <h2>אחסון האתר</h2>
+  <p>האתר מאוחסן אצל Vercel. כמו כל שרת אינטרנט, Vercel מעבדת נתונים טכניים של כל בקשה (כמו כתובת IP וסוג דפדפן) כדי להגיש את האתר ולהגן עליו, לפי מדיניות הפרטיות של Vercel.</p>
+
+  <h2>מיקרופון והקראה</h2>
+  <p>הקראת מילים משתמשת במנגנון ההקראה של הדפדפן. במצב קריוקי עם מיקרופון, זיהוי הדיבור נעשה על ידי הדפדפן (Web Speech API), ורק אחרי שאישרת גישה למיקרופון. האפליקציה לא מקליטה ולא שומרת קול. בחלק מהדפדפנים (למשל Chrome) הדפדפן שולח את הקול לזיהוי בשרתים של יצרן הדפדפן, לפי מדיניות הפרטיות שלו.</p>
+
+  <h2>YouTube ו-Spotify</h2>
+  <p>נגן של YouTube או Spotify נטען רק כשלוחצים על שיר או מדביקים קישור. מאותו רגע הנגן הוא של השירות עצמו, והוא עשוי להשתמש בעוגיות לפי מדיניות הפרטיות שלו. בלי לחיצה כזו, לא נטען שום דבר מהשירותים האלה.</p>
+
+  <h2>מה אנחנו לא עושים</h2>
+  <ul>
+    <li>אין חשבונות, הרשמה או התחברות.</li>
+    <li>אין פרסומות ואין כלי מעקב פרסומיים.</li>
+    <li>לא מוכרים, לא משכירים ולא מעבירים מידע לאף אחד.</li>
+    <li>לא אוספים מידע אישי בכוונה, גם לא מילדים.</li>
+  </ul>
+
+  <h2>מחיקת הנתונים</h2>
+  <p>כל הנתונים נמצאים אצלך. כדי למחוק אותם: בהגדרות הדפדפן מוחקים את נתוני האתר <code>shiramiram.vercel.app</code>, או מסירים את האפליקציה מהמכשיר. אין אצלנו עותק למחוק.</p>
+
+  <h2>אבטחה</h2>
+  <p>האתר נטען רק ב-HTTPS, כך שהתעבורה בין המכשיר לאתר מוצפנת.</p>
+
+  <h2>שינויים במדיניות</h2>
+  <p>אם המדיניות תשתנה, העמוד הזה יתעדכן והתאריך למעלה ישתנה.</p>
+  <nav class="legal" aria-label="מסמכים">
+    <a href="privacy.html">מדיניות פרטיות</a>
+    <a href="terms.html">תנאי שימוש</a>
+    <a href="https://github.com/Swissystem7/swissystem7.github.io/issues" rel="noopener">יצירת קשר</a>
+  </nav>
+</main>
+</body>
+</html>
