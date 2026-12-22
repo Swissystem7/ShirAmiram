@@ -43,6 +43,7 @@ const STATIC_ASSETS = [
   './src/study_session_optimizer.js',
   './src/progress_tracker.js',
   './src/progress_ui.js',
+  './src/next_action_ui.js',
   './src/alias_clues_data.js',
   './src/alias_engine.js',
   './src/alias_ui.js',
