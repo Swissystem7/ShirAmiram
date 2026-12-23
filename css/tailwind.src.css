@@ -1,3 +1,6 @@
 /* Input for css/tailwind.css: npm run build:css (Tailwind 4 via @tailwindcss/cli, tailwind.config.js). */
 @import "tailwindcss";
 @config "../tailwind.config.js";
+/* Spec Kit templates and Claude skills are agent docs, not page markup. */
+@source not "../.specify";
+@source not "../.claude";
