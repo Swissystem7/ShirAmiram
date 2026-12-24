@@ -119,9 +119,9 @@
       <!-- Now playing (approved design, 20.11.2026). The title is a display name for the built-in original lyrics. -->
       <div id="song-hero" class="song-hero">
         <div class="player-bar">
-          <button id="player-back" type="button" class="player-round" aria-label="חזרה לבית" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <button id="player-back" type="button" class="player-back-btn" aria-label="חזרה" style="min-height:44px;min-width:44px">→ חזרה</button>
           <span class="player-bar-title">מתנגן עכשיו</span>
-          <span class="player-bar-gap" aria-hidden="true"></span>
+          <button id="player-songs" type="button" class="player-back-btn" style="min-height:44px;min-width:44px">כל השירים</button>
         </div>
         <div class="player-head">
           <div class="player-art" aria-hidden="true"><span class="vinyl"></span><span class="cover"></span></div>
@@ -447,6 +447,7 @@
     </section>
 
     <section id="flashcards" class="tab-content hidden">
+      <button id="flashcards-back" type="button" class="screen-back-btn">→ חזרה</button>
       <button type="button" class="alias-banner" data-open-alias="">
         <span class="alias-banner-name">משחק מילים בסגנון Alias</span>
         <span class="alias-banner-desc">ניחוש מרמזים, או הסבר בקול בלי לומר את המילה. המילים החלשות קודמות.</span>
@@ -529,7 +530,7 @@
         <div class="me-stats">
           <p class="me-stat is-green"><span>מילים נלמדו</span><b id="me-words">0</b></p>
           <p class="me-stat is-warm"><span>ימי רצף</span><b id="me-streak">0</b></p>
-          <p class="me-stat"><span>שירים</span><b id="me-songs">0</b></p>
+          <button type="button" id="me-songs-btn" class="me-stat me-stat-btn" aria-label="לרשימת כל השירים"><span>שירים</span><b id="me-songs">0</b></button>
         </div>
         <div class="me-week-card">
           <div class="me-week-head"><h3>השבוע שלך</h3><span id="me-week-total">0 תרגולים</span></div>
@@ -851,7 +852,15 @@
     // Tabs
     // The 300-row word table is built the first time its screen opens, not at start-up (it is hidden then).
     let vocabBuilt = false;
-    function showTab(id) {
+    let currentTab = null;
+    let historyDepth = 0;
+    function validTab(id) { return !!(id && $(id) && $(id).classList.contains('tab-content')); }
+    function showTab(id, opts) {
+      if (currentTab === null) {
+        const hashId = (location.hash || '').replace(/^#/, '');
+        if (validTab(hashId)) id = hashId;
+      }
+      if (!validTab(id)) id = 'home';
       const quizWasHidden = $('quiz').classList.contains('hidden');
       const from = document.activeElement;
       document.querySelectorAll('.tab-content').forEach((sec) => { sec.classList.toggle('hidden', sec.id !== id); });
@@ -864,7 +873,30 @@
       document.querySelectorAll('.tab-btn[data-tab]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
       if (id === 'quiz' && quizWasHidden) quizShownAt = Date.now();
       if (id === 'vocab' && !vocabBuilt) { vocabBuilt = true; renderVocab(); }
+      const fromHistory = !!(opts && opts.fromHistory);
+      if (history) {
+        if (currentTab === null) {
+          historyDepth = 0;
+          try { history.replaceState({ tab: id, depth: 0 }, ''); } catch (e) {}
+        } else if (!fromHistory && id !== currentTab) {
+          historyDepth += 1;
+          try { history.pushState({ tab: id, depth: historyDepth }, '', '#' + id); } catch (e) {}
+        }
+      }
+      currentTab = id;
     }
+    function goBack(fallbackTab) {
+      if (historyDepth > 0 && history && history.back) { history.back(); return; }
+      showTab(validTab(fallbackTab) ? fallbackTab : 'home');
+    }
+    window.addEventListener('popstate', (ev) => {
+      const st = ev.state;
+      const hashId = (location.hash || '').replace(/^#/, '');
+      const next = (st && validTab(st.tab)) ? st.tab : (validTab(hashId) ? hashId : 'home');
+      historyDepth = (st && typeof st.depth === 'number') ? st.depth : 0;
+      showTab(next, { fromHistory: true });
+    });
+    window.ShirAmiramNav = { goBack, showTab };
     document.querySelectorAll('.tab-btn[data-tab]').forEach((btn) => { btn.addEventListener('click', () => showTab(btn.dataset.tab)); });
 
     // Vocabulary table: the search box, level buttons and category buttons work together
@@ -1471,8 +1503,14 @@
       if (!CONTENT) return;
       $('exam-coverage').textContent = CONTENT.examCoverage;
       const targets = $('target-words').value.split(',').map(s=>s.trim()).filter(Boolean);
-      const recs = A.recommendSongs(CONTENT.songs, targets, 10);
-      $('songs-list').innerHTML = recs.map(r => {
+      const recs = A.recommendSongs(CONTENT.songs, targets, targets.length ? 10 : 0);
+      const builtInCard = !targets.length
+        ? '<article class="p-3 bg-stage-800 rounded"><h3 dir="ltr" class="font-bold text-left">Hold the Light — ShirAmiram Originals</h3>'
+          + '<p class="text-sm">השיר המובנה באפליקציה (מילים מקוריות לתרגול)</p>'
+          + '<p class="text-sm" dir="ltr">' + esc(A.VOCAB.map(w=>w.word).join(', ')) + '</p>'
+          + '<button type="button" class="song-link bg-stage-900 rounded" id="songs-open-builtin">פתיחת השיר</button></article>'
+        : '';
+      $('songs-list').innerHTML = builtInCard + recs.map(r => {
         const s=r.song, ym=A.youtubeMusicLink(s);
         return '<article class="p-3 bg-stage-800 rounded"><h3 dir="ltr" class="font-bold text-left">'+esc(s.title)+' — '+esc(s.artist)+'</h3>'
         +'<p class="text-sm">'+esc(r.reasons.join(' '))+'</p>'
@@ -1507,6 +1545,8 @@
           : '<p>אין מזהה YouTube מאומת לשיר זה — מוצג רק קישור חיפוש ב-YouTube Music בכרטיס השיר.</p>';
         setEmbedTab(yid ? 'youtube' : 'spotify');
       }); });
+      const openBuiltIn = $('songs-open-builtin');
+      if (openBuiltIn) openBuiltIn.addEventListener('click', () => showTab('song'));
     }
 
     // Paste a YouTube or Spotify link (or ID) and play it in the player above. src/media_links.js validates

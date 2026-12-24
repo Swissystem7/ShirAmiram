@@ -204,6 +204,15 @@
 		root.scrollTo(0, 0);
 	}
 
+	function goBack(fallback) {
+		if (root.ShirAmiramNav && typeof root.ShirAmiramNav.goBack === "function") {
+			root.ShirAmiramNav.goBack(fallback);
+		} else {
+			goTab(fallback);
+		}
+		root.scrollTo(0, 0);
+	}
+
 	function weekBars(el, week, opts) {
 		if (!el) return;
 		var max = Math.max(
@@ -387,7 +396,8 @@
 		var prev = $("player-prev"),
 			next = $("player-next"),
 			restart = $("player-restart"),
-			back = $("player-back");
+			back = $("player-back"),
+			allSongs = $("player-songs");
 		if (prev)
 			prev.addEventListener("click", function () {
 				jumpLine(-1);
@@ -405,7 +415,11 @@
 			});
 		if (back)
 			back.addEventListener("click", function () {
-				goTab("home");
+				goBack("home");
+			});
+		if (allSongs)
+			allSongs.addEventListener("click", function () {
+				goTab("songs");
 			});
 		// The word card follows the word that was tapped.
 		doc.querySelectorAll("#song .vocab-badge").forEach(function (b) {
@@ -455,7 +469,17 @@
 		var close = $("quiz-close");
 		if (close)
 			close.addEventListener("click", function () {
-				goTab("practice");
+				goBack("practice");
+			});
+		var fcBack = $("flashcards-back");
+		if (fcBack)
+			fcBack.addEventListener("click", function () {
+				goBack("practice");
+			});
+		var meSongsBtn = $("me-songs-btn");
+		if (meSongsBtn)
+			meSongsBtn.addEventListener("click", function () {
+				goTab("songs");
 			});
 		initPlayer();
 		// The design puts the light/dark switch in the profile's corner button.
