@@ -76,6 +76,7 @@ const STATIC_ASSETS = [
   './src/reading_comprehension.js',
   './src/reading_speed_calculator.js',
   './src/reading_pace_ui.js',
+  './src/source_study_ui.js',
   './src/karaoke_scoring.js',
   './src/daily_challenge_scheduler.js',
   './src/melody_synth.js',
