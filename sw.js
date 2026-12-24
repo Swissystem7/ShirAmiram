@@ -31,6 +31,7 @@ const STATIC_ASSETS = [
   './fonts/gveret-levin-hebrew.woff2',
   './fonts/gveret-levin-latin.woff2',
   './app.js',
+  './src/vercel_analytics.js',
   './src/ui_shell.js',
   './src/home_screen.js',
   './src/media_links.js',
