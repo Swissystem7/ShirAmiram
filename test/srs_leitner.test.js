@@ -56,10 +56,15 @@ test('5. "easy" advances two boxes capped at Box 5', () => {
   assert.equal(next.box, 4);
 
   const existing4 = { wordId: '101', box: 4, reviewCount: 5, correctCount: 5 };
-  const next5 = SRS.calculateNextState(existing4, 'easy', now);
-  assert.equal(next5.box, 5); // Capped at Box 5
+  const next5 = SRS.calculateNextState(existing4, 'good', now);
+  assert.equal(next5.box, 5);
   const diffDays = Math.round((new Date(next5.dueAt) - now) / (24 * 3600 * 1000));
   assert.equal(diffDays, 14); // Box 5 interval is 14 days
+
+  const next6 = SRS.calculateNextState(existing4, 'easy', now);
+  assert.equal(next6.box, 6); // Capped at Box 6
+  const diff6 = Math.round((new Date(next6.dueAt) - now) / (24 * 3600 * 1000));
+  assert.equal(diff6, 30); // Box 6 interval is 30 days
 });
 
 test('6. createSession prioritizes overdue cards then new cards', () => {
@@ -127,4 +132,20 @@ test('9. recordReview updates card progress and daily statistics correctly', () 
   assert.equal(updatedStats.correctCount, 1);
   assert.equal(updatedStats.againCount, 1);
   assert.equal(updatedStats.goodCount, 1);
+});
+
+test('box 6 is the 30-day box, matching the last interval of spaced_scheduler', () => {
+  const Spaced = require('../src/spaced_scheduler.js');
+  assert.equal(SRS.MAX_BOX, 6);
+  assert.equal(SRS.BOX_INTERVALS_DAYS[6], 30);
+  assert.equal(SRS.BOX_INTERVALS_DAYS[6], Spaced.INTERVAL_DAYS[Spaced.INTERVAL_DAYS.length - 1]);
+  const now = new Date('2026-12-16T10:00:00Z');
+  const top = { wordId: '7', box: 6, reviewCount: 9, correctCount: 9 };
+  const again6 = SRS.calculateNextState(top, 'good', now);
+  assert.equal(again6.box, 6);
+  assert.equal(Math.round((new Date(again6.dueAt) - now) / 86400000), 30);
+  const hard6 = SRS.calculateNextState(top, 'hard', now);
+  assert.equal(hard6.box, 6);
+  assert.equal(Math.round((new Date(hard6.dueAt) - now) / 86400000), 15);
+  assert.equal(SRS.calculateNextState(top, 'again', now).box, 1);
 });

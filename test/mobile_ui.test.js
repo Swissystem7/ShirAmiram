@@ -105,3 +105,39 @@ test('7. PWA: service worker registered from the UI with a guarded feature check
   assert.match(html, /'serviceWorker' in navigator/);
   assert.match(html, /navigator\.serviceWorker\.register\('\.\/sw\.js'\)/);
 });
+
+// Drop every `open … close…>` block, matching case-insensitively. An unterminated
+// block drops the rest of the input, as a browser would treat it.
+function stripBlocks(src, open, close) {
+  const lower = src.toLowerCase();
+  let out = '';
+  let i = 0;
+  for (;;) {
+    const start = lower.indexOf(open, i);
+    if (start === -1) return out + src.slice(i);
+    out += src.slice(i, start);
+    const closeAt = lower.indexOf(close, start + open.length);
+    if (closeAt === -1) return out;
+    const end = lower.indexOf('>', closeAt + close.length - 1);
+    if (end === -1) return out;
+    i = end + 1;
+  }
+}
+
+test('8. every form control in index.html has an accessible name', () => {
+  const body = stripBlocks(stripBlocks(html, '<!--', '-->'), '<script', '</script');
+  const labelled = new Set([...body.matchAll(/<label\b[^>]*\bfor="([^"]+)"/g)].map((m) => m[1]));
+  const missing = [];
+  for (const m of body.matchAll(/<(input|select|textarea)\b[^>]*>/g)) {
+    const tag = m[0];
+    if (/type="hidden"/.test(tag)) continue;
+    if (/\baria-label(ledby)?="[^"]+"/.test(tag)) continue;
+    const id = (tag.match(/\bid="([^"]+)"/) || [])[1];
+    if (id && labelled.has(id)) continue;
+    // A control nested in its <label> is named by the label text.
+    const before = body.slice(0, m.index);
+    if (before.lastIndexOf('<label') > before.lastIndexOf('</label>')) continue;
+    missing.push(id || tag.slice(0, 60));
+  }
+  assert.deepEqual(missing, []);
+});

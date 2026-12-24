@@ -44,7 +44,30 @@
    * @param {Object} [options]
    * @returns {Array} Selected restatement questions
    */
+  function shuffleCopy(arr, random) {
+    const out = arr.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      const t = out[i]; out[i] = out[j]; out[j] = t;
+    }
+    return out;
+  }
+
+  // The bank lists the right option first in every item, so each session gets
+  // a shuffled copy of the options. Pass shuffleOptions: false to keep the order.
+  function withShuffledOptions(list, options) {
+    if (options.shuffleOptions === false) return list;
+    const random = typeof options.random === 'function' ? options.random : Math.random;
+    return list.map(q => (q && Array.isArray(q.options)
+      ? Object.assign({}, q, { options: shuffleCopy(q.options, random) })
+      : q));
+  }
+
   function createSession(items = [], options = {}) {
+    return withShuffledOptions(pickSession(items, options), options);
+  }
+
+  function pickSession(items = [], options = {}) {
     if (!Array.isArray(items) || items.length === 0) return [];
 
     const mode = options.mode || 'all';
@@ -111,9 +134,27 @@
     }));
   }
 
+  // Hebrew label for a distractor's error_type code (shown after a wrong answer instead of the raw code).
+  const ERROR_TYPE_FAMILIES = [
+    [/no_selection/, 'לא נבחרה תשובה'],
+    [/revers|opposite|invert|inversion|contradiction|negation|concession|contrast|failure|success|habitual|no_effect|outcome|conclusion|evaluation|cancel|abandon|repeal/, 'היפוך המשמעות'],
+    [/tense|time|chronolog|temporal|simultaneous|duration/, 'שינוי בזמן או בסדר האירועים'],
+    [/caus|cause|post_hoc|spurious|motive|purpose|reason|culpability|influence/, 'קשר סיבה ותוצאה שגוי'],
+    [/condition|guarantee|prerequisite|permission|obligation|unnecessary|recommendation|advice/, 'תנאי, חובה או היתר שגויים'],
+    [/generaliz|exaggerat|extreme|minimiz|exclusivity|consensus|hierarchy|equality|asymmetry/, 'הגזמה, הכללה או מידה שגויה'],
+    [/unsupported|past_factual|fabricat|narrative|subject_swap|places|location|lexical|shift/, 'מידע שלא נאמר במשפט'],
+  ];
+  function errorTypeLabel(code) {
+    if (!code) return 'עיוות משמעות';
+    const c = String(code).toLowerCase();
+    for (const [re, label] of ERROR_TYPE_FAMILIES) if (re.test(c)) return label;
+    return 'עיוות משמעות';
+  }
+
   return {
     GRAMMAR_CATEGORY_NAMES,
     createSession,
+    errorTypeLabel,
     evaluateAnswer,
     getGrammarCategories
   };

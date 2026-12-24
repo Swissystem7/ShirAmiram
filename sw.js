@@ -1,13 +1,40 @@
 // ShirAmiram — Offline Service Worker (network-first pages, stale-while-revalidate assets)
-const CACHE_NAME = 'shiramiram-cache-v8';
+const CACHE_NAME = 'shiramiram-cache-v31';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './css/style.css',
+  './css/tailwind.css',
+  './fonts/fonts.css',
+  './fonts/bricolage-grotesque-latin-ext.woff2',
+  './fonts/bricolage-grotesque-latin.woff2',
+  './fonts/bricolage-grotesque-vietnamese.woff2',
+  './fonts/heebo-hebrew.woff2',
+  './fonts/heebo-latin-ext.woff2',
+  './fonts/heebo-latin.woff2',
+  './fonts/heebo-math.woff2',
+  './fonts/heebo-symbols.woff2',
+  './fonts/jetbrains-mono-cyrillic-ext.woff2',
+  './fonts/jetbrains-mono-cyrillic.woff2',
+  './fonts/jetbrains-mono-greek.woff2',
+  './fonts/jetbrains-mono-latin-ext.woff2',
+  './fonts/jetbrains-mono-latin.woff2',
+  './fonts/jetbrains-mono-vietnamese.woff2',
+  './fonts/rubik-arabic.woff2',
+  './fonts/rubik-cyrillic-ext.woff2',
+  './fonts/rubik-cyrillic.woff2',
+  './fonts/rubik-hebrew.woff2',
+  './fonts/rubik-latin-ext.woff2',
+  './fonts/rubik-latin.woff2',
+  './fonts/gveret-levin-hebrew.woff2',
+  './fonts/gveret-levin-latin.woff2',
   './app.js',
+  './src/vercel_analytics.js',
   './src/ui_shell.js',
+  './src/home_screen.js',
+  './src/media_links.js',
   './src/xp_engine.js',
   './src/study_streak_badges.js',
   './src/review_calendar_grid.js',
@@ -17,7 +44,12 @@ const STATIC_ASSETS = [
   './src/study_session_optimizer.js',
   './src/progress_tracker.js',
   './src/progress_ui.js',
+  './src/next_action_ui.js',
+  './src/alias_clues_data.js',
+  './src/alias_engine.js',
+  './src/alias_ui.js',
   './css/volt.css',
+  './css/shir.css',
   './src/amiram_vocab_data.js',
   './src/amiram_restatements_data.js',
   './src/amiram_reading_data.js',
@@ -25,7 +57,17 @@ const STATIC_ASSETS = [
   './src/suno_generator.js',
   './src/audio_player.js',
   './src/exam_simulator.js',
+  './src/amirnet_timed.js',
   './src/srs_leitner.js',
+  './src/spaced_scheduler.js',
+  './src/contextual_clue_analyzer.js',
+  './src/vocab_taxonomy.js',
+  './src/phonetic_rhyme_matcher.js',
+  './src/error_analytics.js',
+  './src/quiz_insights_ui.js',
+  './src/word_family_builder.js',
+  './src/prefix_suffix_engine.js',
+  './src/word_insights_ui.js',
   './src/analytics.js',
   './src/speech.js',
   './src/restatement_simulator.js',
@@ -33,8 +75,12 @@ const STATIC_ASSETS = [
   './src/difficulty_estimator.js',
   './src/song_karaoke.js',
   './src/reading_comprehension.js',
+  './src/reading_speed_calculator.js',
+  './src/reading_pace_ui.js',
+  './src/source_study_ui.js',
   './src/karaoke_scoring.js',
   './src/daily_challenge_scheduler.js',
+  './src/melody_synth.js',
   './src/karaoke.js',
   './data/imports/amiram_vocab_full.json',
   './data/imports/amiram_restatements.json',
@@ -49,7 +95,9 @@ const STATIC_ASSETS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(STATIC_ASSETS);
+      // Fetch past the browser HTTP cache (GitHub Pages sends max-age=600): otherwise a new release
+      // could precache last release's files, and offline would serve that mixed copy until the next one.
+      return cache.addAll(STATIC_ASSETS.map((url) => new Request(url, { cache: 'reload' })));
     }).then(() => self.skipWaiting())
   );
 });
@@ -58,11 +106,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => {
       return Promise.all(
-        keys.map((key) => {
-          if (key !== CACHE_NAME) {
-            return caches.delete(key);
-          }
-        })
+        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
       );
     }).then(() => self.clients.claim())
   );
@@ -86,8 +130,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       new Promise((resolve) => {
         let settled = false;
+        // A link such as ./?tab=quiz or ./index.html#x is still the one page: offline, answer it
+        // with the cached page instead of a browser error.
         const fromCache = () =>
-          caches.match(event.request).then((hit) => hit || caches.match('./index.html'));
+          caches.match(event.request, { ignoreSearch: true }).then((hit) => hit || caches.match('./index.html'));
         const timer = setTimeout(() => {
           fromCache().then((hit) => {
             if (hit && !settled) { settled = true; resolve(hit); }
@@ -95,7 +141,9 @@ self.addEventListener('fetch', (event) => {
         }, 3000);
         fetch(event.request, { cache: 'no-cache' }).then((response) => {
           clearTimeout(timer);
-          store(event.request, response);
+          // Keep one copy of the page: a query string must not add another cache entry for each link.
+          const url = new URL(event.request.url);
+          store(url.search ? url.origin + url.pathname : event.request, response);
           if (!settled) { settled = true; resolve(response); }
         }).catch(() => {
           clearTimeout(timer);

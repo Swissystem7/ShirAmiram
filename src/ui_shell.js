@@ -4,17 +4,19 @@
 (function (root) {
   'use strict';
 
+  // Order follows the approved design: home, songs, words, practice, me (right to left).
   var GROUPS = [
-    { id: 'words', label: 'מילים', tabs: ['vocab'] },
-    { id: 'practice', label: 'תרגול', tabs: ['practice', 'quiz', 'flashcards'] },
+    { id: 'home', label: 'בית', tabs: ['home'] },
     { id: 'songs', label: 'שירים', tabs: ['song', 'songs', 'suno', 'karaoke'] },
-    { id: 'progress', label: 'התקדמות', tabs: ['dashboard'] }
+    { id: 'words', label: 'מילים', tabs: ['vocab'] },
+    { id: 'practice', label: 'תרגול', tabs: ['practice', 'quiz', 'flashcards', 'alias'] },
+    { id: 'progress', label: 'אני', tabs: ['dashboard'] }
   ];
   var THEME_KEY = 'shiramiram-theme';
-  var THEME_COLORS = { light: '#F3F4EF', dark: '#0B0C10' };
+  var THEME_COLORS = { light: '#F5F8F5', dark: '#0B110C' };
 
   function groupForTab(tabId) {
-    for (var i = 0; i < GROUPS.length; i++) {
+    for (let i = 0; i < GROUPS.length; i++) {
       if (GROUPS[i].tabs.indexOf(tabId) !== -1) return GROUPS[i];
     }
     return null;
@@ -30,6 +32,8 @@
 
   var EMOJI = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{23E9}-\u{23FF}\u{25B6}\u{25C0}]️?/gu;
 
+  var HAS_EMOJI = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{23E9}-\u{23FF}\u{25B6}\u{25C0}]/u;
+
   function stripEmoji(text) {
     return String(text).replace(EMOJI, '').replace(/️/g, '').replace(/^[ \t]+/, '').replace(/[ \t]{2,}/g, ' ');
   }
@@ -40,8 +44,35 @@
     return Math.max(0, Math.min(100, Math.round(n - 50)));
   }
 
+  var NBSP = '\u00A0';
+  var PUNCT_AFTER = /^[,.;:!?%)\]\}]/;
+
+  // Hard space around a highlighted word, and no space before punctuation.
+  // prev/next are the neighbouring text nodes, or null when there is none.
+  function adjustHighlightNeighbors(prev, next) {
+    var outPrev = prev;
+    var outNext = next;
+    if (typeof outPrev === 'string' && /\S/.test(outPrev)) {
+      outPrev = outPrev.replace(/[\s\u00A0]+$/, '') + NBSP;
+    }
+    if (typeof outNext === 'string') {
+      const rest = outNext.replace(/^[\s\u00A0]+/, '');
+      if (rest && PUNCT_AFTER.test(rest)) outNext = rest;
+      else if (rest) outNext = NBSP + rest;
+    }
+    return { prev: outPrev, next: outNext };
+  }
+
+  // "Hold the" + a line break + "Light" must stay two words when read as text.
+  function ensureBreakSpace(prev) {
+    if (typeof prev !== 'string') return prev;
+    if (/\S/.test(prev) && !/[ \t\u00A0]$/.test(prev)) return prev + NBSP;
+    return prev;
+  }
+
   var api = { GROUPS: GROUPS, groupForTab: groupForTab, normalizeTheme: normalizeTheme, nextTheme: nextTheme,
-    stripEmoji: stripEmoji, scoreToPercent: scoreToPercent };
+    stripEmoji: stripEmoji, scoreToPercent: scoreToPercent,
+    adjustHighlightNeighbors: adjustHighlightNeighbors, ensureBreakSpace: ensureBreakSpace };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.ShirAmiramShell = api;
 
@@ -49,10 +80,11 @@
   if (!doc || !doc.getElementById) return;
 
   var ICONS = {
-    words: '<path d="M4 5h7a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H4z"/><path d="M20 5h-3a3 3 0 0 0-3 3"/><path d="M14 19a2 2 0 0 1 2-2h4V5"/>',
-    practice: '<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>',
-    songs: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
-    progress: '<path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/>'
+    home: '<path d="M4 10.5 12 4l8 6.5V20h-5.5v-6h-5v6H4z"/>',
+    songs: '<path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/>',
+    words: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',
+    practice: '<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/>',
+    progress: '<path d="M15.5 8.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM5 20c1.2-3.5 4-5 7-5s5.8 1.5 7 5"/>'
   };
 
   var UI_ICONS = {
@@ -75,11 +107,13 @@
     if (meta) meta.setAttribute('content', THEME_COLORS[theme]);
     var btn = doc.getElementById('theme-toggle');
     if (btn) {
-      var label = theme === 'dark' ? 'מצב בהיר' : 'מצב כהה';
+      let label = theme === 'dark' ? 'מצב בהיר' : 'מצב כהה';
       btn.innerHTML = svg(theme === 'dark' ? UI_ICONS.sun : UI_ICONS.moon);
       btn.setAttribute('aria-label', label);
       btn.title = label;
-      btn.setAttribute('aria-pressed', String(theme === 'dark'));
+      // The label already names the action ("light mode"); aria-pressed on top of it made screen
+      // readers announce "light mode, pressed" while the page was dark.
+      btn.removeAttribute('aria-pressed');
     }
   }
 
@@ -106,7 +140,7 @@
 
     function visibleTab() {
       var sections = doc.querySelectorAll('.tab-content');
-      for (var i = 0; i < sections.length; i++) {
+      for (let i = 0; i < sections.length; i++) {
         if (!sections[i].classList.contains('hidden')) return sections[i].id;
       }
       return null;
@@ -127,13 +161,14 @@
         if (b.dataset.group === group.id) b.setAttribute('aria-current', 'page');
         else b.removeAttribute('aria-current');
       });
+      doc.body.classList.toggle('is-practicing', tabId === 'quiz' || tabId === 'flashcards');
     }
 
     GROUPS.forEach(function (group) {
       var btn = doc.createElement('button');
       btn.type = 'button';
       btn.dataset.group = group.id;
-      btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[group.id] + '</svg><span>' + group.label + '</span>';
+      btn.innerHTML = '<span class="nav-pill"><svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[group.id] + '</svg></span><span>' + group.label + '</span>';
       btn.addEventListener('click', function () {
         var target = tabButton(lastTab[group.id] || group.tabs[0]);
         if (target) target.click();
@@ -145,7 +180,7 @@
     // Tabs also change from inside the page (for example the empty-state button),
     // so follow the sections themselves instead of the clicks.
     if (root.MutationObserver) {
-      var observer = new root.MutationObserver(sync);
+      let observer = new root.MutationObserver(sync);
       doc.querySelectorAll('.tab-content').forEach(function (sec) {
         observer.observe(sec, { attributes: true, attributeFilter: ['class'] });
       });
@@ -172,20 +207,31 @@
     var timer = doc.getElementById('timer');
     var words = doc.querySelectorAll('#song article .vocab-badge').length;
     var heroWords = doc.getElementById('hero-words');
-    if (heroWords && words) heroWords.textContent = words + ' מילות אמיר״ם';
+    if (heroWords && words) heroWords.textContent = words + ' מילים מסומנות';
 
+    // paint runs on every timer tick and seek input. Write only what changed: rebuilding the buttons
+    // or setting the same width again costs a style and layout pass (and wakes the polish observer).
+    var a = doc.getElementById('hero-bar-fill'), b = doc.getElementById('mini-bar-fill'), t = doc.getElementById('hero-time');
+    var last = { key: null, pct: null, time: null };
     function paint() {
       var on = play.getAttribute('aria-pressed') === 'true';
       var started = !!timer && timer.textContent !== '00:00';
       var label = on ? 'השהיה' : (started ? 'להמשיך ללמוד' : 'להתחיל לשיר');
-      heroPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play) + '<span>' + label + '</span>';
-      miniPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play);
-      miniPlay.setAttribute('aria-label', on ? 'השהיה' : 'ניגון');
+      var key = (on ? 'on:' : 'off:') + label;
+      if (key !== last.key) {
+        last.key = key;
+        heroPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play) + '<span>' + label + '</span>';
+        miniPlay.innerHTML = svg(on ? UI_ICONS.pause : UI_ICONS.play);
+        miniPlay.setAttribute('aria-label', on ? 'השהיה' : 'ניגון');
+      }
       var pct = seek ? Number(seek.value) || 0 : 0;
-      var a = doc.getElementById('hero-bar-fill'), b = doc.getElementById('mini-bar-fill'), t = doc.getElementById('hero-time');
-      if (a) a.style.width = pct + '%';
-      if (b) b.style.width = pct + '%';
-      if (t && timer) t.textContent = timer.textContent;
+      if (pct !== last.pct) {
+        last.pct = pct;
+        if (a) a.style.width = pct + '%';
+        if (b) b.style.width = pct + '%';
+      }
+      var time = timer ? timer.textContent : null;
+      if (t && timer && time !== last.time) { last.time = time; t.textContent = time; }
     }
     function placeMini() {
       var song = doc.getElementById('song');
@@ -199,7 +245,7 @@
     if (root.MutationObserver) {
       new root.MutationObserver(paint).observe(play, { attributes: true, attributeFilter: ['aria-pressed'] });
       if (timer) new root.MutationObserver(paint).observe(timer, { childList: true, characterData: true, subtree: true });
-      var song = doc.getElementById('song');
+      let song = doc.getElementById('song');
       if (song) new root.MutationObserver(placeMini).observe(song, { attributes: true, attributeFilter: ['class'] });
     }
     if (seek) seek.addEventListener('input', paint);
@@ -232,7 +278,7 @@
     var songs = doc.getElementById('songs');
     if (!songs) return;
     var firstRule = null;
-    for (var i = 0; i < songs.children.length; i++) {
+    for (let i = 0; i < songs.children.length; i++) {
       if (songs.children[i].tagName === 'HR') { firstRule = songs.children[i]; break; }
     }
     if (!firstRule) return;
@@ -243,20 +289,41 @@
     details.appendChild(summary);
     songs.insertBefore(details, firstRule);
     var node = firstRule;
-    while (node) { var next = node.nextSibling; details.appendChild(node); node = next; }
+    while (node) { let next = node.nextSibling; details.appendChild(node); node = next; }
     var status = doc.getElementById('content-status');
     var coverage = status && status.nextElementSibling;
     if (coverage && coverage.tagName === 'P') details.insertBefore(coverage, summary.nextSibling);
+  }
+
+  function spaceHighlights(scope) {
+    if (!scope || !scope.querySelectorAll) return;
+    scope.querySelectorAll('.vocab-badge, .rc-target-word, .teleprompter-token-btn, .karaoke-word').forEach(function (el) {
+      var prev = el.previousSibling;
+      var next = el.nextSibling;
+      var prevText = prev && prev.nodeType === 3 ? prev.nodeValue : null;
+      var nextText = next && next.nodeType === 3 ? next.nodeValue : null;
+      var edited = adjustHighlightNeighbors(prevText, nextText);
+      if (prev && prev.nodeType === 3 && edited.prev !== prevText && edited.prev != null) prev.nodeValue = edited.prev;
+      if (next && next.nodeType === 3 && edited.next !== nextText && edited.next != null) next.nodeValue = edited.next;
+    });
+    scope.querySelectorAll('.hero-title br').forEach(function (br) {
+      var prev = br.previousSibling;
+      if (!prev || prev.nodeType !== 3) return;
+      var fixed = ensureBreakSpace(prev.nodeValue);
+      if (fixed !== prev.nodeValue) prev.nodeValue = fixed;
+    });
   }
 
   function polish(scope) {
     // Emoji used as icons read as unfinished: labels keep their text, icon-only buttons get a drawn icon.
     var walker = doc.createTreeWalker(scope, 4, null);
     var nodes = [], n;
-    while ((n = walker.nextNode())) nodes.push(n);
+    for (n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n);
     nodes.forEach(function (t) {
       var el = t.parentElement;
       if (!el || /^(SCRIPT|STYLE|TEXTAREA|PRE|OPTION)$/.test(el.tagName)) return;
+      // Only text that holds an emoji is touched; otherwise the space after <b>10</b> would be lost.
+      if (!HAS_EMOJI.test(t.nodeValue)) return;
       var clean = stripEmoji(t.nodeValue);
       if (clean === t.nodeValue) return;
       var speaker = t.nodeValue.indexOf('🔊') !== -1;
@@ -269,6 +336,7 @@
         t.nodeValue = clean;
       }
     });
+    spaceHighlights(scope);
     if (scope.querySelectorAll) {
       scope.querySelectorAll('#vocab-table tr').forEach(function (tr) {
         var m = /רמה\s*([ABC])/.exec(tr.textContent || '');
@@ -280,22 +348,88 @@
   function initPolish() {
     var main = doc.querySelector('main');
     if (!main || !doc.createTreeWalker) return;
-    polish(doc.body);
-    if (!root.MutationObserver) return;
+    // What is on screen is polished now; hidden screens wait for an idle moment or for the moment they
+    // open, whichever comes first. Walking the whole page at start-up was the longest task on a phone.
+    var waiting = [];
+    Array.prototype.forEach.call(main.children, function (el) {
+      if (el.classList.contains('tab-content') && el.classList.contains('hidden')) waiting.push(el);
+    });
+    Array.prototype.forEach.call(doc.body.children, function (el) {
+      if (el === main) {
+        Array.prototype.forEach.call(main.children, function (c) { if (waiting.indexOf(c) === -1) polish(c); });
+      } else if (el.tagName !== 'SCRIPT') {
+        polish(el);
+      }
+    });
+    function take(el) {
+      var i = waiting.indexOf(el);
+      if (i === -1) return;
+      waiting.splice(i, 1);
+      polish(el);
+    }
+    var idle = root.requestIdleCallback || function (fn) { return root.setTimeout(fn, 50); };
+    // A hidden screen is polished one child element at a time while the browser has idle time, so even
+    // the 300-row word table does not become one long task. Opening the screen finishes it at once.
+    var queue = [];
+    function drain(deadline) {
+      var left = function () { return deadline && deadline.timeRemaining ? deadline.timeRemaining() : 8; };
+      var start = Date.now();
+      while (waiting.length && (left() > 4 && Date.now() - start < 12)) {
+        const sec = waiting[0];
+        if (!queue.length || queue.owner !== sec) { queue = Array.prototype.slice.call(sec.children); queue.owner = sec; }
+        if (queue.length) polish(queue.shift());
+        if (!queue.length) { waiting.splice(0, 1); queue = []; }
+      }
+      if (waiting.length) idle(drain, { timeout: 2000 });
+    }
+    idle(drain, { timeout: 2000 });
+    if (!root.MutationObserver) {
+      while (waiting.length) take(waiting[0]);
+      return;
+    }
+    waiting.slice().forEach(function (sec) {
+      var obs = new root.MutationObserver(function () {
+        if (!sec.classList.contains('hidden')) { take(sec); obs.disconnect(); }
+      });
+      obs.observe(sec, { attributes: true, attributeFilter: ['class'] });
+    });
+    // Later changes: polish only the parts that changed, not all of main.
+    var targets = [];
     var pending = false;
-    new root.MutationObserver(function () {
+    function inWaiting(node) {
+      return waiting.some(function (sec) { return sec.contains(node); });
+    }
+    new root.MutationObserver(function (records) {
+      records.forEach(function (r) {
+        if (targets.indexOf(r.target) === -1) targets.push(r.target);
+      });
       if (pending) return;
       pending = true;
-      root.setTimeout(function () { pending = false; polish(main); }, 60);
+      root.setTimeout(function () {
+        pending = false;
+        var list = targets;
+        targets = [];
+        list.forEach(function (t) {
+          if (!t.isConnected || inWaiting(t)) return;
+          if (list.some(function (o) { return o !== t && o.contains(t); })) return;
+          polish(t);
+        });
+      }, 60);
     }).observe(main, { childList: true, subtree: true });
   }
 
   function initLanding() {
-    // The v2 design opens on today's song. Run after the app's own start-up picked its tab.
-    root.setTimeout(function () { goTab('song'); }, 0);
+    // The approved design opens on the home screen. Run after the app's own start-up picked its tab.
+    root.setTimeout(function () { goTab('home'); }, 0);
   }
 
-  function initScreens() { initPlayer(); initHub(); initScoreRing(); initAdvanced(); initPolish(); initLanding(); }
+  function initStartPractice() {
+    var btn = doc.getElementById('btn-start-practice');
+    if (!btn) return;
+    btn.addEventListener('click', function () { goTab('practice'); });
+  }
+
+  function initScreens() { initPlayer(); initHub(); initScoreRing(); initAdvanced(); initStartPractice(); initPolish(); initLanding(); }
 
   function initFreshness() {
     // Right after a release the page can arrive new while cached styles and scripts are still
@@ -310,7 +444,16 @@
     });
   }
 
-  function init() { initTheme(); initNav(); initScreens(); initFreshness(); }
-  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', init);
+  function initStatus() {
+    // The offline badge appears when the connection drops; as a status region screen readers say so too.
+    var badge = doc.getElementById('offline-badge');
+    if (badge && !badge.hasAttribute('role')) badge.setAttribute('role', 'status');
+  }
+
+  function init() { initTheme(); initNav(); initScreens(); initStatus(); initFreshness(); }
+  // Loaded with defer the document is already 'interactive', but init must still wait for the page's
+  // own DOMContentLoaded start-up in index.html, as it did when the scripts were not deferred.
+  var deferred = !!(doc.currentScript && doc.currentScript.defer);
+  if (doc.readyState === 'loading' || deferred) doc.addEventListener('DOMContentLoaded', init);
   else init();
 })(typeof window !== 'undefined' ? window : globalThis);

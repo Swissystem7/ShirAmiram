@@ -3,28 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ShirAmiram • שיראמיר״ם</title>
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: { primary: '#6366f1', hover: '#4f46e5', success: '#10b981', error: '#ef4444' },
-            neon: { purple: '#6366f1', pink: '#f472b6', cyan: '#22d3ee' },
-            stage: { 950: '#07060f', 900: '#0f172a', 800: '#1e293b' }
-          },
-          boxShadow: {
-            glow: '0 0 40px rgba(99,102,241,0.35)',
-            'glow-pink': '0 0 28px rgba(244,114,182,0.4)'
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Rubik:wght@400;500;600;700;800&family=Heebo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <title>ShirAmiram • שיראמיר״ם | הכנה לאמירנט (אמיר״ם)</title>
+  <meta name="description" content="שיראמיר״ם: הכנה לאמירנט (אמיר״ם) דרך מילים של שירים, עם אוצר מילים, סימולציית אמירנט מתוזמנת לפי פרקים, מבחנים וכרטיסיות. עובד בדפדפן, גם בלי רשת.">
+  <meta property="og:title" content="ShirAmiram • שיראמיר״ם | הכנה לאמירנט (אמיר״ם)">
+  <meta property="og:description" content="לומדים לאמירנט (אמיר״ם) דרך שירים: אוצר מילים, ניסוח מחדש, הבנת הנקרא וסימולציה מתוזמנת.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="preload" href="fonts/rubik-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
   <style>
     body {font-family:'Heebo',system-ui,sans-serif;background:#0f172a;color:#f8fafc;}
     .font-mono{font-family:'JetBrains Mono',ui-monospace,monospace;}
@@ -49,10 +38,12 @@
   </style>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/volt.css">
+  <link rel="stylesheet" href="css/shir.css">
   <script>try{const t=localStorage.getItem('shiramiram-theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0B0C10">
+  <script defer src="src/vercel_analytics.js"></script>
 </head>
 <body class="min-h-screen flex flex-col">
   <!-- Header -->
@@ -61,60 +52,87 @@
       <h1 class="text-2xl font-bold text-neon-purple">שיראמיר״ם</h1>
       <span id="offline-badge" class="hidden text-xs px-2 py-0.5 rounded bg-amber-900/80 text-amber-200 border border-amber-700">מצב אופליין</span>
     </div>
-    <div class="flex items-center gap-2">
-      <button id="btn-install-pwa" type="button" class="hidden text-xs px-3 py-1.5 rounded-lg bg-indigo-600 text-white font-bold hover:bg-indigo-500 shadow" style="min-height:44px">📲 התקן אפליקציה</button>
-    </div>
-    <div class="flex items-center gap-2">
+    <button id="btn-start-practice" type="button">התחל תרגול</button>
+    <div class="header-tools flex items-center gap-2">
       <button id="theme-toggle" type="button" aria-pressed="true" style="min-height:44px;min-width:44px">מצב בהיר</button>
       <button id="btn-play" type="button" aria-label="ניגון" aria-pressed="false" class="px-3 py-1 bg-neon-pink rounded hover:bg-neon-purple transition" style="min-height:44px;min-width:44px">▶️</button>
-      <span id="timer" class="font-mono" aria-label="זמן ניגון">00:00</span>
+      <span id="timer" class="font-mono" role="timer" aria-label="זמן ניגון">00:00</span>
     </div>
   </header>
 
   <!-- Tabs -->
-  <nav class="flex bg-stage-800 p-2 gap-2" aria-label="מסכים">
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="song" aria-pressed="false">שיר</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="vocab" aria-pressed="false">אוצר מילים</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="practice" aria-pressed="false">מרכז תרגול</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="quiz" aria-pressed="false">מבחן</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="flashcards" aria-pressed="false">כרטיסיות SRS</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="dashboard" aria-pressed="false">מדד אמיר"ם</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="songs" aria-pressed="false">שירים והמלצות</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="suno" aria-pressed="false">Suno Studio</button>
-    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="karaoke" aria-pressed="false">קריוקי קולי</button>
+  <nav class="flex bg-stage-800 p-2 gap-2" aria-label="מסכים" data-single="true">
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="home" aria-pressed="true">בית</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="song" aria-pressed="false" hidden>שיר</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="vocab" aria-pressed="false" hidden>אוצר מילים</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="practice" aria-pressed="false" hidden aria-label="מרכז תרגול">תרגול</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="quiz" aria-pressed="false" hidden>מבחן</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="flashcards" aria-pressed="false" hidden aria-label="כרטיסיות SRS">כרטיסיות</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="alias" aria-pressed="false" hidden>משחק מילים</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="dashboard" aria-pressed="false" hidden>מדד אמיר"ם</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="songs" aria-pressed="false" hidden aria-label="שירים והמלצות">שירים</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="suno" aria-pressed="false" hidden aria-label="Suno Studio">Suno</button>
+    <button type="button" class="tab-btn px-3 py-1 rounded" data-tab="karaoke" aria-pressed="false" hidden aria-label="קריוקי קולי">קריוקי</button>
   </nav>
 
   <!-- Content -->
   <main class="flex-1 p-4 overflow-auto">
-    <!-- Song Tab -->
-    <section id="song" class="tab-content">
-      <!-- Today's song hero (v2 design). The title is a display name for the built-in original lyrics. -->
-      <div id="song-hero" class="song-hero">
-        <div class="hero-tags"><span>השיר של היום</span><span id="hero-words"></span></div>
-        <div class="hero-title" dir="ltr" lang="en">Hold the<br>Light</div>
-        <div class="hero-sub" dir="ltr" lang="en">ShirAmiram Originals</div>
-        <div class="hero-progress"><div class="hero-bar"><i id="hero-bar-fill"></i></div><span id="hero-time">00:00</span></div>
-        <button id="hero-play" type="button" class="hero-cta">להתחיל לשיר</button>
-      </div>
-      <div class="mb-4">
-        <div class="flex items-center gap-2 mb-2">
-          <input id="seek" type="range" min="0" max="100" value="0" aria-label="מיקום בשיר" class="flex-1 progress-track">
-          <select id="speed" aria-label="מהירות" class="bg-stage-900 text-neon-pink px-2 py-1 rounded">
-            <option value="0.75">0.75×</option>
-            <option value="1" selected>1×</option>
-            <option value="1.25">1.25×</option>
-          </select>
+    <!-- Home (approved design, 20.11.2026). Filled from the learner's own progress by src/home_screen.js. -->
+    <section id="home" class="tab-content" aria-labelledby="home-title">
+      <div class="home-top">
+        <div class="home-hello">
+          <span class="home-avatar" aria-hidden="true">ש</span>
+          <span class="home-greet"><span id="home-greeting">שלום</span><b>שיראמיר״ם</b></span>
         </div>
-        <div class="flex gap-1 justify-center mb-2">
-          <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-          <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-          <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-          <div class="wave-bar"></div><div class="wave-bar"></div>
-        </div>
-        <div id="insp-word" class="p-2 bg-stage-900 rounded text-sm" aria-live="polite">לחצו על מילה מודגשת בשיר כדי לראות תרגום ודוגמה.</div>
+        <p class="home-streak"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b id="home-streak">0</b><span>ימים ברצף</span></p>
       </div>
+      <h2 id="home-title" class="home-title">מה שרים היום?</h2>
+      <div class="home-stack">
+        <article class="home-hero" aria-labelledby="home-song-title">
+          <div class="home-hero-row"><span class="home-pill">השיר של היום</span><span id="home-duration" dir="ltr">00:30</span></div>
+          <div class="home-art" aria-hidden="true"><span class="vinyl"></span><span class="cover"><b id="home-cover-label" dir="ltr"></b></span></div>
+          <p class="home-count"><b id="home-new-words">0</b><span>מילים חדשות</span></p>
+          <div class="home-song">
+            <p dir="ltr" lang="en"><b id="home-song-title">Hold the Light</b><span id="home-song-artist">ShirAmiram Originals</span></p>
+            <button id="home-play" type="button" aria-label="לשיר את השיר של היום" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></button>
+          </div>
+          <p id="home-chips" class="home-chips" dir="ltr" lang="en"></p>
+        </article>
+      </div>
+      <div class="home-learned">
+        <div id="home-ring" class="home-ring" role="img" aria-label="מילים שלמדת"><span><b id="home-learned">0</b><small>מילים</small></span></div>
+        <div class="home-learned-text">
+          <h3>המילים שלמדת</h3>
+          <p id="home-goal">מתוך 300 מילות אמיר״ם</p>
+          <div id="home-week" class="home-week" role="img" aria-label="תרגול השבוע"></div>
+        </div>
+      </div>
+      <div class="home-review">
+        <span class="home-review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg></span>
+        <p><b id="home-due">0</b> <span id="home-due-label">מילים מחכות לחזרה</span></p>
+        <button id="home-practice" type="button" style="min-height:44px;min-width:44px">בואו נתרגל</button>
+      </div>
+    </section>
 
-      <article class="text-lg leading-relaxed" dir="ltr" lang="en">
+    <!-- Song Tab -->
+    <section id="song" class="tab-content hidden">
+      <!-- Now playing (approved design, 20.11.2026). The title is a display name for the built-in original lyrics. -->
+      <div id="song-hero" class="song-hero">
+        <div class="player-bar">
+          <button id="player-back" type="button" class="player-round" aria-label="חזרה לבית" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <span class="player-bar-title">מתנגן עכשיו</span>
+          <span class="player-bar-gap" aria-hidden="true"></span>
+        </div>
+        <div class="player-head">
+          <div class="player-art" aria-hidden="true"><span class="vinyl"></span><span class="cover"></span></div>
+          <div class="player-meta">
+            <div class="hero-title" dir="ltr" lang="en">Hold the&nbsp;<br>Light</div>
+            <div class="hero-sub" dir="ltr" lang="en">ShirAmiram Originals</div>
+            <div class="hero-tags"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="hero-words"></span></div>
+          </div>
+        </div>
+      </div>
+      <article class="player-lyrics text-lg leading-relaxed" dir="ltr" lang="en">
         <p class="lyric-line mb-2 px-2 rounded" data-line="0">
           <button type="button" class="vocab-badge" data-word="deliberate">deliberate</button> steps echo in the night,
           <button type="button" class="vocab-badge" data-word="crucial">crucial</button> hearts beat, we hold the light.
@@ -135,6 +153,24 @@
           The lyrics were written for this app; they are not from a published song.
         </p>
       </article>
+      <div id="insp-word" class="player-pop" aria-live="polite">לחצו על מילה מודגשת בשיר כדי לראות תרגום ודוגמה.</div>
+      <div class="player-controls">
+        <div class="player-scrub" aria-hidden="true"><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div></div>
+        <div class="hero-progress"><div class="hero-bar"><i id="hero-bar-fill"></i></div><span id="hero-time">00:00</span><span id="hero-total">00:30</span></div>
+        <input id="seek" type="range" min="0" max="100" value="0" aria-label="מיקום בשיר" class="progress-track">
+        <div class="player-buttons" dir="ltr">
+          <select id="speed" aria-label="מהירות">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1.25×</option>
+          </select>
+          <button id="player-prev" type="button" class="player-skip" aria-label="השורה הקודמת" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+          <button id="hero-play" type="button" class="hero-cta">להתחיל לשיר</button>
+          <button id="player-next" type="button" class="player-skip" aria-label="השורה הבאה" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+          <button id="player-restart" type="button" class="player-restart" aria-label="מההתחלה" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4"/></svg></button>
+        </div>
+      </div>
+      <button id="btn-install-pwa" type="button" class="install-secondary hidden" style="min-height:44px">התקן אפליקציה</button>
     </section>
 
     <!-- Vocabulary Tab -->
@@ -143,16 +179,16 @@
         <input id="vocab-search" type="search" placeholder="חפש מילים…" aria-label="חיפוש מילה" class="p-2 bg-stage-900 rounded text-neon-pink">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-xs text-slate-400 font-bold">רמת קושי:</span>
-          <div id="vocab-level-filters" class="flex flex-wrap gap-2" role="group" aria-label="סינון לפי רמת קושי">
+          <fieldset id="vocab-level-filters" class="ui-group flex flex-wrap gap-2" aria-label="סינון לפי רמת קושי">
             <button type="button" class="level-btn px-3 py-1 rounded bg-stage-800 border border-slate-700 text-xs font-bold" data-level="all" aria-pressed="true" style="min-height:44px">הכול</button>
             <button type="button" class="level-btn px-3 py-1 rounded bg-stage-800 border border-slate-700 text-xs font-bold" data-level="A_foundational" aria-pressed="false" style="min-height:44px">רמה A (בסיסי)</button>
             <button type="button" class="level-btn px-3 py-1 rounded bg-stage-800 border border-slate-700 text-xs font-bold" data-level="B_intermediate" aria-pressed="false" style="min-height:44px">רמה B (בינוני)</button>
             <button type="button" class="level-btn px-3 py-1 rounded bg-stage-800 border border-slate-700 text-xs font-bold" data-level="C_advanced" aria-pressed="false" style="min-height:44px">רמה C (מתקדם)</button>
-          </div>
+          </fieldset>
         </div>
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-xs text-slate-400 font-bold">סוג מילה:</span>
-          <div id="vocab-filters" class="flex flex-wrap gap-2" role="group" aria-label="סינון לפי סוג מילה"></div>
+          <fieldset id="vocab-filters" class="ui-group flex flex-wrap gap-2" aria-label="סינון לפי סוג מילה"></fieldset>
         </div>
       </div>
       <table class="w-full text-sm border-collapse">
@@ -166,40 +202,48 @@
 
     <!-- Practice hub (v2 design): entry points to the practice modes -->
     <section id="practice" class="tab-content hidden">
-      <div id="xp-widget" class="xp-card" role="group" aria-label="ההתקדמות שלי">
+      <fieldset id="xp-widget" class="ui-group xp-card" aria-label="ההתקדמות שלי">
         <div class="xp-top">
           <span class="xp-level">שלב <b id="xp-level">1</b></span>
           <span id="xp-note" class="xp-note">0 נק׳</span>
         </div>
         <div id="xp-bar" class="xp-bar" role="progressbar" aria-label="התקדמות לשלב הבא" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="xp-fill"></span></div>
         <p id="xp-streak" class="xp-streak" data-live="off" aria-live="polite"></p>
-      </div>
+      </fieldset>
       <h2 class="hub-title">מה מתרגלים היום?</h2>
       <div class="hub-grid">
         <button type="button" class="hub-card" data-hub-tab="flashcards" data-hub-tone="a">
-          <span class="hub-name">כרטיסיות</span>
-          <span class="hub-desc">חזרה מרווחת על מילים, עם הפיכת כרטיס ודירוג</span>
+          <span class="hub-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5L12 12 4 7.5 12 3z"/><path d="M4 12l8 4.5L20 12"/><path d="M4 16.5L12 21l8-4.5"/></svg></span>
+          <span class="hub-copy"><span class="hub-name">כרטיסיות</span>
+          <span class="hub-desc">חזרה מרווחת על מילים, עם הפיכת כרטיס ודירוג</span></span>
         </button>
         <button type="button" class="hub-card" data-hub-tab="quiz" data-hub-click="exam-type-cloze" data-hub-tone="b">
-          <span class="hub-name">השלמת משפטים</span>
-          <span class="hub-desc">שאלות אמיר״ם עם ארבע תשובות והסבר</span>
+          <span class="hub-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h7M13 12h7M4 17h16"/></svg></span>
+          <span class="hub-copy"><span class="hub-name">השלמת משפטים</span>
+          <span class="hub-desc">שאלות אמיר״ם עם ארבע תשובות והסבר</span></span>
         </button>
         <button type="button" class="hub-card" data-hub-tab="quiz" data-hub-click="exam-type-restatement" data-hub-tone="c">
-          <span class="hub-name">ניסוח מחדש</span>
-          <span class="hub-desc">בחירת המשפט ששומר על המשמעות</span>
+          <span class="hub-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M4 12h16M4 17h8"/><path d="M17 15l3 3-3 3"/><path d="M20 18H11"/></svg></span>
+          <span class="hub-copy"><span class="hub-name">ניסוח מחדש</span>
+          <span class="hub-desc">בחירת המשפט ששומר על המשמעות</span></span>
         </button>
         <button type="button" class="hub-card" data-hub-tab="quiz" data-hub-click="exam-type-reading" data-hub-tone="d">
-          <span class="hub-name">הבנת הנקרא</span>
-          <span class="hub-desc">קטע קריאה עם מילים לחיצות ושאלות</span>
+          <span class="hub-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2.5-1.6-5.2-2-8-2v14c2.8 0 5.5.4 8 2 2.5-1.6 5.2-2 8-2V4c-2.8 0-5.5.4-8 2z"/><path d="M12 6v14"/></svg></span>
+          <span class="hub-copy"><span class="hub-name">הבנת הנקרא</span>
+          <span class="hub-desc">קטע קריאה עם מילים לחיצות ושאלות</span></span>
+        </button>
+        <button type="button" class="hub-card" data-hub-tab="alias" data-open-alias="" data-hub-tone="e">
+          <span class="hub-name">משחק מילים</span>
+          <span class="hub-desc">בסגנון Alias: ניחוש מרמזים או הסבר בלי לומר את המילה</span>
         </button>
       </div>
       <div id="quick-plan" class="plan-card">
         <h3 class="plan-title">כמה זמן יש לך?</h3>
-        <div class="plan-chips" role="group" aria-label="זמן פנוי לתרגול">
+        <fieldset class="ui-group plan-chips" aria-label="זמן פנוי לתרגול">
           <button type="button" data-plan-min="5" aria-pressed="false">5 דק׳</button>
           <button type="button" data-plan-min="10" aria-pressed="false">10 דק׳</button>
           <button type="button" data-plan-min="20" aria-pressed="false">20 דק׳</button>
-        </div>
+        </fieldset>
         <ol id="plan-list" class="plan-list"></ol>
         <p id="plan-note" class="plan-note" aria-live="polite"></p>
       </div>
@@ -207,25 +251,27 @@
 
     <!-- Quiz Tab -->
     <section id="quiz" class="tab-content hidden">
-      <div class="flex flex-wrap items-center gap-2 mb-3 p-1 bg-stage-900 rounded-lg border border-white/5 w-fit" role="group" aria-label="סוג מבחן אמיר״ם">
-        <button type="button" id="exam-type-cloze" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-indigo-600 text-white" aria-pressed="true">השלמת משפטים (Cloze)</button>
-        <button type="button" id="exam-type-restatement" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false">שחבור וניסוח מחדש (Restatements)</button>
-        <button type="button" id="exam-type-reading" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false">הבנת הנקרא (Reading Comprehension)</button>
-      </div>
+      <fieldset class="ui-group exam-types flex flex-wrap items-center gap-2 mb-3 p-1 bg-stage-900 rounded-lg border border-white/5" aria-label="סוג מבחן אמיר״ם">
+        <button type="button" id="exam-type-cloze" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-indigo-600 text-white" aria-pressed="true" aria-label="השלמת משפטים (Cloze)">השלמה</button>
+        <button type="button" id="exam-type-restatement" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false" aria-label="שחבור וניסוח מחדש (Restatements)">שחבור</button>
+        <button type="button" id="exam-type-reading" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false" aria-label="הבנת הנקרא (Reading Comprehension)">קריאה</button>
+        <button type="button" id="exam-type-amirnet" class="px-3 py-1.5 rounded-md text-xs font-bold transition bg-stage-800 text-gray-300 hover:text-white" aria-pressed="false" aria-label="סימולציית אמירנט מתוזמנת לפי פרקים">אמירנט מתוזמן</button>
+      </fieldset>
+      <div id="amirnet-bar" class="hidden mb-3 p-2 bg-stage-900 rounded-lg border border-indigo-500/30 text-sm" aria-live="polite"><span id="amirnet-section"></span> · <span id="amirnet-clock" class="font-bold" dir="ltr"></span></div>
 
       <!-- Reading Comprehension Modes Bar -->
-      <div id="reading-mode-bar" class="quiz-mode-bar hidden" role="group" aria-label="מצב הבנת הנקרא">
-        <button type="button" id="reading-mode-mix" aria-pressed="true">כל הקטעים (סימולציה)</button>
-        <button type="button" id="reading-mode-a" aria-pressed="false">טקסט רמה A (בסיס)</button>
-        <button type="button" id="reading-mode-b" aria-pressed="false">טקסט רמה B (ביניים)</button>
-        <button type="button" id="reading-mode-c" aria-pressed="false">טקסט רמה C (פטור)</button>
-      </div>
+      <fieldset id="reading-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="מצב הבנת הנקרא">
+        <button type="button" id="reading-mode-mix" aria-pressed="true" aria-label="כל הקטעים (סימולציה)">הכל</button>
+        <button type="button" id="reading-mode-a" aria-pressed="false" aria-label="טקסט רמה A (בסיס)">רמה A</button>
+        <button type="button" id="reading-mode-b" aria-pressed="false" aria-label="טקסט רמה B (ביניים)">רמה B</button>
+        <button type="button" id="reading-mode-c" aria-pressed="false" aria-label="טקסט רמה C (פטור)">רמה C</button>
+      </fieldset>
 
       <!-- Reading Passage Box (Displayed in reading mode) -->
       <div id="reading-passage-container" class="hidden mb-4 space-y-2">
         <div class="flex flex-wrap items-center justify-between p-3 bg-stage-900 rounded-lg border border-indigo-500/30 gap-2">
           <div>
-            <h3 id="rc-passage-title" class="text-base font-bold text-indigo-300" dir="ltr"></h3>
+            <h3 id="rc-passage-title" class="text-base font-bold text-indigo-300" dir="ltr">Reading passage</h3>
             <p id="rc-passage-subtitle" class="text-xs text-slate-400"></p>
           </div>
           <div class="flex items-center gap-2">
@@ -238,23 +284,27 @@
       </div>
 
       <!-- Restatement Modes Bar -->
-      <div id="restatement-mode-bar" class="quiz-mode-bar hidden" role="group" aria-label="מצב שחבור">
-        <button type="button" id="restatement-mode-mix" aria-pressed="true">סימולציית שחבור (15 שאלות)</button>
-        <button type="button" id="restatement-mode-a" aria-pressed="false">שחבור רמה A</button>
-        <button type="button" id="restatement-mode-b" aria-pressed="false">שחבור רמה B</button>
-        <button type="button" id="restatement-mode-c" aria-pressed="false">שחבור רמה C</button>
-      </div>
+      <fieldset id="restatement-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="מצב שחבור">
+        <button type="button" id="restatement-mode-mix" aria-pressed="true" aria-label="סימולציית שחבור (15 שאלות)">סימולציה</button>
+        <button type="button" id="restatement-mode-a" aria-pressed="false" aria-label="שחבור רמה A">רמה A</button>
+        <button type="button" id="restatement-mode-b" aria-pressed="false" aria-label="שחבור רמה B">רמה B</button>
+        <button type="button" id="restatement-mode-c" aria-pressed="false" aria-label="שחבור רמה C">רמה C</button>
+      </fieldset>
 
       <!-- Cloze Modes Bar -->
-      <div id="cloze-mode-bar" class="quiz-mode-bar" role="group" aria-label="מצב מבחן">
-        <button type="button" id="quiz-mode-quick" aria-pressed="true">מבחן מהיר (10 שאלות)</button>
-        <button type="button" id="quiz-mode-full" aria-pressed="false">מבחן מלא (50 שאלות)</button>
-        <button type="button" id="quiz-mode-amiram-mix" aria-pressed="false">סימולציית אמיר"ם (25 שאלות)</button>
-        <button type="button" id="quiz-mode-amiram-a" aria-pressed="false">אמיר"ם רמה A</button>
-        <button type="button" id="quiz-mode-amiram-b" aria-pressed="false">אמיר"ם רמה B</button>
-        <button type="button" id="quiz-mode-amiram-c" aria-pressed="false">אמיר"ם רמה C</button>
+      <fieldset id="cloze-mode-bar" class="ui-group quiz-mode-bar" aria-label="מצב מבחן">
+        <button type="button" id="quiz-mode-quick" aria-pressed="true" aria-label="מבחן מהיר (10 שאלות)">מהיר</button>
+        <button type="button" id="quiz-mode-full" aria-pressed="false" aria-label="מבחן מלא (50 שאלות)">מלא</button>
+        <button type="button" id="quiz-mode-amiram-mix" aria-pressed="false" aria-label="סימולציית אמיר״ם (25 שאלות)">אמיר״ם</button>
+        <button type="button" id="quiz-mode-amiram-a" aria-pressed="false" aria-label="אמיר״ם רמה A">רמה A</button>
+        <button type="button" id="quiz-mode-amiram-b" aria-pressed="false" aria-label="אמיר״ם רמה B">רמה B</button>
+        <button type="button" id="quiz-mode-amiram-c" aria-pressed="false" aria-label="אמיר״ם רמה C">רמה C</button>
+      </fieldset>
+      <div class="quiz-top">
+        <button id="quiz-close" type="button" class="player-round" aria-label="חזרה לתרגול" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div id="quiz-bar" class="quiz-bar" aria-hidden="true"><i id="quiz-bar-fill"></i></div>
+        <div id="quiz-progress" aria-live="polite">שאלה 0 מתוך 0</div>
       </div>
-      <div id="quiz-progress" aria-live="polite">שאלה 0 מתוך 0</div>
       <div id="quiz-container" class="space-y-4">
         <!-- Questions will be injected -->
       </div>
@@ -264,13 +314,150 @@
     </section>
 
     <!-- Flashcards SRS Tab -->
+    <!-- Alias word game (solo). Logic: src/alias_engine.js, screens: src/alias_ui.js -->
+    <section id="alias" class="tab-content hidden" aria-labelledby="alias-title">
+      <div id="alias-start" class="alias-screen">
+        <h2 id="alias-title" class="alias-title">משחק מילים</h2>
+        <fieldset class="alias-modes"><legend class="alias-legend">סוג משחק</legend>
+          <label class="alias-choice" data-alias-mode="guess"><input type="radio" class="alias-radio" name="alias-mode" value="guess" checked><span class="mode-name">ניחוש מרמזים</span><span class="mode-desc">לבד: מקלידים את המילה</span></label>
+          <label class="alias-choice" data-alias-mode="explain"><input type="radio" class="alias-radio" name="alias-mode" value="explain"><span class="mode-name">להסביר בלי לומר</span><span class="mode-desc">Alias קלאסי, בקול לחברים</span></label>
+        </fieldset>
+        <p id="alias-lead" class="alias-lead">מקבלים רמזים באנגלית ומקלידים את המילה. כמה שפחות רמזים, יותר נקודות. 30 שניות למילה.</p>
+        <div id="alias-explain-opts" class="alias-explain-opts" hidden>
+          <fieldset class="alias-langs"><legend class="alias-legend">שפת ההסבר</legend>
+            <label class="alias-choice" data-alias-lang="en"><input type="radio" class="alias-radio" name="alias-lang" value="en" checked>מסבירים באנגלית</label>
+            <label class="alias-choice" data-alias-lang="he"><input type="radio" class="alias-radio" name="alias-lang" value="he">מסבירים בעברית</label>
+          </fieldset>
+          <label class="alias-party"><input id="alias-party" type="checkbox"> משחקים עם חברים ומעבירים את הטלפון (מילה אסורה מורידה נקודה)</label>
+        </div>
+        <fieldset class="alias-decks"><legend class="alias-legend">בחירת חפיסה</legend>
+          <label class="alias-choice" data-alias-deck="mix"><input type="radio" class="alias-radio" name="alias-deck" value="mix" checked><span class="deck-name">מיקס חכם</span><span class="deck-desc">חלשות, לחזרה, חדשות ומילה שכבר שולטים בה</span><span class="deck-meta"></span></label>
+          <label class="alias-choice" data-alias-deck="today"><input type="radio" class="alias-radio" name="alias-deck" value="today"><span class="deck-name">להיום</span><span class="deck-desc">מילים שהגיע זמן החזרה שלהן</span><span class="deck-meta"></span></label>
+          <label class="alias-choice" data-alias-deck="weak"><input type="radio" class="alias-radio" name="alias-deck" value="weak"><span class="deck-name">רק חלשות</span><span class="deck-desc">המילים שהכי קשות לכם</span><span class="deck-meta"></span></label>
+        </fieldset>
+        <ul class="alias-rules" data-rules-mode="explain" hidden>
+          <li><b>10</b> נק׳ כשהצליחו בקלות, <b>6</b> במאמץ, <b>0</b> בדילוג</li>
+          <li>אסור לומר את המילה, את התרגום שלה ואת המילים האסורות שעל הכרטיס</li>
+          <li>במשחק עם חברים מילה אסורה מורידה נקודה</li>
+        </ul>
+        <ul class="alias-rules" data-rules-mode="guess">
+          <li><b>10</b> נק׳ בלי עזרה, <b>7</b> אחרי רמז 2, <b>4</b> אחרי רמז 3, <b>2</b> אחרי התרגום</li>
+          <li><b>+5</b> על כל תשובה נכונה מהשלישית ברצף</li>
+          <li>שגיאת הקלדה אחת מותרת במילים של 5 אותיות ומעלה</li>
+        </ul>
+        <p id="alias-start-note" class="alias-note" aria-live="polite"></p>
+        <div class="alias-bottom">
+          <button id="alias-review-btn" type="button" class="alias-secondary">מילים חלשות (<span id="alias-weak-count">0</span>)</button>
+          <button id="alias-start-btn" type="button" class="alias-primary">התחלת משחק</button>
+        </div>
+      </div>
+
+      <div id="alias-play" class="alias-screen" hidden>
+        <div class="alias-hud">
+          <span id="alias-progress">מילה 1 מתוך 10</span>
+          <span id="alias-run" class="alias-run"></span>
+          <span id="alias-score" class="alias-score">0 נק׳</span>
+        </div>
+        <div class="alias-timer-row">
+          <div id="alias-timer" class="alias-timer" aria-hidden="true"><span id="alias-timer-fill"></span></div>
+          <span id="alias-timer-text" class="alias-timer-text" role="timer" aria-label="זמן שנותר למילה">30 שנ׳</span>
+        </div>
+        <ol id="alias-clues" class="alias-clues" aria-live="polite" aria-label="רמזים"></ol>
+        <p id="alias-feedback" class="alias-feedback" aria-live="assertive"></p>
+        <form id="alias-form" class="alias-form" autocomplete="off" novalidate>
+          <label for="alias-input" class="alias-label">המילה באנגלית</label>
+          <input id="alias-input" class="alias-input" type="text" dir="ltr" lang="en" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="40">
+          <p id="alias-hebrew-warning" class="alias-warning" role="alert" hidden>נראה שהמקלדת בעברית. כתבו את המילה באנגלית.</p>
+          <div class="alias-bottom">
+            <div class="alias-pair">
+              <button id="alias-hint" type="button" class="alias-secondary">רמז נוסף</button>
+              <button id="alias-skip" type="button" class="alias-secondary">דילוג</button>
+            </div>
+            <button id="alias-check" type="submit" class="alias-primary">בדיקה</button>
+          </div>
+        </form>
+        <div id="alias-reveal" class="alias-reveal" hidden>
+          <p class="alias-reveal-word" id="alias-reveal-word" dir="ltr" lang="en"></p>
+          <p class="alias-reveal-he" id="alias-reveal-he"></p>
+          <p class="alias-reveal-msg" id="alias-reveal-msg" aria-live="polite"></p>
+          <div class="alias-bottom">
+            <button id="alias-next" type="button" class="alias-primary">המילה הבאה</button>
+          </div>
+        </div>
+        <button id="alias-quit" type="button" class="alias-link">סיום המשחק עכשיו</button>
+      </div>
+
+      <div id="alias-explain" class="alias-screen" hidden>
+        <div class="alias-hud">
+          <span id="alias-x-progress">מילה 1 מתוך 10</span>
+          <span id="alias-x-score" class="alias-score">0 נק׳</span>
+        </div>
+        <div class="alias-timer-row">
+          <div id="alias-x-timer" class="alias-timer" aria-hidden="true"><span id="alias-x-timer-fill"></span></div>
+          <span id="alias-x-timer-text" class="alias-timer-text" role="timer" aria-label="זמן שנותר למילה">30 שנ׳</span>
+        </div>
+        <div class="explain-card" aria-live="polite">
+          <p class="explain-label">הסבירו בלי לומר:</p>
+          <p id="alias-x-word" class="explain-word"></p>
+          <p class="explain-trans"><span>גם התרגום אסור: </span><span id="alias-x-trans"></span></p>
+          <div id="alias-x-taboo-box">
+            <p class="explain-label">מילים אסורות</p>
+            <ul id="alias-x-taboo" class="explain-taboo"></ul>
+          </div>
+        </div>
+        <p id="alias-x-feedback" class="alias-feedback" aria-live="polite"></p>
+        <div class="alias-bottom">
+          <button id="alias-x-taboo-btn" type="button" class="alias-secondary alias-danger">נאמרה מילה אסורה</button>
+          <div class="alias-pair">
+            <button id="alias-x-effort" type="button" class="alias-secondary">הצלחה במאמץ (6)</button>
+            <button id="alias-x-skip" type="button" class="alias-secondary">דילוג</button>
+          </div>
+          <button id="alias-x-easy" type="button" class="alias-primary">הצלחה בקלות (10 נק׳)</button>
+        </div>
+        <button id="alias-x-quit" type="button" class="alias-link">סיום המשחק עכשיו</button>
+      </div>
+
+      <div id="alias-results" class="alias-screen" hidden>
+        <h2 class="alias-title">תוצאות</h2>
+        <p class="alias-total"><span id="alias-total">0</span> נק׳</p>
+        <dl class="alias-split">
+          <div><dt id="alias-solo-label">בלי עזרה</dt><dd id="alias-solo"></dd></div>
+          <div><dt id="alias-helped-label">עם עזרה</dt><dd id="alias-helped"></dd></div>
+          <div><dt id="alias-missed-label">פספוסים</dt><dd id="alias-missed"></dd></div>
+        </dl>
+        <p id="alias-bonus" class="alias-note"></p>
+        <p id="alias-weak-prompt" class="alias-note" hidden>למילים שהיו קשות: כתבו משפט משלכם. זה עוזר לזכור אותן.</p>
+        <ol id="alias-result-list" class="alias-result-list"></ol>
+        <div class="alias-bottom">
+          <button id="alias-results-review" type="button" class="alias-secondary">מילים חלשות</button>
+          <button id="alias-again" type="button" class="alias-primary">משחק נוסף</button>
+        </div>
+      </div>
+
+      <div id="alias-review" class="alias-screen" hidden>
+        <h2 class="alias-title">מילים חלשות</h2>
+        <p class="alias-lead">מילה נכנסת לכאן כשמנחשים אותה רק מהתרגום, מדלגים עליה או טועים בה בחידון. היא יוצאת אחרי שתי הצלחות חזקות בימים שונים.</p>
+        <p id="alias-review-empty" class="alias-note">אין כרגע מילים חלשות.</p>
+        <ol id="alias-review-list" class="alias-result-list"></ol>
+        <div class="alias-bottom">
+          <button id="alias-review-back" type="button" class="alias-secondary">חזרה</button>
+          <button id="alias-review-play" type="button" class="alias-primary">לשחק רק עם החלשות</button>
+        </div>
+      </div>
+    </section>
+
     <section id="flashcards" class="tab-content hidden">
-      <div class="flex flex-wrap gap-2 mb-3" role="group" aria-label="סינון רמת כרטיסיות">
+      <button type="button" class="alias-banner" data-open-alias="">
+        <span class="alias-banner-name">משחק מילים בסגנון Alias</span>
+        <span class="alias-banner-desc">ניחוש מרמזים, או הסבר בקול בלי לומר את המילה. המילים החלשות קודמות.</span>
+      </button>
+      <fieldset class="ui-group flex flex-wrap gap-2 mb-3" aria-label="סינון רמת כרטיסיות">
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="all" aria-pressed="true">הכול</button>
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="A" aria-pressed="false">רמה A</button>
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="B" aria-pressed="false">רמה B</button>
         <button type="button" class="srs-level-btn tab-btn px-3 py-1 rounded" data-level="C" aria-pressed="false">רמה C</button>
-      </div>
+        <button type="button" id="srs-recall-toggle" class="tab-btn px-3 py-1 rounded" aria-pressed="false" aria-label="שליפה פעילה: להקליד את המילה לפני שהופכים">שליפה פעילה</button>
+      </fieldset>
 
       <div class="flex items-center justify-between mb-3 text-sm opacity-90">
         <div id="srs-counter" aria-live="polite">כרטיסייה 0 מתוך 0</div>
@@ -306,6 +493,12 @@
         </div>
       </div>
 
+      <form id="srs-recall" class="flex gap-2 mb-2 hidden" autocomplete="off">
+        <input id="srs-recall-input" type="text" dir="ltr" placeholder="type the word" aria-label="הקלידו את המילה באנגלית" autocapitalize="off" spellcheck="false" class="flex-1 p-2 bg-stage-900 rounded text-neon-pink">
+        <button type="submit" id="srs-recall-check" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 rounded font-bold" style="min-height:44px">בדיקה</button>
+      </form>
+      <p id="srs-recall-fb" class="text-sm mb-2 hidden" role="status" aria-live="polite"></p>
+
       <div class="flex gap-2 mb-4">
         <button id="srs-btn-flip" type="button" class="flex-1 py-3 bg-indigo-600 hover:bg-indigo-500 rounded font-bold transition shadow" style="min-height:44px">הצג תשובה / הפוך כרטיסייה</button>
       </div>
@@ -321,6 +514,30 @@
 
     <!-- Amiram Analytics Dashboard Tab -->
     <section id="dashboard" class="tab-content hidden">
+      <!-- Profile header (approved design). Numbers come from the learner's progress, via src/home_screen.js. -->
+      <div class="me">
+        <div class="me-title-row"><h2 class="me-title">הפרופיל שלי</h2><span id="me-theme-slot"></span></div>
+        <div class="me-id">
+          <div id="me-ring" class="me-ring" aria-hidden="true"><span><b>ש</b></span></div>
+          <div class="me-text">
+            <p class="me-name">הלמידה שלי</p>
+            <p id="me-since" class="me-since">מתחילים היום</p>
+            <p class="me-level"><b id="me-level">שלב 1</b><span id="me-next">0% לשלב 2</span></p>
+          </div>
+        </div>
+        <p class="me-quote" lang="he">״כל שיר הוא שיעור קטן״</p>
+        <div class="me-stats">
+          <p class="me-stat is-green"><span>מילים נלמדו</span><b id="me-words">0</b></p>
+          <p class="me-stat is-warm"><span>ימי רצף</span><b id="me-streak">0</b></p>
+          <p class="me-stat"><span>שירים</span><b id="me-songs">0</b></p>
+        </div>
+        <div class="me-week-card">
+          <div class="me-week-head"><h3>השבוע שלך</h3><span id="me-week-total">0 תרגולים</span></div>
+          <div id="me-week" class="me-week" role="img" aria-label="תרגול השבוע"></div>
+        </div>
+        <h3 class="me-songs-title">השירים עם הכי הרבה מילים</h3>
+        <div id="me-top-songs" class="me-top-songs"></div>
+      </div>
       <!-- Hero Score Card -->
       <div class="p-6 bg-stage-800 rounded-xl border border-white/10 shadow-xl mb-4 text-center">
         <p class="text-xs text-muted uppercase tracking-wider mb-1">ציון אמיר"ם משוער (מדד 50–150)</p>
@@ -426,11 +643,17 @@
       <label class="block mb-2">מילות יעד (מופרדות בפסיק) <input id="target-words" type="text" dir="ltr" class="w-full p-2 bg-stage-900 rounded" placeholder="peace, hope, dream"></label>
       <button id="btn-recommend" type="button" class="song-link bg-neon-purple rounded mb-3">המלצות לפי מילות יעד</button>
       <div id="songs-list" class="space-y-3"></div>
+      <form id="media-link-form" class="mt-3" novalidate>
+        <label class="block mb-2" for="media-link-input">קישור לשיר מ-YouTube או מ-Spotify (או מזהה)</label>
+        <input id="media-link-input" type="url" inputmode="url" dir="ltr" autocomplete="off" spellcheck="false" class="w-full p-2 bg-stage-900 rounded mb-2" placeholder="https://youtu.be/… / https://open.spotify.com/track/…">
+        <button id="media-link-btn" type="submit" class="song-link bg-neon-purple rounded mb-2">הצגה בנגן</button>
+        <p id="media-link-status" class="text-sm mb-2" aria-live="polite"></p>
+      </form>
       <div class="embed-player mt-3" id="embed-player">
-        <div class="embed-toggle" role="group" aria-label="בחירת נגן">
+        <fieldset class="ui-group embed-toggle" aria-label="בחירת נגן">
           <button type="button" id="embed-tab-spotify" aria-pressed="true">Spotify</button>
           <button type="button" id="embed-tab-youtube" aria-pressed="false">YouTube</button>
-        </div>
+        </fieldset>
         <div id="spotify-box" class="embed-frame-wrap spotify"></div>
         <div id="youtube-box" class="embed-frame-wrap youtube hidden text-sm"></div>
       </div>
@@ -449,7 +672,7 @@
           <option value="B_intermediate">בינוני (B)</option>
           <option value="C_advanced">מתקדם (C)</option>
         </select>
-        <label class="block text-xs text-muted mb-1">בחרו שיר מהמאגר לתרגול וטלפרומפטר:</label>
+        <label for="karaoke-30-select" class="block text-xs text-muted mb-1">בחרו שיר מהמאגר לתרגול וטלפרומפטר:</label>
         <select id="karaoke-30-select" class="w-full p-2 bg-stage-900 border border-white/10 rounded-lg text-sm text-gray-200 mb-3"></select>
 
         <!-- Current Song Details -->
@@ -476,15 +699,15 @@
       <hr class="my-4 border-stage-800">
       <h2 class="font-bold mb-2">שמע מקומי ותזמון</h2>
       <p class="text-sm mb-2">לא מסופק קובץ שמע או תזמון מומצא. בחרו קובץ שמע שלכם וקובץ LRC/JSON שלכם.</p>
-      <input id="audio-file" type="file" accept="audio/*" class="block mb-2">
-      <audio id="local-audio" controls class="w-full mb-2"></audio>
-      <input id="timing-file" type="file" accept=".lrc,.json,text/plain,application/json" class="block mb-2">
+      <input id="audio-file" type="file" accept="audio/*" class="block mb-2" aria-label="קובץ שמע משלכם">
+      <audio id="local-audio" controls class="w-full mb-2"><track kind="captions" srclang="en" label="Lyrics"></audio>
+      <input id="timing-file" type="file" accept=".lrc,.json,text/plain,application/json" class="block mb-2" aria-label="קובץ תזמון משלכם (LRC או JSON)">
       <div id="timed-lines" dir="ltr" class="text-left space-y-1"></div>
       <hr class="my-4 border-stage-800">
       <h2 class="font-bold mb-2">Suno — ייצוא בלבד</h2>
       <p class="text-sm mb-2">יצירת שיר בפועל ב-Suno היא ידנית/ממתינה. הכפתור רק מייצא מילים מקוריות ללימוד אוצר מילים ופרומפט — בלי שימוש בקרדיטים ובלי API לא רשמי.</p>
       <button id="btn-suno" type="button" class="song-link bg-neon-pink rounded">צור ייצוא Suno ממילות היעד</button>
-      <textarea id="suno-out" dir="ltr" rows="8" class="w-full mt-2 p-2 bg-stage-900 rounded text-left" readonly></textarea>
+      <textarea id="suno-out" dir="ltr" rows="8" aria-label="ייצוא Suno: מילים ופרומפט" class="w-full mt-2 p-2 bg-stage-900 rounded text-left" readonly></textarea>
     </section>
  
     <!-- Suno Studio Tab -->
@@ -496,13 +719,13 @@
         </div>
       </div>
       <div class="mb-4 flex flex-wrap gap-2 items-center">
-        <label class="text-sm font-bold text-slate-300">בחר שיר להפקה:</label>
+        <label for="suno-song-select" class="text-sm font-bold text-slate-300">בחר שיר להפקה:</label>
         <select id="suno-song-select" class="p-2 bg-stage-900 border border-slate-700 rounded text-sm text-slate-100 flex-1 max-w-md" style="min-height:44px"></select>
       </div>
       <div id="suno-card" class="p-4 bg-stage-900/80 rounded-xl border border-slate-700/80 space-y-4">
         <div class="flex justify-between items-start flex-wrap gap-2">
           <div>
-            <h3 id="suno-title" class="text-lg font-bold text-indigo-400"></h3>
+            <h3 id="suno-title" class="text-lg font-bold text-indigo-400">שיר</h3>
             <p id="suno-meta" class="text-xs text-slate-400"></p>
           </div>
           <span id="suno-status-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-amber-900/60 text-amber-200 border border-amber-500/40">סטטוס: pending_manual</span>
@@ -528,7 +751,7 @@
         <div class="pt-2 border-t border-slate-800">
           <h4 class="text-xs font-bold text-slate-400 mb-2">נגן שמע מקומי:</h4>
           <div id="suno-audio-status" class="text-xs text-amber-300 mb-2">ממתין להפקת אודיו ב-Suno (העתיקו את המילים והפרומפט)</div>
-          <audio id="suno-audio-player" controls class="w-full hidden"></audio>
+          <audio id="suno-audio-player" controls class="w-full hidden"><track kind="captions" srclang="en" label="Lyrics"></audio>
         </div>
       </div>
     </section>
@@ -540,11 +763,11 @@
         <span id="karaoke-mic-indicator" aria-hidden="true"></span>
         <span id="karaoke-status-text">מוכן</span>
       </div>
-      <div class="karaoke-scoreboard" id="karaoke-scoreboard" aria-label="לוח תוצאות">
+      <section class="karaoke-scoreboard" id="karaoke-scoreboard" aria-label="לוח תוצאות">
         <div class="cell">ציון<br><strong id="karaoke-score">0</strong></div>
         <div class="cell">רצף<br><strong id="karaoke-streak">0</strong></div>
         <div class="cell">דיוק<br><strong id="karaoke-accuracy">0%</strong></div>
-      </div>
+      </section>
       <div id="karaoke-teleprompter" dir="ltr" lang="en" aria-live="polite"></div>
       <p id="karaoke-feedback" class="mt-2 min-h-[1.5rem]" aria-live="assertive"></p>
       <div id="karaoke-fallback-msg" class="hidden" role="alert"></div>
@@ -552,7 +775,7 @@
         <button id="karaoke-start-btn" type="button">התחל קריוקי (מנגינה)</button>
         <button id="karaoke-mic-btn" type="button">Start Mic</button>
       </div>
-      <div id="karaoke-choices" class="karaoke-actions mt-3 hidden" aria-label="Rhythm Tap choices"></div>
+      <fieldset id="karaoke-choices" class="ui-group karaoke-actions mt-3 hidden" aria-label="Rhythm Tap choices"></fieldset>
       <div id="karaoke-end" class="hidden" aria-live="polite"></div>
     </section>
 
@@ -568,48 +791,81 @@
   </div>
   <nav id="bottom-nav" aria-label="ניווט ראשי"></nav>
 
-  <script src="app.js"></script>
-  <script src="src/amiram_vocab_data.js"></script>
-  <script src="src/amiram_restatements_data.js"></script>
-  <script src="src/amiram_reading_data.js"></script>
-  <script src="src/vocab.js"></script>
-  <script src="src/suno_generator.js"></script>
-  <script src="src/audio_player.js"></script>
-  <script src="src/exam_simulator.js"></script>
-  <script src="src/srs_leitner.js"></script>
-  <script src="src/analytics.js"></script>
-  <script src="src/speech.js"></script>
-  <script src="src/restatement_simulator.js"></script>
-  <script src="src/pronunciation_hint.js"></script>
-  <script src="src/difficulty_estimator.js"></script>
-  <script src="src/song_karaoke.js"></script>
-  <script src="src/reading_comprehension.js"></script>
-  <script src="src/karaoke_scoring.js"></script>
-  <script src="src/daily_challenge_scheduler.js"></script>
-  <script src="src/karaoke.js"></script>
-  <script src="src/xp_engine.js"></script>
-  <script src="src/study_streak_badges.js"></script>
-  <script src="src/review_calendar_grid.js"></script>
-  <script src="src/confidence_score_estimator.js"></script>
-  <script src="src/export_summary_formatter.js"></script>
-  <script src="src/song_recommender.js"></script>
-  <script src="src/study_session_optimizer.js"></script>
-  <script src="src/progress_tracker.js"></script>
-  <script src="src/progress_ui.js"></script>
-  <script src="src/ui_shell.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="src/amiram_vocab_data.js"></script>
+  <script defer src="src/amiram_restatements_data.js"></script>
+  <script defer src="src/amiram_reading_data.js"></script>
+  <script defer src="src/vocab.js"></script>
+  <script defer src="src/suno_generator.js"></script>
+  <script defer src="src/audio_player.js"></script>
+  <script defer src="src/exam_simulator.js"></script>
+  <script defer src="src/amirnet_timed.js"></script>
+  <script defer src="src/srs_leitner.js"></script>
+  <script defer src="src/spaced_scheduler.js"></script>
+  <script defer src="src/contextual_clue_analyzer.js"></script>
+  <script defer src="src/vocab_taxonomy.js"></script>
+  <script defer src="src/phonetic_rhyme_matcher.js"></script>
+  <script defer src="src/error_analytics.js"></script>
+  <script defer src="src/quiz_insights_ui.js"></script>
+  <script defer src="src/word_family_builder.js"></script>
+  <script defer src="src/prefix_suffix_engine.js"></script>
+  <script defer src="src/word_insights_ui.js"></script>
+  <script defer src="src/analytics.js"></script>
+  <script defer src="src/speech.js"></script>
+  <script defer src="src/restatement_simulator.js"></script>
+  <script defer src="src/pronunciation_hint.js"></script>
+  <script defer src="src/difficulty_estimator.js"></script>
+  <script defer src="src/song_karaoke.js"></script>
+  <script defer src="src/reading_comprehension.js"></script>
+  <script defer src="src/reading_speed_calculator.js"></script>
+  <script defer src="src/reading_pace_ui.js"></script>
+  <script defer src="src/source_study_ui.js"></script>
+  <script defer src="src/karaoke_scoring.js"></script>
+  <script defer src="src/daily_challenge_scheduler.js"></script>
+  <script defer src="src/melody_synth.js"></script>
+  <script defer src="src/karaoke.js"></script>
+  <script defer src="src/xp_engine.js"></script>
+  <script defer src="src/study_streak_badges.js"></script>
+  <script defer src="src/review_calendar_grid.js"></script>
+  <script defer src="src/confidence_score_estimator.js"></script>
+  <script defer src="src/export_summary_formatter.js"></script>
+  <script defer src="src/song_recommender.js"></script>
+  <script defer src="src/study_session_optimizer.js"></script>
+  <script defer src="src/progress_tracker.js"></script>
+  <script defer src="src/progress_ui.js"></script>
+  <script defer src="src/next_action_ui.js"></script>
+  <script defer src="src/alias_clues_data.js"></script>
+  <script defer src="src/alias_engine.js"></script>
+  <script defer src="src/alias_ui.js"></script>
+  <script defer src="src/media_links.js"></script>
+  <script defer src="src/ui_shell.js"></script>
+  <script defer src="src/home_screen.js"></script>
   <script>
+  // The scripts above load with defer, so this start-up waits for them: DOMContentLoaded fires after
+  // every deferred script has run, and before the DOMContentLoaded init of progress_ui.js and ui_shell.js.
+  document.addEventListener('DOMContentLoaded', () => {
     const A = window.ShirAmiram;
     const $ = (id) => document.getElementById(id);
     const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
     // Tabs
+    // The 300-row word table is built the first time its screen opens, not at start-up (it is hidden then).
+    let vocabBuilt = false;
     function showTab(id) {
       const quizWasHidden = $('quiz').classList.contains('hidden');
+      const from = document.activeElement;
       document.querySelectorAll('.tab-content').forEach((sec) => { sec.classList.toggle('hidden', sec.id !== id); });
-      document.querySelectorAll('.tab-btn').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
+      // A button that opened this screen may now be hidden: move keyboard focus to the new screen instead of the page top.
+      const target = $(id);
+      if (target && from && from.closest && from.closest('.tab-content.hidden')) {
+        if (!target.hasAttribute('tabindex')) { target.setAttribute('tabindex', '-1'); target.style.outline = 'none'; }
+        target.focus({ preventScroll: true });
+      }
+      document.querySelectorAll('.tab-btn[data-tab]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
       if (id === 'quiz' && quizWasHidden) quizShownAt = Date.now();
+      if (id === 'vocab' && !vocabBuilt) { vocabBuilt = true; renderVocab(); }
     }
-    document.querySelectorAll('.tab-btn').forEach((btn) => { btn.addEventListener('click', () => showTab(btn.dataset.tab)); });
+    document.querySelectorAll('.tab-btn[data-tab]').forEach((btn) => { btn.addEventListener('click', () => showTab(btn.dataset.tab)); });
 
     // Vocabulary table: the search box, level buttons and category buttons work together
     let CONTENT = null;
@@ -710,7 +966,7 @@
     $('vocab-filters').innerHTML = A.CATEGORIES.map((c) => '<button type="button" class="playlist-btn px-2 py-1 bg-neon-pink rounded" data-cat="' + c.id + '" aria-pressed="false">' + esc(c.he) + '</button>').join('');
     document.querySelectorAll('.playlist-btn').forEach((b) => { b.addEventListener('click', () => { category = b.dataset.cat; renderVocab(); }); });
     $('vocab-search').addEventListener('input', renderVocab);
-    renderVocab();
+    if (!$('vocab').classList.contains('hidden')) { vocabBuilt = true; renderVocab(); }
 
     // A highlighted word in the song shows its translation and example
     document.querySelectorAll('.vocab-badge').forEach((b) => { b.addEventListener('click', () => {
@@ -725,7 +981,7 @@
 
     // The song: a short tune that loops, a timer, and the line being sung is highlighted.
     // elapsed counts "song seconds", so the speed changes the tempo and not the pitch.
-    let audioCtx = null, osc = null, gainNode = null;
+    let audioCtx = null, melody = null, lastNote = -1;
     let playing = false, elapsed = 0, lastTick = 0, frame = 0;
     const bars = document.querySelectorAll('.wave-bar');
     const lines = document.querySelectorAll('.lyric-line');
@@ -736,7 +992,9 @@
       $('seek').value = pos.percent;
       lines.forEach((l, i) => { l.classList.toggle('lyrics-active', (playing || elapsed > 0) && i === pos.line); });
       bars.forEach((b) => { b.classList.toggle('on', playing); });
-      if (osc && audioCtx) osc.frequency.setValueAtTime(pos.hz, audioCtx.currentTime);
+      // Each new note is played once, with its own fade in and out (src/melody_synth.js).
+      const note = Math.floor(elapsed / A.NOTE_SEC);
+      if (playing && melody && note !== lastNote) { lastNote = note; melody.play(note, A.NOTE_SEC / parseFloat($('speed').value)); }
     }
     function tick(now) {
       if (!playing) return;
@@ -749,17 +1007,12 @@
       try {
         if (!audioCtx) {
           audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-          gainNode = audioCtx.createGain();
-          gainNode.gain.value = 0;
-          gainNode.connect(audioCtx.destination);
-          osc = audioCtx.createOscillator();
-          osc.type = 'triangle';
-          osc.connect(gainNode);
-          osc.start();
+          melody = window.ShirAmiramMelody ? window.ShirAmiramMelody.createMelody(audioCtx, A.TUNE) : null;
         }
         if (audioCtx.state === 'suspended') audioCtx.resume();
-        gainNode.gain.setTargetAtTime(0.12, audioCtx.currentTime, 0.02);
-      } catch (e) { audioCtx = null; osc = null; gainNode = null; } // no sound: the timer and the highlight still run
+        if (melody) melody.setVolume(1);
+        lastNote = -1;
+      } catch (e) { audioCtx = null; melody = null; } // no sound: the timer and the highlight still run
       playing = true;
       window.__shirPlaying = true;
       $('btn-play').textContent = '⏸️';
@@ -769,7 +1022,7 @@
       frame = requestAnimationFrame(tick);
     }
     function stopPlayback() {
-      if (gainNode && audioCtx) gainNode.gain.setTargetAtTime(0, audioCtx.currentTime, 0.02);
+      if (melody) melody.setVolume(0);
       playing = false;
       window.__shirPlaying = false;
       cancelAnimationFrame(frame);
@@ -802,7 +1055,7 @@
         .then(data => {
           if (Array.isArray(data)) {
             AMIRAM_VOCAB = data;
-            renderVocab();
+            if (vocabBuilt) renderVocab();
           }
         })
         .catch(() => {});
@@ -893,13 +1146,13 @@
 
     function setExamType(type) {
       examType = type;
-      $('exam-type-cloze').setAttribute('aria-pressed', String(type === 'cloze'));
-      $('exam-type-restatement').setAttribute('aria-pressed', String(type === 'restatement'));
-      if ($('exam-type-reading')) $('exam-type-reading').setAttribute('aria-pressed', String(type === 'reading'));
-
-      $('exam-type-cloze').className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === 'cloze' ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
-      $('exam-type-restatement').className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === 'restatement' ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
-      if ($('exam-type-reading')) $('exam-type-reading').className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === 'reading' ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
+      ['cloze', 'restatement', 'reading', 'amirnet'].forEach(t => {
+        const b = $('exam-type-' + t);
+        if (!b) return;
+        b.setAttribute('aria-pressed', String(type === t));
+        b.className = 'px-3 py-1.5 rounded-md text-xs font-bold transition ' + (type === t ? 'bg-indigo-600 text-white' : 'bg-stage-800 text-gray-300 hover:text-white');
+      });
+      if ($('amirnet-bar')) $('amirnet-bar').classList.toggle('hidden', type !== 'amirnet');
 
       $('cloze-mode-bar').classList.toggle('hidden', type !== 'cloze');
       $('restatement-mode-bar').classList.toggle('hidden', type !== 'restatement');
@@ -911,6 +1164,7 @@
     if ($('exam-type-cloze')) $('exam-type-cloze').addEventListener('click', () => setExamType('cloze'));
     if ($('exam-type-restatement')) $('exam-type-restatement').addEventListener('click', () => setExamType('restatement'));
     if ($('exam-type-reading')) $('exam-type-reading').addEventListener('click', () => setExamType('reading'));
+    if ($('exam-type-amirnet')) $('exam-type-amirnet').addEventListener('click', () => setExamType('amirnet'));
 
     function setReadingMode(mode) {
       readingMode = mode;
@@ -956,7 +1210,68 @@
     if ($('quiz-mode-amiram-b')) $('quiz-mode-amiram-b').addEventListener('click', () => setQuizMode('amiram-b'));
     if ($('quiz-mode-amiram-c')) $('quiz-mode-amiram-c').addEventListener('click', () => setQuizMode('amiram-c'));
 
+    // Timed Amirnet chapters (src/amirnet_timed.js): each chapter has its own clock, no carry-over.
+    let amirnetExam = null, amirnetSec = -1, amirnetStart = 0, amirnetTimer = 0, amirnetRight = [];
+    function amirnetPool() {
+      const AM = window.ShirAmiramAmirnet;
+      if (!AM || !window.ShirAmiramExam || !Array.isArray(AMIRAM_VOCAB)) return [];
+      try {
+        amirnetExam = AM.buildExam({
+          cloze: AMIRAM_VOCAB.filter(w => w && w.word && w.sample_sentence),
+          restatement: AMIRAM_RESTATEMENTS,
+          reading: AMIRAM_READING_PASSAGES
+        }, { mapCloze: w => window.ShirAmiramExam.buildQuestion(w, AMIRAM_VOCAB) });
+      } catch (e) { amirnetExam = null; return []; }
+      return amirnetExam.questions;
+    }
+    function amirnetShow(i) {
+      if (!amirnetExam) return;
+      const k = window.ShirAmiramAmirnet.sectionIndexOf(amirnetExam, i);
+      if (k < 0 || k === amirnetSec) return;
+      amirnetSec = k;
+      amirnetStart = Date.now();
+      const sec = amirnetExam.sections[k];
+      $('amirnet-section').textContent = 'פרק ' + (k + 1) + ' מתוך ' + amirnetExam.sections.length + ': ' + sec.nameHe;
+      $('reading-passage-container').classList.toggle('hidden', !sec.passage);
+      if (sec.passage) renderReadingPassage(sec.passage);
+      amirnetTick();
+    }
+    function amirnetGo(i) {
+      const cur = $('quiz-container').querySelector('.quiz-q:not(.hidden)');
+      const next = $('quiz-container').querySelector('[data-q-index="' + i + '"]');
+      if (!next) return amirnetFinish();
+      if (cur) cur.classList.add('hidden');
+      next.classList.remove('hidden');
+      quizIndex = i;
+      quizShownAt = Date.now();
+      updateQuizProgress();
+      amirnetShow(i);
+      // Keep keyboard focus in the exam: the answered option is now hidden.
+      const first = next.querySelector('.quiz-opt');
+      if (first) first.focus({ preventScroll: true });
+    }
+    function amirnetTick() {
+      if (!amirnetExam || amirnetSec < 0) return;
+      const AM = window.ShirAmiramAmirnet;
+      const sec = amirnetExam.sections[amirnetSec];
+      const left = AM.remainingSec(sec, amirnetStart, Date.now());
+      $('amirnet-clock').textContent = AM.formatClock(left);
+      if (left === 0) amirnetGo(sec.start + sec.questions.length);
+    }
+    function amirnetFinish() {
+      clearInterval(amirnetTimer);
+      if (!amirnetExam) return;
+      const g = window.ShirAmiramAmirnet.grade(amirnetExam, amirnetRight);
+      amirnetSec = -1;
+      $('quiz-container').innerHTML = '<div class="p-3 bg-stage-800 rounded-xl"><p class="font-bold mb-2">סיום הסימולציה: ' + g.correct + ' מתוך ' + g.total + ' נכונות, ציון תרגול משוער ' + g.practiceScore + '</p>'
+        + g.perSection.map((p, k) => '<p class="text-sm">פרק ' + (k + 1) + ' (' + esc(p.nameHe) + '): ' + p.correct + '/' + p.total + '</p>').join('')
+        + '<p class="text-xs text-slate-400 mt-2">הערכה לתרגול בלבד, לא ציון אמירנט רשמי.</p></div>';
+      $('amirnet-clock').textContent = '';
+      $('reading-passage-container').classList.add('hidden');
+    }
+
     function pickQuizPool() {
+      if (examType === 'amirnet') return amirnetPool();
       if (examType === 'reading') {
         if (Array.isArray(AMIRAM_READING_PASSAGES) && AMIRAM_READING_PASSAGES.length > 0) {
           let pool = AMIRAM_READING_PASSAGES;
@@ -994,8 +1309,12 @@
       const y = quizPool.length;
       const x = y ? Math.min(quizIndex + 1, y) : 0;
       $('quiz-progress').textContent = 'שאלה ' + x + ' מתוך ' + y;
+      const fill = $('quiz-bar-fill');
+      if (fill) fill.style.width = (y ? Math.round(x / y * 100) : 0) + '%';
     }
     function renderQuiz() {
+      clearInterval(amirnetTimer);
+      amirnetExam = null; amirnetSec = -1; amirnetRight = [];
       score = 0;
       quizPool = pickQuizPool();
       quizIndex = 0;
@@ -1067,7 +1386,8 @@
           const optText = typeof opt === 'object' ? opt.text : opt;
           const btn = document.createElement('button');
           btn.type = 'button';
-          btn.className = 'quiz-opt bg-neon-pink rounded';
+          btn.className = 'quiz-opt';
+          btn.dir = 'auto';
           btn.textContent = optText;
           btn.addEventListener('click', () => {
             let right = false;
@@ -1075,7 +1395,7 @@
             if (item.source_sentence && typeof opt === 'object') {
               const res = window.ShirAmiramRestatements.evaluateAnswer(item, optIdx);
               right = res.isCorrect;
-              fb.textContent = right ? '✅ נכון מאוד! הניסוח שומר על משמעות זהה.' : '❌ לא נכון. (' + (res.error_type || 'עיוות משמעות') + ')';
+              fb.textContent = right ? '✅ נכון מאוד! הניסוח שומר על משמעות זהה.' : '❌ לא נכון: ' + (window.ShirAmiramRestatements.errorTypeLabel ? ShirAmiramRestatements.errorTypeLabel(res.error_type) : 'עיוות משמעות') + '.';
             } else if (typeof item.correct_index === 'number') {
               const evalRes = (window.AmiramReading && typeof window.AmiramReading.evaluateAnswer === 'function')
                 ? window.AmiramReading.evaluateAnswer(item, optIdx)
@@ -1088,7 +1408,21 @@
               fb.textContent = right ? '✅ נכון!' : '❌ לא נכון. התשובה היא: ' + answer;
             }
 
-            btn.classList.add('selected');
+            const sim = examType === 'amirnet';
+            if (window.ShirAmiramQuizInsights) ShirAmiramQuizInsights.onAnswer(item, optText, answer, right, sim ? null : fb);
+            if (sim) {
+              amirnetRight[i] = right;
+              div.querySelectorAll('.quiz-opt').forEach((b) => { b.disabled = true; });
+              btn.classList.add('selected');
+              fb.textContent = 'התשובה נשמרה';
+              if (typeof window.recordQuizAttempt === 'function') {
+                window.recordQuizAttempt(A.quizCardKey(item, amirnetExam.sections[amirnetSec].type, AMIRAM_VOCAB, i), right);
+              }
+              setTimeout(() => { if (amirnetExam && quizIndex === i) amirnetGo(i + 1); }, 400);
+              return;
+            }
+            btn.classList.add('selected', right ? 'is-right' : 'is-wrong');
+            fb.dataset.result = right ? 'ok' : 'bad';
             fb.className = 'quiz-fb mt-2 text-sm ' + (right ? 'text-green-400' : 'text-red-400');
             const answerMs = Date.now() - quizShownAt;
             const conf = A.formatAnswerConfidenceBadge(answerMs, right);
@@ -1123,6 +1457,11 @@
         div.appendChild(fb);
         $('quiz-container').appendChild(div);
       });
+      if (examType === 'amirnet') {
+        if (!amirnetExam) { $('quiz-container').textContent = 'אין מספיק שאלות לסימולציה כרגע.'; return; }
+        amirnetShow(0);
+        amirnetTimer = setInterval(amirnetTick, 1000);
+      }
     }
     $('quiz-reset').addEventListener('click', renderQuiz);
     renderQuiz();
@@ -1152,6 +1491,13 @@
       $('embed-tab-spotify').onclick = () => setEmbedTab('spotify');
       $('embed-tab-youtube').onclick = () => setEmbedTab('youtube');
       document.querySelectorAll('[data-spotify]').forEach(b=>{ b.addEventListener('click',()=>{
+        if (navigator.onLine === false) {
+          // Offline the frame would only show the browser's error page: say so instead.
+          $('spotify-box').innerHTML = '<p class="embed-offline text-sm" role="status">אין חיבור לרשת, ולכן הנגן לא נטען. כשהחיבור יחזור, לחצו שוב.</p>';
+          $('youtube-box').innerHTML = '<p class="embed-offline text-sm" role="status">אין חיבור לרשת, ולכן הנגן לא נטען. כשהחיבור יחזור, לחצו שוב.</p>';
+          setEmbedTab('spotify');
+          return;
+        }
         const u=A.spotifyEmbedUrl(b.dataset.spotify);
         $('spotify-box').innerHTML = u ? '<iframe title="Spotify embed" src="'+u+'" width="100%" height="152" loading="lazy" allow="encrypted-media"></iframe>' : '<p>אין מזהה Spotify תקין.</p>';
         const song=CONTENT.songs.find(s=>s.spotify_id===b.dataset.spotify);
@@ -1162,6 +1508,87 @@
         setEmbedTab(yid ? 'youtube' : 'spotify');
       }); });
     }
+
+    // Paste a YouTube or Spotify link (or ID) and play it in the player above. src/media_links.js validates
+    // the ID; the URLs below are built from fixed origins, an allow-listed kind and the encoded ID, so the
+    // pasted text never reaches the DOM as a URL or as HTML.
+    (function initMediaLinkForm() {
+      const ML = window.ShirAmiramMediaLinks;
+      const form = $('media-link-form');
+      if (!ML || !form) return;
+      const status = $('media-link-status');
+      const SPOTIFY_KINDS = { track: 'track', album: 'album', playlist: 'playlist' };
+      const YT_EMBED = 'https://www.youtube.com/embed/';
+      function urlsFor(info) {
+        const id = encodeURIComponent(info.id);
+        if (info.provider === 'spotify') {
+          const kind = SPOTIFY_KINDS[info.kind];
+          if (!kind) return null;
+          return { embed: 'https://open.spotify.com/embed/' + kind + '/' + id, open: 'https://open.spotify.com/' + kind + '/' + id };
+        }
+        const site = info.music ? 'https://music.youtube.com/' : 'https://www.youtube.com/';
+        if (info.kind === 'playlist') {
+          return { embed: YT_EMBED + 'videoseries?list=' + id, open: site + 'playlist?list=' + id };
+        }
+        const start = Math.max(0, Math.floor(Number(info.start) || 0));
+        return {
+          embed: YT_EMBED + id + (start ? '?start=' + start : ''),
+          open: site + 'watch?v=' + id + (start ? '&t=' + start : '')
+        };
+      }
+      function frame(info, src) {
+        const f = document.createElement('iframe');
+        f.src = src;
+        f.loading = 'lazy';
+        f.width = '100%';
+        if (info.provider === 'spotify') {
+          f.title = 'Spotify embed';
+          f.height = info.kind === 'track' ? '152' : '352';
+          f.allow = 'encrypted-media';
+        } else {
+          f.title = 'YouTube';
+          f.height = '100%';
+          f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          f.allowFullscreen = true;
+        }
+        return f;
+      }
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const info = ML.parseMediaLink($('media-link-input').value);
+        const urls = info ? urlsFor(info) : null;
+        status.textContent = '';
+        if (!urls) {
+          status.textContent = 'לא זוהה קישור לשיר. אפשר להדביק קישור מ-YouTube, YouTube Music או Spotify (שיר, אלבום או פלייליסט).';
+          return;
+        }
+        const sp = info.provider === 'spotify';
+        const box = $(sp ? 'spotify-box' : 'youtube-box');
+        const offline = navigator.onLine === false;
+        if (offline) {
+          const note = document.createElement('p');
+          note.className = 'embed-offline text-sm';
+          note.setAttribute('role', 'status');
+          note.textContent = 'אין חיבור לרשת, ולכן הנגן לא נטען. כשהחיבור יחזור, לחצו שוב.';
+          box.replaceChildren(note);
+        } else {
+          box.replaceChildren(frame(info, urls.embed));
+        }
+        $('embed-tab-spotify').setAttribute('aria-pressed', String(sp));
+        $('embed-tab-youtube').setAttribute('aria-pressed', String(!sp));
+        $('spotify-box').classList.toggle('hidden', !sp);
+        $('youtube-box').classList.toggle('hidden', sp);
+        const name = sp ? 'Spotify' : (info.music ? 'YouTube Music' : 'YouTube');
+        status.append(offline ? 'אין חיבור לרשת. אפשר לפתוח את השיר אחר כך: ' : 'מנגן למטה. ');
+        const a = document.createElement('a');
+        a.className = 'song-link bg-stage-900 rounded';
+        a.href = urls.open;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = 'פתיחה ב-' + name;
+        status.append(a);
+      });
+    })();
 
     // --- 30-Song Karaoke Teleprompter Controller ---
     let activeKaraokeIndex = null;
@@ -1285,7 +1712,14 @@
       };
     }
 
-    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; renderSongs(); init30SongKaraoke(c.songs); if (typeof renderQuiz==='function') renderQuiz(); }).catch(()=>{ $('content-status').textContent='לא ניתן לטעון data/imports/content_v2.json — פתחו דרך שרת סטטי.'; });
+    // The song list, the karaoke picker and the quiz are filled from the content one per task, in the same
+    // order as before: together they were one long task on a phone, and their screens are hidden at start-up.
+    const contentFailed = () => { $('content-status').textContent='לא ניתן לטעון data/imports/content_v2.json — פתחו דרך שרת סטטי.'; };
+    function fillFromContent(steps, i) {
+      try { steps[i](); } catch (e) { contentFailed(); return; }
+      if (i + 1 < steps.length) setTimeout(() => fillFromContent(steps, i + 1), 0);
+    }
+    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => { if (typeof renderQuiz==='function') renderQuiz(); }], 0), 0); }).catch(contentFailed);
     $('btn-recommend').addEventListener('click', renderSongs);
     $('btn-suno').addEventListener('click', ()=>{
       const targets=$('target-words').value.split(',').map(s=>s.trim().toLowerCase()).filter(Boolean);
@@ -1369,6 +1803,32 @@
       let srsIndex = 0;
       let srsLevel = 'all';
       let isFlipped = false;
+      const RECALL_KEY = 'shiramiram:srs:recall';
+      let recallMode = false;
+      try { recallMode = localStorage.getItem(RECALL_KEY) === '1'; } catch (e) { recallMode = false; }
+      const SPACED = window.ShirAmiramSpacedScheduler;
+      const MAX_BOX = SRS.MAX_BOX || 5;
+
+      // Estimated recall for a card that is past its review date (spaced_scheduler retention curve).
+      function retentionLabel(prog) {
+        if (!SPACED || !prog || !prog.lastReviewedAt || !prog.dueAt) return '';
+        const due = Date.parse(prog.dueAt);
+        const last = Date.parse(prog.lastReviewedAt);
+        if (!Number.isFinite(due) || !Number.isFinite(last) || Date.now() <= due) return '';
+        const score = SPACED.calculateRetentionScore({ nextReviewMs: due, lastReviewedMs: last });
+        return ' · זכירה משוערת ' + Math.round(score * 100) + '%';
+      }
+
+      function normWord(w) {
+        return String(w || '').trim().toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ');
+      }
+
+      function setRecallUi() {
+        const t = $('srs-recall-toggle');
+        if (t) t.setAttribute('aria-pressed', String(recallMode));
+        const f = $('srs-recall');
+        if (f) f.classList.toggle('hidden', !recallMode || !srsSession.length);
+      }
 
       function speakCurrentWord() {
         if (!srsSession.length) return;
@@ -1394,6 +1854,7 @@
         flipCard(false);
         const total = srsSession.length;
         if (!total) {
+          setRecallUi();
           $('srs-counter').textContent = 'אין כרטיסיות להצגה';
           $('srs-card-word').textContent = 'מצוין!';
           $('srs-card-pos').textContent = '';
@@ -1408,10 +1869,23 @@
         const prog = srsState.cards[String(card.id || card.word)] || SRS.initProgress(card.id || card.word);
         
         $('srs-counter').textContent = 'כרטיסייה ' + (srsIndex + 1) + ' מתוך ' + total;
-        $('srs-box-badge').textContent = 'קופסה ' + (prog.box || 1);
+        $('srs-box-badge').textContent = 'קופסה ' + (prog.box || 1) + ' מתוך ' + MAX_BOX + retentionLabel(prog);
         $('srs-card-level').textContent = card.level ? ('רמה ' + card.level.replace('A_foundational', 'A').replace('B_intermediate', 'B').replace('C_advanced', 'C')) : 'רמה A';
-        $('srs-card-word').textContent = card.word;
+        // Active recall: the front shows the Hebrew meaning, and the word is typed before the card is turned.
+        const wordEl = $('srs-card-word');
+        if (recallMode) {
+          wordEl.textContent = card.hebrew_translation || card.translation || '?';
+          wordEl.dir = 'rtl';
+        } else {
+          wordEl.textContent = card.word;
+          wordEl.dir = 'ltr';
+        }
         $('srs-card-pos').textContent = card.part_of_speech || '';
+        const recallInput = $('srs-recall-input');
+        if (recallInput) { recallInput.value = ''; recallInput.disabled = false; }
+        const recallFb = $('srs-recall-fb');
+        if (recallFb) { recallFb.textContent = ''; recallFb.classList.add('hidden'); }
+        setRecallUi();
         
         // Cloze sentence
         const sent = card.sample_sentence || '';
@@ -1426,6 +1900,7 @@
       }
 
       function startSrsSession() {
+        srsState = SRS.loadState(); // the word game may have rated cards since
         const pool = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : (CONTENT ? CONTENT.words : A.VOCAB);
         srsSession = SRS.createSession(pool, srsState.cards, {
           level: srsLevel === 'all' ? undefined : srsLevel,
@@ -1437,6 +1912,7 @@
 
       function handleRating(result) {
         if (!srsSession.length) return;
+        srsState = SRS.loadState();
         const card = srsSession[srsIndex];
         const key = String(card.id || card.word);
         const currentProg = srsState.cards[key] || SRS.initProgress(key);
@@ -1453,7 +1929,32 @@
         }
       }
 
+      function checkRecall(ev) {
+        if (ev) ev.preventDefault();
+        if (!recallMode || !srsSession.length) return;
+        const card = srsSession[srsIndex];
+        const input = $('srs-recall-input');
+        if (!input || input.disabled) return;
+        const right = normWord(input.value) !== '' && normWord(input.value) === normWord(card.word);
+        input.disabled = true;
+        const fb = $('srs-recall-fb');
+        if (fb) {
+          fb.textContent = right ? '✅ נכון! ' + card.word : '❌ המילה היא: ' + card.word;
+          fb.classList.remove('hidden');
+        }
+        flipCard(true);
+        const next = $(right ? 'srs-btn-good' : 'srs-btn-again');
+        if (next) next.focus();
+      }
+
       // Event listeners
+      if ($('srs-recall')) $('srs-recall').addEventListener('submit', checkRecall);
+      if ($('srs-recall-toggle')) $('srs-recall-toggle').addEventListener('click', () => {
+        recallMode = !recallMode;
+        try { localStorage.setItem(RECALL_KEY, recallMode ? '1' : '0'); } catch (e) { /* private mode */ }
+        renderCurrentCard();
+        if (recallMode && $('srs-recall-input')) $('srs-recall-input').focus();
+      });
       if ($('srs-card')) $('srs-card').addEventListener('click', () => flipCard());
       if ($('srs-btn-flip')) $('srs-btn-flip').addEventListener('click', () => flipCard());
       if ($('srs-btn-speak')) $('srs-btn-speak').addEventListener('click', (e) => { e.stopPropagation(); speakCurrentWord(); });
@@ -1487,6 +1988,15 @@
 
       window.recordQuizAttempt = function(cardId, isRight) {
         state = AN.recordAttempt(state, cardId, 'cloze', isRight);
+        AN.saveAnalyticsState(state);
+        if (window.ShirAmiramProgressUI) window.ShirAmiramProgressUI.onAnswer(isRight);
+        if (!isRight && window.ShirAmiramAliasUI) window.ShirAmiramAliasUI.noteMistake(cardId);
+        renderDashboard();
+      };
+
+      // The word game reports each answer here, so it counts like a quiz answer.
+      window.recordWordAttempt = function(cardId, isRight, mode) {
+        state = AN.recordAttempt(state, cardId, mode || 'alias', isRight);
         AN.saveAnalyticsState(state);
         if (window.ShirAmiramProgressUI) window.ShirAmiramProgressUI.onAnswer(isRight);
         renderDashboard();
@@ -1832,8 +2342,10 @@
       });
     })();
 
-    showTab('vocab');
+    // The HTML already shows the home screen, where ui_shell.js opens; starting there avoids a screen swap.
+    showTab('home');
     paint();
+  });
 </script>
 </body>
 </html>
