@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, stale-while-revalidate assets)
-const CACHE_NAME = 'shiramiram-cache-v30';
+const CACHE_NAME = 'shiramiram-cache-v31';
 
 const STATIC_ASSETS = [
   './',
@@ -31,6 +31,7 @@ const STATIC_ASSETS = [
   './fonts/gveret-levin-hebrew.woff2',
   './fonts/gveret-levin-latin.woff2',
   './app.js',
+  './src/vercel_analytics.js',
   './src/ui_shell.js',
   './src/home_screen.js',
   './src/media_links.js',
@@ -43,6 +44,7 @@ const STATIC_ASSETS = [
   './src/study_session_optimizer.js',
   './src/progress_tracker.js',
   './src/progress_ui.js',
+  './src/next_action_ui.js',
   './src/alias_clues_data.js',
   './src/alias_engine.js',
   './src/alias_ui.js',
@@ -75,6 +77,7 @@ const STATIC_ASSETS = [
   './src/reading_comprehension.js',
   './src/reading_speed_calculator.js',
   './src/reading_pace_ui.js',
+  './src/source_study_ui.js',
   './src/karaoke_scoring.js',
   './src/daily_challenge_scheduler.js',
   './src/melody_synth.js',

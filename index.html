@@ -43,10 +43,9 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0B0C10">
-  <!-- Vercel Web Analytics, cookieless; https only (MEASUREMENT.md) -->
-  <script>window.va=window.va||((...a)=>{window.vaq=window.vaq||[];window.vaq.push(a)});window.va('beforeSend',(e)=>{try{const u=new URL(e.url);for(const k of Array.from(u.searchParams.keys())){if(!k.startsWith('utm_'))u.searchParams.delete(k)}u.hash='';e.url=u.toString()}catch(_){}return e});</script>
-  <script>if(location.protocol==='https:'&&!/\.github\.io$/.test(location.hostname))document.head.appendChild(Object.assign(document.createElement('script'),{defer:true,src:'/_vercel/insights/script.js'}));</script>
-  <script>window.addEventListener('beforeinstallprompt',()=>{window.va('event',{name:'pwa_prompt_shown',data:{app:'shiramiram'}})});window.addEventListener('appinstalled',()=>{window.va('event',{name:'pwa_installed',data:{app:'shiramiram'}})});</script>
+  <script defer src="src/vercel_analytics.js"></script>
+  <!-- PWA install events for Vercel Web Analytics (MEASUREMENT.md); sent only when the analytics queue exists -->
+  <script>window.addEventListener('beforeinstallprompt',()=>{if(typeof window.va==='function')window.va('event',{name:'pwa_prompt_shown',data:{app:'shiramiram'}})});window.addEventListener('appinstalled',()=>{if(typeof window.va==='function')window.va('event',{name:'pwa_installed',data:{app:'shiramiram'}})});</script>
 </head>
 <body class="min-h-screen flex flex-col">
   <!-- Header -->
@@ -823,6 +822,7 @@
   <script defer src="src/reading_comprehension.js"></script>
   <script defer src="src/reading_speed_calculator.js"></script>
   <script defer src="src/reading_pace_ui.js"></script>
+  <script defer src="src/source_study_ui.js"></script>
   <script defer src="src/karaoke_scoring.js"></script>
   <script defer src="src/daily_challenge_scheduler.js"></script>
   <script defer src="src/melody_synth.js"></script>
@@ -836,6 +836,7 @@
   <script defer src="src/study_session_optimizer.js"></script>
   <script defer src="src/progress_tracker.js"></script>
   <script defer src="src/progress_ui.js"></script>
+  <script defer src="src/next_action_ui.js"></script>
   <script defer src="src/alias_clues_data.js"></script>
   <script defer src="src/alias_engine.js"></script>
   <script defer src="src/alias_ui.js"></script>
