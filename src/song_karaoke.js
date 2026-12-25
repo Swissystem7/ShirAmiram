@@ -147,13 +147,23 @@
     };
   }
 
+  function resolveStorage(storage) {
+    if (storage !== undefined) return storage;
+    try {
+      return typeof localStorage !== 'undefined' ? localStorage : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
   /**
    * Record a learning event (e.g. word inspected, line played) safely in storage.
    */
-  function trackEvent(eventType, payload = {}, storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    if (!storage) return false;
+  function trackEvent(eventType, payload = {}, storage) {
+    const store = resolveStorage(storage);
+    if (!store) return false;
     try {
-      const raw = storage.getItem(TRACKING_KEY);
+      const raw = store.getItem(TRACKING_KEY);
       const list = raw ? JSON.parse(raw) : [];
       list.push({
         type: eventType,
@@ -162,7 +172,7 @@
       });
       // Keep recent 100 events
       if (list.length > 100) list.splice(0, list.length - 100);
-      storage.setItem(TRACKING_KEY, JSON.stringify(list));
+      store.setItem(TRACKING_KEY, JSON.stringify(list));
       return true;
     } catch (e) {
       return false;

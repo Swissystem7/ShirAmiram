@@ -234,10 +234,20 @@
     return WEAK_WORDS_EMPTY_MESSAGE;
   }
 
-  function loadAnalyticsState(storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    if (!storage) return { version: 1, cards: {}, attempts: [] };
+  function resolveStorage(storage) {
+    if (storage !== undefined) return storage;
     try {
-      const raw = storage.getItem(STORAGE_KEY);
+      return typeof localStorage !== 'undefined' ? localStorage : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function loadAnalyticsState(storage) {
+    const store = resolveStorage(storage);
+    if (!store) return { version: 1, cards: {}, attempts: [] };
+    try {
+      const raw = store.getItem(STORAGE_KEY);
       if (!raw) return { version: 1, cards: {}, attempts: [] };
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed === 'object') {
@@ -253,10 +263,11 @@
     return { version: 1, cards: {}, attempts: [] };
   }
 
-  function saveAnalyticsState(state, storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    if (!storage) return false;
+  function saveAnalyticsState(state, storage) {
+    const store = resolveStorage(storage);
+    if (!store) return false;
     try {
-      storage.setItem(STORAGE_KEY, JSON.stringify(state));
+      store.setItem(STORAGE_KEY, JSON.stringify(state));
       return true;
     } catch (e) {
       console.error('Failed to save analytics state', e);
