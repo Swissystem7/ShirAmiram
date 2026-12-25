@@ -44,6 +44,8 @@
   <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0B0C10">
   <script defer src="src/vercel_analytics.js"></script>
+  <!-- PWA install events for Vercel Web Analytics (MEASUREMENT.md); sent only when the analytics queue exists -->
+  <script>window.addEventListener('beforeinstallprompt',()=>{if(typeof window.va==='function')window.va('event',{name:'pwa_prompt_shown',data:{app:'shiramiram'}})});window.addEventListener('appinstalled',()=>{if(typeof window.va==='function')window.va('event',{name:'pwa_installed',data:{app:'shiramiram'}})});</script>
 </head>
 <body class="min-h-screen flex flex-col">
   <!-- Header -->
@@ -112,6 +114,7 @@
         <p><b id="home-due">0</b> <span id="home-due-label">מילים מחכות לחזרה</span></p>
         <button id="home-practice" type="button" style="min-height:44px;min-width:44px">בואו נתרגל</button>
       </div>
+      <p class="home-legal"><a href="privacy.html">מדיניות פרטיות</a> · <a href="terms.html">תנאי שימוש</a></p>
     </section>
 
     <!-- Song Tab -->
