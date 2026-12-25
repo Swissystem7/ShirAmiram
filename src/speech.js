@@ -24,21 +24,32 @@
     activeUtterance = null;
   }
 
-  function getSettings(storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    const defaults = { rate: 0.9, pitch: 1.0, lang: 'en-US', voiceName: '' };
-    if (!storage) return defaults;
+  function resolveStorage(storage) {
+    if (storage !== undefined) return storage;
     try {
-      const raw = storage.getItem(SETTINGS_KEY);
+      return typeof localStorage !== 'undefined' ? localStorage : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function getSettings(storage) {
+    const defaults = { rate: 0.9, pitch: 1.0, lang: 'en-US', voiceName: '' };
+    const store = resolveStorage(storage);
+    if (!store) return defaults;
+    try {
+      const raw = store.getItem(SETTINGS_KEY);
       return raw ? { ...defaults, ...JSON.parse(raw) } : defaults;
     } catch (e) {
       return defaults;
     }
   }
 
-  function saveSettings(settings, storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    if (!storage) return false;
+  function saveSettings(settings, storage) {
+    const store = resolveStorage(storage);
+    if (!store) return false;
     try {
-      storage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+      store.setItem(SETTINGS_KEY, JSON.stringify(settings));
       return true;
     } catch (e) {
       return false;
