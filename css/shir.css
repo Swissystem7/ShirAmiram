@@ -113,7 +113,11 @@
 		border-inline: 0;
 		background: transparent;
 		padding-top: 32px;
-		max-width: 480px;
+		/* the 480px column is made with padding, so the whole window scrolls
+		   and the scrollbar sits at its edge instead of beside the column */
+		width: 100%;
+		max-width: none;
+		padding-inline: max(16px, calc(50% - 224px));
 	}
 }
 
