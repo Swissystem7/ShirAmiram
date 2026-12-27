@@ -1007,7 +1007,8 @@
 	top: 0;
 	left: 0;
 	width: 100%;
-	height: 30px;
+	/* 44px touch target; it now also covers the whole wave strip below it */
+	height: 44px;
 	margin: 0;
 	opacity: 0;
 	cursor: pointer;
