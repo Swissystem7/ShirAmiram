@@ -1,0 +1,42 @@
+{
+  "packageId": "com.swissystem.shiramiram",
+  "host": "shiramiram.vercel.app",
+  "name": "ShirAmiram",
+  "launcherName": "ShirAmiram",
+  "display": "standalone",
+  "themeColor": "#0B0C10",
+  "themeColorDark": "#0B0C10",
+  "navigationColor": "#0B0C10",
+  "navigationColorDark": "#0B0C10",
+  "navigationDividerColor": "#0B0C10",
+  "navigationDividerColorDark": "#0B0C10",
+  "backgroundColor": "#0B0C10",
+  "enableNotifications": false,
+  "startUrl": "/index.html",
+  "iconUrl": "https://shiramiram.vercel.app/assets/icon-512.png",
+  "maskableIconUrl": "https://shiramiram.vercel.app/assets/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "shiramiram"
+  },
+  "appVersionCode": 1,
+  "appVersion": "1",
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://shiramiram.vercel.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://shiramiram.vercel.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": []
+}
