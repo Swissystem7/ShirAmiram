@@ -1,5 +1,5 @@
-// ShirAmiram — Offline Service Worker (network-first pages, stale-while-revalidate assets)
-const CACHE_NAME = 'shiramiram-cache-v31';
+// ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
+const CACHE_NAME = 'shiramiram-cache-v32';
 
 const STATIC_ASSETS = [
   './',
@@ -112,6 +112,10 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Tabs whose page came from the cache (offline or a slow network). Their files come from the cache too,
+// so a page and its scripts always belong to the same release.
+const servedFromCache = new Set();
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
@@ -133,7 +137,12 @@ self.addEventListener('fetch', (event) => {
         // A link such as ./?tab=quiz or ./index.html#x is still the one page: offline, answer it
         // with the cached page instead of a browser error.
         const fromCache = () =>
-          caches.match(event.request, { ignoreSearch: true }).then((hit) => hit || caches.match('./index.html'));
+          caches.match(event.request, { ignoreSearch: true })
+            .then((hit) => hit || caches.match('./index.html'))
+            .then((hit) => {
+              if (hit) servedFromCache.add(event.resultingClientId);
+              return hit;
+            });
         const timer = setTimeout(() => {
           fromCache().then((hit) => {
             if (hit && !settled) { settled = true; resolve(hit); }
@@ -156,7 +165,19 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Other assets: answer from cache at once and refresh the cache in the background.
+  // Scripts and styles: network first as well. Answering these from the cache paired a new page with the
+  // last release's code for everyone who had visited before.
+  const { destination } = event.request;
+  if ((destination === 'script' || destination === 'style') && !servedFromCache.has(event.clientId)) {
+    event.respondWith(
+      fetch(event.request, { cache: 'no-cache' })
+        .then((response) => store(event.request, response))
+        .catch(() => caches.match(event.request).then((hit) => hit || Response.error()))
+    );
+    return;
+  }
+
+  // Fonts, images and the files of a cached page: answer from cache at once and refresh in the background.
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       const refresh = fetch(event.request, { cache: 'no-cache' })

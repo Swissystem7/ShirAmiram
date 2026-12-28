@@ -113,7 +113,11 @@
 		border-inline: 0;
 		background: transparent;
 		padding-top: 32px;
-		max-width: 480px;
+		/* the 480px column is made with padding, so the whole window scrolls
+		   and the scrollbar sits at its edge instead of beside the column */
+		width: 100%;
+		max-width: none;
+		padding-inline: max(16px, calc(50% - 224px));
 	}
 }
 
@@ -707,6 +711,47 @@
 	stroke-linecap: round;
 	stroke-linejoin: round;
 }
+.player-back-btn {
+	min-height: 44px;
+	padding: 0 14px;
+	border: 0;
+	border-radius: 999px;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	background: rgba(252, 254, 252, 0.16);
+	color: inherit;
+	font-family: var(--sans);
+	font-size: 14px;
+	font-weight: 600;
+}
+.player-back-btn svg {
+	width: 18px;
+	height: 18px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2.2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+.screen-back-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 44px;
+	min-width: 44px;
+	margin-bottom: 12px;
+	padding: 0 14px;
+	border-radius: 999px;
+	background: var(--surface);
+	border: 1px solid var(--line);
+	color: var(--ink);
+	font-family: var(--sans);
+	font-size: 14px;
+	font-weight: 700;
+	cursor: pointer;
+}
 .player-head {
 	display: flex;
 	align-items: flex-start;
@@ -966,7 +1011,8 @@
 	top: 0;
 	left: 0;
 	width: 100%;
-	height: 30px;
+	/* 44px touch target; it now also covers the whole wave strip below it */
+	height: 44px;
 	margin: 0;
 	opacity: 0;
 	cursor: pointer;
@@ -1416,6 +1462,13 @@
 	font-size: 36px;
 	font-weight: 800;
 	line-height: 1;
+}
+.me-stat-btn {
+	width: 100%;
+	text-align: right;
+	cursor: pointer;
+	font-family: inherit;
+	color: var(--ink);
 }
 .me-stat.is-green {
 	border: 0;

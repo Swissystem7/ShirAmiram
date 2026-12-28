@@ -7,6 +7,7 @@
   try {
     if (typeof location === 'undefined' || !/^https?:$/.test(location.protocol)) return;
     if (LOCAL_HOSTS.indexOf(location.hostname) !== -1) return;
+    if (/\.github\.io$/i.test(location.hostname)) return;
     if (document.querySelector('script[src="/_vercel/insights/script.js"]')) return;
     if (!window.va) {
       queue = window.vaq || [];

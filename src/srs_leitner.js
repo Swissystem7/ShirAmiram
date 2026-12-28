@@ -138,13 +138,23 @@
     return sessionList.slice(0, batchSize);
   }
 
+  function resolveStorage(storage) {
+    if (storage !== undefined) return storage;
+    try {
+      return typeof localStorage !== 'undefined' ? localStorage : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
   /**
    * Load SRS state from storage safely.
    */
-  function loadState(storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    if (!storage) return { version: 1, cards: {}, dailyStats: {} };
+  function loadState(storage) {
+    const store = resolveStorage(storage);
+    if (!store) return { version: 1, cards: {}, dailyStats: {} };
     try {
-      const raw = storage.getItem(STORAGE_KEY);
+      const raw = store.getItem(STORAGE_KEY);
       if (!raw) return { version: 1, cards: {}, dailyStats: {} };
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed === 'object') {
@@ -163,10 +173,11 @@
   /**
    * Save SRS state to storage safely.
    */
-  function saveState(state, storage = (typeof localStorage !== 'undefined' ? localStorage : null)) {
-    if (!storage) return false;
+  function saveState(state, storage) {
+    const store = resolveStorage(storage);
+    if (!store) return false;
     try {
-      storage.setItem(STORAGE_KEY, JSON.stringify(state));
+      store.setItem(STORAGE_KEY, JSON.stringify(state));
       return true;
     } catch (e) {
       console.error('Failed to save SRS state to storage', e);
