@@ -103,6 +103,38 @@
   /** Name of the round the learner was in last, or ''. */
   function latestRound(opts) { return newestRounds(loadRounds(opts || {}))[0] || ''; }
 
+  var OLD_QUIZ_KEY = 'shiramiram-quiz-session-v1';
+  /**
+   * A quiz saved by the page of 30.12.2026 becomes a round here, once, so it is neither lost nor kept twice.
+   * That page saved question texts and option numbers, so it needs the content questions. Its short quiz used
+   * the same questions as the full one, so both continue as a warm-up round. Returns true when a round was made.
+   */
+  function adoptOldQuiz(questions, storage) {
+    var s = storageOf(storage);
+    var old = readJSON(OLD_QUIZ_KEY, s);
+    if (!old || !questions || !questions.length) return false;
+    try { s.removeItem(OLD_QUIZ_KEY); } catch (e) { return false; }
+    var made = [old.active, 'full', 'quick'].map(function (mode) {
+      var q = old[mode];
+      if (!q || !Array.isArray(q.questions) || !q.answers || typeof q.answers !== 'object') return null;
+      var items = [], given = [], at = -1;
+      q.questions.forEach(function (text, i) {
+        var item = questions.find(function (x) { return x.question === text; });
+        var mark = q.answers[i];
+        var picked = item && mark ? item.options[mark.opt] : null;
+        // A question that was reworded since then is left out, with its mark.
+        if (!item || (mark && (picked == null || (picked === item.answer) !== mark.right))) return;
+        if (mark) given[items.length] = picked;
+        if (i <= q.index) at = items.length;
+        items.push(item);
+      });
+      var done = given.filter(function (x) { return x != null; }).length;
+      return done && done < items.length ? { items: items, given: given, at: Math.max(at, 0), passage: '' } : null;
+    }).find(Boolean);
+    if (!made || loadRound('cloze:full', { storage: s })) return false;
+    return saveRound('cloze:full', made, { storage: s });
+  }
+
   // ---------- Practice estimate on the 50-150 scale ----------
   /** answers: [{ level, correct }]. Returns null below `min` answers. */
   function estimate(answers, min) {
@@ -304,7 +336,7 @@
 
   return {
     reviewWords: reviewWords, wordOfCard: wordOfCard,
-    ROUNDS_KEY: ROUNDS_KEY, saveRound: saveRound, loadRound: loadRound, dropRound: dropRound, latestRound: latestRound,
+    ROUNDS_KEY: ROUNDS_KEY, saveRound: saveRound, loadRound: loadRound, dropRound: dropRound, latestRound: latestRound, adoptOldQuiz: adoptOldQuiz,
     LEVELS: LEVELS, MIN_ANSWERS: MIN_ANSWERS, WRITING: WRITING, SEEN_KEY: SEEN_KEY, PLACEMENT_KEY: PLACEMENT_KEY,
     shuffle: shuffle, loadSeen: loadSeen, markSeen: markSeen, pickFresh: pickFresh, ofLevel: ofLevel,
     estimate: estimate, levelForScore: levelForScore, levelOfCard: levelOfCard, estimateFromAttempts: estimateFromAttempts, estimateView: estimateView, LEVEL_HE: LEVEL_HE,
