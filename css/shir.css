@@ -1658,8 +1658,14 @@
 }
 :root[data-theme] #quiz > #reading-passage-container,
 :root[data-theme] #quiz > #quiz-container,
-:root[data-theme] #quiz > #quiz-explanation {
+:root[data-theme] #quiz > #quiz-explanation,
+:root[data-theme] #quiz > #quiz-next {
 	order: 1;
+}
+/* Clear of the explanation above it, and of the screen edge when it scrolls into view. */
+:root[data-theme] #quiz > #quiz-next {
+	margin-top: 14px;
+	scroll-margin-bottom: 24px;
 }
 :root[data-theme] #quiz > .exam-types {
 	margin-top: 24px;
