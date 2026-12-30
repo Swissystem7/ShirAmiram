@@ -327,7 +327,10 @@
 		var songs = content && Array.isArray(content.songs) ? content.songs : [];
 		$("me-words").textContent = String(counts.learned);
 		$("me-streak").textContent = String(p.sum.streakDays || 0);
-		$("me-songs").textContent = String(songs.length + 1);
+		// The catalogue count, exactly as everywhere else in the app (the songs
+		// tab and the content status line both show songs.length). The previous
+		// +1 made the profile claim 31 songs for a 30-song catalogue.
+		$("me-songs").textContent = String(songs.length);
 		$("me-level").textContent = "שלב " + (p.sum.level || 1);
 		$("me-next").textContent =
 			(p.sum.progressPercent || 0) + "% לשלב " + ((p.sum.level || 1) + 1);
