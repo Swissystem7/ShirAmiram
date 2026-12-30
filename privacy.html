@@ -4,11 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>מדיניות פרטיות – ShirAmiram | Privacy Policy</title>
+<link rel="preload" href="fonts/gveret-levin-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/volt.css">
+<script>try{let t=null;try{t=localStorage.getItem('shiramiram-theme');}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<meta name="theme-color" content="#0B110C">
 <style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; max-width: 46rem; margin: 0 auto; padding: 1.5rem; line-height: 1.7; color: #1a1a1a; background: #fff; }
-  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.6rem; }
-  .placeholder { background: #fff3cd; padding: 0 .25rem; }
-  section[lang="en"] { direction: ltr; text-align: left; border-top: 2px solid #ddd; margin-top: 2.5rem; padding-top: 1rem; }
+  /* The page itself scrolls: the shell of css/style.css with the record of the app at its top. */
+  main { width: 100%; max-width: 46rem; margin: 0 auto; padding: 0 16px 48px; }
+  main::before { content: ""; display: block; height: 132px; margin: 0 -16px; background: url(assets/deck/record-light.webp) 50% 100% / 320px auto no-repeat; background-position: 50% -196px; clip-path: circle(147px at 50% -36px); }
+  :root[data-theme="dark"] main::before { background-image: url(assets/deck/record-dark.webp); }
+  section { padding: 24px 20px 28px; border-radius: var(--r-l); background: var(--color-surface); box-shadow: var(--sh-1); }
+  section + section { margin-top: 24px; }
+  h1 { font-size: 26px; line-height: 1.25; }
+  section[lang="he"] h1 { font-family: var(--font-hero); font-weight: 400; font-size: 36px; line-height: 1.15; }
+  h1 + p { margin-top: 12px; color: var(--color-text-muted); font-size: 14px; line-height: 1.7; }
+  h2 { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--color-border); font-size: 18px; }
+  h2 + p { margin-top: 6px; line-height: 1.7; }
+  a { display: inline-block; padding: 10px 0; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+  section[lang="en"] { direction: ltr; text-align: left; }
+  @media (min-width: 900px) {
+    main { max-width: 1200px; padding: 0 32px 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; align-items: start; }
+    main::before { grid-column: 1 / -1; height: 200px; margin: 0; background-size: 520px auto; background-position: 50% -320px; clip-path: circle(239px at 50% -60px); }
+    section { padding: 32px 36px 36px; }
+    section + section { margin-top: 0; }
+    section[lang="he"] h1 { font-size: 44px; }
+    h1 { font-size: 30px; }
+  }
 </style>
 </head>
 <body>

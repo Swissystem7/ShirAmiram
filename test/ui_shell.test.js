@@ -34,6 +34,14 @@ test('theme helpers default to dark and toggle both ways', () => {
   assert.equal(shell.nextTheme(undefined), 'light');
 });
 
+test('the saved theme wins; without one the page follows the device', () => {
+  assert.equal(shell.preferredTheme('dark', true), 'dark');
+  assert.equal(shell.preferredTheme('light', false), 'light');
+  assert.equal(shell.preferredTheme(null, true), 'light');
+  assert.equal(shell.preferredTheme(null, false), 'dark');
+  assert.equal(shell.preferredTheme('junk', true), 'light');
+});
+
 test('index.html loads the volt theme after style.css and wires the shell', () => {
   assert.ok(html.indexOf('css/style.css') < html.indexOf('css/volt.css'));
   assert.match(html, /<nav id="bottom-nav"/);

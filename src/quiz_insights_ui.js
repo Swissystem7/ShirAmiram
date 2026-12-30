@@ -68,24 +68,24 @@
 		if (!card) {
 			card = doc.createElement("div");
 			card.id = "mistake-types";
-			card.className = "p-3 bg-stage-800 rounded border border-white/5 mb-4";
+			card.className = "me-block insights";
 			const grid = doc.getElementById("metric-cloze");
-			const anchor = grid && grid.closest(".grid");
+			const anchor = grid && grid.closest(".metrics");
 			if (anchor) anchor.after(card);
 			else dash.appendChild(card);
 		}
 		const sum = EA.generateDiagnosticSummary(load());
 		card.textContent = "";
 		const h = doc.createElement("h3");
-		h.className = "text-sm font-bold mb-1";
+		h.className = "insights-title";
 		h.textContent = "פירוט טעויות לפי סוג";
 		const p = doc.createElement("p");
-		p.className = "text-xs text-muted";
+		p.className = "insights-text";
 		p.textContent = sum.total
 			? `${sum.total} טעויות במילים · בלבול בחלקי דיבר ${sum.posConfusionPercent}% · מלכודת צליל ${sum.phoneticTrapPercent}%`
 			: "עוד אין טעויות במילים לניתוח.";
 		const tip = doc.createElement("p");
-		tip.className = "text-xs text-indigo-300 mt-1";
+		tip.className = "insights-tip";
 		tip.textContent = sum.tipHe;
 		// With no mistakes the tip only repeats the line above, so leave it out.
 		if (sum.total) card.append(h, p, tip);
@@ -102,7 +102,7 @@
 		if (!line) return;
 		// A div, not a p: the theme styles every ".quiz-q p" as the big question text.
 		const el = root.document.createElement("div");
-		el.className = "quiz-clue text-xs text-indigo-300 mt-1";
+		el.className = "quiz-clue";
 		el.textContent = line;
 		fbEl.after(el);
 	}

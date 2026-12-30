@@ -57,7 +57,7 @@
 			if (!box) {
 				box = doc.createElement("div");
 				box.id = "rc-pace";
-				box.className = "flex flex-wrap items-center gap-2 text-xs text-muted";
+				box.className = "pace";
 				body.after(box);
 			}
 			box.textContent = "";
@@ -65,12 +65,12 @@
 			est.textContent = estimateLineHe(text);
 			const btn = doc.createElement("button");
 			btn.type = "button";
-			btn.className = "px-3 rounded bg-stage-800 text-indigo-300";
+			btn.className = "btn-quiet";
 			btn.style.minHeight = "44px";
 			btn.textContent = "סיימתי לקרוא";
 			btn.onclick = () => {
 				const line = doc.createElement("span");
-				line.className = "text-indigo-300";
+				line.className = "pace-result";
 				line.textContent = paceLineHe(words, (Date.now() - start) / 1000);
 				btn.replaceWith(line);
 			};

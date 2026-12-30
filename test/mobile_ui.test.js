@@ -1,4 +1,4 @@
-// ShirAmiram — Mobile UI/UX contract: dark theme, pill nav, 44px+ tap targets, zero horizontal scroll, PWA wiring
+// ShirAmiram — Mobile UI/UX contract: light and dark, pill nav, 44px+ tap targets, zero horizontal scroll, PWA wiring
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -91,14 +91,28 @@ test('5. zero horizontal scroll: viewport meta is responsive and root clips over
   assert.match(css, /html,\s*body\s*\{[^}]*overflow-x:\s*hidden/);
 });
 
-test('6. dark theme palette + glassmorphism are wired', () => {
-  for (const color of ['#0f172a', '#1e293b', '#6366f1']) {
-    assert.ok(css.includes(color), `style.css defines ${color}`);
-    assert.ok(html.includes(color), `index.html uses ${color}`);
+test('6. both themes are wired: tokens for each, chosen before the first paint', () => {
+  const tokens = fs.readFileSync(path.join(root, 'css', 'volt.css'), 'utf8');
+  for (const color of ['#0b110c', '#f5f8f5', '#287c42', '#f7a973']) {
+    assert.ok(tokens.includes(color), `volt.css defines ${color}`);
   }
-  assert.match(css, /backdrop-filter:\s*blur\(/);
-  // The browser chrome follows the Volt base colour since the v2 redesign.
-  assert.match(html, /<meta name="theme-color" content="#0B0C10">/);
+  assert.match(css, /background: var\(--color-bg\)/);
+  const early = html.match(/<script>(try\{let t=null;.*?)<\/script>/)[1];
+  const themeOf = (saved, light) => {
+    let theme = null;
+    new Function('localStorage', 'matchMedia', 'document', early)(
+      { getItem: () => { if (saved === 'blocked') throw new Error('blocked'); return saved; } },
+      () => ({ matches: light }),
+      { documentElement: { setAttribute: (name, value) => { theme = value; } } },
+    );
+    return theme;
+  };
+  assert.equal(themeOf('light', false), 'light');
+  assert.equal(themeOf('dark', true), 'dark');
+  assert.equal(themeOf(null, true), 'light');
+  assert.equal(themeOf(null, false), 'dark');
+  assert.equal(themeOf('blocked', true), 'light');
+  assert.match(html, /<meta name="theme-color" content="#0B110C">/);
 });
 
 test('7. PWA: service worker registered from the UI with a guarded feature check', () => {

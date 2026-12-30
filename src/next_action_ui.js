@@ -36,20 +36,20 @@
 		if (!card) {
 			card = doc.createElement("aside");
 			card.id = "next-action";
-			card.className = "mt-4 p-3 rounded-lg bg-stage-900 border border-indigo-500/30 text-sm";
+			card.className = "next-step";
 			card.setAttribute("aria-live", "polite");
 			card.setAttribute("aria-label", "הצעד הבא");
 		}
 		card.textContent = "";
 		const h = doc.createElement("p");
-		h.className = "font-bold text-indigo-300";
+		h.className = "next-step-title";
 		h.textContent = `הצעד הבא: ${a.title}`;
 		const p = doc.createElement("p");
-		p.className = "text-xs text-muted";
+		p.className = "next-step-why";
 		p.textContent = a.why;
 		const b = doc.createElement("button");
 		b.type = "button";
-		b.className = "px-3 rounded bg-stage-800 text-indigo-300";
+		b.className = "btn-quiet";
 		b.style.minHeight = "44px";
 		b.textContent = `${a.title} ←`;
 		b.onclick = () => {

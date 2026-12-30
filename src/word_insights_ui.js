@@ -58,7 +58,7 @@
 		if (!tr || tr.dataset.wordInsights) return;
 		tr.dataset.wordInsights = "1";
 		const cells = tr.children;
-		const wordEl = cells[0] && cells[0].querySelector("span.font-bold");
+		const wordEl = cells[0] && cells[0].querySelector(".vocab-word");
 		if (!wordEl) return;
 		const word = wordEl.textContent;
 		const pos = HE_POS[(cells[2] && cells[2].textContent.trim()) || ""] || null;
@@ -66,7 +66,7 @@
 		const lines = [familyLine(word), affixLine(word, pos, known)].filter(Boolean);
 		for (const text of lines) {
 			const div = root.document.createElement("div");
-			div.className = "word-insight text-xs text-slate-400 mt-0.5";
+			div.className = "word-insight";
 			div.dir = "rtl"; // Hebrew line inside the left-to-right word cell
 			div.textContent = text;
 			cells[0].appendChild(div);

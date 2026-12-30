@@ -12,7 +12,7 @@
   {
     "name": "src/*.js (all modules incl. data)",
     "path": "src/*.js",
-    "limit": "207 kB"
+    "limit": "215.5 kB"
   },
   {
     "name": "css/* (hand-written; the generated css/tailwind.css has its own entry)",

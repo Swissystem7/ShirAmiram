@@ -9,6 +9,7 @@ const root = path.join(__dirname, '..');
 const raw = JSON.parse(fs.readFileSync(path.join(root, 'data/imports/content_v2.json'), 'utf8'));
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8');
+const screens = fs.readFileSync(path.join(root, 'css/shir.css'), 'utf8');
 const C = A.validateContent(raw);
 
 test('exactly 50 questions cover 50 distinct words', () => {
@@ -41,6 +42,10 @@ test('quiz UI exposes quick/full modes and counter copy', () => {
   assert.match(html, /id="quiz-mode-full"/);
   assert.match(html, /id="quiz-progress"/);
   assert.match(css, /min-height:\s*44px/);
-  assert.match(html, /\.quiz-opts\{display:grid;grid-template-columns:minmax\(0,1fr\);gap:12px/);
-  assert.match(html, /\.quiz-opt\{min-height:44px/);
+  // The answers' layout moved from a <style> block in index.html to css/shir.css.
+  const answers = screens.match(/\n\.quiz-opts \{([^}]*)\}/)[1];
+  assert.match(answers, /display: grid/);
+  assert.match(answers, /minmax\(0, 1fr\)/, 'long answers wrap inside their column');
+  const answer = screens.match(/\n\.quiz-opt \{([^}]*)\}/)[1];
+  assert.ok(Number(answer.match(/min-height: (\d+)px/)[1]) >= 44);
 });

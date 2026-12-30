@@ -26,6 +26,12 @@
     return value === 'light' ? 'light' : 'dark';
   }
 
+  /** The saved choice, or the theme of the device when nothing was chosen yet. */
+  function preferredTheme(stored, deviceIsLight) {
+    if (stored === 'light' || stored === 'dark') return stored;
+    return deviceIsLight ? 'light' : 'dark';
+  }
+
   function nextTheme(current) {
     return normalizeTheme(current) === 'dark' ? 'light' : 'dark';
   }
@@ -70,7 +76,7 @@
     return prev;
   }
 
-  var api = { GROUPS: GROUPS, groupForTab: groupForTab, normalizeTheme: normalizeTheme, nextTheme: nextTheme,
+  var api = { GROUPS: GROUPS, groupForTab: groupForTab, normalizeTheme: normalizeTheme, preferredTheme: preferredTheme, nextTheme: nextTheme,
     stripEmoji: stripEmoji, scoreToPercent: scoreToPercent,
     adjustHighlightNeighbors: adjustHighlightNeighbors, ensureBreakSpace: ensureBreakSpace };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
@@ -108,7 +114,7 @@
     var btn = doc.getElementById('theme-toggle');
     if (btn) {
       let label = theme === 'dark' ? 'מצב בהיר' : 'מצב כהה';
-      btn.innerHTML = svg(theme === 'dark' ? UI_ICONS.sun : UI_ICONS.moon);
+      btn.innerHTML = svg(theme === 'dark' ? UI_ICONS.sun : UI_ICONS.moon) + '<span>' + label + '</span>';
       btn.setAttribute('aria-label', label);
       btn.title = label;
       // The label already names the action ("light mode"); aria-pressed on top of it made screen
@@ -118,9 +124,12 @@
   }
 
   function initTheme() {
-    var stored = readStoredTheme();
-    // Dark-first: the light theme is used only when the learner picked it.
-    applyTheme(stored);
+    // The learner's own choice wins; until there is one the page follows the device, also when it changes.
+    var device = root.matchMedia ? root.matchMedia('(prefers-color-scheme: light)') : null;
+    applyTheme(preferredTheme(readStoredTheme(), !!(device && device.matches)));
+    if (device && device.addEventListener) device.addEventListener('change', function (e) {
+      if (!readStoredTheme()) applyTheme(preferredTheme(null, e.matches));
+    });
     var btn = doc.getElementById('theme-toggle');
     if (!btn) return;
     btn.addEventListener('click', function () {

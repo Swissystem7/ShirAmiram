@@ -82,8 +82,12 @@ test('audio validation and Suno export is pending/manual, original only', () => 
 
 test('mobile quiz layout contract in CSS and constants', () => {
   assert.ok(A.QUIZ_LAYOUT.gapPx >= 12 && A.QUIZ_LAYOUT.minTapPx >= 44);
-  assert.match(html, /\.quiz-opts\{display:grid;grid-template-columns:minmax\(0,1fr\);gap:12px/);
-  assert.match(html, /\.quiz-opt\{min-height:44px;width:100%/);
+  // The answers' layout moved from a <style> block in index.html to css/shir.css.
+  const css = fs.readFileSync(path.join(root, 'css', 'shir.css'), 'utf8');
+  const rule = (name) => css.match(new RegExp('\\n\\.' + name + ' \\{([^}]*)\\}'))[1];
+  assert.match(rule('quiz-opts'), /display: grid;[\s\S]*minmax\(0, 1fr\)/);
+  assert.ok(Number(rule('quiz-opts').match(/gap: (\d+)px/)[1]) >= A.QUIZ_LAYOUT.gapPx);
+  assert.ok(Number(rule('quiz-opt').match(/min-height: (\d+)px/)[1]) >= A.QUIZ_LAYOUT.minTapPx);
   assert.match(html, /quiz-opts/);
   assert.match(html, /id="songs"/); assert.match(html, /data-tab="songs"/);
   assert.match(html, /id="embed-tab-spotify"/); assert.match(html, /id="embed-tab-youtube"/);

@@ -90,7 +90,7 @@
 	function btn(doc, text, label) {
 		const b = doc.createElement("button");
 		b.type = "button";
-		b.className = "px-3 rounded bg-stage-800 text-indigo-300";
+		b.className = "btn-quiet";
 		b.style.minHeight = "44px";
 		b.textContent = text;
 		if (label) b.setAttribute("aria-label", label);
@@ -102,14 +102,14 @@
 		box.textContent = "";
 		const status = doc.createElement("p");
 		status.setAttribute("role", "status");
-		status.className = "text-xs text-muted";
+		status.className = "study-status";
 		let right = 0;
 		let done = 0;
 		quiz.forEach((q, qi) => {
 			const group = doc.createElement("div");
 			group.setAttribute("role", "group");
 			group.setAttribute("aria-label", `שאלה ${qi + 1}`);
-			group.className = "flex flex-wrap items-center gap-2";
+			group.className = "study-question";
 			const p = doc.createElement("p");
 			p.dir = "ltr";
 			p.textContent = `${qi + 1}. ${q.prompt}`;
@@ -147,14 +147,14 @@
 				bar = doc.createElement("section");
 				bar.id = "rc-source-study";
 				bar.setAttribute("aria-label", "חידון ופודקאסט מהקטע");
-				bar.className = "space-y-2 text-xs";
+				bar.className = "study";
 				body.after(bar);
 			}
 			bar.textContent = "";
 			const row = doc.createElement("div");
-			row.className = "flex flex-wrap items-center gap-2";
+			row.className = "study-row";
 			const quizBox = doc.createElement("div");
-			quizBox.className = "space-y-2";
+			quizBox.className = "study-quiz";
 			const qb = btn(doc, "📝 חידון קצר מהקטע");
 			qb.onclick = () => renderQuiz(doc, quizBox, passage);
 			const pb = btn(doc, "🎧 פודקאסט מהקטע", "השמעת הקטע והמילים כפודקאסט");
