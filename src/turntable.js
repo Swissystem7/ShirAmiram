@@ -104,7 +104,29 @@
     return out;
   }
 
-  var api = { wordPieces: wordPieces, wordAt: wordAt, angleAt: angleAt, restTime: restTime, gapParts: gapParts, coverFor: coverFor, arcs: arcs };
+  /** Which picture the exam screen shows above the question: the gap on the groove, the round of
+      questions, the chapters of the exam, the length of a text, or the result.
+      Reading has its passage and listening its own record, so they get none. */
+  function artFor(now) {
+    if (now.result) return 'done';
+    if (now.type === 'amirnet') return now.running ? 'amirnet' : now.plan ? 'plan' : '';
+    var type = now.type === 'new' ? now.mode : now.type;
+    if (type === 'writing') return now.text ? 'writing' : '';
+    if (!now.question || ['cloze', 'grammar', 'word_formation', 'restatement'].indexOf(type) === -1) return '';
+    return type !== 'restatement' && now.gap ? 'cloze' : 'restatement';
+  }
+
+  /** `n` marks for a text of `words` words: written ones, and the part between `min` and `max` to aim for. */
+  function lengthMarks(words, n, min, max) {
+    var out = [];
+    for (let i = 1; i <= n; i++) {
+      const at = i * max / n;
+      out.push(words >= at ? (words >= min && words <= max ? 'right' : 'now') : at >= min ? 'aim' : 'next');
+    }
+    return out;
+  }
+
+  var api = { artFor: artFor, lengthMarks: lengthMarks, wordPieces: wordPieces, wordAt: wordAt, angleAt: angleAt, restTime: restTime, gapParts: gapParts, coverFor: coverFor, arcs: arcs };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.ShirAmiramTurntable = api;
 
@@ -273,22 +295,19 @@
     pad.addEventListener('pointercancel', function () { drag = null; });
   }
 
+  // The word waits in the same review pile as the missed words and the words of the song screen.
   function keepWord() {
-    var S = root.ShirAmiramSRS;
-    if (!S) return;
     var word = pieces[deck.word][1];
-    var state = S.loadState();
-    state.cards[word] = state.cards[word] || S.initProgress(word);
-    S.saveState(state);
+    player().keep(word);
     paintKeep(word);
   }
 
   function paintKeep(word) {
     var S = root.ShirAmiramSRS;
-    var kept = !!(S && S.loadState().cards[word]);
+    var kept = !!(S && S.loadState().cards[S.cardKey(word, root.AMIRAM_VOCAB_DATA)]);
     var b = $('deck-keep');
     b.disabled = kept;
-    b.setAttribute('aria-label', kept ? 'התווסף!' : 'הוסף ל-SRS');
+    b.setAttribute('aria-label', kept ? 'מחכה בכרטיסיות' : 'הוספה לכרטיסיות');
   }
 
   function showWord(i) {
@@ -373,78 +392,115 @@
   function initQuizArt() {
     var box = $('quiz-container'), art = $('quiz-art');
     if (!box || !art) return;
-    var turn = 0;
     var last = '';
-    function typeNow() {
-      var on = doc.querySelector('.exam-types [aria-pressed="true"]');
-      return on ? on.id.replace('exam-type-', '') : 'cloze';
+    function on(group, prefix, other) {
+      var b = doc.querySelector(group + ' [aria-pressed="true"]');
+      return b ? b.id.replace(prefix, '') : other;
+    }
+    function hasGap(q) {
+      var p = q && q.querySelector('p');
+      return !!p && /_{3,}/.test(p.textContent);
+    }
+    function kind(q) {
+      return artFor({
+        type: on('.exam-types', 'exam-type-', 'cloze'), mode: on('#new-mode-bar', 'new-mode-', 'lecture'),
+        question: !!q, gap: hasGap(q), text: !!box.querySelector('textarea'),
+        plan: !!box.querySelector('[data-chapter]'), running: doc.body.classList.contains('is-exam'),
+        result: !!box.querySelector('.exam-end[data-marks]')
+      });
     }
     function draw() {
-      var type = typeNow();
       var all = Array.prototype.slice.call(box.querySelectorAll('.quiz-q'));
       var q = box.querySelector('.quiz-q:not(.hidden)');
+      var type = kind(q);
       if (art.dataset.type !== type) { art.dataset.type = type; art.innerHTML = ''; last = ''; }
       if (type === 'cloze') drawGap(q);
       else if (type === 'restatement') drawAnswers(all, q);
-      else if (type === 'amirnet') drawChapters(all, q);
+      else if (type === 'amirnet') drawChapters(q);
+      else if (type === 'plan') drawRing(box.querySelectorAll('[data-chapter]').length, function () { return 'next'; });
+      else if (type === 'done') drawMarks(box.querySelector('.exam-end').dataset.marks);
+      else if (type === 'writing') drawLength();
     }
     function drawGap(q) {
-      if (!q) return;
       var p = q.querySelector('p');
       var parts = gapParts(p ? p.textContent : '');
       var right = q.querySelector('.quiz-opt.is-right');
-      var key = parts.join('|');
+      var typed = q.querySelector('input');
+      // A typed word is written on the record while it is being typed; after the check, the right one.
+      var word = right ? right.textContent : q.dataset.word || (typed ? typed.value.trim() : '');
+      var size = right ? Math.max(4, word.length) : Math.max(7, word.length);
+      var key = parts.join('|') + (right ? '' : size);
       if (key !== last) {
         last = key;
-        turn += 1;
-        const at = 441.7, size = Math.max(4, right ? right.textContent.length : 7);
+        const at = 441.7;
         const arc = size * 8.1 * 135 / 140.6, round = 2 * Math.PI * 135;
-        const half = parts[1] || parts[0] !== p.textContent ? size * 4.05 + 7 : 0;
+        const half = size * 4.05 + 7;
         art.innerHTML = '<div class="gap"><i class="gap-pic"></i><div class="deck-lyrics"><div class="deck-plane"><div class="deck-turn">'
           + '<svg viewBox="0 0 300 300" direction="ltr">' + groove('gap-g', RINGS[0])
           + '<text font-size="15" text-anchor="end"><textPath href="#gap-g" startOffset="' + (at - half) + '">' + esc(parts[0].trim()) + '</textPath></text>'
           + '<text font-size="15" text-anchor="start"><textPath href="#gap-g" startOffset="' + (at + half) + '">' + esc(parts[1].trim()) + '</textPath></text>'
-          + (half ? '<g class="gap-hole">' + [16.5, 14.4].map(function (w) {
+          + '<g class="gap-hole">' + [16.5, 14.4].map(function (w) {
             return '<circle cx="150" cy="150" r="135" transform="rotate(90 150 150)" stroke-width="' + w + '" stroke-dasharray="' + arc.toFixed(1) + ' ' + (round - arc).toFixed(1) + '" stroke-dashoffset="' + (arc / 2).toFixed(1) + '"/>';
-          }).join('') + '</g>' : '')
+          }).join('') + '</g>'
           + '<text class="gap-word" font-size="15" text-anchor="middle"><textPath href="#gap-g" startOffset="' + at + '"></textPath></text></svg>'
           + '</div></div><div class="deck-arm"><i class="gap-needle"></i></div></div></div>';
       }
-      var word = art.querySelector('.gap-word textPath');
-      if (word && right) word.textContent = right.textContent;
-      art.classList.toggle('is-answered', !!right);
+      var hole = art.querySelector('.gap-word textPath');
+      if (hole.textContent !== word) hole.textContent = word;
+      art.classList.toggle('is-answered', !!(right || q.dataset.word));
     }
     function mark(el) {
       if (!el) return 'next';
-      if (el.querySelector('.is-right')) return 'right';
       if (el.querySelector('.is-wrong')) return 'wrong';
+      if (el.querySelector('.is-right')) return 'right';
       return 'next';
     }
-    function drawAnswers(all, q) {
-      var n = all.length;
-      if (last !== 'a' + n) {
-        last = 'a' + n;
-        art.innerHTML = '<i class="record"></i><svg viewBox="0 0 390 150">' + all.map(function (_, i) {
-          var step = 3.5, a = 90 + (i - (n - 1) / 2) * step;
-          function at(d) { var r = d * Math.PI / 180; return (195 + 300 * Math.cos(r)).toFixed(1) + ' ' + (-170 + 300 * Math.sin(r)).toFixed(1); }
-          return '<path d="M' + at(a - step / 2 + 0.35) + 'A300 300 0 0 1 ' + at(a + step / 2 - 0.35) + '"/>';
-        }).join('') + '</svg>';
+    function state(i, s) { var p = art.querySelectorAll('path')[i]; if (p && p.dataset.state !== s) p.dataset.state = s; }
+    /** Marks along the edge of a wide record, `n` of them, `step` degrees each. */
+    function edge(n, step) {
+      if (last === 'a' + n) return;
+      last = 'a' + n;
+      var out = '';
+      for (let i = 0; i < n; i++) {
+        const a = 90 + (i - (n - 1) / 2) * step;
+        const at = function (d) { var r = d * Math.PI / 180; return (195 + 300 * Math.cos(r)).toFixed(1) + ' ' + (-170 + 300 * Math.sin(r)).toFixed(1); };
+        out += '<path d="M' + at(a - step / 2 + step / 10) + 'A300 300 0 0 1 ' + at(a + step / 2 - step / 10) + '"/>';
       }
-      art.querySelectorAll('path').forEach(function (p, i) { p.dataset.state = all[i] === q && mark(q) === 'next' ? 'now' : mark(all[i]); });
+      art.innerHTML = '<i class="record"></i><svg viewBox="0 0 390 150">' + out + '</svg>';
     }
-    function drawChapters(all, q) {
-      var text = $('amirnet-section').textContent;
-      var m = /(\d+)\D+(\d+)/.exec(text);
-      if (!m) { art.innerHTML = ''; last = ''; return; }
-      var now = Number(m[1]) - 1, n = Number(m[2]);
+    function drawAnswers(all, q) {
+      edge(all.length, 3.5);
+      all.forEach(function (el, i) { state(i, el === q && mark(q) === 'next' ? 'now' : mark(el)); });
+    }
+    /** The written text fills the edge; the marked part is the length to aim for. */
+    function drawLength() {
+      var B = root.ShirAmiramExamBank;
+      var n = B ? B.wordCount(box.querySelector('textarea').value) : 0;
+      if (!B) return;
+      edge(30, 1.75);
+      lengthMarks(n, 30, B.WRITING.min, B.WRITING.max).forEach(function (s, i) { state(i, s); });
+    }
+    function drawRing(n, stateOf) {
       if (last !== 'c' + n) {
         last = 'c' + n;
-        art.innerHTML = '<i class="record"></i><svg viewBox="0 0 300 300">' + arcs(n, 126, 150, 5).map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</svg><b dir="ltr"></b>';
+        art.innerHTML = '<i class="record"></i><svg viewBox="0 0 300 300">' + arcs(n, 126, 150, n > 12 ? 2.6 : 5).map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</svg><b dir="ltr"></b>';
       }
-      art.querySelectorAll('path').forEach(function (p, i) { p.dataset.state = !q || i < now ? 'past' : i === now ? 'now' : 'next'; });
+      for (let i = 0; i < n; i++) state(i, stateOf(i));
+    }
+    function drawChapters(q) {
+      var m = /(\d+)\D+(\d+)/.exec($('amirnet-section').textContent);
+      if (!m) { art.innerHTML = ''; last = ''; return; }
+      var now = Number(m[1]) - 1;
+      drawRing(Number(m[2]), function (i) { return !q || i < now ? 'past' : i === now ? 'now' : 'next'; });
       art.querySelector('b').textContent = $('amirnet-clock').textContent;
     }
-    watch(box, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }, draw);
+    /** The result: one arc for each answer, in the order of the questions. */
+    function drawMarks(marks) {
+      drawRing(marks.length, function (i) { return marks[i] === '1' ? 'right' : 'wrong'; });
+      art.querySelector('b').textContent = marks.replace(/0/g, '').length + '/' + marks.length;
+    }
+    watch(box, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'data-word'] }, draw);
+    box.addEventListener('input', draw);
     watch($('amirnet-bar'), { childList: true, subtree: true, characterData: true }, draw);
     watch(doc.querySelector('.exam-types'), { subtree: true, attributes: true, attributeFilter: ['aria-pressed'] }, draw);
     draw();

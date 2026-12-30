@@ -86,6 +86,7 @@
     wrap.append(row, bar, note, text);
 
     function paint() {
+      wrap.classList.toggle('is-playing', playing);
       fill.style.width = Math.round(at / parts.length * 100) + '%';
       play.textContent = playing ? 'השהיה' : at >= parts.length ? 'השמעה חוזרת' : at ? 'המשך' : 'השמעה';
     }
@@ -162,7 +163,9 @@
 
   function card(q) {
     var c = el('div', 'quiz-q');
-    var p = en('p', '', questionText(q));
+    // The gap is a box in the line, like in the other questions; its underscores stay in the text.
+    var p = en('p', 'quiz-text');
+    questionText(q).split(/(_{3,})/).forEach(function (part) { p.append(/^_{3,}$/.test(part) ? el('span', 'quiz-gap', part) : part); });
     c.append(p);
     if (q.base) {
       var chip = el('div', 'exam-base');
@@ -237,6 +240,8 @@
   }
 
   // ---------- End of a practice round ----------
+  /** Right and wrong in the order of the questions, for the record above the result. */
+  function marks(results) { return results.map(function (r) { return r === true ? '1' : '0'; }).join(''); }
   function goMode(id) { var b = $(id); if (b) b.click(); top(); }
 
   function practiceSummary(o) {
@@ -245,10 +250,11 @@
     ctx.setScreen({ score: false, reset: false });
     var right = o.results.filter(function (r) { return r === true; }).length;
     var panel = el('div', 'exam-end');
+    panel.dataset.marks = marks(o.items.map(function (_, i) { return o.results[i]; }));
     if (o.placement) {
       var res = B.gradePlacement(o.items, o.results);
       B.savePlacement(res);
-      panel.append(el('h2', '', 'מתחילים מ' + LEVEL_HE[res.level]));
+      panel.append(el('h2', 'hero', 'מתחילים מ' + LEVEL_HE[res.level]));
       panel.append(el('div', 'exam-big', res.estimate.low + ' עד ' + res.estimate.high));
       panel.append(el('div', 'exam-note', 'הערכה ראשונה על הסולם של אמירנט (50 עד 150), לפי 12 שאלות. ' + NOT_OFFICIAL));
       res.perLevel.forEach(function (l) { panel.append(line(LEVEL_HE[l.level], l.correct + ' מתוך ' + l.total)); });
@@ -304,6 +310,7 @@
         results[i] = right;
         given[i] = value;
         fb.dataset.result = right ? 'ok' : 'bad';
+        if (q.answers) node.dataset.word = q.answers[0];
         fb.textContent = message;
         fb.append(el('div', '', explanationOf(q)));
         if (step.seen) B.markSeen(step.seen[0], step.seen[1]);
@@ -437,10 +444,11 @@
     ctx.progress(0, 0);
     ctx.bar('', '');
     var d = el('div', 'exam-end');
-    d.append(el('h2', '', 'סימולציה מלאה'));
+    d.append(el('h2', 'hero', 'סימולציה מלאה'));
     d.append(el('div', '', 'אותם פרקים, אותו מספר שאלות ואותו זמן כמו באמירנט. קצת פחות מ-50 דקות.'));
-    AM.SECTIONS.forEach(function (s, i) { d.append(line('פרק ' + (i + 1) + ': ' + AM.SECTION_NAMES_HE[s.type], s.count + ' שאלות, ' + s.minutes + ' דק׳')); });
-    d.append(line('בסוף: פרקים ניסיוניים', 'שני פרקים קצרים, או כתיבה'));
+    function chapter(name, value) { var l = line(name, value); l.dataset.chapter = ''; d.append(l); }
+    AM.SECTIONS.forEach(function (s, i) { chapter('פרק ' + (i + 1) + ': ' + AM.SECTION_NAMES_HE[s.type], s.count + ' שאלות, ' + s.minutes + ' דק׳'); });
+    chapter('בסוף: פרקים ניסיוניים', 'שני פרקים קצרים, או כתיבה');
     var ul = el('ul');
     ['בתוך פרק אפשר לחזור לשאלות ולשנות תשובה. אחרי הפרק כבר לא.', 'עוברים לפרק הבא אחרי שענית על הכול, או כשהזמן נגמר.', 'אין הורדת נקודות על ניחוש, אז לא משאירים שאלה ריקה.',
       'הקושי של הפרק הבא נקבע לפי הפרק הקודם.', 'הפרקים הניסיוניים לא מורידים מהציון.'].forEach(function (t) { ul.append(el('li', '', t)); });
@@ -569,6 +577,7 @@
     sims.push({ at: new Date().toISOString(), correct: g.correct, total: g.total, low: est.low, high: est.high });
     write(SIMS_KEY, sims.slice(-20));
     var d = el('div', 'exam-end');
+    d.dataset.marks = marks([].concat.apply([], g.perSection.filter(function (s) { return !s.experimental; }).map(function (s) { return s.results; })));
     d.append(el('h2', '', g.correct + ' מתוך ' + g.total + ' נכונות'));
     d.append(el('div', 'exam-big', est.low + ' עד ' + est.high));
     d.append(el('div', 'exam-note', 'טווח משוער על הסולם של 50 עד 150, לפי התשובות ולפי הקושי של כל שאלה. ' + NOT_OFFICIAL));

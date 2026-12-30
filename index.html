@@ -65,7 +65,7 @@
           <div id="deck-word" class="deck-word" aria-live="polite">
             <div class="deck-word-top"><p id="deck-en" dir="ltr" lang="en"></p>
               <button id="deck-say" type="button" class="deck-tool" aria-label="השמע הגייה"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.6v4.8h3.3l4.7 4V5.6l-4.7 4z"/><path d="M15.6 9.2a4 4 0 0 1 0 5.6"/><path d="M18.3 6.7a7.6 7.6 0 0 1 0 10.6"/></svg></button>
-              <button id="deck-keep" type="button" class="deck-tool" aria-label="הוסף ל-SRS"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.9-5 3.9z"/></svg></button></div>
+              <button id="deck-keep" type="button" class="deck-tool" aria-label="הוספה לכרטיסיות"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.9-5 3.9z"/></svg></button></div>
             <p id="deck-he" class="hero"></p>
             <p id="deck-type" class="deck-type"></p>
           </div>
@@ -79,6 +79,11 @@
               <button id="deck-restart" type="button" class="deck-tool" aria-label="מההתחלה"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 12.5a6.7 6.7 0 1 0 2-5.2M5.5 4.5v4h4"/></svg></button>
             </div>
             <p id="deck-note" class="deck-note" dir="auto"></p>
+          </div>
+          <div class="home-review">
+            <span class="home-review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg></span>
+            <p><b id="home-due">0</b> <span id="home-due-label">מילים מחכות לחזרה</span></p>
+            <button id="home-practice" type="button" style="min-height:44px;min-width:44px">בואו נתרגל</button>
           </div>
         </div>
       </div>
@@ -109,11 +114,6 @@
           <p id="home-goal">מתוך 300 מילות אמיר״ם</p>
           <div id="home-week" class="home-week" role="img" aria-label="תרגול השבוע"></div>
         </div>
-      </div>
-      <div class="home-review">
-        <span class="home-review-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg></span>
-        <p><b id="home-due">0</b> <span id="home-due-label">מילים מחכות לחזרה</span></p>
-        <button id="home-practice" type="button" style="min-height:44px;min-width:44px">בואו נתרגל</button>
       </div>
     </section>
 
@@ -1066,7 +1066,8 @@
       loop: A.LOOP_SEC,
       seconds: () => elapsed,
       playing: () => playing,
-      seek: (sec) => { elapsed = Math.max(0, Math.min(A.LOOP_SEC - 0.01, sec)); paint(); }
+      seek: (sec) => { elapsed = Math.max(0, Math.min(A.LOOP_SEC - 0.01, sec)); paint(); },
+      keep: (word) => queueForReview(word)
     };
     function tick(now) {
       if (!playing) return;

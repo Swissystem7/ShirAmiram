@@ -31,7 +31,7 @@
   margin: -64px -20px 0;
 }
 .deck {
-  --k: 1;
+  --k: 0.9;
   position: relative;
   height: 787px;
   display: flex;
@@ -55,7 +55,7 @@
   transform: scale(var(--k));
   transform-origin: 50% 0;
   background: var(--i-deck-1) center / 100% 100%;
-  clip-path: inset(0 0 3px);
+  clip-path: inset(0 2px 3px);
   pointer-events: none;
 }
 .deck-scene::after {
@@ -272,6 +272,7 @@
 }
 .deck-play {
   display: grid;
+  flex: none;
   place-items: center;
   width: 64px;
   height: 64px;
@@ -293,21 +294,37 @@
   line-height: 20px;
   text-align: center;
 }
+/* The word, the buttons and the way to practice always stay above the bottom bar; the record gives way. */
 @media (max-width: 899px) and (max-height: 829px) {
   .deck {
-    --k: 0.9;
+    --k: 0.76;
     height: calc(100vh - 57px);
     height: calc(100svh - 57px);
-    min-height: 700px;
+    min-height: 600px;
   }
 }
 @media (max-width: 899px) and (max-height: 769px) {
   .deck {
-    --k: 0.79;
-    min-height: 660px;
+    --k: 0.64;
   }
 }
-@media (min-width: 561px) and (max-width: 899px) {
+@media (max-width: 899px) and (max-height: 699px) {
+  .deck {
+    --k: 0.48;
+    min-height: 560px;
+  }
+  #deck-he,
+  #deck-he[data-size] {
+    min-height: 50px;
+    font-size: 40px;
+    line-height: 50px;
+  }
+  .deck-play {
+    width: 56px;
+    height: 56px;
+  }
+}
+@media (min-width: 561px) and (max-width: 899px), (max-width: 899px) and (max-height: 769px) {
   .deck-scene {
     mask-image: linear-gradient(90deg, transparent 32px, #000 104px, #000 calc(100% - 104px), transparent calc(100% - 32px));
   }
@@ -603,15 +620,16 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-top: 24px;
-  padding: 16px 0;
+  margin-top: 10px;
+  padding: 10px 0 0;
   border-top: 1px solid var(--color-border);
 }
 .home-review-icon {
   display: none;
 }
 .home-review p {
-  font-size: 18px;
+  font-size: 17px;
+  line-height: 24px;
 }
 #home-due {
   color: var(--color-primary-text);
@@ -711,6 +729,7 @@
   text-align: left;
 }
 .player-pop {
+  display: flow-root;
   order: 3;
   margin-top: 20px;
   padding: 16px;
@@ -1400,6 +1419,10 @@ summary::after {
 .art path[data-state="past"] {
   stroke: var(--primary-100);
 }
+.art path[data-state="aim"] {
+  stroke: var(--disc-past);
+  stroke-opacity: 0.75;
+}
 .art path[data-state="wrong"] {
   stroke: var(--primary-950);
 }
@@ -1794,6 +1817,7 @@ summary::after {
 #quiz > .quiz-art {
   margin-top: 14px;
 }
+.quiz-art b:empty,
 .quiz-art:empty {
   display: none;
 }
@@ -1845,27 +1869,27 @@ summary::after {
 .is-answered .gap-hole {
   opacity: 0;
 }
-.quiz-art[data-type="restatement"] {
+:is(.quiz-art[data-type="restatement"], .quiz-art[data-type="writing"]) {
   height: 112px;
   border-radius: var(--r-l);
   background: var(--color-surface-2);
 }
-.quiz-art[data-type="restatement"] .record {
+:is(.quiz-art[data-type="restatement"], .quiz-art[data-type="writing"]) .record {
   inset: -542px auto auto calc(50% - 320px);
   width: 640px;
   height: 640px;
 }
-.quiz-art[data-type="restatement"] svg {
+:is(.quiz-art[data-type="restatement"], .quiz-art[data-type="writing"]) svg {
   inset: -54px auto auto calc(50% - 195px);
   width: 390px;
   height: 150px;
 }
-.quiz-art[data-type="amirnet"] {
-  width: 260px;
-  height: 260px;
+:is(.quiz-art[data-type="amirnet"], .quiz-art[data-type="done"], .quiz-art[data-type="plan"]) {
+  width: 200px;
+  height: 200px;
   margin-inline: auto;
 }
-.quiz-art[data-type="amirnet"] b {
+:is(.quiz-art[data-type="amirnet"], .quiz-art[data-type="done"], .quiz-art[data-type="plan"]) b {
   position: absolute;
   inset: 34%;
   display: grid;
@@ -1878,14 +1902,15 @@ summary::after {
 }
 .exam-types {
   display: flex;
-  gap: 6px;
+  gap: 4px;
   margin: 14px -20px 0;
   padding: 0 20px;
   overflow-x: auto;
   scrollbar-width: none;
 }
 .exam-types button {
-  padding: 0 12px;
+  flex: 1 0 auto;
+  padding: 0 4px;
   font-size: 15px;
 }
 #quiz:has(.quiz-art[data-type="amirnet"]) .exam-types {
@@ -1998,13 +2023,13 @@ summary::after {
   text-decoration: line-through;
 }
 /* Whole sentences to choose from stand one under the other, with their number. */
-.quiz-q:has(.quiz-badge) .quiz-opts {
+:is(:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opts, .quiz-opts.is-long) {
   counter-reset: option;
   grid-template-columns: minmax(0, 1fr);
   gap: 0;
   border-top: 1px solid var(--color-border);
 }
-.quiz-q:has(.quiz-badge) .quiz-opt {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt {
   counter-increment: option;
   display: grid;
   grid-template-columns: 32px minmax(0, 1fr);
@@ -2021,7 +2046,7 @@ summary::after {
   font-weight: 400;
   text-align: left;
 }
-.quiz-q:has(.quiz-badge) .quiz-opt::before {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt::before {
   content: counter(option) / "";
   display: grid;
   place-items: center;
@@ -2033,16 +2058,16 @@ summary::after {
   font-size: 16px;
   font-weight: 700;
 }
-.quiz-q:has(.quiz-badge) .quiz-opt:is(.is-right, .selected:not(.is-wrong)) {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt:is(.is-right, .selected:not(.is-wrong)) {
   color: var(--color-primary-text);
   font-weight: 600;
 }
-.quiz-q:has(.quiz-badge) .quiz-opt:is(.is-right, .selected:not(.is-wrong))::before {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt:is(.is-right, .selected:not(.is-wrong))::before {
   background: var(--color-primary);
   box-shadow: none;
   color: var(--color-on-primary);
 }
-.quiz-q:has(.quiz-badge) .quiz-opt.is-wrong {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt.is-wrong {
   color: var(--color-danger-text);
 }
 /* The marks: beside a word, and in place of the number of a whole sentence. */
@@ -2057,19 +2082,20 @@ summary::after {
   content: "×";
   font-size: 22px;
 }
-.quiz-q:has(.quiz-badge) .quiz-opt:is(.is-right, .is-wrong)::after {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt:is(.is-right, .is-wrong)::after {
   display: none;
 }
-.quiz-q:has(.quiz-badge) .quiz-opt.is-right::before {
+.quiz-q:has(.quiz-badge) .quiz-opt.is-right::before,
+.is-long .quiz-opt.is-right::before {
   content: "✓";
 }
 /* Out of the flow, so that the line through the sentence does not cross its mark. */
-.quiz-q:has(.quiz-badge) .quiz-opt.is-wrong {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt.is-wrong {
   position: relative;
   grid-template-columns: minmax(0, 1fr);
   padding-inline-start: 44px;
 }
-.quiz-q:has(.quiz-badge) .quiz-opt.is-wrong::before {
+:is(.quiz-q:has(.quiz-badge), .is-long) .quiz-opt.is-wrong::before {
   content: "×";
   position: absolute;
   top: 14px;
@@ -2151,26 +2177,425 @@ summary::after {
 #quiz .next-step {
   margin-top: 20px;
 }
-.quiz-done {
+/* ---------- Exam chapters: listening, typing, writing and results (src/exam_ui.js) ---------- */
+.exam-btn:not(.is-primary):disabled,
+.exam-btn.is-primary:disabled {
+  opacity: 0.5;
+}
+.exam-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+.exam-row .exam-btn.is-primary {
+  flex: 1 0 auto;
+  width: auto;
+}
+.exam-note {
+  margin-top: 10px;
+  color: var(--color-text-muted);
+  font-size: 15px;
+  line-height: 24px;
+}
+.exam-note:empty {
+  display: none;
+}
+.exam-end {
+  margin-top: 6px;
   padding: 20px;
   border-radius: var(--r-l);
   background: var(--color-surface);
-  box-shadow: var(--sh-2);
+  box-shadow: var(--sh-1);
 }
-.quiz-done > p:first-child {
-  margin-bottom: 10px;
-  font-size: 22px;
+.exam-end h2 {
+  font-size: 26px;
+  line-height: 34px;
+}
+.exam-end h2.hero {
+  margin-bottom: 4px;
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 52px;
+}
+.exam-end h3,
+.exam-review h3 {
+  margin-top: 28px;
+  font-size: 20px;
+  line-height: 28px;
+}
+.exam-end h3:first-child {
+  margin-top: 0;
+}
+.exam-end ul {
+  margin-top: 12px;
+}
+.exam-end li {
+  position: relative;
+  padding: 5px 20px 5px 0;
+  line-height: 24px;
+}
+.exam-end li::before {
+  content: "";
+  position: absolute;
+  top: 13px;
+  right: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+.exam-big {
+  color: var(--color-primary-text);
+  font-size: 44px;
   font-weight: 700;
-  line-height: 30px;
+  line-height: 54px;
 }
-.quiz-done-part {
-  padding: 8px 0;
+.exam-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--color-border);
+  line-height: 24px;
+}
+.exam-line b {
+  flex: none;
+  font-weight: 700;
+}
+.exam-line > span + b:empty {
+  display: none;
+}
+/* The clip: a record that turns while the voice is heard. */
+.clip {
+  position: relative;
+  min-height: 168px;
+  margin-bottom: 18px;
+  padding: 18px 20px 18px 112px;
+  overflow: hidden;
+  border-radius: var(--r-l);
+  background: var(--color-surface);
+  box-shadow: var(--sh-1);
+}
+.clip::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: -106px;
+  width: 200px;
+  height: 200px;
+  background: var(--i-record) center / 100% 100%;
+  clip-path: circle(48.9%);
+}
+.clip.is-playing::before {
+  animation: turn 1.8s linear infinite;
+}
+.clip-title {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 26px;
+}
+.clip .exam-row {
+  gap: 8px;
+  margin-top: 10px;
+}
+.clip .exam-btn.is-primary {
+  min-height: 48px;
+  padding: 0 14px;
+  font-size: 17px;
+}
+.clip select {
+  width: 84px;
+  min-height: 44px;
+}
+.clip-bar {
+  height: 8px;
+  margin-top: 14px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--color-border);
+}
+.clip-bar i {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--color-brand-accent);
+  transition: width 0.3s ease;
+}
+.clip .exam-note {
+  margin-top: 8px;
+}
+.clip-text {
+  position: relative;
+  margin: 14px 0 0 -92px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  text-align: left;
+}
+.clip-text > div {
+  padding: 5px 0;
+  font-size: 17px;
+  line-height: 28px;
+}
+@media (max-width: 380px) {
+  .clip {
+    padding-left: 80px;
+  }
+  .clip::before {
+    left: -132px;
+  }
+  .clip .exam-btn,
+  .clip .exam-btn.is-primary {
+    flex: 1 1 auto;
+    padding: 0 8px;
+  }
+  .clip-text {
+    margin-left: -60px;
+  }
+  .quiz-mode-bar {
+    gap: 9px;
+  }
+}
+/* Typed answers and the text */
+.exam-base {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 7px 16px;
+  border-radius: var(--r-pill);
+  background: var(--color-accent-subtle);
+  color: var(--color-accent-subtle-text);
+}
+.exam-base b {
+  font-size: 20px;
+}
+.exam-input {
+  font-size: 18px;
+  text-align: left;
+}
+.exam-row > input.exam-input {
+  flex: 1 1 170px;
+  width: auto;
+  min-width: 0;
+  min-height: 56px;
+}
+.quiz-q > .exam-input {
+  min-height: 56px;
+  margin-top: 16px;
+}
+textarea.exam-input {
+  display: block;
+  min-height: 260px;
+  font-size: 17px;
+  line-height: 28px;
+}
+.exam-count {
+  margin-top: 14px;
+  color: var(--color-text-muted);
+  font-weight: 700;
+  line-height: 24px;
+}
+.exam-count[data-ok="true"] {
+  color: var(--color-success-text);
+}
+.exam-count + textarea.exam-input {
+  margin-top: 8px;
+}
+.quiz-fb > div:not([class]) {
+  margin-top: 4px;
+  color: var(--color-text-muted);
+  font-size: 16px;
+  font-weight: 400;
+}
+#quiz-explanation:empty {
+  min-height: 0;
+  margin: 0;
+}
+.quiz-art[data-type="done"] b {
+  font-size: 20px;
+}
+.quiz-art[data-type="done"] path[data-state="wrong"] {
+  stroke: var(--disc-dim);
+  stroke-width: 3;
+}
+/* The meaning of each option, after the answer */
+.quiz-gloss {
+  margin-top: 14px;
+  color: var(--color-text);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+.quiz-gloss > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 0;
   border-top: 1px solid var(--color-border);
 }
-.quiz-done-note {
-  margin-top: 8px;
-  color: var(--color-text-muted);
-  font-size: 14px;
+.quiz-gloss b {
+  order: 1;
+  font-weight: 600;
+}
+.quiz-gloss .is-answer,
+.exam-review .is-answer {
+  color: var(--color-success-text);
+}
+.quiz-gloss .is-answer b {
+  font-weight: 700;
+}
+/* Mistakes to go over */
+.exam-review details,
+.exam-end details {
+  border-bottom: 1px solid var(--color-border);
+}
+.exam-review h3 {
+  margin-bottom: 8px;
+}
+.exam-review summary,
+.exam-end summary {
+  position: relative;
+  min-height: 56px;
+  padding: 14px 0 14px 32px;
+  font-weight: 600;
+  line-height: 28px;
+  list-style: none;
+  cursor: pointer;
+}
+.exam-review summary {
+  font-size: 17px;
+  text-align: left;
+}
+:is(.exam-review, .exam-end) summary::-webkit-details-marker {
+  display: none;
+}
+:is(.exam-review, .exam-end) summary::after {
+  content: "";
+  position: absolute;
+  top: 23px;
+  left: 6px;
+  width: 9px;
+  height: 9px;
+  border: solid var(--color-text-muted);
+  border-width: 0 0 2px 2px;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+:is(.exam-review, .exam-end) details[open] summary::after {
+  transform: rotate(135deg);
+}
+.exam-review details > div {
+  margin-bottom: 10px;
+  line-height: 26px;
+}
+.exam-review .quiz-gloss > div:last-child {
+  padding-bottom: 14px;
+}
+.exam-sample {
+  padding-bottom: 12px;
+  font-size: 17px;
+  line-height: 28px;
+  text-align: left;
+}
+/* What the exam holds, on one page; the way in stays in sight above the bottom bar. */
+#quiz > .quiz-art[data-type="plan"] {
+  width: 168px;
+  height: 168px;
+}
+.exam-end:has([data-chapter]) .exam-row {
+  position: sticky;
+  z-index: 2;
+  bottom: calc(var(--nav-h) + 12px + env(safe-area-inset-bottom, 0px));
+}
+.exam-end:has([data-chapter]) .exam-btn.is-primary {
+  box-shadow: 0 0 0 6px var(--color-surface), var(--sh-2);
+}
+#quiz-container > .exam-note {
+  margin: 0 0 8px;
+}
+.quiz-q:has(textarea) > p {
+  min-height: 0;
+  font-size: 19px;
+  line-height: 28px;
+  text-align: left;
+}
+/* A running exam: the clock on the record, the chapter beside it, and nothing that ends it by a slip. */
+body.is-exam #quiz > .exam-types,
+body.is-exam #next-action {
+  display: none;
+}
+body.is-exam #quiz {
+  display: grid;
+  grid-template-columns: 124px minmax(0, 1fr);
+  gap: 0 18px;
+}
+body.is-exam #quiz > * {
+  grid-column: 1 / -1;
+}
+body.is-exam #quiz > .quiz-art {
+  grid-column: 1;
+  width: 124px;
+  height: 124px;
+  margin: 12px 0 0;
+}
+body.is-exam .quiz-art b {
+  inset: 27%;
+  font-size: 18px;
+}
+body.is-exam #quiz > #amirnet-bar {
+  grid-column: 2;
+  align-self: center;
+  text-align: start;
+}
+body.is-exam #amirnet-clock {
+  display: block;
+  text-align: right;
+  font-size: 24px;
+  line-height: 34px;
+}
+.exam-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.exam-nav .exam-btn {
+  position: relative;
+  min-width: 44px;
+  padding: 0;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--color-border-strong);
+  font-variant-numeric: tabular-nums;
+}
+.exam-nav [data-done="true"] {
+  background: var(--color-primary-subtle);
+  box-shadow: none;
+  color: var(--color-primary-subtle-text);
+}
+.exam-nav [aria-current] {
+  box-shadow: inset 0 0 0 2.5px var(--color-primary-text);
+  font-weight: 700;
+}
+.exam-nav [data-flag="true"]::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 13px;
+  height: 13px;
+  border: 2px solid var(--color-bg);
+  border-radius: 50%;
+  background: var(--color-brand-accent);
+}
+body.is-exam .exam-row .exam-btn:not(.is-primary) {
+  flex: 1;
+  padding: 0 8px;
 }
 #reading-passage-container {
   margin: 16px -8px 0;
@@ -3257,6 +3682,11 @@ summary::after {
     margin: 0 auto;
     padding: 0 clamp(20px, 4.4vw, 56px) 32px;
   }
+  @media (max-width: 1099px) {
+    .deck-panel {
+      column-gap: 28px;
+    }
+  }
   .deck-word {
     padding-top: 8px;
   }
@@ -3294,6 +3724,23 @@ summary::after {
   .deck-controls {
     padding-top: 52px;
   }
+  /* The way to practice stands on the free side of the turntable, in the first screen. */
+  .home-review {
+    position: absolute;
+    top: -148px;
+    right: clamp(20px, 4.4vw, 56px);
+    width: 268px;
+    display: grid;
+    gap: 12px;
+    justify-items: start;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .home-review p {
+    font-size: 19px;
+    line-height: 27px;
+  }
   .deck-play {
     width: 76px;
     height: 76px;
@@ -3320,10 +3767,6 @@ summary::after {
   }
   #home > .home-learned {
     grid-row: 4 / span 3;
-    margin-top: 20px;
-  }
-  #home > .home-review {
-    grid-column: 3;
     margin-top: 20px;
   }
   #home > .next-step {
@@ -3506,11 +3949,46 @@ summary::after {
   .quiz-art[data-type="cloze"] .gap {
     top: -160px;
   }
-  .quiz-art[data-type="restatement"],
-  .quiz-art[data-type="amirnet"] {
+  #quiz > .quiz-art:is([data-type="restatement"], [data-type="amirnet"], [data-type="done"], [data-type="plan"]) {
     width: 390px;
     height: 390px;
     background: none;
+  }
+  .quiz-art[data-type="done"] b {
+    font-size: 40px;
+  }
+  /* Listening carries its own record, so the questions take one wide column. */
+  #quiz:has(> .quiz-art:empty):not(:has(#reading-passage-container:not(.hidden))) {
+    grid-template-columns: minmax(0, 760px);
+    justify-content: center;
+  }
+  #quiz:has(> .quiz-art:empty):not(:has(#reading-passage-container:not(.hidden))) > * {
+    grid-column: 1;
+  }
+  body.is-exam #quiz {
+    grid-template-columns: minmax(0, 390px) minmax(0, 1fr);
+    gap: 0 56px;
+  }
+  body.is-exam #quiz > *,
+  body.is-exam #quiz > #amirnet-bar {
+    grid-column: 2;
+  }
+  body.is-exam #quiz > .quiz-art {
+    grid-column: 1;
+    width: 390px;
+    height: 390px;
+    margin-top: 28px;
+    position: sticky;
+    top: 80px;
+  }
+  body.is-exam #quiz > #amirnet-bar {
+    align-self: start;
+    margin-top: 28px;
+    font-size: 22px;
+  }
+  body.is-exam .quiz-art b {
+    inset: 32%;
+    font-size: 38px;
   }
   .quiz-art[data-type="restatement"] .record {
     inset: 0;
@@ -3520,7 +3998,7 @@ summary::after {
   .quiz-art[data-type="restatement"] svg {
     display: none;
   }
-  #quiz:has([data-type="reading"]) {
+  #quiz:has(#reading-passage-container:not(.hidden)):not(:has([data-type="amirnet"])) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   #quiz > #reading-passage-container {

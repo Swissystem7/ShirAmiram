@@ -87,3 +87,46 @@ test('the page tells the record the place in the song, and the record moves the 
     assert.match(html, new RegExp(`id="${id}"`), id);
   }
 });
+
+test('the picture above the question fits what is asked, also inside the placement test', () => {
+  const q = { question: true, gap: true };
+  assert.equal(T.artFor({ type: 'cloze', ...q }), 'cloze');
+  assert.equal(T.artFor({ type: 'cloze', question: true, gap: false }), 'restatement', 'a sentence to rephrase has no gap to write in');
+  assert.equal(T.artFor({ type: 'restatement', question: true, gap: false }), 'restatement');
+  for (const mode of ['word_formation', 'grammar']) assert.equal(T.artFor({ type: 'new', mode, ...q }), 'cloze');
+  for (const mode of ['lecture', 'continuation']) assert.equal(T.artFor({ type: 'new', mode, question: true }), '');
+  assert.equal(T.artFor({ type: 'new', mode: 'writing', question: true, text: true }), 'writing');
+  assert.equal(T.artFor({ type: 'reading', question: true }), '');
+  assert.equal(T.artFor({ type: 'cloze' }), '', 'no picture while the questions load');
+  assert.equal(T.artFor({ type: 'amirnet', plan: true }), 'plan');
+  assert.equal(T.artFor({ type: 'amirnet', running: true, question: true, gap: true }), 'amirnet');
+  for (const type of ['cloze', 'reading', 'new', 'amirnet']) assert.equal(T.artFor({ type, result: true }), 'done');
+});
+
+test('the edge of the record fills with the words of the text and says when its length is right', () => {
+  const { min, max } = require('../src/exam_bank.js').WRITING;
+  const count = (words) => T.lengthMarks(words, 30, min, max).reduce((n, s) => ({ ...n, [s]: (n[s] || 0) + 1 }), {});
+  assert.deepEqual(count(0), { next: 15, aim: 15 });
+  assert.deepEqual(count(min - 1), { now: 15, aim: 15 });
+  assert.deepEqual(count(min), { right: 16, aim: 14 });
+  assert.deepEqual(count(max), { right: 30 });
+  assert.deepEqual(count(max + 1), { now: 30 });
+});
+
+test('the way to the placement test stands with the record, in the first screen', () => {
+  const deck = html.slice(html.indexOf('<div id="deck" '), html.indexOf('<div class="home-top">'));
+  assert.match(deck, /id="home-due-label"/);
+  assert.match(deck, /id="home-practice"/);
+  assert.equal(html.split('id="home-practice"').length, 2);
+});
+
+test('a word kept from the record waits in the one review pile, under the key the flashcards use', () => {
+  const S = require('../src/srs_leitner.js');
+  const vocab = JSON.parse(fs.readFileSync(path.join(root, 'data/imports/amiram_vocab_full.json'), 'utf8'));
+  const js = fs.readFileSync(path.join(root, 'src/turntable.js'), 'utf8');
+  assert.match(js, /cards\[S\.cardKey\(word, root\.AMIRAM_VOCAB_DATA\)\]/);
+  assert.match(js, /player\(\)\.keep\(word\)/);
+  assert.match(html, /keep: \(word\) => queueForReview\(word\)/);
+  const known = vocab.find((w) => A.VOCAB.some((v) => v.word === w.word));
+  if (known) assert.equal(S.cardKey(known.word, vocab), String(known.id));
+});

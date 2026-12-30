@@ -196,6 +196,8 @@ input[type="file"]::file-selector-button {
 #srs-recall-check,
 #weak-words-empty-cta,
 #btn-insp-speak,
+#btn-insp-add,
+.exam-btn,
 #btn-rc-speak,
 .clue-play,
 [data-source-study] button,
@@ -215,6 +217,7 @@ input[type="file"]::file-selector-button {
   line-height: 22px;
 }
 .btn-main,
+.exam-btn.is-primary,
 #btn-recommend,
 #karaoke-start-btn,
 #btn-teleprompter-play,
