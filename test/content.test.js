@@ -13,7 +13,7 @@ const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const C = A.validateContent(raw);
 
 test('import hash and counts preserved', () => {
-  assert.equal(crypto.createHash('sha256').update(rawBytes).digest('hex'), 'f9a5ebe87c8e0275dbbbce29cd0d1620a1f7f485b71b85dd17fb474747f5e4fd');
+  assert.equal(crypto.createHash('sha256').update(rawBytes).digest('hex'), 'c34bf4afade62821b0db6408ad82c3e3f58c7d27e417ebd8e5d2c43f13e5f0cf');
   assert.equal(C.songs.length, 30); assert.equal(C.questions.length, 50); assert.ok(C.words.length >= 100);
   assert.deepEqual(C.errors, []);
 });

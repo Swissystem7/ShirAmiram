@@ -87,8 +87,8 @@
 		const tip = doc.createElement("p");
 		tip.className = "insights-tip";
 		tip.textContent = sum.tipHe;
-		// With no mistakes the tip only repeats the line above, so leave it out.
-		if (sum.total) card.append(h, p, tip);
+		// One or two mistakes are not a pattern, so the tip waits for five.
+		if (sum.total >= 5) card.append(h, p, tip);
 		else card.append(h, p);
 	}
 

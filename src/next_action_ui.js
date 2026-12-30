@@ -5,7 +5,7 @@
 	else root.ShirAmiramNextAction = factory(root);
 })(typeof self !== "undefined" ? self : this, (root) => {
 	const STEPS = {
-		start: ["quiz", "", "מבחן מהיר ראשון", "10 שאלות קצרות כדי לדעת מאיפה מתחילים."],
+		start: ["quiz", "quiz-mode-quick", "מבחן רמה", "12 שאלות, מהקל לקשה, כדי לדעת מאיפה מתחילים."],
 		review: ["flashcards", "", "חזרה בכרטיסיות", "יש כמה טעויות לאחרונה. חזרה קצרה תחזק את המילים."],
 		reading: ["quiz", "exam-type-reading", "קטע קריאה", "הולך לך טוב! זה הזמן לקטע קריאה אמיתי."],
 		daily: ["quiz", "", "תרגול יומי קצר", "עוד לא תרגלת היום. כמה שאלות ישמרו על הרצף."],
@@ -30,7 +30,8 @@
 	function show(doc) {
 		const P = root.ShirAmiramProgress;
 		const sec = doc.querySelector(".tab-content:not(.hidden)");
-		if (!P || !sec) return;
+		// Nothing pulls the learner out of a running timed exam.
+		if (!P || !sec || (doc.body && doc.body.classList.contains("is-exam"))) return;
 		const a = nextAction(P.load() || P.emptyState(), P.localISODate(new Date()));
 		let card = doc.getElementById("next-action");
 		if (!card) {

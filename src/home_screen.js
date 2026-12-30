@@ -176,6 +176,13 @@
 		return (st && st.cards) || {};
 	}
 
+	/** Learned words out of the 300: their cards are kept by number, extra words by the word itself. */
+	function learnedOfList(cards) {
+		return Object.keys(cards).filter(function (k) {
+			return /^\d+$/.test(k) && Number(cards[k].box) >= 2;
+		}).length;
+	}
+
 	function totalWords() {
 		var v = root.AMIRAM_VOCAB_DATA;
 		return Array.isArray(v) && v.length ? v.length : 300;
@@ -269,10 +276,12 @@
 		var p = progress();
 		var cards = srs();
 		var counts = srsCounts(cards, new Date());
+		counts.learned = learnedOfList(cards);
+		var S = root.ShirAmiramSRS;
 		var total = totalWords();
 		var words = songWords();
 		var newWords = words.filter(function (w) {
-			var c = cards[w];
+			var c = cards[S ? S.cardKey(w, root.AMIRAM_VOCAB_DATA) : w];
 			return !c || Number(c.box) < 2;
 		}).length;
 
@@ -317,7 +326,11 @@
 				? "מילה מחכה לחזרה"
 				: "מילים מחכות לחזרה"
 			: "אין מילים לחזרה כרגע";
-		$("home-practice").dataset.target = counts.due ? "flashcards" : "practice";
+		var B = root.ShirAmiramExamBank;
+		var place = !counts.due && B && !B.loadPlacement();
+		if (place) $("home-due-label").textContent = "12 שאלות יראו מאיפה להתחיל";
+		$("home-practice").textContent = place ? "למבחן הרמה" : "בואו נתרגל";
+		$("home-practice").dataset.target = counts.due ? "flashcards" : place ? "quiz" : "practice";
 	}
 
 	function renderProfile() {

@@ -48,7 +48,8 @@ test('practice moves on only from the "next question" button', () => {
   assert.doesNotMatch(answered, /setTimeout/);
 });
 
-test('the timed exam ends with its real result in the score line', () => {
-  const finish = between('function amirnetFinish()', 'function pickQuizPool()');
-  assert.match(finish, /\$\('quiz-score'\)\.textContent = String\(g\.correct\)/);
+test('the timed exam shows no running score, and ends with its real result', () => {
+  const ui = fs.readFileSync(path.join(__dirname, '..', 'src', 'exam_ui.js'), 'utf8');
+  assert.match(ui, /setScreen\(\{ score: false, reset: false \}\)/);
+  assert.match(ui.slice(ui.indexOf('function examEnd(')), /g\.correct \+ ' מתוך ' \+ g\.total/);
 });

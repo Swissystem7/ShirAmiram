@@ -35,8 +35,8 @@ test('every question has a correct answer among distinct options (no repeats)', 
 });
 
 test('quiz UI exposes quick/full modes and counter copy', () => {
-  assert.match(html, /מבחן מהיר \(10 שאלות\)/);
-  assert.match(html, /מבחן מלא \(50 שאלות\)/);
+  assert.match(html, /מבחן רמה \(12 שאלות, מהקל לקשה\)/);
+  assert.match(html, /חימום: 50 שאלות/);
   assert.match(html, /שאלה.*מתוך/);
   assert.match(html, /id="quiz-mode-quick"/);
   assert.match(html, /id="quiz-mode-full"/);

@@ -44,7 +44,7 @@ test('stored mistakes feed the error analytics summary', () => {
   assert.equal(typeof sum.tipHe, 'string');
 });
 
-test('mistake card shows the tip only when there are mistakes', () => {
+test('mistake card shows the tip only when there are enough mistakes to call it a pattern', () => {
   const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '../src/quiz_insights_ui.js'), 'utf8');
-  assert.match(src, /if \(sum\.total\) card\.append\(h, p, tip\);/);
+  assert.match(src, /if \(sum\.total >= 5\) card\.append\(h, p, tip\);/);
 });

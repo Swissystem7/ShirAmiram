@@ -141,7 +141,7 @@
           <button type="button" class="vocab-badge" data-word="crucial">crucial</button> hearts beat, we hold the light.
         </p>
         <p class="lyric-line song-line" data-line="1">
-          The <button type="button" class="vocab-badge" data-word="undermine">undermine</button> shadows try to sway,<br>
+          Doubts <button type="button" class="vocab-badge" data-word="undermine">undermine</button> the words we say,<br>
           but <button type="button" class="vocab-badge" data-word="subtle">subtle</button> whispers guide our way.
         </p>
         <p class="lyric-line song-line" data-line="2">
@@ -235,6 +235,16 @@
           <span class="hub-copy"><span class="hub-name">הבנת הנקרא</span>
           <span class="hub-desc">קטע קריאה עם מילים לחיצות ושאלות</span></span>
         </button>
+        <button type="button" class="hub-card" data-hub-tab="quiz" data-hub-click="exam-type-new" data-hub-tone="b">
+          <span class="hub-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h3v6H4zM17 14h3v6h-3z"/></svg></span>
+          <span class="hub-copy"><span class="hub-name">האזנה, דקדוק וכתיבה</span>
+          <span class="hub-desc">הפרקים החדשים של אמירנט, כל אחד בנפרד</span></span>
+        </button>
+        <button type="button" class="hub-card" data-hub-tab="quiz" data-hub-click="exam-type-amirnet" data-hub-tone="a">
+          <span class="hub-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span>
+          <span class="hub-copy"><span class="hub-name">סימולציה מלאה</span>
+          <span class="hub-desc">כל הפרקים לפי הסדר, עם שעון כמו במבחן</span></span>
+        </button>
         <button type="button" class="hub-card" data-hub-tab="alias" data-open-alias="" data-hub-tone="e">
           <span class="hub-name">משחק מילים</span>
           <span class="hub-desc">בסגנון Alias: ניחוש מרמזים או הסבר בלי לומר את המילה</span>
@@ -257,18 +267,19 @@
       <div id="quiz-art" class="quiz-art art" aria-hidden="true"></div>
       <fieldset class="ui-group exam-types" aria-label="סוג מבחן אמיר״ם">
         <button type="button" id="exam-type-cloze" aria-pressed="true" aria-label="השלמת משפטים (Cloze)">השלמה</button>
-        <button type="button" id="exam-type-restatement" aria-pressed="false" aria-label="שחבור וניסוח מחדש (Restatements)">שחבור</button>
+        <button type="button" id="exam-type-restatement" aria-pressed="false" aria-label="ניסוח מחדש (Restatements)">ניסוח</button>
         <button type="button" id="exam-type-reading" aria-pressed="false" aria-label="הבנת הנקרא (Reading Comprehension)">קריאה</button>
-        <button type="button" id="exam-type-amirnet" aria-pressed="false" aria-label="סימולציית אמירנט מתוזמנת לפי פרקים">אמירנט מתוזמן</button>
+        <button type="button" id="exam-type-new" aria-pressed="false" aria-label="הפרקים החדשים: האזנה, דקדוק, יצירת מילה וכתיבה">האזנה ועוד</button>
+        <button type="button" id="exam-type-amirnet" aria-pressed="false" aria-label="סימולציה מלאה עם שעון לכל פרק">סימולציה</button>
       </fieldset>
-      <div id="amirnet-bar" class="hidden" aria-live="polite"><span id="amirnet-section"></span> · <span id="amirnet-clock" dir="ltr"></span></div>
+      <div id="amirnet-bar" class="hidden"><span id="amirnet-section" aria-live="polite"></span> <span id="amirnet-clock" dir="ltr"></span></div>
 
       <!-- Reading Comprehension Modes Bar -->
       <fieldset id="reading-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="מצב הבנת הנקרא">
-        <button type="button" id="reading-mode-mix" aria-pressed="true" aria-label="כל הקטעים (סימולציה)">הכל</button>
+        <button type="button" id="reading-mode-mix" aria-pressed="true" aria-label="קטע מכל הרמות">הכול</button>
         <button type="button" id="reading-mode-a" aria-pressed="false" aria-label="טקסט רמה A (בסיס)">רמה A</button>
         <button type="button" id="reading-mode-b" aria-pressed="false" aria-label="טקסט רמה B (ביניים)">רמה B</button>
-        <button type="button" id="reading-mode-c" aria-pressed="false" aria-label="טקסט רמה C (פטור)">רמה C</button>
+        <button type="button" id="reading-mode-c" aria-pressed="false" aria-label="טקסט רמה C (מתקדם)">רמה C</button>
       </fieldset>
 
       <!-- Reading Passage Box (Displayed in reading mode) -->
@@ -288,21 +299,29 @@
       </div>
 
       <!-- Restatement Modes Bar -->
-      <fieldset id="restatement-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="מצב שחבור">
-        <button type="button" id="restatement-mode-mix" aria-pressed="true" aria-label="סימולציית שחבור (15 שאלות)">סימולציה</button>
-        <button type="button" id="restatement-mode-a" aria-pressed="false" aria-label="שחבור רמה A">רמה A</button>
-        <button type="button" id="restatement-mode-b" aria-pressed="false" aria-label="שחבור רמה B">רמה B</button>
-        <button type="button" id="restatement-mode-c" aria-pressed="false" aria-label="שחבור רמה C">רמה C</button>
+      <fieldset id="restatement-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="רמת הניסוח מחדש">
+        <button type="button" id="restatement-mode-mix" aria-pressed="true" aria-label="ניסוח מחדש מכל הרמות (15 שאלות)">הכול</button>
+        <button type="button" id="restatement-mode-a" aria-pressed="false" aria-label="ניסוח מחדש רמה A">רמה A</button>
+        <button type="button" id="restatement-mode-b" aria-pressed="false" aria-label="ניסוח מחדש רמה B">רמה B</button>
+        <button type="button" id="restatement-mode-c" aria-pressed="false" aria-label="ניסוח מחדש רמה C">רמה C</button>
       </fieldset>
 
       <!-- Cloze Modes Bar -->
       <fieldset id="cloze-mode-bar" class="ui-group quiz-mode-bar" aria-label="מצב מבחן">
-        <button type="button" id="quiz-mode-quick" aria-pressed="true" aria-label="מבחן מהיר (10 שאלות)">מהיר</button>
-        <button type="button" id="quiz-mode-full" aria-pressed="false" aria-label="מבחן מלא (50 שאלות)">מלא</button>
-        <button type="button" id="quiz-mode-amiram-mix" aria-pressed="false" aria-label="סימולציית אמיר״ם (25 שאלות)">אמיר״ם</button>
-        <button type="button" id="quiz-mode-amiram-a" aria-pressed="false" aria-label="אמיר״ם רמה A">רמה A</button>
-        <button type="button" id="quiz-mode-amiram-b" aria-pressed="false" aria-label="אמיר״ם רמה B">רמה B</button>
-        <button type="button" id="quiz-mode-amiram-c" aria-pressed="false" aria-label="אמיר״ם רמה C">רמה C</button>
+        <button type="button" id="quiz-mode-quick" aria-pressed="true" aria-label="מבחן רמה (12 שאלות, מהקל לקשה)">מבחן רמה</button>
+        <button type="button" id="quiz-mode-amiram-mix" aria-pressed="false" aria-label="השלמת משפטים מכל הרמות (25 שאלות)">מעורב</button>
+        <button type="button" id="quiz-mode-amiram-a" aria-pressed="false" aria-label="השלמת משפטים רמה A (20 שאלות)">רמה A</button>
+        <button type="button" id="quiz-mode-amiram-b" aria-pressed="false" aria-label="השלמת משפטים רמה B (20 שאלות)">רמה B</button>
+        <button type="button" id="quiz-mode-amiram-c" aria-pressed="false" aria-label="השלמת משפטים רמה C (20 שאלות)">רמה C</button>
+        <button type="button" id="quiz-mode-full" aria-pressed="false" aria-label="חימום: 50 שאלות קלות על מילים משירים">חימום</button>
+      </fieldset>
+
+      <fieldset id="new-mode-bar" class="ui-group quiz-mode-bar hidden" aria-label="סוג הפרק">
+        <button type="button" id="new-mode-lecture" aria-pressed="true" aria-label="הרצאה או שיחה (5 שאלות)">הרצאה</button>
+        <button type="button" id="new-mode-continuation" aria-pressed="false" aria-label="המשך טקסט מושמע (4 שאלות)">המשך טקסט</button>
+        <button type="button" id="new-mode-word_formation" aria-pressed="false" aria-label="יצירת מילה (8 שאלות)">יצירת מילה</button>
+        <button type="button" id="new-mode-grammar" aria-pressed="false" aria-label="דקדוק בהקשר (8 שאלות)">דקדוק</button>
+        <button type="button" id="new-mode-writing" aria-pressed="false" aria-label="מטלת כתיבה">כתיבה</button>
       </fieldset>
       <div class="quiz-top">
         <button id="quiz-close" type="button" class="player-round" aria-label="חזרה לתרגול" style="min-height:44px;min-width:44px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -315,7 +334,7 @@
       <p id="quiz-explanation" aria-live="polite"></p>
       <button id="quiz-next" type="button" class="hidden btn-main" style="min-height:44px">לשאלה הבאה</button>
       <div class="quiz-score" aria-live="polite">ציון: <span id="quiz-score">0</span>/<span id="quiz-total">0</span></div>
-      <button id="quiz-reset" type="button" style="min-height:44px">מתחילים מחדש</button>
+      <button id="quiz-reset" type="button" style="min-height:44px">סבב חדש</button>
     </section>
 
     <!-- Flashcards SRS Tab -->
@@ -547,9 +566,9 @@
       </div>
       <!-- Hero Score Card -->
       <div class="me-block score">
-        <p class="score-label">ציון אמיר"ם משוער (מדד 50–150)</p>
+        <p class="score-label">הערכה לתרגול, על הסולם של אמירנט (50 עד 150)</p>
         <div class="score-now">
-          <span id="amiram-score-display">–</span>
+          <span id="amiram-score-display" dir="ltr">–</span>
           <span class="score-of">/ 150</span>
         </div>
         <div class="score-level">
@@ -562,11 +581,11 @@
       <!-- Metrics Grid -->
       <div class="me-block metrics">
         <div class="metric">
-          <div>דיוק Cloze</div>
+          <div>תשובות נכונות</div>
           <div id="metric-cloze">0%</div>
         </div>
         <div class="metric">
-          <div>עוצמת שימור (SRS)</div>
+          <div>זכירה בכרטיסיות</div>
           <div id="metric-retention">0%</div>
         </div>
         <div class="metric">
@@ -629,10 +648,9 @@
           <span id="weak-words-count">0 מילים</span>
         </div>
         <div id="weak-words-empty" class="hidden weak-empty" role="status" aria-live="polite" aria-hidden="true">
-          <div class="weak-mark" aria-hidden="true">🎉</div>
           <p id="weak-words-empty-message">אין מילים חלשות לבחינה</p>
-          <p>כל הכבוד! המשיכו לתרגל במבחן או בשירים כדי לשמור על הרצף.</p>
-          <button id="weak-words-empty-cta" type="button" data-goto-tab="quiz" style="min-height: 44px; min-width: 44px;">חזרה לחידון המלא</button>
+          <p>מילה מתוך ה-300 שטעית בה תופיע כאן, וגם תחכה בכרטיסיות.</p>
+          <button id="weak-words-empty-cta" type="button" data-goto-tab="quiz" style="min-height: 44px; min-width: 44px;">לתרגול</button>
         </div>
         <div id="weak-words-list">
           <p>עדיין אין מילים מסומנות לחיזוק. בצע מבחן או כרטיסיות כדי לעקוב אחר טעויות.</p>
@@ -700,7 +718,7 @@
 
         <!-- Word Inspector Card -->
         <div id="karaoke-word-inspector">
-          <p>לחצו על מילת אמיר"ם צבעונית בטלפרומפטר להשמעת הגייה, תרגום והוספה ל-SRS.</p>
+          <p>לחצו על מילת אמיר"ם צבעונית בטלפרומפטר להשמעת הגייה, תרגום והוספה לכרטיסיות.</p>
         </div>
       </div>
       <hr>
@@ -809,6 +827,8 @@
   <script defer src="src/audio_player.js"></script>
   <script defer src="src/exam_simulator.js"></script>
   <script defer src="src/amirnet_timed.js"></script>
+  <script defer src="src/exam_bank.js"></script>
+  <script defer src="src/exam_ui.js"></script>
   <script defer src="src/srs_leitner.js"></script>
   <script defer src="src/spaced_scheduler.js"></script>
   <script defer src="src/contextual_clue_analyzer.js"></script>
@@ -881,6 +901,7 @@
       }
       document.querySelectorAll('.tab-btn[data-tab]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.tab === id)); });
       if (id === 'quiz' && quizWasHidden) quizShownAt = Date.now();
+      if (window.ShirAmiramQuizTab) window.ShirAmiramQuizTab(id);
       if (id === 'vocab' && !vocabBuilt) { vocabBuilt = true; renderVocab(); }
       const fromHistory = !!(opts && opts.fromHistory);
       if (history) {
@@ -952,7 +973,7 @@
       const levelBadges = {
         'A_foundational': '<span class="lvl">רמה A (בסיס)</span>',
         'B_intermediate': '<span class="lvl">רמה B (ביניים)</span>',
-        'C_advanced': '<span class="lvl">רמה C (פטור)</span>'
+        'C_advanced': '<span class="lvl">רמה C (מתקדם)</span>'
       };
 
       const posNames = {
@@ -1015,7 +1036,9 @@
       if (!entry) return;
       $('insp-word').innerHTML = '<strong dir="ltr">' + esc(entry.word) + '</strong> <button type="button" id="btn-insp-speak" style="min-height:44px">🔊 השמע</button> – ' + esc(entry.translation)
         + '<br><em>סוג:</em> ' + esc(A.CATEGORY_HE[entry.category] || entry.category)
-        + '<br><em>דוגמה:</em> <span dir="ltr">' + esc(entry.sample_sentence) + '</span>';
+        + '<br><em>דוגמה:</em> <span dir="ltr">' + esc(entry.sample_sentence) + '</span>'
+        + '<br><button type="button" id="btn-insp-add" style="min-height:44px">הוספה לכרטיסיות</button>';
+      $('btn-insp-add').onclick = (e) => { queueForReview(entry.word); e.currentTarget.textContent = 'מחכה בכרטיסיות'; e.currentTarget.disabled = true; };
       const spk = $('btn-insp-speak');
       if (spk) spk.onclick = () => { if (window.ShirAmiramSpeech) window.ShirAmiramSpeech.speak(entry.word); };
     }); });
@@ -1089,16 +1112,38 @@
 
 
     // Quiz — content_v2 exam modes + Amiram Cloze, Restatement & Reading Simulators
-    let examType = 'cloze'; // 'cloze', 'restatement', or 'reading'
+    const EB = window.ShirAmiramExamBank;
+    const EU = window.ShirAmiramExamUI;
+    let examType = 'cloze'; // 'cloze', 'restatement', 'reading', 'new' or 'amirnet'
+    let newMode = 'lecture';
+    let BANK = null; // data/exam/practice_bank.json
+    let bankFailed = false;
+    let quizOpened = false;
+    let quizResults = [];
+    let quizGiven = [];
     let restatementMode = 'mixed_15';
     let readingMode = 'all';
     let activeReadingPassage = null;
-    let quizMode = 'quick';
+    // The placement test comes first; once done, practice opens at the level it found.
+    const placed = EB.loadPlacement();
+    let quizMode = placed ? 'amiram-' + placed.level.charAt(0).toLowerCase() : 'quick';
     let quizPool = [];
     let quizIndex = 0;
     let score = 0;
 
+    // Late data may redraw the quiz only while the learner has not answered anything in it.
+    function refreshQuiz(needsData) {
+      if (quizOpened && needsData && !quizResults.length) renderQuiz();
+    }
     if (window.fetch) {
+      fetch('data/exam/practice_bank.json')
+        .then(res => { if (!res.ok) throw new Error('bank ' + res.status); return res.json(); })
+        .then(data => { BANK = data; }, () => { bankFailed = true; })
+        .then(() => {
+          refreshQuiz(examType === 'new' || examType === 'amirnet' || (examType === 'cloze' && quizMode !== 'full'));
+          if (window.refreshEstimate) window.refreshEstimate();
+        });
+
       fetch('data/imports/amiram_vocab_full.json')
         .then(res => res.json())
         .then(data => {
@@ -1114,7 +1159,7 @@
         .then(data => {
           if (Array.isArray(data)) {
             AMIRAM_RESTATEMENTS = data;
-            if (examType === 'restatement') renderQuiz();
+            refreshQuiz(examType === 'restatement');
           }
         })
         .catch(() => {});
@@ -1124,7 +1169,7 @@
         .then(data => {
           if (Array.isArray(data)) {
             AMIRAM_READING_PASSAGES = data;
-            if (examType === 'reading') renderQuiz();
+            refreshQuiz(examType === 'reading');
           }
         })
         .catch(() => {});
@@ -1138,7 +1183,7 @@
       const levelNames = {
         'A_foundational': 'רמה A (בסיס)',
         'B_intermediate': 'רמה B (ביניים)',
-        'C_advanced': 'רמה C (פטור)'
+        'C_advanced': 'רמה C (מתקדם)'
       };
       $('rc-level-badge').textContent = levelNames[passage.level] || passage.level;
       $('rc-topic-badge').textContent = passage.topic || 'Academic Reading';
@@ -1195,7 +1240,7 @@
 
     function setExamType(type) {
       examType = type;
-      ['cloze', 'restatement', 'reading', 'amirnet'].forEach(t => {
+      ['cloze', 'restatement', 'reading', 'new', 'amirnet'].forEach(t => {
         const b = $('exam-type-' + t);
         if (!b) return;
         b.setAttribute('aria-pressed', String(type === t));
@@ -1203,6 +1248,7 @@
       if ($('amirnet-bar')) $('amirnet-bar').classList.toggle('hidden', type !== 'amirnet');
 
       $('cloze-mode-bar').classList.toggle('hidden', type !== 'cloze');
+      $('new-mode-bar').classList.toggle('hidden', type !== 'new');
       $('restatement-mode-bar').classList.toggle('hidden', type !== 'restatement');
       if ($('reading-mode-bar')) $('reading-mode-bar').classList.toggle('hidden', type !== 'reading');
       if ($('reading-passage-container')) $('reading-passage-container').classList.toggle('hidden', type !== 'reading');
@@ -1213,6 +1259,13 @@
     if ($('exam-type-restatement')) $('exam-type-restatement').addEventListener('click', () => setExamType('restatement'));
     if ($('exam-type-reading')) $('exam-type-reading').addEventListener('click', () => setExamType('reading'));
     if ($('exam-type-amirnet')) $('exam-type-amirnet').addEventListener('click', () => setExamType('amirnet'));
+    $('exam-type-new').addEventListener('click', () => setExamType('new'));
+    const NEW_MODES = ['lecture', 'continuation', 'word_formation', 'grammar', 'writing'];
+    NEW_MODES.forEach(mode => $('new-mode-' + mode).addEventListener('click', () => {
+      newMode = mode;
+      NEW_MODES.forEach(m => $('new-mode-' + m).setAttribute('aria-pressed', String(m === mode)));
+      renderQuiz();
+    }));
 
     function setReadingMode(mode) {
       readingMode = mode;
@@ -1242,15 +1295,20 @@
     if ($('restatement-mode-b')) $('restatement-mode-b').addEventListener('click', () => setRestatementMode('B'));
     if ($('restatement-mode-c')) $('restatement-mode-c').addEventListener('click', () => setRestatementMode('C'));
 
-    function setQuizMode(mode) {
-      quizMode = mode;
+    function paintQuizMode() {
       const modes = ['quick', 'full', 'amiram-mix', 'amiram-a', 'amiram-b', 'amiram-c'];
       modes.forEach(m => {
         const el = $('quiz-mode-' + m);
         if (el) el.setAttribute('aria-pressed', String(quizMode === m));
       });
-      renderQuiz();
     }
+    function setQuizMode(mode) {
+      quizMode = mode;
+      paintQuizMode();
+      if (examType !== 'cloze') setExamType('cloze');
+      else renderQuiz();
+    }
+    paintQuizMode();
     $('quiz-mode-quick').addEventListener('click', () => setQuizMode('quick'));
     $('quiz-mode-full').addEventListener('click', () => setQuizMode('full'));
     if ($('quiz-mode-amiram-mix')) $('quiz-mode-amiram-mix').addEventListener('click', () => setQuizMode('amiram-mix'));
@@ -1258,78 +1316,31 @@
     if ($('quiz-mode-amiram-b')) $('quiz-mode-amiram-b').addEventListener('click', () => setQuizMode('amiram-b'));
     if ($('quiz-mode-amiram-c')) $('quiz-mode-amiram-c').addEventListener('click', () => setQuizMode('amiram-c'));
 
-    // Timed Amirnet chapters (src/amirnet_timed.js): each chapter has its own clock, no carry-over.
-    let amirnetExam = null, amirnetSec = -1, amirnetStart = 0, amirnetTimer = 0, amirnetRight = [];
-    function amirnetPool() {
-      const AM = window.ShirAmiramAmirnet;
-      if (!AM || !window.ShirAmiramExam || !Array.isArray(AMIRAM_VOCAB)) return [];
-      try {
-        amirnetExam = AM.buildExam({
-          cloze: AMIRAM_VOCAB.filter(w => w && w.word && w.sample_sentence),
-          restatement: AMIRAM_RESTATEMENTS,
-          reading: AMIRAM_READING_PASSAGES
-        }, { mapCloze: w => window.ShirAmiramExam.buildQuestion(w, AMIRAM_VOCAB) });
-      } catch (e) { amirnetExam = null; return []; }
-      return amirnetExam.questions;
+    // Sentence completion: the app's own exam-level sentences plus a sentence for each of the 300 words.
+    function clozeSources() {
+      const words = (Array.isArray(AMIRAM_VOCAB) ? AMIRAM_VOCAB : []).filter(w => w && w.word && w.sample_sentence);
+      return { bank: BANK ? BANK.cloze : [], words: words };
     }
-    function amirnetShow(i) {
-      if (!amirnetExam) return;
-      const k = window.ShirAmiramAmirnet.sectionIndexOf(amirnetExam, i);
-      if (k < 0 || k === amirnetSec) return;
-      amirnetSec = k;
-      amirnetStart = Date.now();
-      const sec = amirnetExam.sections[k];
-      $('amirnet-section').textContent = 'פרק ' + (k + 1) + ' מתוך ' + amirnetExam.sections.length + ': ' + sec.nameHe;
-      $('reading-passage-container').classList.toggle('hidden', !sec.passage);
-      if (sec.passage) renderReadingPassage(sec.passage);
-      amirnetTick();
+    function clozeRound(level, n) {
+      const src = clozeSources();
+      const own = EB.pickFresh('cloze', EB.ofLevel(src.bank, level), Math.ceil(n * 0.4));
+      const words = EB.pickFresh('word', EB.ofLevel(src.words, level), n - own.length);
+      return own.map(q => EB.prepare(q)).concat(words.map(w => window.ShirAmiramExam.buildQuestion(w, src.words)));
     }
-    function amirnetGo(i) {
-      const cur = $('quiz-container').querySelector('.quiz-q:not(.hidden)');
-      const next = $('quiz-container').querySelector('[data-q-index="' + i + '"]');
-      if (!next) return amirnetFinish();
-      if (cur) cur.classList.add('hidden');
-      next.classList.remove('hidden');
-      quizIndex = i;
-      quizShownAt = Date.now();
-      updateQuizProgress();
-      amirnetShow(i);
-      // Keep keyboard focus in the exam: the answered option is now hidden.
-      const first = next.querySelector('.quiz-opt');
-      if (first) first.focus({ preventScroll: true });
+    // Which list an answered question came from, so the next round brings what was not met yet.
+    function seenKind(item) {
+      if (item.source_sentence) return 'restatement';
+      if (examType === 'new') return newMode;
+      if (quizMode === 'full') return 'warmup';
+      return /^sc/.test(String(item.id)) ? 'cloze' : 'word';
     }
-    function amirnetTick() {
-      if (!amirnetExam || amirnetSec < 0) return;
-      const AM = window.ShirAmiramAmirnet;
-      const sec = amirnetExam.sections[amirnetSec];
-      const left = AM.remainingSec(sec, amirnetStart, Date.now());
-      $('amirnet-clock').textContent = AM.formatClock(left);
-      if (left === 0) amirnetGo(sec.start + sec.questions.length);
-    }
-    function amirnetFinish() {
-      clearInterval(amirnetTimer);
-      if (!amirnetExam) return;
-      const g = window.ShirAmiramAmirnet.grade(amirnetExam, amirnetRight);
-      amirnetSec = -1;
-      $('quiz-container').innerHTML = '<div class="quiz-done"><p>סיום הסימולציה: ' + g.correct + ' מתוך ' + g.total + ' נכונות, ציון תרגול משוער ' + g.practiceScore + '</p>'
-        + g.perSection.map((p, k) => '<p class="quiz-done-part">פרק ' + (k + 1) + ' (' + esc(p.nameHe) + '): ' + p.correct + '/' + p.total + '</p>').join('')
-        + '<p class="quiz-done-note">הערכה לתרגול בלבד, לא ציון אמירנט רשמי.</p></div>';
-      $('amirnet-clock').textContent = '';
-      $('quiz-score').textContent = String(g.correct);
-      $('quiz-score').parentElement.classList.remove('hidden');
-      $('reading-passage-container').classList.add('hidden');
-    }
-
     function pickQuizPool() {
-      if (examType === 'amirnet') return amirnetPool();
+      if (examType === 'new') return EB.pickFresh('grammar', BANK ? BANK.grammar : [], 8).map(q => EB.prepare(q));
       if (examType === 'reading') {
         if (Array.isArray(AMIRAM_READING_PASSAGES) && AMIRAM_READING_PASSAGES.length > 0) {
-          let pool = AMIRAM_READING_PASSAGES;
-          if (readingMode !== 'all') {
-            pool = AMIRAM_READING_PASSAGES.filter(p => p.level === readingMode);
-          }
+          const pool = AMIRAM_READING_PASSAGES.filter(p => readingMode === 'all' || p.level === readingMode);
           if (pool.length > 0) {
-            activeReadingPassage = pool[0];
+            activeReadingPassage = EB.pickFresh('reading', pool, 1)[0];
             renderReadingPassage(activeReadingPassage);
             return activeReadingPassage.questions || [];
           }
@@ -1337,41 +1348,71 @@
       }
       if (examType === 'restatement') {
         if (window.ShirAmiramRestatements && Array.isArray(AMIRAM_RESTATEMENTS) && AMIRAM_RESTATEMENTS.length > 0) {
-          return window.ShirAmiramRestatements.createSession(AMIRAM_RESTATEMENTS, { mode: restatementMode });
+          return window.ShirAmiramRestatements.createSession(EB.pickFresh('restatement', AMIRAM_RESTATEMENTS), { mode: restatementMode });
         }
       }
-      if (window.ShirAmiramExam && Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) {
-        if (quizMode === 'amiram-mix') return window.ShirAmiramExam.createExam(AMIRAM_VOCAB, 'mixed_25');
-        if (quizMode === 'amiram-a') return window.ShirAmiramExam.createExam(AMIRAM_VOCAB, 'A', 20);
-        if (quizMode === 'amiram-b') return window.ShirAmiramExam.createExam(AMIRAM_VOCAB, 'B', 20);
-        if (quizMode === 'amiram-c') return window.ShirAmiramExam.createExam(AMIRAM_VOCAB, 'C', 20);
+      if (quizMode !== 'full' && window.ShirAmiramExam && Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) {
+        if (quizMode === 'quick') {
+          const src = clozeSources();
+          const cloze = src.bank.length ? src.bank : EB.shuffle(src.words).map(w => window.ShirAmiramExam.buildQuestion(w, src.words));
+          return EB.buildPlacement({ cloze: cloze, restatements: AMIRAM_RESTATEMENTS });
+        }
+        if (quizMode === 'amiram-a') return EB.shuffle(clozeRound('A_foundational', 20));
+        if (quizMode === 'amiram-b') return EB.shuffle(clozeRound('B_intermediate', 20));
+        if (quizMode === 'amiram-c') return EB.shuffle(clozeRound('C_advanced', 20));
+        return EB.shuffle([].concat(clozeRound('A_foundational', 5), clozeRound('B_intermediate', 10), clozeRound('C_advanced', 10)));
       }
       const all = (CONTENT && Array.isArray(CONTENT.questions) && CONTENT.questions.length)
         ? CONTENT.questions.slice().sort((a, b) => a.id - b.id)
         : (A.QUIZ || []).map((q, i) => ({ id: i + 1, question: q.q, options: q.opts, answer: q.a, explanation: '', word: q.a }));
-      if (quizMode === 'full' || all.length <= 10) return all.slice(0, 50);
-      const start = (Date.now() / 60000 | 0) % Math.max(1, all.length - 9);
-      const out = all.slice(start, start + 10);
-      if (out.length < 10) out.push(...all.slice(0, 10 - out.length));
-      return out.slice(0, 10);
+      return all.slice(0, 50);
     }
+    // What src/exam_ui.js may use from this page.
+    // The review pile gets every missed word, and every word the learner adds from a song.
+    const SRSX = window.ShirAmiramSRS;
+    let reviewChanged = false;
+    SRSX.saveState(SRSX.tidyKeys(SRSX.loadState(), AMIRAM_VOCAB));
+    function reviewExtras() {
+      return EB.reviewWords((CONTENT ? CONTENT.words : []).concat(A.VOCAB), BANK ? BANK.cloze : []);
+    }
+    function queueForReview(word, missed) {
+      if (!word) return;
+      SRSX.saveState(SRSX.queueWord(SRSX.loadState(), SRSX.cardKey(word, AMIRAM_VOCAB), { missed: missed }));
+      reviewChanged = true;
+    }
+    const examContext = {
+      bank: () => BANK,
+      failed: () => bankFailed,
+      sources: () => ({ restatements: AMIRAM_RESTATEMENTS, passages: AMIRAM_READING_PASSAGES }),
+      vocab: () => AMIRAM_VOCAB,
+      progress: showProgress,
+      renderPassage: renderReadingPassage,
+      bar: (text, clock) => { $('amirnet-section').textContent = text; $('amirnet-clock').textContent = clock; $('amirnet-bar').classList.toggle('hidden', !text); },
+      record: (item, type, right, i) => { if (typeof window.recordQuizAttempt === 'function') window.recordQuizAttempt(A.quizCardKey(item, type, AMIRAM_VOCAB, i), right); },
+      setScreen: (o) => { $('quiz-score').parentElement.classList.toggle('hidden', !o.score); $('quiz-reset').classList.toggle('hidden', !o.reset); }
+    };
     function updateQuizProgress() {
       const y = quizPool.length;
-      const x = y ? Math.min(quizIndex + 1, y) : 0;
-      $('quiz-progress').textContent = 'שאלה ' + x + ' מתוך ' + y;
+      showProgress(y ? Math.min(quizIndex + 1, y) : 0, y);
+    }
+    function showProgress(x, y) {
+      $('quiz-progress').textContent = y ? 'שאלה ' + x + ' מתוך ' + y : '';
       const fill = $('quiz-bar-fill');
       if (fill) fill.style.width = (y ? Math.round(x / y * 100) : 0) + '%';
     }
     function renderQuiz() {
-      clearInterval(amirnetTimer);
-      amirnetExam = null; amirnetSec = -1; amirnetRight = [];
+      EU.stop();
       score = 0;
+      quizResults = [];
+      quizGiven = [];
+      if (EU.handles(examType, newMode)) { quizPool = []; EU.start(examContext, examType, newMode); return; }
+      const wantsBank = examType === 'new' || (examType === 'cloze' && quizMode !== 'full');
+      if (wantsBank && !BANK && !bankFailed) { quizPool = []; showProgress(0, 0); $('quiz-container').textContent = 'טוען את השאלות…'; return; }
       quizPool = pickQuizPool();
       quizIndex = 0;
       quizShownAt = Date.now();
       $('quiz-score').textContent = '0';
-      // The timed exam marks nothing until it ends, so a running "0" would be wrong.
-      $('quiz-score').parentElement.classList.toggle('hidden', examType === 'amirnet');
+      examContext.setScreen({ score: true, reset: true });
       $('quiz-next').classList.add('hidden');
       $('quiz-total').textContent = String(quizPool.length);
       $('quiz-container').innerHTML = '';
@@ -1397,7 +1438,9 @@
         spkBtn.textContent = '🔊 השמע';
         spkBtn.onclick = (e) => {
           e.stopPropagation();
-          if (window.ShirAmiramSpeech) window.ShirAmiramSpeech.speak(item.source_sentence || item.question || item.q);
+          // Before the answer the gap is read as "blank"; after it, the full sentence is heard.
+          const text = item.source_sentence || item.question || item.q;
+          if (window.ShirAmiramSpeech) window.ShirAmiramSpeech.speak(text.replace(/_{2,}/, i in quizResults ? item.answer : 'blank'));
         };
         headerBox.appendChild(spkBtn);
         div.appendChild(headerBox);
@@ -1429,7 +1472,7 @@
         fb.className = 'quiz-fb';
         fb.setAttribute('aria-live', 'polite');
         const optsBox = document.createElement('div');
-        optsBox.className = 'quiz-opts';
+        optsBox.className = 'quiz-opts' + (EU.longOptions(item.options || item.opts || []) ? ' is-long' : '');
         div.appendChild(optsBox);
 
         const opts = item.options || item.opts || [];
@@ -1461,20 +1504,14 @@
               fb.textContent = right ? '✅ נכון!' : '❌ לא נכון. התשובה היא: ' + answer;
             }
 
-            const sim = examType === 'amirnet';
-            if (window.ShirAmiramQuizInsights) ShirAmiramQuizInsights.onAnswer(item, optText, answer, right, sim ? null : fb);
-            if (sim) {
-              amirnetRight[i] = right;
-              div.querySelectorAll('.quiz-opt').forEach((b) => { b.disabled = true; });
-              btn.classList.add('selected');
-              fb.textContent = 'התשובה נשמרה';
-              if (typeof window.recordQuizAttempt === 'function') {
-                window.recordQuizAttempt(A.quizCardKey(item, amirnetExam.sections[amirnetSec].type, AMIRAM_VOCAB, i), right);
-              }
-              setTimeout(() => { if (amirnetExam && quizIndex === i) amirnetGo(i + 1); }, 400);
-              return;
-            }
+            if (window.ShirAmiramQuizInsights) ShirAmiramQuizInsights.onAnswer(item, optText, answer, right, fb);
+            quizResults[i] = right;
+            quizGiven[i] = optText;
+            if (examType === 'reading') EB.markSeen('reading', activeReadingPassage.id);
+            else EB.markSeen(seenKind(item), item.id);
             btn.classList.add('selected', right ? 'is-right' : 'is-wrong');
+            // After a mistake the right option is marked too.
+            opts.forEach((o, k) => { if (typeof o === 'object' ? o.is_correct : typeof item.correct_index === 'number' ? k === item.correct_index : String(o) === String(answer)) optsBox.children[k].classList.add('is-right'); });
             fb.dataset.result = right ? 'ok' : 'bad';
             fb.className = 'quiz-fb';
             const answerMs = Date.now() - quizShownAt;
@@ -1484,6 +1521,8 @@
             confChip.dataset.tone = conf.badgeColor;
             confChip.textContent = conf.badgeLabel + ' · ' + (answerMs / 1000).toFixed(1) + ' שנ׳';
             fb.appendChild(confChip);
+            const gloss = EU.glossary(item);
+            if (gloss) fb.appendChild(gloss);
             $('quiz-explanation').textContent = explanation;
             if (right) score++;
             $('quiz-score').textContent = String(score);
@@ -1494,11 +1533,17 @@
             quizIndex = i;
             updateQuizProgress();
             const next = $('quiz-container').querySelector('[data-q-index="' + (i + 1) + '"]');
-            if (next) {
+            {
               // The explanation stays until the learner moves on.
               const nextBtn = $('quiz-next');
+              nextBtn.textContent = next ? 'לשאלה הבאה' : 'לסיכום';
               nextBtn.onclick = () => {
                 nextBtn.classList.add('hidden');
+                if (!next) {
+                  $('quiz-explanation').textContent = '';
+                  EU.summary(examContext, { items: quizPool, results: quizResults, given: quizGiven, again: renderQuiz, placement: examType === 'cloze' && quizMode === 'quick' });
+                  return;
+                }
                 div.classList.add('hidden');
                 next.classList.remove('hidden');
                 quizIndex = i + 1;
@@ -1517,14 +1562,13 @@
         div.appendChild(fb);
         $('quiz-container').appendChild(div);
       });
-      if (examType === 'amirnet') {
-        if (!amirnetExam) { $('quiz-container').textContent = 'אין מספיק שאלות לסימולציה כרגע.'; return; }
-        amirnetShow(0);
-        amirnetTimer = setInterval(amirnetTick, 1000);
-      }
     }
+    // The first round is built when the screen first opens. Leaving the screen pauses a playing clip.
+    window.ShirAmiramQuizTab = (id) => {
+      if (id !== 'quiz') EU.pause();
+      else if (!quizOpened) { quizOpened = true; renderQuiz(); }
+    };
     $('quiz-reset').addEventListener('click', renderQuiz);
-    renderQuiz();
 
 
     function renderSongs() {
@@ -1737,17 +1781,15 @@
               + '<div><strong dir="ltr">' + esc(word) + '</strong> – <span>' + esc(he) + '</span>'
               + '<p>' + esc(def) + '</p></div>'
               + '<div class="tele-word-tools">'
-              + '<button type="button" id="btn-add-word-srs" style="min-height:44px">➕ הוסף ל-SRS</button>'
+              + '<button type="button" id="btn-add-word-srs" style="min-height:44px">הוספה לכרטיסיות</button>'
               + '<button type="button" id="btn-speak-inspected" style="min-height:44px;min-width:44px">🔊</button>'
               + '</div></div>';
 
             const addSrsBtn = $('btn-add-word-srs');
             if (addSrsBtn && window.ShirAmiramSRS) {
               addSrsBtn.onclick = () => {
-                const srsState = window.ShirAmiramSRS.loadState();
-                srsState.cards[word] = srsState.cards[word] || window.ShirAmiramSRS.initProgress(word);
-                window.ShirAmiramSRS.saveState(srsState);
-                addSrsBtn.textContent = 'התווסף!';
+                queueForReview(word);
+                addSrsBtn.textContent = 'מחכה בכרטיסיות';
                 addSrsBtn.disabled = true;
               };
             }
@@ -1787,7 +1829,7 @@
       try { steps[i](); } catch (e) { contentFailed(); return; }
       if (i + 1 < steps.length) setTimeout(() => fillFromContent(steps, i + 1), 0);
     }
-    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => { if (typeof renderQuiz==='function') renderQuiz(); }], 0), 0); }).catch(contentFailed);
+    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => refreshQuiz(examType === 'cloze' && quizMode === 'full')], 0), 0); }).catch(contentFailed);
     $('btn-recommend').addEventListener('click', renderSongs);
     $('btn-suno').addEventListener('click', ()=>{
       const targets=$('target-words').value.split(',').map(s=>s.trim().toLowerCase()).filter(Boolean);
@@ -1938,7 +1980,7 @@
         
         $('srs-counter').textContent = 'כרטיסייה ' + (srsIndex + 1) + ' מתוך ' + total;
         $('srs-box-badge').textContent = 'קופסה ' + (prog.box || 1) + ' מתוך ' + MAX_BOX + retentionLabel(prog);
-        $('srs-card-level').textContent = card.level ? ('רמה ' + card.level.replace('A_foundational', 'A').replace('B_intermediate', 'B').replace('C_advanced', 'C')) : 'רמה A';
+        $('srs-card-level').textContent = card.level ? ('רמה ' + card.level.replace('A_foundational', 'A').replace('B_intermediate', 'B').replace('C_advanced', 'C')) : 'מתוך שיר';
         // Active recall: the front shows the Hebrew meaning, and the word is typed before the card is turned.
         const wordEl = $('srs-card-word');
         if (recallMode) {
@@ -1969,7 +2011,10 @@
 
       function startSrsSession() {
         srsState = SRS.loadState(); // the word game may have rated cards since
-        const pool = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : (CONTENT ? CONTENT.words : A.VOCAB);
+        const words = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : (CONTENT ? CONTENT.words : A.VOCAB);
+        const placement = EB.loadPlacement();
+        const pool = SRS.reviewPool(words, reviewExtras(), srsState.cards, placement && placement.level);
+        reviewChanged = false;
         srsSession = SRS.createSession(pool, srsState.cards, {
           level: srsLevel === 'all' ? undefined : srsLevel,
           batchSize: 15
@@ -2042,7 +2087,7 @@
       const flashTabBtn = document.querySelector('[data-tab="flashcards"]');
       if (flashTabBtn) {
         flashTabBtn.addEventListener('click', () => {
-          if (!srsSession.length) startSrsSession();
+          if (!srsSession.length || reviewChanged) startSrsSession();
         });
       }
     })();
@@ -2059,6 +2104,7 @@
         AN.saveAnalyticsState(state);
         if (window.ShirAmiramProgressUI) window.ShirAmiramProgressUI.onAnswer(isRight);
         if (!isRight && window.ShirAmiramAliasUI) window.ShirAmiramAliasUI.noteMistake(cardId);
+        if (!isRight) queueForReview(EB.wordOfCard(cardId, AMIRAM_VOCAB, BANK ? BANK.cloze : []), true);
         renderDashboard();
       };
 
@@ -2110,6 +2156,10 @@
 
         const scoreRes = AN.calculateAmiramScore(state, pool);
         const view = A.amiramScoreView(scoreRes, AN.estimateCefr(scoreRes.score), Object.keys(state.cards).length);
+        // The number shown comes from the level of the questions answered, not from streaks or coverage.
+        Object.assign(view, EB.estimateView(EB.estimateFromAttempts(state.attempts, {
+          vocab: AMIRAM_VOCAB, cloze: BANK ? BANK.cloze : [], restatements: AMIRAM_RESTATEMENTS, passages: AMIRAM_READING_PASSAGES
+        })));
         const mastery = AN.summarizeMastery(pool, state.cards);
         const weakWords = AN.buildReviewQueue(state, pool, 6);
         lastSnapshot = {
@@ -2165,6 +2215,7 @@
       if (dashTabBtn) {
         dashTabBtn.addEventListener('click', renderDashboard);
       }
+      window.refreshEstimate = renderDashboard;
       renderDashboard();
     })();
 

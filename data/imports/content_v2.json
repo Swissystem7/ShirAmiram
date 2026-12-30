@@ -1534,10 +1534,10 @@
    "word": "peace",
    "question": "She found _____ while reading a quiet book.",
    "options": [
-    "comfort",
-    "acceptance",
-    "wisdom",
-    "peace"
+    "shoulder",
+    "peace",
+    "mountain",
+    "burden"
    ],
    "answer": "peace",
    "explanation": "שם עצם: תחושה של שלווה"
@@ -1550,9 +1550,9 @@
    "question": "A warm blanket gives me great _____ on cold nights.",
    "options": [
     "wisdom",
-    "calm",
+    "justice",
     "comfort",
-    "acceptance"
+    "distance"
    ],
    "answer": "comfort",
    "explanation": "שם עצם: תחושת רגיעה ונוחות"
@@ -1564,10 +1564,10 @@
    "word": "acceptance",
    "question": "His _____ of the result helped the team move forward.",
    "options": [
-    "memory",
-    "acceptance",
-    "wisdom",
-    "calm"
+    "beauty",
+    "friendship",
+    "morning",
+    "acceptance"
    ],
    "answer": "acceptance",
    "explanation": "שם עצם: קבלת מצב ללא התנגדות"
@@ -1580,9 +1580,9 @@
    "question": "Grandparents often share _____ from their long lives.",
    "options": [
     "wisdom",
-    "calm",
-    "memory",
-    "regret"
+    "distance",
+    "sky",
+    "doorstep"
    ],
    "answer": "wisdom",
    "explanation": "שם עצם: ידע עמוק וניסיון"
@@ -1594,10 +1594,10 @@
    "word": "calm",
    "question": "She stayed _____ even when the traffic was terrible.",
    "options": [
-    "memory",
-    "regret",
-    "time",
-    "calm"
+    "heavy",
+    "calm",
+    "empty",
+    "tall"
    ],
    "answer": "calm",
    "explanation": "שם תואר: מצב של שלווה פנימית"
@@ -1609,10 +1609,10 @@
    "word": "memory",
    "question": "My _____ of the trip is still vivid after years.",
    "options": [
-    "time",
-    "change",
+    "doorstep",
+    "freedom",
     "memory",
-    "regret"
+    "shoulder"
    ],
    "answer": "memory",
    "explanation": "שם עצם: תזכורת מהעבר"
@@ -1669,10 +1669,10 @@
    "word": "reflection",
    "question": "Morning _____ helps me set daily goals.",
    "options": [
-    "encourage",
-    "journey",
+    "noise",
+    "distance",
     "reflection",
-    "support"
+    "valley"
    ],
    "answer": "reflection",
    "explanation": "שם עצם: מחשבה על אירועים"
@@ -1684,10 +1684,10 @@
    "word": "support",
    "question": "Friends offer _____ during tough times.",
    "options": [
-    "hope",
-    "support",
-    "encourage",
-    "journey"
+    "noise",
+    "distance",
+    "regret",
+    "support"
    ],
    "answer": "support",
    "explanation": "שם עצם: עזרה או חיזוק"
@@ -1700,9 +1700,9 @@
    "question": "Teachers _____ students to ask questions.",
    "options": [
     "encourage",
-    "journey",
-    "hope",
-    "dream"
+    "borrow",
+    "climb",
+    "paint"
    ],
    "answer": "encourage",
    "explanation": "פועל: לתת מוטיבציה למישהו"
@@ -1714,10 +1714,10 @@
    "word": "journey",
    "question": "Life is a _____ full of unexpected turns.",
    "options": [
-    "hope",
-    "dream",
-    "future",
-    "journey"
+    "shoulder",
+    "journey",
+    "doorstep",
+    "blanket"
    ],
    "answer": "journey",
    "explanation": "שם עצם: תהליך של תנועה או שינוי"
@@ -1729,10 +1729,10 @@
    "word": "hope",
    "question": "She held onto _____ despite the challenges.",
    "options": [
-    "future",
-    "unity",
+    "furniture",
+    "distance",
     "hope",
-    "dream"
+    "weather"
    ],
    "answer": "hope",
    "explanation": "שם עצם: ציפייה חיובית לעתיד"
@@ -1744,10 +1744,10 @@
    "word": "dream",
    "question": "Her _____ is to become a marine biologist.",
    "options": [
-    "possibility",
-    "dream",
-    "future",
-    "unity"
+    "shoulder",
+    "valley",
+    "noise",
+    "dream"
    ],
    "answer": "dream",
    "explanation": "שם עצם: חזון או משאלת לב"
@@ -1789,10 +1789,10 @@
    "word": "possibility",
    "question": "There is always a _____ of improvement.",
    "options": [
-    "answer",
-    "freedom",
+    "shoulder",
+    "blanket",
     "possibility",
-    "question"
+    "mountain"
    ],
    "answer": "possibility",
    "explanation": "שם עצם: אפשרות של תוצאה"
@@ -1849,10 +1849,10 @@
    "word": "justice",
    "question": "The court strives to deliver _____ for all.",
    "options": [
+    "weather",
+    "noise",
     "justice",
-    "freedom",
-    "joy",
-    "beauty"
+    "furniture"
    ],
    "answer": "justice",
    "explanation": "שם עצם: התנהגות נכונה והוגנת"
@@ -1864,10 +1864,10 @@
    "word": "beauty",
    "question": "The sunrise revealed the _____ of the mountains.",
    "options": [
-    "beauty",
-    "sky",
-    "nature",
-    "joy"
+    "friendship",
+    "budget",
+    "answer",
+    "beauty"
    ],
    "answer": "beauty",
    "explanation": "שם עצם: תכונה של משהו מרהיב"
@@ -1880,9 +1880,9 @@
    "question": "We should protect _____ for future generations.",
    "options": [
     "nature",
-    "beauty",
-    "sky",
-    "emotion"
+    "noise",
+    "regret",
+    "worry"
    ],
    "answer": "nature",
    "explanation": "שם עצם: העולם הטבעי סביבנו"
@@ -1894,10 +1894,10 @@
    "word": "joy",
    "question": "Children's laughter brings pure _____.",
    "options": [
+    "distance",
     "joy",
-    "praise",
-    "faith",
-    "song"
+    "danger",
+    "regret"
    ],
    "answer": "joy",
    "explanation": "שם עצם: תחושת אושר עמוקה"
@@ -1909,10 +1909,10 @@
    "word": "sky",
    "question": "The _____ turned pink at sunset.",
    "options": [
+    "silence",
+    "question",
     "sky",
-    "nature",
-    "beauty",
-    "emotion"
+    "memory"
    ],
    "answer": "sky",
    "explanation": "שם עצם: המרחב מעל פני האדמה"
@@ -1922,12 +1922,12 @@
    "song_id": 8,
    "word_id": "praise",
    "word": "praise",
-   "question": "The audience gave loud _____ to the performer.",
+   "question": "The critics gave high _____ to the performer.",
    "options": [
-    "praise",
-    "joy",
-    "faith",
-    "song"
+    "distance",
+    "doorstep",
+    "valley",
+    "praise"
    ],
    "answer": "praise",
    "explanation": "שם עצם: הבעת הערכה"
@@ -1982,12 +1982,12 @@
    "song_id": 8,
    "word_id": "silence",
    "word": "silence",
-   "question": "A moment of _____ followed the announcement, as everyone absorbed what had just been said.",
+   "question": "A moment of _____ followed the announcement; nobody said a word.",
    "options": [
-    "silence",
     "noise",
     "chaos",
-    "conversation"
+    "furniture",
+    "silence"
    ],
    "answer": "silence",
    "explanation": "שם עצם: חוסר קול או רעש"
@@ -2001,8 +2001,8 @@
    "options": [
     "escape",
     "entrance",
-    "entry",
-    "exit"
+    "answer",
+    "increase"
    ],
    "answer": "escape",
    "explanation": "שם עצם: יציאה ממצב קושי"
@@ -2014,10 +2014,10 @@
    "word": "friendship",
    "question": "Their _____ lasted through many years, despite the challenges they faced.",
    "options": [
+    "doorstep",
     "friendship",
-    "rivalry",
-    "competition",
-    "conflict"
+    "blanket",
+    "noise"
    ],
    "answer": "friendship",
    "explanation": "שם עצם: קשר קרוב בין אנשים"
@@ -2060,9 +2060,9 @@
    "question": "Please do not _____ against the wet paint on the wall.",
    "options": [
     "lean",
-    "stand",
-    "sit",
-    "walk"
+    "listen",
+    "drive",
+    "arrive"
    ],
    "answer": "lean",
    "explanation": "פועל: להישען על משהו לתמיכה"
@@ -2089,10 +2089,10 @@
    "word": "shoulder",
    "question": "He carried the heavy backpack on his right _____.",
    "options": [
+    "knee",
+    "eye",
     "shoulder",
-    "arm",
-    "head",
-    "hand"
+    "foot"
    ],
    "answer": "shoulder",
    "explanation": "שם עצם: המפרק המחבר את הזרוע לגוף"
@@ -2104,10 +2104,10 @@
    "word": "burden",
    "question": "Sharing your problems can help lighten the emotional _____.",
    "options": [
-    "burden",
-    "weight",
-    "load",
-    "responsibility"
+    "silence",
+    "holiday",
+    "friendship",
+    "burden"
    ],
    "answer": "burden",
    "explanation": "שם עצם: משא כבד או אחריות קשה"
@@ -2134,10 +2134,10 @@
    "word": "mountain",
    "question": "The _____ peak was covered in white snow.",
    "options": [
-    "hill",
-    "valley",
+    "river",
     "mountain",
-    "forest"
+    "street",
+    "ocean"
    ],
    "answer": "mountain",
    "explanation": "שם עצם: גבעה גבוהה מאוד"
@@ -2149,10 +2149,10 @@
    "word": "enough",
    "question": "I have had _____ food for one meal.",
    "options": [
-    "little",
-    "more",
+    "many",
+    "few",
     "enough",
-    "less"
+    "strong"
    ],
    "answer": "enough",
    "explanation": "תואר/תואר הפועל: כמות מספקת לצרכים"
@@ -2164,10 +2164,10 @@
    "word": "valley",
    "question": "The river flows slowly through the green _____.",
    "options": [
-    "mountain",
+    "ocean",
+    "sky",
     "desert",
-    "valley",
-    "ocean"
+    "valley"
    ],
    "answer": "valley",
    "explanation": "שם עצם: שטח נמוך בין גבעות או הרים"
@@ -2179,10 +2179,10 @@
    "word": "reach",
    "question": "We hope to _____ the city before sunset.",
    "options": [
-    "leave",
-    "avoid",
     "reach",
-    "build"
+    "drink",
+    "borrow",
+    "teach"
    ],
    "answer": "reach",
    "explanation": "פועל: להגיע למקום מסוים"
@@ -2194,10 +2194,10 @@
    "word": "distance",
    "question": "The _____ between the two houses is very short.",
    "options": [
-    "road",
+    "weather",
     "distance",
-    "bridge",
-    "path"
+    "noise",
+    "friendship"
    ],
    "answer": "distance",
    "explanation": "שם עצם: המרווח שבין שתי נקודות"
@@ -2224,10 +2224,10 @@
    "word": "doorstep",
    "question": "I left the package right on your _____.",
    "options": [
-    "window",
-    "roof",
-    "doorstep",
-    "garden"
+    "holiday",
+    "voice",
+    "morning",
+    "doorstep"
    ],
    "answer": "doorstep",
    "explanation": "שם עצם: המדרגה שמחוץ לדלת"
@@ -2239,10 +2239,10 @@
    "word": "worry",
    "question": "There is no need to _____ about the test tomorrow.",
    "options": [
-    "think",
     "worry",
-    "sleep",
-    "eat"
+    "climb",
+    "drive",
+    "sing"
    ],
    "answer": "worry",
    "explanation": "פועל/שם עצם: להרגיש חרדה לגבי משהו"
@@ -2254,10 +2254,10 @@
    "word": "morning",
    "question": "I like to drink coffee in the _____.",
    "options": [
-    "evening",
-    "night",
+    "sky",
     "morning",
-    "afternoon"
+    "shoulder",
+    "budget"
    ],
    "answer": "morning",
    "explanation": "שם עצם: החלק המוקדם של היום"
@@ -2269,10 +2269,10 @@
    "word": "little",
    "question": "The _____ kitten was hiding under the sofa.",
    "options": [
-    "big",
-    "old",
+    "early",
+    "deep",
     "little",
-    "tall"
+    "wooden"
    ],
    "answer": "little",
    "explanation": "תואר: קטן בגודלו או בכמותו"
