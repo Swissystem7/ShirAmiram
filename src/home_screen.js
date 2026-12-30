@@ -329,8 +329,12 @@
 		var B = root.ShirAmiramExamBank;
 		var place = !counts.due && B && !B.loadPlacement();
 		if (place) $("home-due-label").textContent = "12 שאלות יראו מאיפה להתחיל";
-		$("home-practice").textContent = place ? "למבחן הרמה" : "בואו נתרגל";
-		$("home-practice").dataset.target = counts.due ? "flashcards" : place ? "quiz" : "practice";
+		// A round that was stopped in the middle comes before anything new.
+		var midway = B && B.latestRound();
+		if (midway) $("home-due-label").textContent = midway === "amirnet" ? "הסימולציה עדיין רצה" : "יש תרגול שעוד לא הסתיים";
+		if (midway) $("home-due").textContent = "";
+		$("home-practice").textContent = midway ? "להמשיך" : place ? "למבחן הרמה" : "בואו נתרגל";
+		$("home-practice").dataset.target = !midway && counts.due ? "flashcards" : midway || place ? "quiz" : "practice";
 	}
 
 	function renderProfile() {

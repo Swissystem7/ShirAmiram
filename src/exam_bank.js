@@ -69,6 +69,40 @@
     return (pool || []).filter(function (x) { return x && (x.level || x.difficulty) === level; });
   }
 
+  // ---------- A round in progress: closing or refreshing the page brings the learner back to it ----------
+  var ROUNDS_KEY = 'shiramiram:rounds:v1';
+  var ROUND_MAX = 5;
+  // A practice round waits a day. The exam clock runs while the page is closed, so an exam waits three hours.
+  function roundHours(name) { return name === 'amirnet' ? 3 : 24; }
+  function loadRounds(o) {
+    var now = o.now || Date.now();
+    var v = readJSON(ROUNDS_KEY, o.storage);
+    var out = {};
+    if (!v || typeof v !== 'object') return out;
+    Object.keys(v).forEach(function (name) {
+      var r = v[name];
+      if (r && r.data && now - r.at < roundHours(name) * 3600000) out[name] = r;
+    });
+    return out;
+  }
+  function newestRounds(all) { return Object.keys(all).sort(function (a, b) { return all[b].at - all[a].at; }); }
+  function saveRound(name, data, opts) {
+    var o = opts || {};
+    var all = loadRounds(o);
+    all[name] = { at: o.now || Date.now(), data: data };
+    newestRounds(all).slice(ROUND_MAX).forEach(function (old) { delete all[old]; });
+    return writeJSON(ROUNDS_KEY, all, o.storage);
+  }
+  function loadRound(name, opts) { var r = loadRounds(opts || {})[name]; return r ? r.data : null; }
+  function dropRound(name, opts) {
+    var o = opts || {};
+    var all = loadRounds(o);
+    delete all[name];
+    writeJSON(ROUNDS_KEY, all, o.storage);
+  }
+  /** Name of the round the learner was in last, or ''. */
+  function latestRound(opts) { return newestRounds(loadRounds(opts || {}))[0] || ''; }
+
   // ---------- Practice estimate on the 50-150 scale ----------
   /** answers: [{ level, correct }]. Returns null below `min` answers. */
   function estimate(answers, min) {
@@ -270,6 +304,7 @@
 
   return {
     reviewWords: reviewWords, wordOfCard: wordOfCard,
+    ROUNDS_KEY: ROUNDS_KEY, saveRound: saveRound, loadRound: loadRound, dropRound: dropRound, latestRound: latestRound,
     LEVELS: LEVELS, MIN_ANSWERS: MIN_ANSWERS, WRITING: WRITING, SEEN_KEY: SEEN_KEY, PLACEMENT_KEY: PLACEMENT_KEY,
     shuffle: shuffle, loadSeen: loadSeen, markSeen: markSeen, pickFresh: pickFresh, ofLevel: ofLevel,
     estimate: estimate, levelForScore: levelForScore, levelOfCard: levelOfCard, estimateFromAttempts: estimateFromAttempts, estimateView: estimateView, LEVEL_HE: LEVEL_HE,

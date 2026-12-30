@@ -275,8 +275,13 @@
   // ---------- Practice: the newer chapters ----------
   function practice(mode) {
     var K = ctx.bank();
+    var name = 'new:' + mode;
+    var saved = B.loadRound(name);
     var steps = [];
-    if (mode === 'lecture') {
+    ctx.setScreen({ score: false, reset: true });
+    if (saved) {
+      steps = saved.steps.map(function (s) { return { q: s.q, clip: saved.clips[s.clip], title: s.title, seen: s.seen }; });
+    } else if (mode === 'lecture') {
       var set = B.pickFresh('lecture', K.lectures, 1)[0];
       B.markSeen('lecture', set.id);
       set.clips.forEach(function (clip) {
@@ -287,9 +292,19 @@
     } else {
       B.pickFresh('word_formation', K.word_formation, 8).forEach(function (q) { steps.push({ q: q, seen: ['word_formation', q.id] }); });
     }
-    var results = [], given = [];
+    var results = saved ? saved.results : [], given = saved ? saved.given : [];
+    function keep(at) {
+      var clips = [];
+      B.saveRound(name, {
+        steps: steps.map(function (s) {
+          if (s.clip && clips.indexOf(s.clip) === -1) clips.push(s.clip);
+          return { q: s.q, clip: clips.indexOf(s.clip), title: s.title, seen: s.seen };
+        }), clips: clips, results: results, given: given, at: at
+      });
+    }
 
-    function show(i) {
+    // again: the question was answered before the page closed, so it is shown answered and not counted twice.
+    function show(i, again) {
       var step = steps[i], q = step.q, c = box();
       ctx.progress(i + 1, steps.length);
       var sound = null;
@@ -306,17 +321,18 @@
         fb.dataset.result = right ? 'ok' : 'bad';
         fb.textContent = message;
         fb.append(el('div', '', explanationOf(q)));
-        if (step.seen) B.markSeen(step.seen[0], step.seen[1]);
+        if (step.seen && !again) B.markSeen(step.seen[0], step.seen[1]);
         var lastOfClip = step.clip && (!steps[i + 1] || steps[i + 1].clip !== step.clip);
         if (sound && lastOfClip) sound.reveal();
-        ctx.record(q, 'new', right, i);
+        if (!again) { ctx.record(q, 'new', right, i); keep(i); }
         var next = $('quiz-next');
         next.textContent = i + 1 < steps.length ? 'לשאלה הבאה' : 'לסיכום';
         next.classList.remove('hidden');
         next.onclick = function () {
           next.classList.add('hidden');
-          if (i + 1 < steps.length) show(i + 1);
-          else practiceSummary({ items: steps.map(function (s) { return s.q; }), results: results, given: given, again: function () { start(ctx, 'new', mode); } });
+          if (i + 1 < steps.length) { keep(i + 1); show(i + 1); return; }
+          B.dropRound(name);
+          practiceSummary({ items: steps.map(function (s) { return s.q; }), results: results, given: given, again: function () { start(ctx, 'new', mode); } });
         };
         next.focus();
       }
@@ -326,8 +342,8 @@
         var check = el('button', 'exam-btn is-primary', 'בדיקה');
         check.type = 'submit';
         form.append(input, check);
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
+        form.addEventListener('submit', function (e) { e.preventDefault(); submit(); });
+        var submit = function () {
           var r = B.checkTyped(q, input.value);
           if (r.empty || input.disabled) return;
           input.disabled = true;
@@ -335,7 +351,8 @@
           var word = q.answers[0] + ' (' + q.answer_he + ')';
           answered(input.value.trim(), r.correct, r.correct ? 'נכון: ' + word + '.' : r.sameAsBase ? 'צריך לשנות את מילת הבסיס. התשובה: ' + word + '.'
             : (r.close ? 'כמעט, טעות של אות אחת. ' : 'לא נכון. ') + 'התשובה: ' + word + '.');
-        });
+        };
+        if (again) input.value = given[i];
         node.append(form);
       } else {
         node.append(optionButtons(q, null, function (t, b, wrap) {
@@ -351,9 +368,12 @@
       node.append(fb);
       c.append(node);
       if (i) focusCard(node);
+      if (again && submit) submit();
+      else if (again) node.querySelectorAll('.quiz-opt').forEach(function (b) { if (!b.disabled && b.textContent === given[i]) b.click(); });
       top();
     }
-    show(0);
+    var first = saved ? saved.at : 0;
+    show(first, given[first] != null);
   }
 
   // ---------- Writing ----------
@@ -409,18 +429,22 @@
     var c = box();
     ctx.progress(1, 1);
     var clock = el('div', 'exam-note');
-    var w = writingBox(task, saved && saved.id === task.id ? saved.text : '', function (t) { write(DRAFT_KEY, { id: task.id, text: t }); });
-    var since = 0;
+    var round = B.loadRound('new:writing');
+    var since = round && round.id === task.id ? round.since : 0;
+    function keep() { B.saveRound('new:writing', { id: task.id, since: since }); }
+    var w = writingBox(task, saved && saved.id === task.id ? saved.text : '', function (t) { write(DRAFT_KEY, { id: task.id, text: t }); keep(); });
     function tick() {
       var left = AM.remainingSec({ durationSec: B.WRITING.minutes * 60 }, since, Date.now());
       clock.textContent = left ? 'נשארו ' + AM.formatClock(left) : 'עברו 12 דקות, כמו במבחן. אפשר לסיים את המשפט ולבדוק.';
     }
-    var startClock = button('להתחיל שעון של 12 דקות', function () { since = Date.now(); startClock.remove(); tick(); timer = setInterval(tick, 1000); });
+    var startClock = button('להתחיל שעון של 12 דקות', function () { since = Date.now(); keep(); runClock(); });
+    function runClock() { startClock.remove(); tick(); timer = setInterval(tick, 1000); }
     var done = button('סיימתי, לבדוק', function () {
       if (!w.area.value.trim()) { w.area.focus(); return; }
       stop();
       B.markSeen('writing', task.id);
       write(DRAFT_KEY, null);
+      B.dropRound('new:writing');
       w.area.readOnly = true;
       actions.replaceChildren(button('נושא חדש', function () { start(ctx, 'new', 'writing'); }, true));
       var f = writingFeedback(task, w.area.value);
@@ -429,6 +453,7 @@
     }, true);
     var actions = row([done, startClock]);
     c.append(clock, w.el, actions);
+    if (since) runClock();
   }
 
   // ---------- Full timed exam ----------
@@ -450,30 +475,39 @@
       var last = sims[sims.length - 1];
       d.append(line('הסימולציה הקודמת', last.correct + ' מתוך ' + last.total));
     }
-    d.append(row([button('מתחילים', runExam, true)]), el('div', 'exam-note', 'המבנה לפי דף ההנחיות לנבחנים של מאל״ו, נקרא ב-30.12.2026. השאלות נכתבו לתרגול ואינן מהמבחן.'));
+    var saved = B.loadRound('amirnet');
+    var begin = button(saved ? 'סימולציה חדשה' : 'מתחילים', function () { runExam(); }, !saved);
+    d.append(row(saved ? [button('להמשיך מפרק ' + saved.run.sections.length, function () { runExam(saved); }, true), begin] : [begin]), el('div', 'exam-note', 'המבנה לפי דף ההנחיות לנבחנים של מאל״ו, נקרא ב-30.12.2026. השאלות נכתבו לתרגול ואינן מהמבחן.'));
     c.append(d);
   }
 
-  function runExam() {
+  function runExam(saved) {
     var K = ctx.bank(), src = ctx.sources();
     var run = AM.createRun({
       cloze: K.cloze, restatement: src.restatements, reading: src.passages, lecture: K.lectures, continuation: K.continuations,
       word_formation: K.word_formation, grammar: K.grammar, writing: K.writing
     }, { pick: function (kind, items) { return B.pickFresh(kind, items); }, prepare: B.prepare });
-    nextChapter(run);
+    if (saved) Object.assign(run, saved.run);
+    nextChapter(run, saved);
   }
 
-  function nextChapter(run) {
+  function nextChapter(run, saved) {
     stop();
-    var sec = AM.nextSection(run);
-    if (!sec) { examEnd(run); return; }
-    sec.given = [];
-    var flagged = {}, at = 0, began = Date.now(), over = false;
+    var sec = saved ? run.sections[run.sections.length - 1] : AM.nextSection(run);
+    if (!sec) { B.dropRound('amirnet'); examEnd(run); return; }
+    if (!saved) sec.given = [];
+    var flagged = saved ? saved.flagged : {}, at = saved ? saved.at : 0, began = saved ? saved.began : Date.now(), over = false, waiting = 0;
+    function keep() {
+      if (over) return;
+      B.saveRound('amirnet', { run: { layout: run.layout, level: run.level, used: run.used, sections: run.sections }, flagged: flagged, at: at, began: began });
+    }
+    function keepSoon() { clearTimeout(waiting); waiting = setTimeout(keep, 300); }
     if (sec.passage) B.markSeen('reading', sec.passage.id);
 
     function finish() {
       if (over) return;
       over = true;
+      clearTimeout(waiting);
       var results = sec.questions.map(function (q, i) { return sec.type !== 'writing' && isRight(q, sec.given[i]); });
       AM.finishSection(run, results);
       sec.questions.forEach(function (q, i) {
@@ -512,6 +546,7 @@
       });
       done.disabled = !answeredAll();
       done.textContent = sec.index + 1 < run.layout.length ? 'לפרק הבא' : 'לסיום ולתוצאות';
+      keepSoon();
       hint.textContent = done.disabled ? 'הכפתור ייפתח אחרי תשובה על כל השאלות, או שהפרק יתחלף כשייגמר הזמן.' : '';
     }
     function show(i) {
@@ -551,8 +586,11 @@
       paintNav();
       focusCard(body);
     }
-    show(0);
+    show(at);
+    keep();
     tick();
+    // The time of this chapter may have run out while the page was closed.
+    if (over) return;
     timer = setInterval(tick, 500);
     top();
   }
@@ -591,6 +629,8 @@
 
   // ---------- Entry points for index.html ----------
   function handles(type, mode) { return type === 'amirnet' || (type === 'new' && mode !== 'grammar'); }
+  // After a refresh the exam goes straight on, because its clock did not stop. Later the intro offers it.
+  var backToExam = true;
   function start(context, type, mode) {
     ctx = context;
     stop();
@@ -598,7 +638,11 @@
     $('quiz-next').classList.add('hidden');
     $('quiz-explanation').textContent = '';
     if (!ctx.bank()) { box().append(el('div', 'exam-note', ctx.failed() ? 'השאלות לא נטענו. בדקו את החיבור לאינטרנט ונסו שוב.' : 'טוען את השאלות…')); return; }
-    if (type === 'amirnet') examIntro();
+    if (type === 'amirnet') {
+      var saved = backToExam && B.loadRound('amirnet');
+      backToExam = false;
+      if (saved) runExam(saved); else examIntro();
+    }
     else if (mode === 'writing') writing();
     else practice(mode);
   }
