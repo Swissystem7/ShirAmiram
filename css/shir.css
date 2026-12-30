@@ -1751,6 +1751,7 @@ summary::after {
   margin-top: 12px;
 }
 .plan-list {
+  counter-reset: step;
   margin-top: 12px;
 }
 .plan-step {
@@ -1765,6 +1766,11 @@ summary::after {
 }
 .plan-step-name {
   font-weight: 600;
+}
+.plan-step-name::before {
+  counter-increment: step;
+  content: counter(step) ". ";
+  color: var(--color-primary-text);
 }
 .plan-step-meta,
 .plan-note {
@@ -2039,12 +2045,55 @@ summary::after {
 .quiz-q:has(.quiz-badge) .quiz-opt.is-wrong {
   color: var(--color-danger-text);
 }
+/* The marks: beside a word, and in place of the number of a whole sentence. */
+.quiz-opt.is-right::after,
+.quiz-opt.is-wrong::after {
+  content: "✓";
+  display: inline-block;
+  margin-inline-start: 8px;
+  font-weight: 700;
+}
+.quiz-opt.is-wrong::after {
+  content: "×";
+  font-size: 22px;
+}
+.quiz-q:has(.quiz-badge) .quiz-opt:is(.is-right, .is-wrong)::after {
+  display: none;
+}
+.quiz-q:has(.quiz-badge) .quiz-opt.is-right::before {
+  content: "✓";
+}
+/* Out of the flow, so that the line through the sentence does not cross its mark. */
+.quiz-q:has(.quiz-badge) .quiz-opt.is-wrong {
+  position: relative;
+  grid-template-columns: minmax(0, 1fr);
+  padding-inline-start: 44px;
+}
+.quiz-q:has(.quiz-badge) .quiz-opt.is-wrong::before {
+  content: "×";
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 0;
+  font-size: 20px;
+}
 .quiz-fb {
   min-height: 26px;
   margin-top: 16px;
   font-size: 18px;
   font-weight: 700;
   line-height: 26px;
+}
+.quiz-fb[data-result]::before {
+  content: "כל הכבוד!";
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-hero);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+}
+.quiz-fb[data-result="bad"]::before {
+  content: "כמעט!";
 }
 .quiz-fb[data-result="ok"] {
   color: var(--color-success-text);

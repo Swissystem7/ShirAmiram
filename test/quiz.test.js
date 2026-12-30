@@ -49,3 +49,16 @@ test('quiz UI exposes quick/full modes and counter copy', () => {
   const answer = screens.match(/\n\.quiz-opt \{([^}]*)\}/)[1];
   assert.ok(Number(answer.match(/min-height: (\d+)px/)[1]) >= 44);
 });
+
+test('an answer still gets its mark and its praise line, which are written by the stylesheet', () => {
+  const content = (selector) => {
+    const rule = screens.split('}').find((r) => r.split('{')[0].split(',').some((x) => x.trim().split('\n').pop().trim() === selector));
+    return rule && rule.match(/content: "([^"]*)"/)[1];
+  };
+  assert.equal(content('.quiz-fb[data-result]::before'), 'כל הכבוד!');
+  assert.equal(content('.quiz-fb[data-result="bad"]::before'), 'כמעט!');
+  assert.equal(content('.quiz-opt.is-right::after'), '✓');
+  assert.equal(content('.quiz-q:has(.quiz-badge) .quiz-opt.is-right::before'), '✓');
+  assert.match(screens, /\.quiz-opt\.is-wrong::after \{\s*content: "×"/);
+  assert.match(screens, /\.quiz-opt\.is-wrong::before \{\s*content: "×"/);
+});
