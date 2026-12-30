@@ -138,7 +138,8 @@
   font-family: "Heebo", Arial, sans-serif;
 }
 .deck-label svg {
-  fill: var(--ink-label);
+  color: var(--ink-label);
+  fill: currentColor;
   stroke: none;
 }
 .deck-label :is(circle, path) {
@@ -146,15 +147,17 @@
   stroke: var(--ink-label);
 }
 .deck-lyrics text {
-  fill: var(--w-dim);
+  color: var(--w-dim);
+  fill: currentColor;
   font-weight: 700;
 }
 .deck-hit {
-  fill: var(--w-off);
-  transition: fill 0.3s ease;
+  color: var(--w-off);
+  fill: currentColor;
+  transition: color 0.3s ease;
 }
 .deck-hit.is-lit {
-  fill: var(--w-on);
+  color: var(--w-on);
 }
 .deck-touch {
   position: absolute;
@@ -242,7 +245,7 @@
   overflow: hidden;
   border-radius: var(--r-s);
   background: var(--color-border);
-  color: transparent;
+  color: var(--color-text);
   font-size: 0;
 }
 #deck-steps [data-state="past"] span {
@@ -251,6 +254,7 @@
 #deck-steps [data-state="now"] span {
   height: 8px;
   background: var(--color-brand-accent);
+  color: var(--ink-label);
 }
 .deck-buttons {
   display: flex;
@@ -1253,7 +1257,7 @@ summary::after {
 }
 .sleeve small {
   float: right;
-  font-size: 11px;
+  font-size: 12px;
 }
 .sleeve b {
   display: block;
@@ -1816,10 +1820,10 @@ summary::after {
   background-image: var(--i-win-needle);
 }
 .gap text {
-  fill: var(--w-off);
+  color: var(--w-off);
 }
 .gap .gap-word {
-  fill: var(--w-on);
+  color: var(--w-on);
 }
 .gap-hole {
   transition: opacity 0.3s ease;
@@ -1935,7 +1939,8 @@ summary::after {
   border: 2px solid var(--color-brand-accent);
   border-radius: 999px;
   background: var(--color-accent-subtle);
-  color: transparent;
+  text-indent: 100%;
+  white-space: nowrap;
   vertical-align: -5px;
 }
 .quiz-q .quiz-say {
