@@ -526,6 +526,7 @@
 			if (!$("dashboard").classList.contains("hidden")) renderProfile();
 		});
 		doc.addEventListener("shiramiram:content", function () {
+			renderHome();
 			if (!$("dashboard").classList.contains("hidden")) renderProfile();
 		});
 	}

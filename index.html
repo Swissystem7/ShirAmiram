@@ -1407,12 +1407,15 @@
       if (wantsBank && !BANK && !bankFailed) { quizPool = []; showProgress(0, 0); $('quiz-container').textContent = 'טוען את השאלות…'; return; }
       const name = roundName();
       let saved = EB.loadRound(name);
+      if (saved && !(Array.isArray(saved.items) && Array.isArray(saved.given))) saved = null;
       if (saved && examType === 'reading') {
         activeReadingPassage = AMIRAM_READING_PASSAGES.find(p => p.id === saved.passage);
         if (activeReadingPassage) renderReadingPassage(activeReadingPassage); else saved = null;
       }
       let again = !!saved;
-      const keepRound = () => { if (!again) EB.saveRound(name, { items: quizPool, given: quizGiven, at: quizIndex, passage: examType === 'reading' ? activeReadingPassage.id : '' }); };
+      // The built-in stand-in questions, shown until the content file loads, are never saved.
+      const standIn = name === 'cloze:full' && !CONTENT && !saved;
+      const keepRound = () => { if (!again && !standIn) EB.saveRound(name, { items: quizPool, given: quizGiven, at: quizIndex, passage: examType === 'reading' ? activeReadingPassage.id : '' }); };
       quizPool = saved ? saved.items : pickQuizPool();
       quizIndex = 0;
       quizShownAt = Date.now();
@@ -1853,7 +1856,7 @@
       try { steps[i](); } catch (e) { contentFailed(); return; }
       if (i + 1 < steps.length) setTimeout(() => fillFromContent(steps, i + 1), 0);
     }
-    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => refreshQuiz(examType === 'cloze' && quizMode === 'full')], 0), 0); }).catch(contentFailed);
+    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; if (EB.adoptOldQuiz(c.questions) && quizOpened && !quizResults.length) { openRound('cloze:full'); renderQuiz(); } window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => refreshQuiz(examType === 'cloze' && quizMode === 'full')], 0), 0); }).catch(contentFailed);
     $('btn-recommend').addEventListener('click', renderSongs);
     $('btn-suno').addEventListener('click', ()=>{
       const targets=$('target-words').value.split(',').map(s=>s.trim().toLowerCase()).filter(Boolean);
