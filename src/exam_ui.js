@@ -35,7 +35,8 @@
   function box() { var c = $('quiz-container'); c.textContent = ''; return c; }
   function read(key) { try { return JSON.parse(root.localStorage.getItem(key) || 'null'); } catch (e) { return null; } }
   function write(key, v) { try { root.localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* private mode */ } }
-  function top() { root.scrollTo(0, 0); }
+  // The page itself does not scroll, its main area does.
+  function top() { $('quiz').scrollIntoView({ block: 'start' }); }
 
   function stop() {
     clearInterval(timer);
@@ -220,6 +221,7 @@
     list.forEach(function (m) {
       var d = el('details');
       var s = el('summary');
+      s.dir = 'ltr';
       s.append(en('span', '', questionText(m.q)));
       d.append(s);
       var yours = el('div');
