@@ -1798,20 +1798,20 @@ body.is-exam #next-action {
 .exam-line b {
 	flex: none;
 }
-.exam-input {
+:root[data-theme] #quiz .exam-input {
 	flex: 1;
 	width: 100%;
 	min-width: 0;
 	min-height: 48px;
 	margin-top: 10px;
 	padding: 10px 14px;
-	border: 2px solid var(--line);
+	border: 1px solid var(--ink-2) !important;
 	border-radius: 16px;
-	background: var(--surface);
+	background: var(--bg) !important;
 	color: var(--ink);
 	font: 500 17px/1.5 var(--sans);
 }
-.exam-row .exam-input {
+:root[data-theme] #quiz .exam-row .exam-input {
 	min-width: 150px;
 	margin-top: 0;
 }
