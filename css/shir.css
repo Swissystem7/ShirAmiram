@@ -2084,10 +2084,12 @@ summary::after {
   align-self: flex-end;
   margin-top: -44px;
 }
-/* Clear of the explanation above it, and of the screen edge when it scrolls into view. */
+/* Going on to the next question keeps the progress line above it in sight. */
+.quiz-q {
+  scroll-margin-top: 72px;
+}
 #quiz-next {
   margin-top: 16px;
-  scroll-margin-bottom: 24px;
 }
 .quiz-score.hidden + #quiz-reset {
   margin-top: 16px;
@@ -2996,6 +2998,8 @@ summary::after {
 .score-now {
   position: relative;
   display: flex;
+  justify-content: flex-end;
+  direction: ltr;
   align-items: baseline;
   gap: 6px;
   padding-bottom: 14px;
