@@ -309,7 +309,7 @@
 }
 @media (min-width: 561px) and (max-width: 899px) {
   .deck-scene {
-    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    mask-image: linear-gradient(90deg, transparent 32px, #000 104px, #000 calc(100% - 104px), transparent calc(100% - 32px));
   }
 }
 
