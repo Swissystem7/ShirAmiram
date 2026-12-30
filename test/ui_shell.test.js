@@ -99,6 +99,13 @@ test('highlight neighbours keep a hard space and drop a space before punctuation
   assert.equal(shell.ensureBreakSpace('Hold the' + NBSP), 'Hold the' + NBSP);
 });
 
+test('the estimate line fills only the span of the range, and the whole way for a single score', () => {
+  assert.deepEqual(shell.scoreSpan('85–110'), [35, 60]);
+  assert.deepEqual(shell.scoreSpan('50–60'), [0, 10]);
+  assert.deepEqual(shell.scoreSpan('112'), [0, 62]);
+  assert.deepEqual(shell.scoreSpan('–'), [0, 0]);
+});
+
 test('scoreToPercent maps the 50–150 scale onto 0–100 and tolerates junk', () => {
   assert.equal(shell.scoreToPercent('50'), 0);
   assert.equal(shell.scoreToPercent('112'), 62);

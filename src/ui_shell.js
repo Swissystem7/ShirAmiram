@@ -50,6 +50,12 @@
     return Math.max(0, Math.min(100, Math.round(n - 50)));
   }
 
+  /** The part of the 50-150 line to fill: the whole way to a single score, only the span of a range ("85–110"). */
+  function scoreSpan(text) {
+    var m = /^\s*(\d+)\s*[–-]\s*(\d+)\s*$/.exec(String(text));
+    return m ? [scoreToPercent(m[1]), scoreToPercent(m[2])] : [0, scoreToPercent(text)];
+  }
+
   var NBSP = '\u00A0';
   var PUNCT_AFTER = /^[,.;:!?%)\]\}]/;
 
@@ -77,7 +83,7 @@
   }
 
   var api = { GROUPS: GROUPS, groupForTab: groupForTab, normalizeTheme: normalizeTheme, preferredTheme: preferredTheme, nextTheme: nextTheme,
-    stripEmoji: stripEmoji, scoreToPercent: scoreToPercent,
+    stripEmoji: stripEmoji, scoreToPercent: scoreToPercent, scoreSpan: scoreSpan,
     adjustHighlightNeighbors: adjustHighlightNeighbors, ensureBreakSpace: ensureBreakSpace };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.ShirAmiramShell = api;
@@ -277,7 +283,11 @@
     if (!score || !score.parentElement) return;
     var ring = score.parentElement;
     ring.classList.add('score-ring');
-    function paint() { ring.style.setProperty('--pct', scoreToPercent(score.textContent) + '%'); }
+    function paint() {
+      var span = scoreSpan(score.textContent);
+      ring.style.setProperty('--from', span[0] + '%');
+      ring.style.setProperty('--pct', span[1] - span[0] + '%');
+    }
     if (root.MutationObserver) new root.MutationObserver(paint).observe(score, { childList: true, characterData: true, subtree: true });
     paint();
   }

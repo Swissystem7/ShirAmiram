@@ -275,17 +275,19 @@
   function initTouch() {
     var pad = $('deck-touch');
     var drag = null;
+    // The word follows the finger: how far the groove moves in one second, at the size of this screen.
+    function pace() { return 73 * deck.scene.getBoundingClientRect().width / deck.scene.offsetWidth * deck.scene.querySelector('.deck-plane').offsetWidth / 900; }
     pad.addEventListener('pointerdown', function (e) {
       root.cancelAnimationFrame(deck.glide);
       var P = player();
-      drag = { x: e.clientX, t: P.seconds() ? loopTime(P.seconds(), P.loop) : restOf(0), far: 0 };
+      drag = { x: e.clientX, t: P.seconds() ? loopTime(P.seconds(), P.loop) : restOf(0), far: 0, pace: pace() };
       try { pad.setPointerCapture(e.pointerId); } catch (x) { /* the pointer is already gone */ }
     });
     pad.addEventListener('pointermove', function (e) {
       if (!drag) return;
       var d = e.clientX - drag.x;
       drag.far = Math.max(drag.far, Math.abs(d));
-      if (drag.far >= 5) player().seek(clamp(drag.t - d / 73, 0, player().loop - 0.1));
+      if (drag.far >= 5) player().seek(clamp(drag.t - d / drag.pace, 0, player().loop - 0.1));
     });
     pad.addEventListener('pointerup', function () {
       var tap = drag && drag.far < 5;
