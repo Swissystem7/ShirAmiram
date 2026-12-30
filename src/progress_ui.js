@@ -108,8 +108,8 @@
 
   var STEP = {
     song: { label: 'האזנה לשיר היום', unit: '', open: function () { go('song'); } },
-    quiz: { label: 'חידון מהיר', unit: 'שאלות', one: 'שאלה אחת', open: function () { go('quiz', ['exam-type-cloze', 'quiz-mode-quick']); } },
-    simulation: { label: 'סימולציית אמיר״ם', unit: 'שאלות', one: 'שאלה אחת', open: function () { go('quiz', ['exam-type-cloze', 'quiz-mode-amiram-mix']); } },
+    quiz: { label: 'השלמת משפטים', unit: 'שאלות', one: 'שאלה אחת', open: function () { go('quiz', ['exam-type-cloze']); } },
+    simulation: { label: 'השלמת משפטים מכל הרמות', unit: 'שאלות', one: 'שאלה אחת', open: function () { go('quiz', ['exam-type-cloze', 'quiz-mode-amiram-mix']); } },
     flashcards: { label: 'כרטיסיות', unit: 'מילים', one: 'מילה אחת', open: function () { go('flashcards'); } },
     'error-review': { label: 'חזרה על מילים חלשות', unit: 'מילים', one: 'מילה אחת', open: function () { go('flashcards'); } }
   };
@@ -195,6 +195,7 @@
     });
     // The formatter stamps a UTC date and speaks of 'areas'; this report lists words, by local date.
     md = md.replace(/^תאריך הפקה: .*$/m, 'תאריך הפקה: ' + P.localISODate(new Date()))
+      .replace(/^\| פטור \|.*$/m, '| פטור | כל מוסד קובע לעצמו |')
       .replace('## תחומים לחיזוק', '## מילים לחיזוק')
       .replace('- אין תחומים חלשים שדווחו', '- עוד אין מילים שטעית בהן בחידון');
     return md.trimEnd() + '\n\n' + [

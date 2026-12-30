@@ -391,7 +391,8 @@
       return 'word:' + word;
     }
     const id = it.id != null ? it.id : index;
-    return (bank || 'quiz') + ':' + String(id);
+    // The placement test mixes sentence completion and restatements, so the item says what it is.
+    return (it.source_sentence ? 'restatement' : bank || 'quiz') + ':' + String(id);
   }
 
   /**

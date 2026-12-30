@@ -317,7 +317,11 @@
 				? "מילה מחכה לחזרה"
 				: "מילים מחכות לחזרה"
 			: "אין מילים לחזרה כרגע";
-		$("home-practice").dataset.target = counts.due ? "flashcards" : "practice";
+		var B = root.ShirAmiramExamBank;
+		var place = !counts.due && B && !B.loadPlacement();
+		if (place) $("home-due-label").textContent = "12 שאלות יראו מאיפה להתחיל";
+		$("home-practice").textContent = place ? "למבחן הרמה" : "בואו נתרגל";
+		$("home-practice").dataset.target = counts.due ? "flashcards" : place ? "quiz" : "practice";
 	}
 
 	function renderProfile() {

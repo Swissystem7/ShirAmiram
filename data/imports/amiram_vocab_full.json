@@ -6,7 +6,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להשיג",
     "hebrew_definition": "פועל: להגיע לתוצאה או למטרה בעבודה קשה",
-    "sample_sentence": "She worked hard to achieve her goals."
+    "sample_sentence": "She worked hard to achieve her goals.",
+    "distractors": ["injure", "consume", "respond"]
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להסתגל",
     "hebrew_definition": "פועל: להתאים את עצמך לתנאים חדשים",
-    "sample_sentence": "Animals must adapt to survive in harsh climates."
+    "sample_sentence": "Animals must adapt to survive in harsh climates.",
+    "distractors": ["legislate", "quote", "invest"]
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להשפיע על",
     "hebrew_definition": "פועל: לחולל שינוי באדם או בדבר מה",
-    "sample_sentence": "The cold weather can affect your health."
+    "sample_sentence": "The cold weather can affect your health.",
+    "distractors": ["legislate", "innovate", "quote"]
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "level": "A_foundational",
     "hebrew_translation": "שנתי",
     "hebrew_definition": "שם תואר: שקורה או מתפרסם פעם בשנה",
-    "sample_sentence": "The company holds an annual meeting every December."
+    "sample_sentence": "The company holds its annual meeting in December.",
+    "distractors": ["apparent", "implicit", "inherent"]
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "level": "A_foundational",
     "hebrew_translation": "גלוי, נראה לעין",
     "hebrew_definition": "שם תואר: ברור ומובן מאליו לכל צופה",
-    "sample_sentence": "It was apparent that he was telling the truth."
+    "sample_sentence": "It was apparent that he was telling the truth.",
+    "distractors": ["annual", "domestic", "discrete"]
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "level": "A_foundational",
     "hebrew_translation": "גישה",
     "hebrew_definition": "שם עצם: דרך להתמודד עם נושא או בעיה",
-    "sample_sentence": "We need a new approach to solve this problem."
+    "sample_sentence": "We need a new approach to solve this problem.",
+    "distractors": ["circumstance", "region", "period"]
   },
   {
     "id": 7,
@@ -60,7 +66,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מתאים, הולם",
     "hebrew_definition": "שם תואר: נכון ונאות לנסיבות מסוימות",
-    "sample_sentence": "Please wear appropriate clothes for the interview."
+    "sample_sentence": "Please wear appropriate clothes for the interview.",
+    "distractors": ["implicit", "inevitable", "concurrent"]
   },
   {
     "id": 8,
@@ -69,7 +76,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להניח",
     "hebrew_definition": "פועל: לקבל דבר כאמיתי בלי הוכחה ודאית",
-    "sample_sentence": "Do not assume you know the whole story."
+    "sample_sentence": "Do not assume you know the whole story.",
+    "distractors": ["conduct", "erode", "distribute"]
   },
   {
     "id": 9,
@@ -78,7 +86,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עמדה, גישה",
     "hebrew_definition": "שם עצם: צורת חשיבה והרגשה כלפי דבר מסוים",
-    "sample_sentence": "A positive attitude helps in difficult situations."
+    "sample_sentence": "A positive attitude helps in difficult situations.",
+    "distractors": ["contract", "region", "commodity"]
   },
   {
     "id": 10,
@@ -87,7 +96,8 @@
     "level": "A_foundational",
     "hebrew_translation": "סמכות",
     "hebrew_definition": "שם עצם: הכוח או הזכות לתת פקודות ולקבל החלטות",
-    "sample_sentence": "The principal has the authority to change the schedule."
+    "sample_sentence": "The principal has the authority to change the schedule.",
+    "distractors": ["duration", "category", "region"]
   },
   {
     "id": 11,
@@ -96,7 +106,8 @@
     "level": "A_foundational",
     "hebrew_translation": "זמין",
     "hebrew_definition": "שם תואר: מוכן ונגיש לשימוש או להשגה",
-    "sample_sentence": "The doctor is available for questions this afternoon."
+    "sample_sentence": "The doctor is available for questions this afternoon.",
+    "distractors": ["annual", "finite", "discrete"]
   },
   {
     "id": 12,
@@ -105,7 +116,8 @@
     "level": "A_foundational",
     "hebrew_translation": "יתרון, תועלת",
     "hebrew_definition": "שם עצם: רווח או עזרה שמתקבלים מדבר מה",
-    "sample_sentence": "One major benefit of exercise is better sleep."
+    "sample_sentence": "One major benefit of exercise is better sleep.",
+    "distractors": ["conflict", "contract", "journal"]
   },
   {
     "id": 13,
@@ -114,7 +126,8 @@
     "level": "A_foundational",
     "hebrew_translation": "קטגוריה, סוג",
     "hebrew_definition": "שם עצם: קבוצת דברים בעלי תכונות משותפות",
-    "sample_sentence": "Books are organized by category in the library."
+    "sample_sentence": "Books are organized by category in the library.",
+    "distractors": ["consent", "conflict", "consequence"]
   },
   {
     "id": 14,
@@ -123,7 +136,8 @@
     "level": "A_foundational",
     "hebrew_translation": "אתגר",
     "hebrew_definition": "שם עצם: משימה קשה שדורשת מאמץ רב",
-    "sample_sentence": "Learning a new language is a rewarding challenge."
+    "sample_sentence": "Learning a new language is a rewarding challenge.",
+    "distractors": ["region", "commodity", "hierarchy"]
   },
   {
     "id": 15,
@@ -132,7 +146,8 @@
     "level": "A_foundational",
     "hebrew_translation": "נסיבה",
     "hebrew_definition": "שם עצם: עובדה או מצב הקשורים לאירוע מסוים",
-    "sample_sentence": "Under no circumstance should you open that door."
+    "sample_sentence": "The police are checking every suspicious circumstance connected with the fire.",
+    "distractors": ["benefit", "credit", "culture"]
   },
   {
     "id": 16,
@@ -141,7 +156,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לקרוס",
     "hebrew_definition": "פועל: ליפול או להישבר באופן פתאומי",
-    "sample_sentence": "The old wooden bridge began to collapse under heavy rain."
+    "sample_sentence": "The old wooden bridge began to collapse under heavy rain.",
+    "distractors": ["collaborate", "participate", "advocate"]
   },
   {
     "id": 17,
@@ -150,7 +166,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לתקשר",
     "hebrew_definition": "פועל: לחלוק מידע ורעיונות עם אחרים",
-    "sample_sentence": "They communicate mainly through written messages."
+    "sample_sentence": "They communicate mainly through written messages.",
+    "distractors": ["collapse", "fluctuate", "injure"]
   },
   {
     "id": 18,
@@ -159,7 +176,8 @@
     "level": "A_foundational",
     "hebrew_translation": "קהילה",
     "hebrew_definition": "שם עצם: קבוצת אנשים החיים באותו אזור או בעלי עניין משותף",
-    "sample_sentence": "The local community raised money for a new park."
+    "sample_sentence": "The local community raised money for a new park.",
+    "distractors": ["duration", "concept", "consequence"]
   },
   {
     "id": 19,
@@ -168,7 +186,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מורכב",
     "hebrew_definition": "שם תואר: מורכב מחלקים רבים ולא פשוט להבנה",
-    "sample_sentence": "The human brain is a very complex organ."
+    "sample_sentence": "The human brain is a very complex organ.",
+    "distractors": ["annual", "mutual", "legal"]
   },
   {
     "id": 20,
@@ -177,7 +196,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מושג, רעיון",
     "hebrew_definition": "שם עצם: רעיון כללי או תפיסה מופשטת של דבר",
-    "sample_sentence": "Understanding this concept is essential for the test."
+    "sample_sentence": "Understanding this concept is essential for the test.",
+    "distractors": ["estate", "labor", "duration"]
   },
   {
     "id": 21,
@@ -186,7 +206,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להסיק, לסכם",
     "hebrew_definition": "פועל: להגיע להחלטה או לסיום לאחר עיון",
-    "sample_sentence": "The report will conclude with several recommendations."
+    "sample_sentence": "The report will conclude with several recommendations.",
+    "distractors": ["consume", "injure", "erode"]
   },
   {
     "id": 22,
@@ -195,7 +216,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לנהל, לערוך",
     "hebrew_definition": "פועל: לבצע או לארגן פעילות מסוימת",
-    "sample_sentence": "Scientists conduct experiments to test their theories."
+    "sample_sentence": "Scientists conduct experiments to test their theories.",
+    "distractors": ["respond", "participate", "occur"]
   },
   {
     "id": 23,
@@ -204,7 +226,8 @@
     "level": "A_foundational",
     "hebrew_translation": "סכסוך, קונפליקט",
     "hebrew_definition": "שם עצם: מאבק או אי הסכמה חריפה בין צדדים",
-    "sample_sentence": "The two countries resolved their conflict peacefully."
+    "sample_sentence": "The two countries resolved their conflict peacefully.",
+    "distractors": ["duration", "region", "range"]
   },
   {
     "id": 24,
@@ -213,7 +236,8 @@
     "level": "A_foundational",
     "hebrew_translation": "הסכמה",
     "hebrew_definition": "שם עצם: אישור או רשות לעשות דבר מסוים",
-    "sample_sentence": "You must have parental consent before joining the trip."
+    "sample_sentence": "You must have parental consent before joining the trip.",
+    "distractors": ["labor", "data", "duration"]
   },
   {
     "id": 25,
@@ -222,7 +246,8 @@
     "level": "A_foundational",
     "hebrew_translation": "תוצאה",
     "hebrew_definition": "שם עצם: דבר שקורה כפועל יוצא ממעשה קודם",
-    "sample_sentence": "Every action has an inevitable consequence."
+    "sample_sentence": "Every action has an inevitable consequence.",
+    "distractors": ["contract", "region", "journal"]
   },
   {
     "id": 26,
@@ -231,7 +256,8 @@
     "level": "A_foundational",
     "hebrew_translation": "ניכר, משמעותי",
     "hebrew_definition": "שם תואר: גדול למדי וראוי לתשומת לב",
-    "sample_sentence": "She spent a considerable amount of time preparing."
+    "sample_sentence": "She spent a considerable amount of time preparing.",
+    "distractors": ["domestic", "legal", "mutual"]
   },
   {
     "id": 27,
@@ -240,7 +266,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עקבי",
     "hebrew_definition": "שם תואר: פועל תמיד באותו אופן בלי סתירות",
-    "sample_sentence": "His performance has been consistent throughout the year."
+    "sample_sentence": "His performance has been consistent throughout the year.",
+    "distractors": ["adjacent", "domestic", "annual"]
   },
   {
     "id": 28,
@@ -249,7 +276,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מתמיד, קבוע",
     "hebrew_definition": "שם תואר: מתרחש ברציפות בלי הפסקה",
-    "sample_sentence": "The constant noise made it hard to concentrate."
+    "sample_sentence": "The constant noise made it hard to concentrate.",
+    "distractors": ["legal", "rational", "mutual"]
   },
   {
     "id": 29,
@@ -258,7 +286,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להוות",
     "hebrew_definition": "פועל: להרכיב או לייצג חלק שלם",
-    "sample_sentence": "Women constitute more than half of the student body."
+    "sample_sentence": "Women constitute more than half of the student body.",
+    "distractors": ["respond", "emphasize", "legislate"]
   },
   {
     "id": 30,
@@ -267,7 +296,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לצרוך",
     "hebrew_definition": "פועל: להשתמש במשאבים או לאכול ולשתות",
-    "sample_sentence": "Small cars consume less fuel on long trips."
+    "sample_sentence": "Small cars consume less fuel on long trips.",
+    "distractors": ["respond", "interpret", "assume"]
   },
   {
     "id": 31,
@@ -276,7 +306,8 @@
     "level": "A_foundational",
     "hebrew_translation": "הקשר",
     "hebrew_definition": "שם עצם: הנסיבות והרקע שבהם אירוע מתרחש",
-    "sample_sentence": "Words must be understood within their proper context."
+    "sample_sentence": "Words must be understood within their proper context.",
+    "distractors": ["labor", "economy", "credit"]
   },
   {
     "id": 32,
@@ -285,7 +316,8 @@
     "level": "A_foundational",
     "hebrew_translation": "חוזה",
     "hebrew_definition": "שם עצם: הסכם רשמי ומחייב בין שני צדדים",
-    "sample_sentence": "They signed a contract to lease the new apartment."
+    "sample_sentence": "They signed a contract to lease the new apartment.",
+    "distractors": ["consequence", "region", "notion"]
   },
   {
     "id": 33,
@@ -294,7 +326,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לתרום",
     "hebrew_definition": "פועל: לתת כסף, עזרה או רעיונות למען מטרה",
-    "sample_sentence": "Many volunteers contribute their time to the shelter."
+    "sample_sentence": "Many volunteers contribute their time to the shelter.",
+    "distractors": ["collapse", "interpret", "erode"]
   },
   {
     "id": 34,
@@ -303,7 +336,8 @@
     "level": "A_foundational",
     "hebrew_translation": "ליצור",
     "hebrew_definition": "פועל: לגרום לדבר חדש להתקיים",
-    "sample_sentence": "Artists create works that inspire future generations."
+    "sample_sentence": "Artists create works that inspire future generations.",
+    "distractors": ["respond", "participate", "occur"]
   },
   {
     "id": 35,
@@ -312,7 +346,8 @@
     "level": "A_foundational",
     "hebrew_translation": "הערכה, אשראי",
     "hebrew_definition": "שם עצם: הכרה בהישג או מתן אמון כספי",
-    "sample_sentence": "She deserves credit for completing the project on time."
+    "sample_sentence": "She deserves credit for completing the project on time.",
+    "distractors": ["context", "region", "duration"]
   },
   {
     "id": 36,
@@ -321,7 +356,8 @@
     "level": "A_foundational",
     "hebrew_translation": "תרבות",
     "hebrew_definition": "שם עצם: המנהגים, האמנות והאמונות של חברה מסוימת",
-    "sample_sentence": "Food and music are central parts of our culture."
+    "sample_sentence": "Food and music are central parts of our culture.",
+    "distractors": ["contract", "hypothesis", "duration"]
   },
   {
     "id": 37,
@@ -330,7 +366,8 @@
     "level": "A_foundational",
     "hebrew_translation": "נתונים",
     "hebrew_definition": "שם עצם: עובדות ומספרים הנאספים לצורך ניתוח",
-    "sample_sentence": "The researchers analyzed the survey data carefully."
+    "sample_sentence": "The researchers analyzed the survey data carefully.",
+    "distractors": ["consent", "labor", "antiquity"]
   },
   {
     "id": 38,
@@ -339,7 +376,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להגדיר",
     "hebrew_definition": "פועל: להסביר את המשמעות המדויקת של מושג",
-    "sample_sentence": "Dictionaries define words according to common usage."
+    "sample_sentence": "Dictionaries define words according to common usage.",
+    "distractors": ["consume", "injure", "displace"]
   },
   {
     "id": 39,
@@ -348,7 +386,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להדגים, להראות",
     "hebrew_definition": "פועל: להראות בבירור באמצעות ראיות או דוגמאות",
-    "sample_sentence": "The experiment helps demonstrate the law of gravity."
+    "sample_sentence": "The experiment helps demonstrate the law of gravity.",
+    "distractors": ["injure", "compensate", "consume"]
   },
   {
     "id": 40,
@@ -357,7 +396,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להפיק, לנבוע",
     "hebrew_definition": "פועל: להוציא דבר ממקור מסוים או לצמוח ממנו",
-    "sample_sentence": "Many English words derive from ancient Latin roots."
+    "sample_sentence": "Many English words derive from ancient Latin roots.",
+    "distractors": ["distribute", "consume", "conduct"]
   },
   {
     "id": 41,
@@ -366,7 +406,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עיצוב, תכנון",
     "hebrew_definition": "שם עצם: תוכנית או שרטוט של מבנה או מוצר",
-    "sample_sentence": "The modern design of the building attracts visitors."
+    "sample_sentence": "The modern design of the building attracts visitors.",
+    "distractors": ["consent", "conflict", "duration"]
   },
   {
     "id": 42,
@@ -375,7 +416,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מובחן, שונה",
     "hebrew_definition": "שם תואר: ברור ונבדל באופן מוחלט מאחרים",
-    "sample_sentence": "The plant has three distinct stages of development."
+    "sample_sentence": "The plant has three distinct stages of development.",
+    "distractors": ["legal", "ethnic", "rational"]
   },
   {
     "id": 43,
@@ -384,7 +426,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לחלק, להפיץ",
     "hebrew_definition": "פועל: להעביר פריטים לקבוצה של אנשים או מקומות",
-    "sample_sentence": "Volunteers distribute warm food to families in need."
+    "sample_sentence": "Volunteers distribute warm food to families in need.",
+    "distractors": ["participate", "respond", "estimate"]
   },
   {
     "id": 44,
@@ -393,7 +436,8 @@
     "level": "A_foundational",
     "hebrew_translation": "כלכלה",
     "hebrew_definition": "שם עצם: המערכת של ייצור וצריכת מוצרים וכסף",
-    "sample_sentence": "Tourism is a vital part of the island economy."
+    "sample_sentence": "Tourism is a vital part of the island economy.",
+    "distractors": ["hypothesis", "journal", "contract"]
   },
   {
     "id": 45,
@@ -402,7 +446,8 @@
     "level": "A_foundational",
     "hebrew_translation": "יסוד, רכיב",
     "hebrew_definition": "שם עצם: חלק בסיסי מתוך מערכת שלמה",
-    "sample_sentence": "Trust is a crucial element in every friendship."
+    "sample_sentence": "Trust is a crucial element in every friendship.",
+    "distractors": ["region", "journal", "duration"]
   },
   {
     "id": 46,
@@ -411,7 +456,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להדגיש",
     "hebrew_definition": "פועל: לתת חשיבות ותשומת לב מיוחדת לרעיון",
-    "sample_sentence": "Teachers emphasize the importance of regular reading."
+    "sample_sentence": "Teachers emphasize the importance of regular reading.",
+    "distractors": ["injure", "obtain", "participate"]
   },
   {
     "id": 47,
@@ -420,7 +466,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להבטיח, לוודא",
     "hebrew_definition": "פועל: לוודא שדבר מסוים יקרה ללא תקלות",
-    "sample_sentence": "Careful testing helps ensure software quality."
+    "sample_sentence": "Careful testing helps ensure software quality.",
+    "distractors": ["consume", "collapse", "respond"]
   },
   {
     "id": 48,
@@ -429,7 +476,8 @@
     "level": "A_foundational",
     "hebrew_translation": "סביבה",
     "hebrew_definition": "שם עצם: העולם הטבעי או התנאים שבהם חיים",
-    "sample_sentence": "Pollution harms the natural environment and wildlife."
+    "sample_sentence": "Pollution harms the natural environment and wildlife.",
+    "distractors": ["contract", "policy", "hierarchy"]
   },
   {
     "id": 49,
@@ -438,7 +486,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להעריך, לאמוד",
     "hebrew_definition": "פועל: לקבוע ערך משוער על סמך נתונים קיימים",
-    "sample_sentence": "Engineers estimate the repair will take two days."
+    "sample_sentence": "Engineers estimate the repair will take two days.",
+    "distractors": ["consume", "participate", "distribute"]
   },
   {
     "id": 50,
@@ -447,7 +496,8 @@
     "level": "A_foundational",
     "hebrew_translation": "ברור, גלוי",
     "hebrew_definition": "שם תואר: נראה בבירור ואינו מוטל בספק",
-    "sample_sentence": "His enthusiasm was evident from the broad smile."
+    "sample_sentence": "His enthusiasm was evident from his broad smile.",
+    "distractors": ["annual", "adjacent", "legal"]
   },
   {
     "id": 51,
@@ -456,7 +506,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להרחיב, להתרחב",
     "hebrew_definition": "פועל: להגדיל שטח, כמות או גודל של דבר",
-    "sample_sentence": "The university plans to expand its research library."
+    "sample_sentence": "The university plans to expand its research library.",
+    "distractors": ["respond", "participate", "injure"]
   },
   {
     "id": 52,
@@ -465,7 +516,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מומחה",
     "hebrew_definition": "שם עצם: אדם בעל ידע מעמיק ומיומנות בתחום מסוים",
-    "sample_sentence": "She consults a medical expert whenever questions arise."
+    "sample_sentence": "She consults a medical expert whenever questions arise.",
+    "distractors": ["region", "role", "method"]
   },
   {
     "id": 53,
@@ -474,7 +526,8 @@
     "level": "A_foundational",
     "hebrew_translation": "גורם",
     "hebrew_definition": "שם עצם: עובדה או נסיבה המשפיעה על תוצאה",
-    "sample_sentence": "Good nutrition is a major factor in staying healthy."
+    "sample_sentence": "Good nutrition is a major factor in staying healthy.",
+    "distractors": ["conflict", "contract", "region"]
   },
   {
     "id": 54,
@@ -483,7 +536,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מאפיין, תכונה",
     "hebrew_definition": "שם עצם: חלק בולט או ייחודי של מוצר או אדם",
-    "sample_sentence": "The camera is the most prominent feature of this phone."
+    "sample_sentence": "The camera is the most prominent feature of this phone.",
+    "distractors": ["consent", "region", "labor"]
   },
   {
     "id": 55,
@@ -492,7 +546,8 @@
     "level": "A_foundational",
     "hebrew_translation": "סופי",
     "hebrew_definition": "שם תואר: שמגיע בסוף ואינו פתוח לשינוי נוסף",
-    "sample_sentence": "The final decision will be announced tomorrow morning."
+    "sample_sentence": "The final decision will be announced tomorrow morning.",
+    "distractors": ["adjacent", "ethnic", "finite"]
   },
   {
     "id": 56,
@@ -501,7 +556,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להתרכז, למקד",
     "hebrew_definition": "פועל: להפנות תשומת לב מלאה לנושא מסוים",
-    "sample_sentence": "Please focus on completing one task at a time."
+    "sample_sentence": "Please focus on completing one task at a time.",
+    "distractors": ["injure", "erode", "obtain"]
   },
   {
     "id": 57,
@@ -510,7 +566,8 @@
     "level": "A_foundational",
     "hebrew_translation": "תפקיד, פעולה",
     "hebrew_definition": "שם עצם: הפעילות הטבעית או המטרה של דבר מסוים",
-    "sample_sentence": "The main function of the heart is to pump blood."
+    "sample_sentence": "The main function of the heart is to pump blood.",
+    "distractors": ["region", "notion", "contract"]
   },
   {
     "id": 58,
@@ -519,7 +576,8 @@
     "level": "A_foundational",
     "hebrew_translation": "בסיסי, יסודי",
     "hebrew_definition": "שם תואר: מהווה את הבסיס העיקרי שממנו נבנה הכל",
-    "sample_sentence": "Freedom of speech is a fundamental human right."
+    "sample_sentence": "Freedom of speech is a fundamental human right.",
+    "distractors": ["previous", "passive", "haphazard"]
   },
   {
     "id": 59,
@@ -528,7 +586,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לייצר, לחולל",
     "hebrew_definition": "פועל: ליצור אנרגיה, רעיונות או תנועה",
-    "sample_sentence": "Solar panels generate clean electrical energy."
+    "sample_sentence": "Solar panels generate clean electrical energy.",
+    "distractors": ["respond", "participate", "interpret"]
   },
   {
     "id": 60,
@@ -537,7 +596,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לזהות",
     "hebrew_definition": "פועל: לדעת מי או מה הדבר על פי סימנים",
-    "sample_sentence": "The detector can identify small traces of chemicals."
+    "sample_sentence": "The detector can identify small traces of chemicals.",
+    "distractors": ["persist", "participate", "innovate"]
   },
   {
     "id": 61,
@@ -546,7 +606,8 @@
     "level": "A_foundational",
     "hebrew_translation": "השפעה, רושם",
     "hebrew_definition": "שם עצם: תוצאה חזקה ומשמעותית של פעולה",
-    "sample_sentence": "Technology has a deep impact on modern education."
+    "sample_sentence": "Technology has a deep impact on modern education.",
+    "distractors": ["region", "contract", "consent"]
   },
   {
     "id": 62,
@@ -555,7 +616,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להצביע על, להראות",
     "hebrew_definition": "פועל: לשמש סימן או הוכחה לקיומו של דבר",
-    "sample_sentence": "Recent polls indicate a strong shift in opinion."
+    "sample_sentence": "Recent polls indicate a strong shift in opinion.",
+    "distractors": ["participate", "respond", "consume"]
   },
   {
     "id": 63,
@@ -564,7 +626,8 @@
     "level": "A_foundational",
     "hebrew_translation": "יחיד, פרט",
     "hebrew_definition": "שם עצם: אדם בודד הנבדל מתוך הקבוצה",
-    "sample_sentence": "Every individual has a right to express an opinion."
+    "sample_sentence": "Every individual has a right to express an opinion.",
+    "distractors": ["method", "period", "item"]
   },
   {
     "id": 64,
@@ -573,7 +636,8 @@
     "level": "A_foundational",
     "hebrew_translation": "ראשוני",
     "hebrew_definition": "שם תואר: שמתרחש בהתחלה לפני כל השאר",
-    "sample_sentence": "Our initial reaction was one of complete surprise."
+    "sample_sentence": "Our initial reaction was one of complete surprise.",
+    "distractors": ["legal", "adjacent", "annual"]
   },
   {
     "id": 65,
@@ -582,7 +646,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לפצוע",
     "hebrew_definition": "פועל: לגרום נזק גופני לאדם או לבעל חיים",
-    "sample_sentence": "Wear a helmet so you do not injure your head."
+    "sample_sentence": "Wear a helmet so you do not injure your head.",
+    "distractors": ["achieve", "conclude", "legislate"]
   },
   {
     "id": 66,
@@ -591,7 +656,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מקרה, דוגמה",
     "hebrew_definition": "שם עצם: אירוע ספציפי המייצג תופעה כללית",
-    "sample_sentence": "In this particular instance, we will make an exception."
+    "sample_sentence": "In this particular instance, we will make an exception.",
+    "distractors": ["attitude", "benefit", "commodity"]
   },
   {
     "id": 67,
@@ -600,7 +666,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מוסד, מכון",
     "hebrew_definition": "שם עצם: ארגון המוקדש למחקר או למטרה מוגדרת",
-    "sample_sentence": "She studies at a respected science institute."
+    "sample_sentence": "She studies at a respected science institute.",
+    "distractors": ["consequence", "instance", "feature"]
   },
   {
     "id": 68,
@@ -609,7 +676,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לפרש",
     "hebrew_definition": "פועל: להסביר את המשמעות של מידע או יצירה",
-    "sample_sentence": "Historians interpret historical documents in different ways."
+    "sample_sentence": "Historians interpret old documents in different ways.",
+    "distractors": ["participate", "collapse", "respond"]
   },
   {
     "id": 69,
@@ -618,7 +686,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להשקיע",
     "hebrew_definition": "פועל: להקדיש כסף, זמן או מאמץ לרווח עתידי",
-    "sample_sentence": "It is wise to invest time in learning new skills."
+    "sample_sentence": "It is wise to invest time in learning new skills.",
+    "distractors": ["respond", "participate", "collapse"]
   },
   {
     "id": 70,
@@ -627,7 +696,8 @@
     "level": "A_foundational",
     "hebrew_translation": "סוגיה, נושא",
     "hebrew_definition": "שם עצם: נושא חשוב שמעורר דיון או דאגה",
-    "sample_sentence": "Climate change is an urgent international issue."
+    "sample_sentence": "Climate change is an urgent international issue.",
+    "distractors": ["benefit", "journal", "estate"]
   },
   {
     "id": 71,
@@ -636,7 +706,8 @@
     "level": "A_foundational",
     "hebrew_translation": "פריט",
     "hebrew_definition": "שם עצם: חפץ או יחידה מתוך רשימה או אוסף",
-    "sample_sentence": "Check every item on your travel packing list."
+    "sample_sentence": "Check every item on your travel packing list.",
+    "distractors": ["region", "attitude", "consequence"]
   },
   {
     "id": 72,
@@ -645,7 +716,8 @@
     "level": "A_foundational",
     "hebrew_translation": "כתב עת, יומן",
     "hebrew_definition": "שם עצם: פרסום תקופתי המכיל מאמרים מדעיים או אישיים",
-    "sample_sentence": "Her study was published in a prominent medical journal."
+    "sample_sentence": "Her study was published in a prominent medical journal.",
+    "distractors": ["region", "factor", "consent"]
   },
   {
     "id": 73,
@@ -654,7 +726,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עבודה, עמל",
     "hebrew_definition": "שם עצם: עבודה מאומצת פיזית או מחשבתית",
-    "sample_sentence": "Building the stone wall required months of hard labor."
+    "sample_sentence": "Building the stone wall required months of hard labor.",
+    "distractors": ["credit", "consent", "culture"]
   },
   {
     "id": 74,
@@ -663,7 +736,8 @@
     "level": "A_foundational",
     "hebrew_translation": "חוקי",
     "hebrew_definition": "שם תואר: מותר ומעוגן על פי חוקי המדינה",
-    "sample_sentence": "You should seek professional legal advice before signing."
+    "sample_sentence": "You should seek professional legal advice before signing.",
+    "distractors": ["annual", "ethnic", "adjacent"]
   },
   {
     "id": 75,
@@ -672,7 +746,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לחוקק",
     "hebrew_definition": "פועל: לקבוע חוקים חדשים באופן רשמי",
-    "sample_sentence": "Parliament has the power to legislate national rules."
+    "sample_sentence": "Parliament has the power to legislate on matters of national importance.",
+    "distractors": ["consume", "injure", "collapse"]
   },
   {
     "id": 76,
@@ -681,7 +756,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עיקרי, מרכזי",
     "hebrew_definition": "שם תואר: חשוב או גדול בהשוואה לאחרים",
-    "sample_sentence": "Education is a major priority for the new government."
+    "sample_sentence": "Education is a major priority for the new government.",
+    "distractors": ["passive", "discrete", "lucid"]
   },
   {
     "id": 77,
@@ -690,7 +766,8 @@
     "level": "A_foundational",
     "hebrew_translation": "שיטה",
     "hebrew_definition": "שם עצם: דרך מסודרת ומתוכננת לביצוע פעולה",
-    "sample_sentence": "Scientists use the scientific method to test ideas."
+    "sample_sentence": "Scientists use the scientific method to test ideas.",
+    "distractors": ["region", "economy", "consent"]
   },
   {
     "id": 78,
@@ -699,7 +776,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לשנות, לעדכן",
     "hebrew_definition": "פועל: לבצע שינויים קלים כדי לשפר דבר",
-    "sample_sentence": "We can modify the original design to save costs."
+    "sample_sentence": "We can modify the original design to save costs.",
+    "distractors": ["participate", "respond", "injure"]
   },
   {
     "id": 79,
@@ -708,7 +786,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להזניח",
     "hebrew_definition": "פועל: לא להעניק את הטיפול או תשומת הלב הדרושים",
-    "sample_sentence": "Do not neglect your studies before the big exam."
+    "sample_sentence": "Do not neglect your studies before the big exam.",
+    "distractors": ["generate", "constitute", "respond"]
   },
   {
     "id": 80,
@@ -717,7 +796,8 @@
     "level": "A_foundational",
     "hebrew_translation": "רגיל, נורמלי",
     "hebrew_definition": "שם תואר: תואם את הכלל המקובל והשגרתי",
-    "sample_sentence": "It is perfectly normal to feel nervous before a speech."
+    "sample_sentence": "It is perfectly normal to feel nervous before a speech.",
+    "distractors": ["annual", "adjacent", "concurrent"]
   },
   {
     "id": 81,
@@ -726,7 +806,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להשיג, לקבל",
     "hebrew_definition": "פועל: להגיע להחזקה בדבר לאחר מאמץ",
-    "sample_sentence": "Students must obtain a pass to enter the library."
+    "sample_sentence": "Students must obtain a pass to enter the library.",
+    "distractors": ["respond", "participate", "injure"]
   },
   {
     "id": 82,
@@ -735,7 +816,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להתרחש, לקרות",
     "hebrew_definition": "פועל: להתקיים או לקרות במועד ובמקום מסוימים",
-    "sample_sentence": "Earthquakes often occur near active fault lines."
+    "sample_sentence": "Earthquakes often occur near active fault lines.",
+    "distractors": ["obtain", "define", "invest"]
   },
   {
     "id": 83,
@@ -744,7 +826,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להשתתף",
     "hebrew_definition": "פועל: לקחת חלק בפעילות משותפת",
-    "sample_sentence": "Everyone is encouraged to participate in the workshop."
+    "sample_sentence": "Everyone is encouraged to participate in the workshop.",
+    "distractors": ["obtain", "affect", "define"]
   },
   {
     "id": 84,
@@ -753,7 +836,8 @@
     "level": "A_foundational",
     "hebrew_translation": "תקופה",
     "hebrew_definition": "שם עצם: משך זמן מוגדר בעל מאפיינים ייחודיים",
-    "sample_sentence": "The Renaissance was a period of intense artistic growth."
+    "sample_sentence": "The Renaissance was a period of intense artistic growth.",
+    "distractors": ["method", "contract", "section"]
   },
   {
     "id": 85,
@@ -762,7 +846,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מדיניות",
     "hebrew_definition": "שם עצם: קו פעולה מנחה ומחייב של ארגון",
-    "sample_sentence": "The company updated its remote work policy recently."
+    "sample_sentence": "The company updated its remote work policy recently.",
+    "distractors": ["region", "conflict", "consequence"]
   },
   {
     "id": 86,
@@ -771,7 +856,8 @@
     "level": "A_foundational",
     "hebrew_translation": "חיובי",
     "hebrew_definition": "שם תואר: מועיל, מעודד ומלא תקווה",
-    "sample_sentence": "Feedback from the pilot project was overwhelmingly positive."
+    "sample_sentence": "Feedback from the pilot project was overwhelmingly positive.",
+    "distractors": ["annual", "adjacent", "prior"]
   },
   {
     "id": 87,
@@ -780,7 +866,8 @@
     "level": "A_foundational",
     "hebrew_translation": "פוטנציאל",
     "hebrew_definition": "שם עצם: יכולת קיימת שעשויה להתפתח בעתיד",
-    "sample_sentence": "The young athlete shows enormous athletic potential."
+    "sample_sentence": "The young athlete shows enormous potential.",
+    "distractors": ["policy", "region", "category"]
   },
   {
     "id": 88,
@@ -789,7 +876,8 @@
     "level": "A_foundational",
     "hebrew_translation": "קודם",
     "hebrew_definition": "שם תואר: שקרה או היה קיים לפני הזמן הנוכחי",
-    "sample_sentence": "In the previous chapter, we introduced the core concepts."
+    "sample_sentence": "In the previous chapter, we introduced the core concepts.",
+    "distractors": ["legal", "mutual", "passive"]
   },
   {
     "id": 89,
@@ -798,7 +886,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עיקרי, ראשוני",
     "hebrew_definition": "שם תואר: בעל החשיבות העליונה ביותר",
-    "sample_sentence": "Safety is our primary concern on the construction site."
+    "sample_sentence": "Safety is our primary concern on the construction site.",
+    "distractors": ["passive", "annual", "discrete"]
   },
   {
     "id": 90,
@@ -807,7 +896,8 @@
     "level": "A_foundational",
     "hebrew_translation": "עיקרון",
     "hebrew_definition": "שם עצם: חוק יסוד מוסרי או מדעי מנחה",
-    "sample_sentence": "Honesty is a core principle of fair play."
+    "sample_sentence": "Honesty is a core principle of fair play.",
+    "distractors": ["region", "period", "commodity"]
   },
   {
     "id": 91,
@@ -816,7 +906,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להמשיך, להתקדם",
     "hebrew_definition": "פועל: להמשיך קדימה בפעולה או בדרך",
-    "sample_sentence": "After the green light, drivers may proceed safely."
+    "sample_sentence": "After the green light, drivers may proceed safely.",
+    "distractors": ["obtain", "define", "injure"]
   },
   {
     "id": 92,
@@ -825,7 +916,8 @@
     "level": "A_foundational",
     "hebrew_translation": "תהליך",
     "hebrew_definition": "שם עצם: סדרת פעולות המובילות לתוצאה מוגדרת",
-    "sample_sentence": "Learning a language is a gradual and rewarding process."
+    "sample_sentence": "Learning a language is a gradual and rewarding process.",
+    "distractors": ["region", "contract", "authority"]
   },
   {
     "id": 93,
@@ -834,7 +926,8 @@
     "level": "A_foundational",
     "hebrew_translation": "טווח, מגוון",
     "hebrew_definition": "שם עצם: המרחק בין גבול עליון לתחתון או אוסף אפשרויות",
-    "sample_sentence": "The store offers a wide range of organic products."
+    "sample_sentence": "The store offers a wide range of organic products.",
+    "distractors": ["labor", "period", "consent"]
   },
   {
     "id": 94,
@@ -843,7 +936,8 @@
     "level": "A_foundational",
     "hebrew_translation": "אזור, חבל ארץ",
     "hebrew_definition": "שם עצם: שטח גיאוגרפי בעל מאפיינים ייחודיים",
-    "sample_sentence": "This mountain region is famous for its clean rivers."
+    "sample_sentence": "This mountain region is famous for its clean rivers.",
+    "distractors": ["policy", "consequence", "method"]
   },
   {
     "id": 95,
@@ -852,7 +946,8 @@
     "level": "A_foundational",
     "hebrew_translation": "לדרוש, להצריך",
     "hebrew_definition": "פועל: לקבוע דבר כתנאי הכרחי",
-    "sample_sentence": "Complex math problems require patience and concentration."
+    "sample_sentence": "Complex math problems require patience and concentration.",
+    "distractors": ["respond", "occur", "participate"]
   },
   {
     "id": 96,
@@ -861,7 +956,8 @@
     "level": "A_foundational",
     "hebrew_translation": "מחקר",
     "hebrew_definition": "שם עצם: בדיקה מעמיקה ושיטתית של עובדות",
-    "sample_sentence": "Medical research leads to lifesaving treatments."
+    "sample_sentence": "Medical research leads to lifesaving treatments.",
+    "distractors": ["region", "conflict", "instance"]
   },
   {
     "id": 97,
@@ -870,7 +966,8 @@
     "level": "A_foundational",
     "hebrew_translation": "להגיב, להשיב",
     "hebrew_definition": "פועל: לענות בדיבור או לפעול בתגובה למשהו",
-    "sample_sentence": "Emergency services respond immediately to calls."
+    "sample_sentence": "Emergency services respond immediately to calls.",
+    "distractors": ["obtain", "define", "create"]
   },
   {
     "id": 98,
@@ -879,7 +976,8 @@
     "level": "A_foundational",
     "hebrew_translation": "תפקיד",
     "hebrew_definition": "שם עצם: החלק שמישהו ממלא במערכת או בחברה",
-    "sample_sentence": "Parents play a crucial role in child development."
+    "sample_sentence": "Parents play a crucial role in child development.",
+    "distractors": ["region", "method", "contract"]
   },
   {
     "id": 99,
@@ -888,7 +986,8 @@
     "level": "A_foundational",
     "hebrew_translation": "חלק, סעיף",
     "hebrew_definition": "שם עצם: קטע מובדל מתוך יצירה, מסמך או מקום",
-    "sample_sentence": "Read the reading comprehension section very carefully."
+    "sample_sentence": "Read the instructions for each section of the test very carefully.",
+    "distractors": ["consent", "labor", "conflict"]
   },
   {
     "id": 100,
@@ -897,7 +996,8 @@
     "level": "A_foundational",
     "hebrew_translation": "משמעותי, ניכר",
     "hebrew_definition": "שם תואר: בעל חשיבות גדולה והשפעה ברורה",
-    "sample_sentence": "There was a significant improvement in test scores."
+    "sample_sentence": "There was a significant improvement in test scores.",
+    "distractors": ["legal", "passive", "finite"]
   },
   {
     "id": 101,
@@ -906,7 +1006,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לצבור",
     "hebrew_definition": "פועל: לאסוף ולהגדיל כמות לאורך זמן",
-    "sample_sentence": "Dust tends to accumulate behind heavy furniture."
+    "sample_sentence": "Dust tends to accumulate behind heavy furniture.",
+    "distractors": ["clarify", "justify", "compensate"]
   },
   {
     "id": 102,
@@ -915,7 +1016,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מספק, הולם",
     "hebrew_definition": "שם תואר: מספיק במידתו או באיכותו לצורך מסוים",
-    "sample_sentence": "Make sure you get adequate sleep before the exam."
+    "sample_sentence": "Make sure you get adequate sleep before the exam.",
+    "distractors": ["explicit", "domestic", "parallel"]
   },
   {
     "id": 103,
@@ -924,7 +1026,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לתמוך ב, לצדד ב",
     "hebrew_definition": "פועל: להביע תמיכה פומבית ברעיון או בעמדה",
-    "sample_sentence": "Doctors advocate regular exercise for heart health."
+    "sample_sentence": "Doctors advocate regular exercise for heart health.",
+    "distractors": ["erode", "displace", "denote"]
   },
   {
     "id": 104,
@@ -933,7 +1036,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "דו משמעי, מעורפל",
     "hebrew_definition": "שם תואר: בעל יותר ממשמעות אחת ולא ברור",
-    "sample_sentence": "His ambiguous answer left everyone wondering what he meant."
+    "sample_sentence": "His ambiguous answer left everyone wondering what he meant.",
+    "distractors": ["explicit", "precise", "domestic"]
   },
   {
     "id": 105,
@@ -942,7 +1046,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לתקן, לשנות",
     "hebrew_definition": "פועל: לבצע שינויים רשמיים בחוק או במסמך",
-    "sample_sentence": "Lawmakers decided to amend the outdated regulation."
+    "sample_sentence": "Lawmakers decided to amend the outdated regulation.",
+    "distractors": ["accumulate", "emerge", "persist"]
   },
   {
     "id": 106,
@@ -951,7 +1056,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לצפות מראש",
     "hebrew_definition": "פועל: לחזות התרחשות עתידית ולהתכונן אליה",
-    "sample_sentence": "We anticipate heavy traffic during the holiday weekend."
+    "sample_sentence": "We anticipate heavy traffic during the holiday weekend.",
+    "distractors": ["amend", "innovate", "conform"]
   },
   {
     "id": 107,
@@ -960,7 +1066,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "שרירותי",
     "hebrew_definition": "שם תואר: מבוסס על גחמה אישית ולא על היגיון",
-    "sample_sentence": "The decision seemed arbitrary and without clear rules."
+    "sample_sentence": "The decision seemed arbitrary and was not based on any clear rules.",
+    "distractors": ["precise", "rational", "explicit"]
   },
   {
     "id": 108,
@@ -969,7 +1076,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "היבט",
     "hebrew_definition": "שם עצם: צד מסוים או חלק מנושא מורכב",
-    "sample_sentence": "We must consider every aspect of the financial proposal."
+    "sample_sentence": "We must consider every aspect of the financial proposal.",
+    "distractors": ["commodity", "estate", "hierarchy"]
   },
   {
     "id": 109,
@@ -978,7 +1086,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להשיג, להגיע ל",
     "hebrew_definition": "פועל: להגיע למטרה לאחר מאמץ ממושך",
-    "sample_sentence": "She worked diligently to attain a master degree."
+    "sample_sentence": "She worked diligently to attain a high level of skill.",
+    "distractors": ["erode", "cease", "exclude"]
   },
   {
     "id": 110,
@@ -987,7 +1096,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להפסיק, לחדול",
     "hebrew_definition": "פועל: לעצור פעולה או לגרום לה להסתיים",
-    "sample_sentence": "The factory will cease operations at midnight."
+    "sample_sentence": "The factory will cease operations at midnight.",
+    "distractors": ["depict", "persist", "equate"]
   },
   {
     "id": 111,
@@ -996,7 +1106,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להבהיר",
     "hebrew_definition": "פועל: להסביר דבר בצורה מובנת וברורה יותר",
-    "sample_sentence": "Could you clarify the second point of your presentation?"
+    "sample_sentence": "Could you clarify the second point of your presentation?",
+    "distractors": ["erode", "fluctuate", "accumulate"]
   },
   {
     "id": 112,
@@ -1005,7 +1116,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להתלכד, להיות עקבי",
     "hebrew_definition": "פועל: להתחבר יחד באופן הגיוני ושלם",
-    "sample_sentence": "The arguments fail to cohere into a convincing theory."
+    "sample_sentence": "The arguments fail to cohere into a convincing theory.",
+    "distractors": ["clarify", "attain", "justify"]
   },
   {
     "id": 113,
@@ -1014,7 +1126,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מצרך, סחורה",
     "hebrew_definition": "שם עצם: מוצר בסיסי או חומר גלם הנמכר בשוק",
-    "sample_sentence": "Crude oil is a vital global commodity."
+    "sample_sentence": "Crude oil is a vital global commodity.",
+    "distractors": ["hypothesis", "duration", "notion"]
   },
   {
     "id": 114,
@@ -1023,7 +1136,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לפצות",
     "hebrew_definition": "פועל: לשלם או לתת תמורה על נזק או חסרון",
-    "sample_sentence": "The airline will compensate passengers for delayed flights."
+    "sample_sentence": "The airline will compensate passengers for delayed flights.",
+    "distractors": ["fluctuate", "erode", "emerge"]
   },
   {
     "id": 115,
@@ -1032,7 +1146,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להשלים",
     "hebrew_definition": "פועל: להוסיף לדבר כדי להפוך אותו למושלם",
-    "sample_sentence": "The fresh salad will complement the main dish perfectly."
+    "sample_sentence": "The fresh salad will complement the main dish perfectly.",
+    "distractors": ["clarify", "intervene", "contradict"]
   },
   {
     "id": 116,
@@ -1041,7 +1156,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מקיף, כולל",
     "hebrew_definition": "שם תואר: כולל את כל הפרטים וההיבטים הדרושים",
-    "sample_sentence": "The book provides a comprehensive overview of modern art."
+    "sample_sentence": "The book provides a comprehensive overview of modern art.",
+    "distractors": ["finite", "mutual", "passive"]
   },
   {
     "id": 117,
@@ -1050,7 +1166,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להגות, לתפוס במחשבה",
     "hebrew_definition": "פועל: לפתח רעיון או תוכנית בראש",
-    "sample_sentence": "It is hard to conceive how life was before the internet."
+    "sample_sentence": "It is hard to conceive of life without the internet.",
+    "distractors": ["displace", "erode", "persist"]
   },
   {
     "id": 118,
@@ -1059,7 +1176,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "בו זמני",
     "hebrew_definition": "שם תואר: שמתרחש או פועל באותו זמן בדיוק",
-    "sample_sentence": "The university offers concurrent degree programs."
+    "sample_sentence": "The university offers concurrent degree programs.",
+    "distractors": ["inevitable", "ambiguous", "implicit"]
   },
   {
     "id": 119,
@@ -1068,7 +1186,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להתאים את עצמו, לציית",
     "hebrew_definition": "פועל: לפעול בהתאם לכללים או למוסכמות מקובלות",
-    "sample_sentence": "All products must conform to strict safety standards."
+    "sample_sentence": "All products must conform to strict safety standards.",
+    "distractors": ["contradict", "exceed", "evaluate"]
   },
   {
     "id": 120,
@@ -1077,7 +1196,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "הנובע מכך",
     "hebrew_definition": "שם תואר: שבא כתוצאה ישירה מאירוע מסוים",
-    "sample_sentence": "The strike and consequent delay angered commuters."
+    "sample_sentence": "The strike and consequent delay angered commuters.",
+    "distractors": ["rational", "explicit", "adequate"]
   },
   {
     "id": 121,
@@ -1086,7 +1206,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לסתור",
     "hebrew_definition": "פועל: לטעון את ההפך או להיות בניגוד מוחלט",
-    "sample_sentence": "Witness statements contradict the suspect account."
+    "sample_sentence": "Witness statements contradict the suspect's account.",
+    "distractors": ["emerge", "accumulate", "conform"]
   },
   {
     "id": 122,
@@ -1095,7 +1216,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מכריע, קריטי",
     "hebrew_definition": "שם תואר: בעל חשיבות מכרעת להצלחת דבר",
-    "sample_sentence": "Water is crucial for the survival of all living things."
+    "sample_sentence": "Water is crucial for the survival of all living things.",
+    "distractors": ["arbitrary", "implicit", "ambiguous"]
   },
   {
     "id": 123,
@@ -1104,7 +1226,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לרדת, לסרב",
     "hebrew_definition": "פועל: להצטמצם בכמות או לדחות בנימוס הצעה",
-    "sample_sentence": "Sales decline during the winter months in our shop."
+    "sample_sentence": "Sales in our shop decline during the winter months.",
+    "distractors": ["clarify", "exclude", "depict"]
   },
   {
     "id": 124,
@@ -1113,7 +1236,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מכוון, שקול",
     "hebrew_definition": "שם תואר: שנעשה בכוונה תחילה ולא במקרה",
-    "sample_sentence": "His deliberate choice surprised everyone at the meeting."
+    "sample_sentence": "It was no accident; his choice of words was deliberate.",
+    "distractors": ["mutual", "finite", "equivalent"]
   },
   {
     "id": 125,
@@ -1122,7 +1246,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לציין, לסמן",
     "hebrew_definition": "פועל: להוות סימן מוסכם למשמעות מסוימת",
-    "sample_sentence": "A red icon is used to denote an urgent warning."
+    "sample_sentence": "A red icon is used to denote an urgent warning.",
+    "distractors": ["pursue", "erode", "accumulate"]
   },
   {
     "id": 126,
@@ -1131,7 +1256,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לתאר, להציג",
     "hebrew_definition": "פועל: להמחיש בציור או במילים מראה או מצב",
-    "sample_sentence": "Paintings depict daily life in eighteenth-century villages."
+    "sample_sentence": "Paintings depict daily life in eighteenth-century villages.",
+    "distractors": ["intervene", "compensate", "conform"]
   },
   {
     "id": 127,
@@ -1140,7 +1266,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לסטות",
     "hebrew_definition": "פועל: לנטות הצידה ממסלול או מתקן מקובל",
-    "sample_sentence": "Do not deviate from the flight path planned in advance."
+    "sample_sentence": "Do not deviate from the flight path planned in advance.",
+    "distractors": ["exceed", "pursue", "conform"]
   },
   {
     "id": 128,
@@ -1149,7 +1276,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להפחית, להצטמצם",
     "hebrew_definition": "פועל: להקטין בגודל, בעוצמה או בחשיבות",
-    "sample_sentence": "Her fears begin to diminish as daylight returns."
+    "sample_sentence": "Her fears begin to diminish as daylight returns.",
+    "distractors": ["clarify", "innovate", "equate"]
   },
   {
     "id": 129,
@@ -1158,7 +1286,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "נפרד, בדיד",
     "hebrew_definition": "שם תואר: קיים כיחידה עצמאית ונפרדת",
-    "sample_sentence": "The experiment was divided into several discrete phases."
+    "sample_sentence": "The experiment was divided into several discrete phases.",
+    "distractors": ["mutual", "ethnic", "rational"]
   },
   {
     "id": 130,
@@ -1167,7 +1296,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להזיז, לנשל",
     "hebrew_definition": "פועל: להזיז דבר ממקומו הטבעי או הרגיל",
-    "sample_sentence": "Floods can displace thousands of residents from their homes."
+    "sample_sentence": "Floods can displace thousands of residents from their homes.",
+    "distractors": ["clarify", "attain", "justify"]
   },
   {
     "id": 131,
@@ -1176,7 +1306,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מגוון",
     "hebrew_definition": "שם תואר: מורכב מפריטים שונים ומגוונים",
-    "sample_sentence": "The city is home to a culturally diverse population."
+    "sample_sentence": "The city is home to a culturally diverse population.",
+    "distractors": ["finite", "deliberate", "precise"]
   },
   {
     "id": 132,
@@ -1185,7 +1316,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "תחום",
     "hebrew_definition": "שם עצם: תחום ידע, פעילות או שליטה מסוים",
-    "sample_sentence": "Theoretical physics is a fascinating domain of science."
+    "sample_sentence": "Theoretical physics is a fascinating domain of science.",
+    "distractors": ["incentive", "commodity", "duration"]
   },
   {
     "id": 133,
@@ -1194,7 +1326,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "ביתי, מקומי",
     "hebrew_definition": "שם תואר: קשור לבית המשפחה או לפנים המדינה",
-    "sample_sentence": "Domestic flights depart from terminal one."
+    "sample_sentence": "Domestic flights depart from terminal one.",
+    "distractors": ["mutual", "implicit", "rational"]
   },
   {
     "id": 134,
@@ -1203,7 +1336,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "טיוטה",
     "hebrew_definition": "שם עצם: גרסה ראשונית של מסמך המיועדת לעריכה",
-    "sample_sentence": "Always review the first draft before submitting your essay."
+    "sample_sentence": "Always review the first draft before submitting your essay.",
+    "distractors": ["notion", "estate", "incentive"]
   },
   {
     "id": 135,
@@ -1212,7 +1346,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "משך זמן",
     "hebrew_definition": "שם עצם: פרק הזמן שלאורכו אירוע נמשך",
-    "sample_sentence": "The duration of the flight is approximately three hours."
+    "sample_sentence": "The duration of the flight is approximately three hours.",
+    "distractors": ["proportion", "hierarchy", "notion"]
   },
   {
     "id": 136,
@@ -1221,7 +1356,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להופיע, לצוץ",
     "hebrew_definition": "פועל: לצאת מתוך מקום סמוי או להתגלות",
-    "sample_sentence": "New facts emerge after a thorough police inquiry."
+    "sample_sentence": "New facts emerge after a thorough police inquiry.",
+    "distractors": ["pursue", "exclude", "justify"]
   },
   {
     "id": 137,
@@ -1230,7 +1366,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "אמפירי, ניסויי",
     "hebrew_definition": "שם תואר: מבוסס על תצפיות וניסויים מעשיים",
-    "sample_sentence": "Scientists seek empirical evidence to back up claims."
+    "sample_sentence": "Scientists seek empirical evidence to back up claims.",
+    "distractors": ["arbitrary", "domestic", "mutual"]
   },
   {
     "id": 138,
@@ -1239,7 +1376,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לאפשר",
     "hebrew_definition": "פועל: לתת לאדם את היכולת או האמצעי לעשות דבר",
-    "sample_sentence": "New scholarships enable talented students to attend college."
+    "sample_sentence": "New scholarships enable talented students to attend college.",
+    "distractors": ["intervene", "depict", "conform"]
   },
   {
     "id": 139,
@@ -1248,7 +1386,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להיתקל ב, לפגוש",
     "hebrew_definition": "פועל: לפגוש אדם או להתמודד עם קושי במפתיע",
-    "sample_sentence": "Travelers often encounter unexpected travel delays."
+    "sample_sentence": "Travelers often encounter unexpected delays.",
+    "distractors": ["clarify", "conform", "innovate"]
   },
   {
     "id": 140,
@@ -1257,7 +1396,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להעצים, לשפר",
     "hebrew_definition": "פועל: להגביר את האיכות, הערך או היופי",
-    "sample_sentence": "Software updates enhance battery performance and security."
+    "sample_sentence": "Software updates enhance battery performance and security.",
+    "distractors": ["persist", "intervene", "conform"]
   },
   {
     "id": 141,
@@ -1266,7 +1406,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להשוות, להשוות ערך",
     "hebrew_definition": "פועל: להתייחס לשני דברים כשווים בחשיבותם",
-    "sample_sentence": "One cannot simply equate wealth with true happiness."
+    "sample_sentence": "One cannot simply equate wealth with true happiness.",
+    "distractors": ["persist", "emerge", "conform"]
   },
   {
     "id": 142,
@@ -1275,7 +1416,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "שווה ערך",
     "hebrew_definition": "שם תואר: זהה בערכו, בכמותו או במשמעותו",
-    "sample_sentence": "Ten millimeters is equivalent to one centimeter."
+    "sample_sentence": "Ten millimeters is equivalent to one centimeter.",
+    "distractors": ["inherent", "explicit", "crucial"]
   },
   {
     "id": 143,
@@ -1284,7 +1426,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לשחוק, להישחק",
     "hebrew_definition": "פועל: להרוס בהדרגה באמצעות רוח, מים או שימוש",
-    "sample_sentence": "Ocean waves slowly erode the rocky cliffs."
+    "sample_sentence": "Ocean waves slowly erode the rocky cliffs.",
+    "distractors": ["evaluate", "clarify", "persist"]
   },
   {
     "id": 144,
@@ -1293,7 +1436,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "אחוזה, עיזבון",
     "hebrew_definition": "שם עצם: שטח אדמה גדול עם בית או כלל רכוש הנפטר",
-    "sample_sentence": "The historic estate is open for public garden tours."
+    "sample_sentence": "The historic estate is open for public garden tours.",
+    "distractors": ["hypothesis", "duration", "notion"]
   },
   {
     "id": 145,
@@ -1302,7 +1446,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "אתני, עדתי",
     "hebrew_definition": "שם תואר: קשור לקבוצת אנשים בעלי מוצא משותף",
-    "sample_sentence": "The festival celebrates traditional ethnic dishes and dances."
+    "sample_sentence": "The festival celebrates traditional ethnic dishes and dances.",
+    "distractors": ["empirical", "inevitable", "preliminary"]
   },
   {
     "id": 146,
@@ -1311,7 +1456,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להעריך, לאמוד איכות",
     "hebrew_definition": "פועל: לבחון ולשפוט את ערכו או איכותו של דבר",
-    "sample_sentence": "Judges evaluate each musical performance on three criteria."
+    "sample_sentence": "Judges evaluate each musical performance on three criteria.",
+    "distractors": ["erode", "conform", "emerge"]
   },
   {
     "id": 147,
@@ -1320,7 +1466,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להתפתח",
     "hebrew_definition": "פועל: להשתנות ולהתפתח בהדרגה לאורך זמן",
-    "sample_sentence": "Languages evolve constantly as new words are adopted."
+    "sample_sentence": "Languages evolve constantly as new words are adopted.",
+    "distractors": ["exceed", "clarify", "exclude"]
   },
   {
     "id": 148,
@@ -1329,7 +1476,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לחרוג מ, לעלות על",
     "hebrew_definition": "פועל: להיות גדול יותר מגבול או מכמות מותרת",
-    "sample_sentence": "Do not exceed the posted highway speed limit."
+    "sample_sentence": "Do not exceed the posted highway speed limit.",
+    "distractors": ["illustrate", "perceive", "compensate"]
   },
   {
     "id": 149,
@@ -1338,7 +1486,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להדיר, לשלול",
     "hebrew_definition": "פועל: להשאיר מחוץ לקבוצה או לא לכלול",
-    "sample_sentence": "The test results exclude participants who missed meetings."
+    "sample_sentence": "The test results exclude participants who missed meetings.",
+    "distractors": ["persist", "conform", "intervene"]
   },
   {
     "id": 150,
@@ -1347,7 +1496,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מפורש, ברור",
     "hebrew_definition": "שם תואר: נאמר בצורה ישירה וחד משמעית",
-    "sample_sentence": "She gave explicit instructions on how to handle the data."
+    "sample_sentence": "She gave explicit instructions on how to handle the data.",
+    "distractors": ["mutual", "inevitable", "predominant"]
   },
   {
     "id": 151,
@@ -1356,7 +1506,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לנצל",
     "hebrew_definition": "פועל: להשתמש במשאב או באדם לרווח אישי",
-    "sample_sentence": "Companies must not exploit workers with unfair hours."
+    "sample_sentence": "Companies must not exploit workers by forcing them to work unfair hours.",
+    "distractors": ["illustrate", "conceive", "fluctuate"]
   },
   {
     "id": 152,
@@ -1365,7 +1516,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להקל על, לקדם",
     "hebrew_definition": "פועל: להפוך תהליך לפשוט ונוח יותר לביצוע",
-    "sample_sentence": "Online tools facilitate team collaboration across time zones."
+    "sample_sentence": "Online tools facilitate team collaboration across time zones.",
+    "distractors": ["persist", "deviate", "emerge"]
   },
   {
     "id": 153,
@@ -1374,7 +1526,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "סופי, מוגבל",
     "hebrew_definition": "שם תואר: בעל גבולות מוגדרים ואינו אינסופי",
-    "sample_sentence": "Earth possesses a finite supply of natural fossil fuels."
+    "sample_sentence": "Earth possesses a finite supply of fossil fuels.",
+    "distractors": ["passive", "prior", "mutual"]
   },
   {
     "id": 154,
@@ -1383,7 +1536,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להתנדנד, להשתנות",
     "hebrew_definition": "פועל: לעלות ולרדת באופן לא סדיר",
-    "sample_sentence": "Vegetable prices fluctuate according to seasonal harvest."
+    "sample_sentence": "Vegetable prices fluctuate from season to season.",
+    "distractors": ["exclude", "clarify", "justify"]
   },
   {
     "id": 155,
@@ -1392,7 +1546,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מסגרת",
     "hebrew_definition": "שם עצם: מבנה תומך בסיסי או מערכת עקרונות",
-    "sample_sentence": "The constitution provides a framework for national laws."
+    "sample_sentence": "The constitution provides a framework for national laws.",
+    "distractors": ["duration", "commodity", "proportion"]
   },
   {
     "id": 156,
@@ -1401,7 +1556,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "היררכיה, מדרג",
     "hebrew_definition": "שם עצם: מערכת שבה אנשים או דברים מדורגים לפי חשיבות",
-    "sample_sentence": "The corporate hierarchy dictates the chain of reporting."
+    "sample_sentence": "The corporate hierarchy dictates the chain of reporting.",
+    "distractors": ["commodity", "duration", "proportion"]
   },
   {
     "id": 157,
@@ -1410,7 +1566,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "השערה",
     "hebrew_definition": "שם עצם: הסבר אפשרי לתופעה שנבדק בניסוי",
-    "sample_sentence": "Our hypothesis was confirmed by the lab test results."
+    "sample_sentence": "Our hypothesis was confirmed by the lab test results.",
+    "distractors": ["incentive", "commodity", "domain"]
   },
   {
     "id": 158,
@@ -1419,7 +1576,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "אידיאולוגיה",
     "hebrew_definition": "שם עצם: מערכת של רעיונות ואמונות פוליטיות או חברתיות",
-    "sample_sentence": "Political parties differ fundamentally in their core ideology."
+    "sample_sentence": "Political parties differ fundamentally in their core ideology.",
+    "distractors": ["duration", "commodity", "proportion"]
   },
   {
     "id": 159,
@@ -1428,7 +1586,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להמחיש, לאייר",
     "hebrew_definition": "פועל: להבהיר רעיון באמצעות דוגמאות או תמונות",
-    "sample_sentence": "Charts illustrate trends in student reading habits."
+    "sample_sentence": "Charts illustrate trends in student reading habits.",
+    "distractors": ["intervene", "conform", "compensate"]
   },
   {
     "id": 160,
@@ -1437,7 +1596,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מרומז, משתמע",
     "hebrew_definition": "שם תואר: מובן מתוך הדברים אך לא נאמר במפורש",
-    "sample_sentence": "There was an implicit agreement between the two partners."
+    "sample_sentence": "There was an implicit agreement between the two partners.",
+    "distractors": ["empirical", "erratic", "esoteric"]
   },
   {
     "id": 161,
@@ -1446,7 +1606,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "תמריץ",
     "hebrew_definition": "שם עצם: דבר המעודד אדם לפעול ולהתאמץ",
-    "sample_sentence": "Bonuses serve as a strong incentive for hard work."
+    "sample_sentence": "Bonuses serve as a strong incentive for hard work.",
+    "distractors": ["commodity", "duration", "hypothesis"]
   },
   {
     "id": 162,
@@ -1455,7 +1616,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "בלתי נמנע",
     "hebrew_definition": "שם תואר: ודאי שיקרה ואי אפשר למנוע אותו",
-    "sample_sentence": "Change is an inevitable part of human technological progress."
+    "sample_sentence": "Change is an inevitable part of human technological progress.",
+    "distractors": ["ambiguous", "arbitrary", "empirical"]
   },
   {
     "id": 163,
@@ -1464,7 +1626,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "תשתית",
     "hebrew_definition": "שם עצם: המבנים והמערכות הבסיסיים של חברה",
-    "sample_sentence": "Investments in road infrastructure reduce daily traffic jams."
+    "sample_sentence": "Investments in road infrastructure reduce daily traffic jams.",
+    "distractors": ["ideology", "hypothesis", "perspective"]
   },
   {
     "id": 164,
@@ -1473,7 +1636,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "טבוע, אינהרנטי",
     "hebrew_definition": "שם תואר: קיים כחלק בלתי נפרד מאופיו של דבר",
-    "sample_sentence": "There is an inherent risk in starting any new business."
+    "sample_sentence": "There is an inherent risk in starting any new business.",
+    "distractors": ["empirical", "ethnic", "eclectic"]
   },
   {
     "id": 165,
@@ -1482,7 +1646,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לחדש",
     "hebrew_definition": "פועל: להציג רעיונות, שיטות או מוצרים חדשים",
-    "sample_sentence": "Tech startups must innovate continuously to stay competitive."
+    "sample_sentence": "Tech startups must innovate continuously to stay competitive.",
+    "distractors": ["exclude", "denote", "depict"]
   },
   {
     "id": 166,
@@ -1491,7 +1656,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "תובנה",
     "hebrew_definition": "שם עצם: הבנה מעמיקה ופתאומית של מצב או בעיה",
-    "sample_sentence": "The survey provided valuable insight into consumer desires."
+    "sample_sentence": "The survey provided valuable insight into consumer desires.",
+    "distractors": ["incentive", "hierarchy", "estate"]
   },
   {
     "id": 167,
@@ -1500,7 +1666,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לשלב",
     "hebrew_definition": "פועל: לאחד חלקים שונים לכדי מערכת אחת שלמה",
-    "sample_sentence": "We need to integrate new software with legacy databases."
+    "sample_sentence": "We need to integrate new software with legacy databases.",
+    "distractors": ["persist", "deviate", "intervene"]
   },
   {
     "id": 168,
@@ -1509,7 +1676,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לפעול הדדית, לתקשר",
     "hebrew_definition": "פועל: להשפיע זה על זה או לקיים קשר",
-    "sample_sentence": "Teachers observe how young children interact during play."
+    "sample_sentence": "Teachers observe how young children interact during play.",
+    "distractors": ["exclude", "denote", "attain"]
   },
   {
     "id": 169,
@@ -1518,7 +1686,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להתערב",
     "hebrew_definition": "פועל: להיכנס לתוך מצב כדי לשנות את מהלכו",
-    "sample_sentence": "The mediator stepped in to intervene in the labor dispute."
+    "sample_sentence": "The mediator stepped in to intervene in the labor dispute.",
+    "distractors": ["exclude", "justify", "amend"]
   },
   {
     "id": 170,
@@ -1527,7 +1696,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "פנימי, מהותי",
     "hebrew_definition": "שם תואר: שייך לטבעו הפנימי והבסיסי של הדבר",
-    "sample_sentence": "Curiosity is an intrinsic motivation for young learners."
+    "sample_sentence": "Curiosity is an intrinsic motivation for young learners.",
+    "distractors": ["empirical", "adjacent", "ethnic"]
   },
   {
     "id": 171,
@@ -1536,7 +1706,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להצדיק",
     "hebrew_definition": "פועל: להראות שמעשה או החלטה הם מוצדקים ונכונים",
-    "sample_sentence": "You must justify the high expense with solid calculations."
+    "sample_sentence": "You must justify the high cost with solid calculations.",
+    "distractors": ["emerge", "persist", "conform"]
   },
   {
     "id": 172,
@@ -1545,7 +1716,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לתחזק, לטעון",
     "hebrew_definition": "פועל: לשמור על מצב תקין או להמשיך להחזיק בעמדה",
-    "sample_sentence": "It is important to maintain high hygienic standards."
+    "sample_sentence": "It is important to maintain high standards of hygiene.",
+    "distractors": ["emerge", "interact", "deviate"]
   },
   {
     "id": 173,
@@ -1554,7 +1726,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לגשר, לתווך",
     "hebrew_definition": "פועל: לעזור לשני צדדים מסוכסכים להגיע להסכמה",
-    "sample_sentence": "A professional lawyer was asked to mediate the contract debate."
+    "sample_sentence": "An experienced lawyer was asked to mediate the contract dispute.",
+    "distractors": ["erode", "fluctuate", "emerge"]
   },
   {
     "id": 174,
@@ -1563,7 +1736,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "הדדי",
     "hebrew_definition": "שם תואר: משותף לשני צדדים או מופנה זה כלפי זה",
-    "sample_sentence": "Trust and mutual respect form the foundation of friendship."
+    "sample_sentence": "Trust and mutual respect form the foundation of friendship.",
+    "distractors": ["finite", "empirical", "preliminary"]
   },
   {
     "id": 175,
@@ -1572,7 +1746,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מושג, רעיון",
     "hebrew_definition": "שם עצם: דעה כללית או אמונה לגבי נושא מסוים",
-    "sample_sentence": "She rejected the notion that girls cannot excel in math."
+    "sample_sentence": "She rejected the notion that girls cannot excel in math.",
+    "distractors": ["incentive", "duration", "commodity"]
   },
   {
     "id": 176,
@@ -1581,7 +1756,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "יעד, מטרה",
     "hebrew_definition": "שם עצם: תוצאה מוגדרת שאדם שואף להגיע אליה",
-    "sample_sentence": "Our primary objective is to complete the project safely."
+    "sample_sentence": "Our primary objective is to complete the project safely.",
+    "distractors": ["commodity", "estate", "hypothesis"]
   },
   {
     "id": 177,
@@ -1590,7 +1766,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לקזז, לאזן",
     "hebrew_definition": "פועל: לפצות על השפעה של דבר אחד באמצעות אחר",
-    "sample_sentence": "Gains in online sales help offset drops in physical stores."
+    "sample_sentence": "Gains in online sales help offset drops in physical stores.",
+    "distractors": ["conceive", "depict", "quote"]
   },
   {
     "id": 178,
@@ -1599,7 +1776,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מתמשך",
     "hebrew_definition": "שם תואר: שנמשך ברציפות בהווה וטרם הסתיים",
-    "sample_sentence": "Police conduct an ongoing investigation into the matter."
+    "sample_sentence": "The police declined to comment on the ongoing investigation.",
+    "distractors": ["ethnic", "implicit", "indolent"]
   },
   {
     "id": 179,
@@ -1608,7 +1786,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לכוון, להתמצא",
     "hebrew_definition": "פועל: להתאים דבר למטרה מסוימת או למצוא כיוון",
-    "sample_sentence": "New employees attend a seminar to orient themselves quickly."
+    "sample_sentence": "New employees attend a seminar to orient themselves quickly.",
+    "distractors": ["denote", "erode", "persist"]
   },
   {
     "id": 180,
@@ -1617,7 +1796,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "פרדיגמה, דפוס חשיבה",
     "hebrew_definition": "שם עצם: מודל או תבנית חשיבה מקובלת בתחום מסוים",
-    "sample_sentence": "The scientific discovery sparked a paradigm shift in biology."
+    "sample_sentence": "The scientific discovery sparked a paradigm shift in biology.",
+    "distractors": ["commodity", "duration", "proportion"]
   },
   {
     "id": 181,
@@ -1626,7 +1806,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מקביל",
     "hebrew_definition": "שם תואר: נע באותו כיוון במרחק שווה או דומה מאוד",
-    "sample_sentence": "The two experiments ran in parallel over several weeks."
+    "sample_sentence": "The two experiments ran in parallel over several weeks.",
+    "distractors": ["passive", "explicit", "crucial"]
   },
   {
     "id": 182,
@@ -1635,7 +1816,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "סביל, פסיבי",
     "hebrew_definition": "שם תואר: מקבל פעולה בלי להגיב או ליזום בעצמו",
-    "sample_sentence": "Active listening is much more effective than passive hearing."
+    "sample_sentence": "Active listening is much more effective than passive hearing.",
+    "distractors": ["precise", "domestic", "mutual"]
   },
   {
     "id": 183,
@@ -1644,7 +1826,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לתפוס, להבחין ב",
     "hebrew_definition": "פועל: לקלוט דרך החושים או להבין בצורה מסוימת",
-    "sample_sentence": "People often perceive risks differently depending on age."
+    "sample_sentence": "People often perceive risks differently depending on age.",
+    "distractors": ["persist", "erode", "displace"]
   },
   {
     "id": 184,
@@ -1653,7 +1836,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להתמיד, להתעקש",
     "hebrew_definition": "פועל: להמשיך בפעולה למרות קשיים והתנגדות",
-    "sample_sentence": "If headaches persist for several days, consult a physician."
+    "sample_sentence": "If headaches persist for several days, consult a physician.",
+    "distractors": ["clarify", "exclude", "attain"]
   },
   {
     "id": 185,
@@ -1662,7 +1846,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "נקודת מבט",
     "hebrew_definition": "שם עצם: זווית ראייה מסוימת שממנה בוחנים מצב",
-    "sample_sentence": "Travel exposes people to a fresh cultural perspective."
+    "sample_sentence": "Travel exposes people to a fresh cultural perspective.",
+    "distractors": ["commodity", "proportion", "duration"]
   },
   {
     "id": 186,
@@ -1671,7 +1856,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מדויק",
     "hebrew_definition": "שם תואר: מוגדר בבירור ובפרטי פרטים ללא סטייה",
-    "sample_sentence": "Scientists must record precise measurements in every trial."
+    "sample_sentence": "Scientists must record precise measurements in every trial.",
+    "distractors": ["ambiguous", "mutual", "implicit"]
   },
   {
     "id": 187,
@@ -1680,7 +1866,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "שולט, בולט ביותר",
     "hebrew_definition": "שם תואר: בעל הכוח או הנוכחות הגדולה ביותר בקבוצה",
-    "sample_sentence": "English is the predominant language in international aviation."
+    "sample_sentence": "English is the predominant language in international aviation.",
+    "distractors": ["implicit", "preliminary", "finite"]
   },
   {
     "id": 188,
@@ -1689,7 +1876,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מוקדם, ראשוני",
     "hebrew_definition": "שם תואר: שנעשה כהכנה לפני השלב העיקרי",
-    "sample_sentence": "Preliminary results look promising for the drug trial."
+    "sample_sentence": "Preliminary results look promising for the drug trial.",
+    "distractors": ["mutual", "implicit", "finite"]
   },
   {
     "id": 189,
@@ -1698,7 +1886,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "להניח מראש",
     "hebrew_definition": "פועל: להניח שדבר נכון על סמך סבירות גבוהה",
-    "sample_sentence": "Under the law, a person is presumed innocent until proven guilty."
+    "sample_sentence": "Judges must presume that a person is innocent until proven guilty.",
+    "distractors": ["persist", "equate", "offset"]
   },
   {
     "id": 190,
@@ -1707,7 +1896,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "קודם",
     "hebrew_definition": "שם תואר: שקיים או קרה לפני דבר אחר",
-    "sample_sentence": "No prior programming experience is required for this course."
+    "sample_sentence": "No prior programming experience is required for this course.",
+    "distractors": ["mutual", "inevitable", "passive"]
   },
   {
     "id": 191,
@@ -1716,7 +1906,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לקדם",
     "hebrew_definition": "פועל: לסייע להתפתחות דבר או להעלות בדרגה",
-    "sample_sentence": "The campaign aims to promote healthy eating habits."
+    "sample_sentence": "The campaign aims to promote healthy eating habits.",
+    "distractors": ["emerge", "intervene", "persist"]
   },
   {
     "id": 192,
@@ -1725,7 +1916,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "יחס, חלק יחסי",
     "hebrew_definition": "שם עצם: היחס בין חלק מסוים לכלל השלם",
-    "sample_sentence": "A large proportion of the budget goes toward public education."
+    "sample_sentence": "A large proportion of the budget goes toward public education.",
+    "distractors": ["hierarchy", "hypothesis", "perspective"]
   },
   {
     "id": 193,
@@ -1734,7 +1926,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "עתידי, פוטנציאלי",
     "hebrew_definition": "שם תואר: שצפוי או עשוי להיות בעתיד",
-    "sample_sentence": "The university welcomed prospective students on campus."
+    "sample_sentence": "The university welcomed prospective students on campus.",
+    "distractors": ["inevitable", "preliminary", "implicit"]
   },
   {
     "id": 194,
@@ -1743,7 +1936,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לרדוף אחרי, לשאוף ל",
     "hebrew_definition": "פועל: לפעול בהתמדה כדי להשיג מטרה או חלום",
-    "sample_sentence": "She moved to the capital to pursue a career in journalism."
+    "sample_sentence": "She moved to the capital to pursue a career in journalism.",
+    "distractors": ["erode", "displace", "emerge"]
   },
   {
     "id": 195,
@@ -1752,7 +1946,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לצטט",
     "hebrew_definition": "פועל: לחזור במדויק על מילותיו של אדם אחר",
-    "sample_sentence": "Always cite the source when you quote an author."
+    "sample_sentence": "Always cite the source when you quote an author.",
+    "distractors": ["mediate", "erode", "accumulate"]
   },
   {
     "id": 196,
@@ -1761,7 +1956,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "קיצוני, מהפכני",
     "hebrew_definition": "שם תואר: יסודי, מרחיק לכת ושונה לגמרי מהמקובל",
-    "sample_sentence": "The invention brought radical changes to telecommunication."
+    "sample_sentence": "The invention brought radical changes to telecommunications.",
+    "distractors": ["mutual", "passive", "implicit"]
   },
   {
     "id": 197,
@@ -1770,7 +1966,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "הגיוני, רציונלי",
     "hebrew_definition": "שם תואר: מבוסס על תבונה ושיקול דעת ולא על רגש",
-    "sample_sentence": "Try to make a calm and rational decision under pressure."
+    "sample_sentence": "Try to make a calm and rational decision under pressure.",
+    "distractors": ["arbitrary", "predominant", "ambiguous"]
   },
   {
     "id": 198,
@@ -1779,7 +1976,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "ללטש, לזקק",
     "hebrew_definition": "פועל: לשפר דבר על ידי ביצוע שינויים מדויקים",
-    "sample_sentence": "Writers continuously refine their drafts before printing."
+    "sample_sentence": "Writers continuously refine their drafts before printing.",
+    "distractors": ["displace", "emerge", "compensate"]
   },
   {
     "id": 199,
@@ -1788,7 +1986,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "לווסת, להסדיר",
     "hebrew_definition": "פועל: לשלוט בתהליך באמצעות כללים מוגדרים",
-    "sample_sentence": "Government agencies regulate food safety and water quality."
+    "sample_sentence": "Government agencies regulate food safety and water quality.",
+    "distractors": ["emerge", "persist", "equate"]
   },
   {
     "id": 200,
@@ -1797,7 +1996,8 @@
     "level": "C_advanced",
     "hebrew_translation": "סמוך, צמוד",
     "hebrew_definition": "שם תואר: נמצא ליד דבר מה או חולק איתו גבול",
-    "sample_sentence": "The park is adjacent to the public library building."
+    "sample_sentence": "The park is adjacent to the public library building.",
+    "distractors": ["lucid", "diligent", "cognizant"]
   },
   {
     "id": 201,
@@ -1806,7 +2006,8 @@
     "level": "B_intermediate",
     "hebrew_translation": "מכלול, סך הכל",
     "hebrew_definition": "שם עצם: סך כל החלקים המחוברים יחד לכדי שלם",
-    "sample_sentence": "The aggregate score determines which team advances to the final."
+    "sample_sentence": "The aggregate score determines which team advances to the final.",
+    "distractors": ["antiquity", "brevity", "dearth"]
   },
   {
     "id": 202,
@@ -1815,16 +2016,18 @@
     "level": "C_advanced",
     "hebrew_translation": "אם כי, אף על פי",
     "hebrew_definition": "מילת קישור: מילת הסתייגות המקבילה ל-אף ש",
-    "sample_sentence": "He accepted the job, albeit with several strong reservations."
+    "sample_sentence": "He accepted the job, albeit with several strong reservations.",
+    "distractors": ["whereas", "unless", "hence"]
   },
   {
     "id": 203,
     "word": "allocate",
     "part_of_speech": "verb",
     "level": "C_advanced",
-    "hebrew_translation": "להקציב מחדש",
+    "hebrew_translation": "להקצות, להקציב",
     "hebrew_definition": "פועל: לחלק משאבים באופן מדוד ומדויק",
-    "sample_sentence": "Committees allocate research grants to qualified scholars."
+    "sample_sentence": "Committees allocate research grants to qualified scholars.",
+    "distractors": ["deter", "deride", "coalesce"]
   },
   {
     "id": 204,
@@ -1833,7 +2036,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חריגה, אנומליה",
     "hebrew_definition": "שם עצם: תופעה חריגה שאינה תואמת את הכלל",
-    "sample_sentence": "Astronomers spotted a mysterious anomaly in the orbit."
+    "sample_sentence": "Astronomers spotted a mysterious anomaly in the planet's orbit.",
+    "distractors": ["connoisseur", "consensus", "brevity"]
   },
   {
     "id": 205,
@@ -1842,7 +2046,8 @@
     "level": "C_advanced",
     "hebrew_translation": "העת העתיקה, ימי קדם",
     "hebrew_definition": "שם עצם: תקופה קדומה בהיסטוריה האנושית",
-    "sample_sentence": "Museums display pottery fragments dating back to deep antiquity."
+    "sample_sentence": "Museums display pottery fragments dating back to deep antiquity.",
+    "distractors": ["consensus", "deference", "conjecture"]
   },
   {
     "id": 206,
@@ -1851,7 +2056,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לפסוק בבוררות",
     "hebrew_definition": "פועל: לשפוט ולהכריע בסכסוך כגורם מוסכם",
-    "sample_sentence": "A neutral panel was chosen to arbitrate the dispute."
+    "sample_sentence": "A neutral panel was chosen to arbitrate the dispute.",
+    "distractors": ["coalesce", "desiccate", "emulate"]
   },
   {
     "id": 207,
@@ -1860,7 +2066,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להגדיל, לתגבר",
     "hebrew_definition": "פועל: להוסיף כמות או עוצמה לדבר קיים",
-    "sample_sentence": "The team plans to augment its staff during peak season."
+    "sample_sentence": "The team plans to augment its staff during peak season.",
+    "distractors": ["decipher", "corroborate", "elucidate"]
   },
   {
     "id": 208,
@@ -1869,7 +2076,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לחזק, לתמוך",
     "hebrew_definition": "פועל: לספק תמיכה וחיזוק לרעיון או למבנה",
-    "sample_sentence": "Strong empirical data helped bolster her central argument."
+    "sample_sentence": "Strong empirical data helped bolster her central argument.",
+    "distractors": ["coerce", "emulate", "desiccate"]
   },
   {
     "id": 209,
@@ -1878,7 +2086,8 @@
     "level": "C_advanced",
     "hebrew_translation": "קיצור, תמציתיות",
     "hebrew_definition": "שם עצם: שימוש במילים מועטות ומדויקות",
-    "sample_sentence": "Brevity is the soul of effective business emails."
+    "sample_sentence": "Brevity is the soul of effective business emails.",
+    "distractors": ["antiquity", "dearth", "demise"]
   },
   {
     "id": 210,
@@ -1887,7 +2096,8 @@
     "level": "C_advanced",
     "hebrew_translation": "זרז, קטליזטור",
     "hebrew_definition": "שם עצם: גורם המאיץ התרחשות של תהליך או שינוי",
-    "sample_sentence": "The protest acted as a catalyst for sweeping political reform."
+    "sample_sentence": "The protest acted as a catalyst for sweeping political reform.",
+    "distractors": ["connoisseur", "discrepancy", "dichotomy"]
   },
   {
     "id": 211,
@@ -1896,7 +2106,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לתחום, להגביל",
     "hebrew_definition": "פועל: להציב גבולות ברורים סביב פעולה",
-    "sample_sentence": "New strict regulations circumscribe the powers of banks."
+    "sample_sentence": "Strict new regulations circumscribe the powers of banks.",
+    "distractors": ["decipher", "emulate", "contemplate"]
   },
   {
     "id": 212,
@@ -1905,7 +2116,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להתמזג, להתאחד",
     "hebrew_definition": "פועל: לחבור יחד לכדי גוף או רעיון אחד",
-    "sample_sentence": "Scattered opinions coalesce into a unified national movement."
+    "sample_sentence": "Scattered opinions coalesce into a unified national movement.",
+    "distractors": ["deter", "allocate", "elicit"]
   },
   {
     "id": 213,
@@ -1914,7 +2126,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לאלץ, לכפות",
     "hebrew_definition": "פועל: להכריח אדם לעשות דבר באמצעות איומים",
-    "sample_sentence": "No citizen should be coerced into signing a confession."
+    "sample_sentence": "The police must never coerce a suspect into signing a confession.",
+    "distractors": ["elucidate", "allocate", "corroborate"]
   },
   {
     "id": 214,
@@ -1923,7 +2136,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מודע ל",
     "hebrew_definition": "שם תואר: בעל ידיעה והבנה ברורה של מצב",
-    "sample_sentence": "Leaders must remain cognizant of the needs of the public."
+    "sample_sentence": "Leaders must remain cognizant of the needs of the public.",
+    "distractors": ["contingent", "adjacent", "conducive"]
   },
   {
     "id": 215,
@@ -1932,7 +2146,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לשתף פעולה",
     "hebrew_definition": "פועל: לעבוד יחד למען מטרה משותפת",
-    "sample_sentence": "Two universities collaborate on solar cell engineering."
+    "sample_sentence": "Two universities collaborate on solar cell engineering.",
+    "distractors": ["allocate", "deride", "elicit"]
   },
   {
     "id": 216,
@@ -1941,7 +2156,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מידתי, תואם",
     "hebrew_definition": "שם תואר: מתאים בגודלו או בחשיבותו לדבר אחר",
-    "sample_sentence": "Salary will be commensurate with qualifications and skill."
+    "sample_sentence": "Salary will be commensurate with qualifications and skill.",
+    "distractors": ["elusive", "ephemeral", "contentious"]
   },
   {
     "id": 217,
@@ -1950,7 +2166,8 @@
     "level": "C_advanced",
     "hebrew_translation": "משכנע, מרתק",
     "hebrew_definition": "שם תואר: חזק ומעורר עניין כך שאי אפשר להתעלם ממנו",
-    "sample_sentence": "The lawyer presented a compelling case to the jury."
+    "sample_sentence": "The lawyer presented a compelling case to the jury.",
+    "distractors": ["diligent", "gregarious", "garrulous"]
   },
   {
     "id": 218,
@@ -1959,16 +2176,18 @@
     "level": "C_advanced",
     "hebrew_translation": "נלווה, מתלווה",
     "hebrew_definition": "שם תואר: שמתרחש באופן טבעי יחד עם דבר אחר",
-    "sample_sentence": "Economic growth brought a concomitant rise in fuel demands."
+    "sample_sentence": "Economic growth brought a concomitant rise in fuel demand.",
+    "distractors": ["diligent", "garrulous", "dogmatic"]
   },
   {
     "id": 219,
     "word": "condone",
     "part_of_speech": "verb",
     "level": "C_advanced",
-    "hebrew_translation": "להבליג על, למחול",
+    "hebrew_translation": "להשלים עם, להעלים עין מ",
     "hebrew_definition": "פועל: לקבל התנהגות פסולה בלי למחות נגדה",
-    "sample_sentence": "The school does not condone bullying in any form."
+    "sample_sentence": "The school does not condone bullying in any form.",
+    "distractors": ["allocate", "decipher", "desiccate"]
   },
   {
     "id": 220,
@@ -1977,7 +2196,8 @@
     "level": "C_advanced",
     "hebrew_translation": "תורם ל, מסייע ל",
     "hebrew_definition": "שם תואר: שמקל על התרחשות של תוצאה חיובית",
-    "sample_sentence": "A quiet library environment is conducive to deep study."
+    "sample_sentence": "A quiet library environment is conducive to deep study.",
+    "distractors": ["contingent", "cognizant", "garrulous"]
   },
   {
     "id": 221,
@@ -1986,7 +2206,8 @@
     "level": "C_advanced",
     "hebrew_translation": "השערה בלתי מבוססת",
     "hebrew_definition": "שם עצם: דעה המבוססת על ניחוש ולא על עובדות מוכחות",
-    "sample_sentence": "Without solid data, the theory remains pure conjecture."
+    "sample_sentence": "Without solid data, the theory remains pure conjecture.",
+    "distractors": ["consensus", "deference", "antiquity"]
   },
   {
     "id": 222,
@@ -1995,7 +2216,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מומחה, אנין טעם",
     "hebrew_definition": "שם עצם: אדם בעל הבנה וטעם מעולים באמנות או באוכל",
-    "sample_sentence": "He is considered a renowned connoisseur of modern painting."
+    "sample_sentence": "He is considered a renowned connoisseur of modern painting.",
+    "distractors": ["discrepancy", "dichotomy", "consensus"]
   },
   {
     "id": 223,
@@ -2004,7 +2226,8 @@
     "level": "C_advanced",
     "hebrew_translation": "הסכמה כללית, קונצנזוס",
     "hebrew_definition": "שם עצם: דעה משותפת המוסכמת על כל חברי הקבוצה",
-    "sample_sentence": "Scientists reached a consensus on global warming trends."
+    "sample_sentence": "Scientists reached a consensus on global warming trends.",
+    "distractors": ["dearth", "demise", "connoisseur"]
   },
   {
     "id": 224,
@@ -2013,7 +2236,8 @@
     "level": "C_advanced",
     "hebrew_translation": "בולט לעין",
     "hebrew_definition": "שם תואר: נראה בבירור ומושך תשומת לב מידית",
-    "sample_sentence": "Her neon yellow jacket was conspicuous in the crowded train."
+    "sample_sentence": "Her neon yellow jacket was conspicuous in the crowded train.",
+    "distractors": ["conducive", "contingent", "diligent"]
   },
   {
     "id": 225,
@@ -2022,7 +2246,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להגביל, לכפות",
     "hebrew_definition": "פועל: להגביל את חופש הפעולה או התנועה של מישהו",
-    "sample_sentence": "Severe budget cuts constrain the hospital plans to expand."
+    "sample_sentence": "Severe budget cuts constrain the hospital's plans to expand.",
+    "distractors": ["elucidate", "emulate", "coerce"]
   },
   {
     "id": 226,
@@ -2031,7 +2256,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להרהר ב, לשקול",
     "hebrew_definition": "פועל: לחשוב לעומק ובכובד ראש על אפשרות",
-    "sample_sentence": "She sat silently to contemplate her future options."
+    "sample_sentence": "She sat silently to contemplate her future options.",
+    "distractors": ["coalesce", "corroborate", "exonerate"]
   },
   {
     "id": 227,
@@ -2040,7 +2266,8 @@
     "level": "C_advanced",
     "hebrew_translation": "שנוי במחלוקת",
     "hebrew_definition": "שם תואר: מעורר ויכוחים חריפים ואי הסכמה",
-    "sample_sentence": "Taxation remains a contentious topic in national politics."
+    "sample_sentence": "Taxation remains a contentious topic in national politics.",
+    "distractors": ["diligent", "garrulous", "fastidious"]
   },
   {
     "id": 228,
@@ -2049,7 +2276,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מותנה ב",
     "hebrew_definition": "שם תואר: תלוי בקיומו של תנאי או אירוע אחר",
-    "sample_sentence": "Our outdoor picnic is contingent on favorable weather."
+    "sample_sentence": "Our outdoor picnic is contingent on favorable weather.",
+    "distractors": ["commensurate", "adjacent", "cognizant"]
   },
   {
     "id": 229,
@@ -2058,7 +2286,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לאשש, לחזק ראיות",
     "hebrew_definition": "פועל: לאשר טענה באמצעות עדויות נוספות",
-    "sample_sentence": "New laboratory experiments corroborate earlier clinical findings."
+    "sample_sentence": "New laboratory experiments corroborate earlier clinical findings.",
+    "distractors": ["coerce", "deter", "collaborate"]
   },
   {
     "id": 230,
@@ -2067,7 +2296,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חטוף, שטחי",
     "hebrew_definition": "שם תואר: שנעשה במהירות בלי בדיקה יסודית",
-    "sample_sentence": "A cursory glance through the headlines is not enough."
+    "sample_sentence": "A cursory glance through the headlines is not enough.",
+    "distractors": ["conducive", "garrulous", "contingent"]
   },
   {
     "id": 231,
@@ -2076,7 +2306,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לקצץ, לקצר",
     "hebrew_definition": "פועל: לצמצם או להגביל היקף של פעילות",
-    "sample_sentence": "Cities must curtail water usage during summer droughts."
+    "sample_sentence": "Cities must curtail water usage during summer droughts.",
+    "distractors": ["augment", "corroborate", "emulate"]
   },
   {
     "id": 232,
@@ -2085,7 +2316,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מרתיע, מאיים",
     "hebrew_definition": "שם תואר: נראה קשה ומפחיד לביצוע",
-    "sample_sentence": "Climbing the snowy mountain was a daunting assignment."
+    "sample_sentence": "Climbing the snowy mountain was a daunting task.",
+    "distractors": ["garrulous", "diffident", "gregarious"]
   },
   {
     "id": 233,
@@ -2094,7 +2326,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מחסור חמור",
     "hebrew_definition": "שם עצם: חוסר משמעותי במשאב חיוני מסוים",
-    "sample_sentence": "There is a troubling dearth of skilled engineers."
+    "sample_sentence": "There is a troubling dearth of skilled engineers.",
+    "distractors": ["connoisseur", "catalyst", "brevity"]
   },
   {
     "id": 234,
@@ -2103,7 +2336,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להחליש, להתיש",
     "hebrew_definition": "פועל: לגזול כוח ובריאות מאדם או ממערכת",
-    "sample_sentence": "Severe dehydration can quickly debilitate marathon runners."
+    "sample_sentence": "Severe dehydration can quickly debilitate marathon runners.",
+    "distractors": ["bolster", "allocate", "elucidate"]
   },
   {
     "id": 235,
@@ -2112,7 +2346,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לפענח",
     "hebrew_definition": "פועל: להבין טקסט סודי או כתב יד בלתי קריא",
-    "sample_sentence": "Linguists worked years to decipher the ancient inscription."
+    "sample_sentence": "Linguists worked years to decipher the ancient inscription.",
+    "distractors": ["curtail", "coerce", "exonerate"]
   },
   {
     "id": 236,
@@ -2121,7 +2356,8 @@
     "level": "C_advanced",
     "hebrew_translation": "כבוד, רחשי כבוד",
     "hebrew_definition": "שם עצם: התנהגות מנומסת המביעה הערכה וציות",
-    "sample_sentence": "Young doctors showed deep deference to senior surgeons."
+    "sample_sentence": "Young doctors showed deep deference to senior surgeons.",
+    "distractors": ["dearth", "brevity", "discrepancy"]
   },
   {
     "id": 237,
@@ -2130,7 +2366,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לתאר במדויק, לשרטט",
     "hebrew_definition": "פועל: להתוות גבולות או להסביר בפירוט מלא",
-    "sample_sentence": "The contract must clearly delineate the duties of both firms."
+    "sample_sentence": "The contract must clearly delineate the duties of both firms.",
+    "distractors": ["deride", "desiccate", "emulate"]
   },
   {
     "id": 238,
@@ -2139,7 +2376,8 @@
     "level": "C_advanced",
     "hebrew_translation": "קץ, מוות, שקיעה",
     "hebrew_definition": "שם עצם: סיום קיומו של ארגון או חייו של אדם",
-    "sample_sentence": "The sudden demise of the company shocked all shareholders."
+    "sample_sentence": "The sudden demise of the company shocked all shareholders.",
+    "distractors": ["brevity", "connoisseur", "deference"]
   },
   {
     "id": 239,
@@ -2148,7 +2386,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להביע מורת רוח, לגנות",
     "hebrew_definition": "פועל: להסתייג בחריפות ממעשה או מדעה",
-    "sample_sentence": "Traditional critics deprecate modern experimental prose."
+    "sample_sentence": "Traditional critics deprecate modern experimental prose.",
+    "distractors": ["coalesce", "collaborate", "allocate"]
   },
   {
     "id": 240,
@@ -2157,7 +2396,8 @@
     "level": "C_advanced",
     "hebrew_translation": "ללעוג ל, לצחוק על",
     "hebrew_definition": "פועל: לבוז לאדם או לרעיון בצורה פוגענית",
-    "sample_sentence": "Critics were quick to deride his bold musical proposal."
+    "sample_sentence": "Critics were quick to deride his bold musical proposal.",
+    "distractors": ["coalesce", "desiccate", "collaborate"]
   },
   {
     "id": 241,
@@ -2166,7 +2406,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לייבש לחלוטין",
     "hebrew_definition": "פועל: להסיר את כל הנוזלים והלחות מדבר מה",
-    "sample_sentence": "The hot desert winds desiccate the unwatered plants."
+    "sample_sentence": "The hot desert winds desiccate the unwatered plants.",
+    "distractors": ["corroborate", "contemplate", "elucidate"]
   },
   {
     "id": 242,
@@ -2175,7 +2416,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להרתיע",
     "hebrew_definition": "פועל: למנוע מאדם לעשות דבר באמצעות הצבת מחיר",
-    "sample_sentence": "Security cameras help deter potential shoplifters at night."
+    "sample_sentence": "Security cameras help deter potential shoplifters at night.",
+    "distractors": ["coalesce", "elucidate", "allocate"]
   },
   {
     "id": 243,
@@ -2184,7 +2426,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מזיק, פוגעני",
     "hebrew_definition": "שם תואר: גורם נזק והפסד לבריאות או לתהליך",
-    "sample_sentence": "Lack of sleep has a detrimental impact on memory retention."
+    "sample_sentence": "Lack of sleep has a detrimental impact on memory retention.",
+    "distractors": ["diligent", "judicious", "garrulous"]
   },
   {
     "id": 244,
@@ -2193,7 +2436,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חלוקה לשניים, דיכוטומיה",
     "hebrew_definition": "שם עצם: פיצול חד בין שני דברים מנוגדים לחלוטין",
-    "sample_sentence": "Scholars dispute the rigid dichotomy between mind and body."
+    "sample_sentence": "Scholars dispute the rigid dichotomy between mind and body.",
+    "distractors": ["connoisseur", "catalyst", "brevity"]
   },
   {
     "id": 245,
@@ -2202,7 +2446,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חסר ביטחון, ביישן",
     "hebrew_definition": "שם תואר: מהסס לפעול מחמת חוסר אמון ביכולתו",
-    "sample_sentence": "The diffident child rarely raised his hand during class."
+    "sample_sentence": "The diffident child was too shy to raise his hand during class.",
+    "distractors": ["gregarious", "garrulous", "intrepid"]
   },
   {
     "id": 246,
@@ -2211,7 +2456,8 @@
     "level": "C_advanced",
     "hebrew_translation": "שקדן, חרוץ",
     "hebrew_definition": "שם תואר: עובד בהתמדה ובקפדנות על כל פרט",
-    "sample_sentence": "Diligent students achieve consistently high academic marks."
+    "sample_sentence": "Diligent students achieve consistently high academic marks.",
+    "distractors": ["indolent", "frivolous", "ephemeral"]
   },
   {
     "id": 247,
@@ -2220,7 +2466,8 @@
     "level": "C_advanced",
     "hebrew_translation": "בעל הבחנה דקה",
     "hebrew_definition": "שם תואר: מסוגל לשפוט איכות בצורה חדה ומדויקת",
-    "sample_sentence": "The gallery caters to discerning art collectors globally."
+    "sample_sentence": "The gallery caters to discerning art collectors globally.",
+    "distractors": ["haphazard", "inadvertent", "indifferent"]
   },
   {
     "id": 248,
@@ -2229,7 +2476,8 @@
     "level": "C_advanced",
     "hebrew_translation": "צורם, בלתי הרמוני",
     "hebrew_definition": "שם תואר: שאינו מתאים ומשמיע צליל לא נעים",
-    "sample_sentence": "A discordant sound echoed from the broken piano keys."
+    "sample_sentence": "A discordant sound echoed from the broken piano keys.",
+    "distractors": ["lucid", "judicious", "diligent"]
   },
   {
     "id": 249,
@@ -2238,7 +2486,8 @@
     "level": "C_advanced",
     "hebrew_translation": "סתירה, אי התאמה",
     "hebrew_definition": "שם עצם: הבדל בלתי מוסבר בין שני נתונים",
-    "sample_sentence": "Auditors noted a financial discrepancy in the balance sheet."
+    "sample_sentence": "Auditors noted a financial discrepancy in the balance sheet.",
+    "distractors": ["consensus", "connoisseur", "antiquity"]
   },
   {
     "id": 250,
@@ -2247,7 +2496,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להפיץ מידע ברבים",
     "hebrew_definition": "פועל: לפזר ידיעות ורעיונות לציבור הרחב",
-    "sample_sentence": "Internet blogs disseminate health news across borders."
+    "sample_sentence": "Internet blogs disseminate health news across borders.",
+    "distractors": ["exonerate", "coerce", "desiccate"]
   },
   {
     "id": 251,
@@ -2256,7 +2506,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מסתעף, חלוק",
     "hebrew_definition": "שם תואר: מתרחק מנקודה משותפת או שונה בעמדות",
-    "sample_sentence": "The delegates held sharply divergent opinions on the treaty."
+    "sample_sentence": "The delegates held sharply divergent opinions on the treaty.",
+    "distractors": ["ephemeral", "innocuous", "diligent"]
   },
   {
     "id": 252,
@@ -2265,7 +2516,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מפלג, מעורר מחלוקת",
     "hebrew_definition": "שם תואר: גורם לפילוג ולמריבות בתוך קבוצה",
-    "sample_sentence": "The contentious speech proved to be deeply divisive."
+    "sample_sentence": "The senator's speech proved to be deeply divisive, splitting the party in two.",
+    "distractors": ["innocuous", "feasible", "meticulous"]
   },
   {
     "id": 253,
@@ -2274,7 +2526,8 @@
     "level": "C_advanced",
     "hebrew_translation": "דוגמטי, עקשני",
     "hebrew_definition": "שם תואר: דבק בעקרונות בלי להיות מוכן להקשיב לדעות אחרות",
-    "sample_sentence": "A dogmatic refusal to compromise ruined the negotiations."
+    "sample_sentence": "A dogmatic refusal to compromise ruined the negotiations.",
+    "distractors": ["lucid", "feasible", "fortuitous"]
   },
   {
     "id": 254,
@@ -2283,7 +2536,8 @@
     "level": "C_advanced",
     "hebrew_translation": "אקלקטי, מגוון מקורות",
     "hebrew_definition": "שם תואר: נבחר מתוך מגוון רחב של סגנונות ומקורות",
-    "sample_sentence": "Her home reflects an eclectic mix of vintage and modern pieces."
+    "sample_sentence": "Her home reflects an eclectic mix of vintage and modern pieces.",
+    "distractors": ["efficacious", "imperative", "indifferent"]
   },
   {
     "id": 255,
@@ -2292,7 +2546,8 @@
     "level": "C_advanced",
     "hebrew_translation": "יעיל, בעל סגולה",
     "hebrew_definition": "שם תואר: מסוגל לייצר את התוצאה הרצויה באופן מוכח",
-    "sample_sentence": "The new vaccine proved highly efficacious during field trials."
+    "sample_sentence": "The new vaccine proved highly efficacious during field trials.",
+    "distractors": ["garrulous", "haphazard", "indolent"]
   },
   {
     "id": 256,
@@ -2301,7 +2556,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לחלץ, להוציא תגובה",
     "hebrew_definition": "פועל: לגרום למידע, רגש או תגובה להתגלות",
-    "sample_sentence": "The comedian jokes failed to elicit any laughter."
+    "sample_sentence": "The comedian's jokes failed to elicit any laughter.",
+    "distractors": ["exonerate", "corroborate", "allocate"]
   },
   {
     "id": 257,
@@ -2310,7 +2566,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להבהיר, להאיר סוגיה",
     "hebrew_definition": "פועל: להסביר דבר מעורפל בצורה ברורה ומפורטת",
-    "sample_sentence": "The professor used diagrams to elucidate the quantum paradox."
+    "sample_sentence": "The professor used diagrams to elucidate the quantum paradox.",
+    "distractors": ["coerce", "desiccate", "exonerate"]
   },
   {
     "id": 258,
@@ -2319,7 +2576,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חמקמק, קשה להשגה",
     "hebrew_definition": "שם תואר: קשה לתפיסה, לזיהוי או להשגה",
-    "sample_sentence": "Success remained elusive despite his persistent efforts."
+    "sample_sentence": "Success remained elusive despite his persistent efforts.",
+    "distractors": ["diligent", "gregarious", "judicious"]
   },
   {
     "id": 259,
@@ -2328,7 +2586,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לחקות, ללכת בעקבות",
     "hebrew_definition": "פועל: לנסות להשתוות לאדם מוערך או להצליח כמוהו",
-    "sample_sentence": "Young musicians strive to emulate their favorite masters."
+    "sample_sentence": "Young musicians strive to emulate their favorite masters.",
+    "distractors": ["allocate", "disseminate", "curtail"]
   },
   {
     "id": 260,
@@ -2337,7 +2596,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להחליש, לרוקן מכוח",
     "hebrew_definition": "פועל: להתיש אדם פיזית או נפשית",
-    "sample_sentence": "Humid summer heat can enervate even healthy runners."
+    "sample_sentence": "Humid summer heat can enervate even healthy runners.",
+    "distractors": ["bolster", "allocate", "elucidate"]
   },
   {
     "id": 261,
@@ -2346,7 +2606,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לחולל, לעורר",
     "hebrew_definition": "פועל: לגרום לקיומו של רגש או מצב מסוים",
-    "sample_sentence": "Fair treatment will engender strong employee loyalty."
+    "sample_sentence": "Fair treatment will engender strong employee loyalty.",
+    "distractors": ["curtail", "decipher", "desiccate"]
   },
   {
     "id": 262,
@@ -2355,7 +2616,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חולף, בר חלוף",
     "hebrew_definition": "שם תואר: נמשך זמן קצר מאוד ונעלם במהירות",
-    "sample_sentence": "Fame on social media is often remarkably ephemeral."
+    "sample_sentence": "Fame on social media is often remarkably ephemeral.",
+    "distractors": ["diligent", "feasible", "meticulous"]
   },
   {
     "id": 263,
@@ -2364,7 +2626,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מעורפל, מתחמק",
     "hebrew_definition": "שם תואר: נאמר בכוונה בצורה דו משמעית ומטעה",
-    "sample_sentence": "The diplomat gave an equivocal answer to avoid conflict."
+    "sample_sentence": "The diplomat gave an equivocal answer to avoid taking sides.",
+    "distractors": ["incisive", "intrepid", "insatiable"]
   },
   {
     "id": 264,
@@ -2373,7 +2636,8 @@
     "level": "C_advanced",
     "hebrew_translation": "בלתי יציב, תזזיתי",
     "hebrew_definition": "שם תואר: שאינו מתנהל באופן סדיר או צפוי",
-    "sample_sentence": "His erratic driving prompted onlookers to call the police."
+    "sample_sentence": "His erratic driving prompted onlookers to call the police.",
+    "distractors": ["exemplary", "judicious", "meticulous"]
   },
   {
     "id": 265,
@@ -2382,7 +2646,8 @@
     "level": "C_advanced",
     "hebrew_translation": "אזוטרי, ליודי ח\"ן",
     "hebrew_definition": "שם תואר: מובן רק למעטים בעלי ידע מיוחד",
-    "sample_sentence": "Quantum physics discussions can seem highly esoteric."
+    "sample_sentence": "Quantum physics discussions can seem highly esoteric.",
+    "distractors": ["gregarious", "diligent", "impetuous"]
   },
   {
     "id": 266,
@@ -2391,7 +2656,8 @@
     "level": "C_advanced",
     "hebrew_translation": "להחמיר, להחריף",
     "hebrew_definition": "פועל: לגרום למצב גרוע או למחלה להפוך לרעים יותר",
-    "sample_sentence": "Harsh words will only exacerbate the current conflict."
+    "sample_sentence": "Harsh words will only exacerbate the current conflict.",
+    "distractors": ["emulate", "allocate", "exonerate"]
   },
   {
     "id": 267,
@@ -2400,7 +2666,8 @@
     "level": "C_advanced",
     "hebrew_translation": "למופת, ראוי לחיקוי",
     "hebrew_definition": "שם תואר: מצוין ומהווה דוגמה טובה לאחרים",
-    "sample_sentence": "She was awarded for her exemplary public service."
+    "sample_sentence": "She was honored for her exemplary public service.",
+    "distractors": ["haphazard", "indolent", "mundane"]
   },
   {
     "id": 268,
@@ -2409,7 +2676,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לזכות, לנקות מאשמה",
     "hebrew_definition": "פועל: להצהיר רשמית שאדם נקי מכל חשד או אשמה",
-    "sample_sentence": "Fresh DNA analysis helped exonerate the prisoner completely."
+    "sample_sentence": "Fresh DNA analysis helped exonerate the prisoner completely.",
+    "distractors": ["curtail", "allocate", "emulate"]
   },
   {
     "id": 269,
@@ -2418,7 +2686,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מועיל, תועלתי",
     "hebrew_definition": "שם תואר: מעשי ונוח לשימוש גם אם אינו מוסרי לגמרי",
-    "sample_sentence": "Taking the shortcut was a politically expedient decision."
+    "sample_sentence": "Taking the shortcut was a politically expedient decision.",
+    "distractors": ["ineffable", "garrulous", "gregarious"]
   },
   {
     "id": 270,
@@ -2427,7 +2696,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מוטעה, כוזב",
     "hebrew_definition": "שם תואר: מבוסס על היגיון פגום וטענות שגויות",
-    "sample_sentence": "His essay relies on a fallacious historical assumption."
+    "sample_sentence": "His essay relies on a fallacious historical assumption.",
+    "distractors": ["garrulous", "gregarious", "diligent"]
   },
   {
     "id": 271,
@@ -2436,16 +2706,18 @@
     "level": "C_advanced",
     "hebrew_translation": "קפדן, דקדקן",
     "hebrew_definition": "שם תואר: שם לב לכל פרט קטן וקשה לרצותו",
-    "sample_sentence": "She is fastidious about keeping her workspace pristine."
+    "sample_sentence": "She is fastidious about keeping her workspace pristine.",
+    "distractors": ["ephemeral", "feasible", "fortuitous"]
   },
   {
     "id": 272,
     "word": "feasible",
     "part_of_speech": "adjective",
     "level": "C_advanced",
-    "hebrew_translation": "בר ביצוע, ישיש",
+    "hebrew_translation": "בר ביצוע, ישים",
     "hebrew_definition": "שם תואר: אפשרי לביצוע בתנאים ובמשאבים הקיימים",
-    "sample_sentence": "Engineers concluded the bridge construction was fully feasible."
+    "sample_sentence": "Engineers concluded that the bridge project was entirely feasible.",
+    "distractors": ["diffident", "garrulous", "indolent"]
   },
   {
     "id": 273,
@@ -2454,7 +2726,8 @@
     "level": "C_advanced",
     "hebrew_translation": "אימתני, מעורר כבוד",
     "hebrew_definition": "שם תואר: מרשים בעוצמתו או בקושיו ומעורר יראה",
-    "sample_sentence": "The chess grandmaster faced a formidable young opponent."
+    "sample_sentence": "The chess grandmaster faced a formidable young opponent.",
+    "distractors": ["feasible", "fallacious", "fortuitous"]
   },
   {
     "id": 274,
@@ -2463,7 +2736,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מקרי ובר מזל",
     "hebrew_definition": "שם תואר: שקורה במקרה ומביא תועלת מפתיעה",
-    "sample_sentence": "Their fortuitous meeting led to a successful business partnership."
+    "sample_sentence": "Their fortuitous meeting led to a successful business partnership.",
+    "distractors": ["garrulous", "insatiable", "futile"]
   },
   {
     "id": 275,
@@ -2472,7 +2746,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לטפח, לעודד",
     "hebrew_definition": "פועל: לסייע להתפתחות של רעיון, הרגל או יחסים",
-    "sample_sentence": "Good teachers foster curiosity in young students."
+    "sample_sentence": "Good teachers foster curiosity in young students.",
+    "distractors": ["curtail", "exonerate", "coerce"]
   },
   {
     "id": 276,
@@ -2481,7 +2756,8 @@
     "level": "C_advanced",
     "hebrew_translation": "קל דעת, חסר חשיבות",
     "hebrew_definition": "שם תואר: שאינו רציני וחסר ערך ממשי",
-    "sample_sentence": "Courts reject frivolous lawsuits that waste public time."
+    "sample_sentence": "Courts reject frivolous lawsuits that waste public time.",
+    "distractors": ["judicious", "imperative", "lucid"]
   },
   {
     "id": 277,
@@ -2490,16 +2766,18 @@
     "level": "C_advanced",
     "hebrew_translation": "עקר, חסר תועלת",
     "hebrew_definition": "שם תואר: שאינו מוביל לשום תוצאה מעשית",
-    "sample_sentence": "Resistance against the raging flood waters was futile."
+    "sample_sentence": "Resistance against the raging flood waters was futile.",
+    "distractors": ["garrulous", "gregarious", "diligent"]
   },
   {
     "id": 278,
     "word": "garrulous",
     "part_of_speech": "adjective",
     "level": "C_advanced",
-    "hebrew_translation": "פטפטן, להגן",
+    "hebrew_translation": "פטפטן, מרבה לדבר",
     "hebrew_definition": "שם תואר: מדבר ללא הרף על דברים פעוטים",
-    "sample_sentence": "The garrulous neighbor kept us talking for an hour."
+    "sample_sentence": "The garrulous neighbor kept us talking for an hour.",
+    "distractors": ["diffident", "feasible", "ephemeral"]
   },
   {
     "id": 279,
@@ -2508,7 +2786,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חברותי, אוהב חברה",
     "hebrew_definition": "שם תואר: נהנה מחברתם של אנשים אחרים",
-    "sample_sentence": "Dolphins are gregarious creatures that travel in pods."
+    "sample_sentence": "Dolphins are gregarious creatures that travel in pods.",
+    "distractors": ["futile", "feasible", "hackneyed"]
   },
   {
     "id": 280,
@@ -2517,7 +2796,8 @@
     "level": "C_advanced",
     "hebrew_translation": "שחוק, נדוש",
     "hebrew_definition": "שם תואר: שנעשה בו שימוש יתר עד שאיבד ממשמעותו",
-    "sample_sentence": "The movie relied on hackneyed romance plot twists."
+    "sample_sentence": "The movie relied on hackneyed romantic plot twists.",
+    "distractors": ["diligent", "garrulous", "gregarious"]
   },
   {
     "id": 281,
@@ -2526,7 +2806,8 @@
     "level": "C_advanced",
     "hebrew_translation": "מקרי, אקראי",
     "hebrew_definition": "שם תואר: שנעשה בלי שום סדר או תכנון",
-    "sample_sentence": "Books were stacked in a haphazard pile near the door."
+    "sample_sentence": "Books were stacked in a haphazard pile near the door.",
+    "distractors": ["lucid", "garrulous", "diligent"]
   },
   {
     "id": 282,
@@ -2535,7 +2816,8 @@
     "level": "C_advanced",
     "hebrew_translation": "הכרחי, דחוף",
     "hebrew_definition": "שם תואר: בעל חשיבות מכרעת שחובה לעשותו מיד",
-    "sample_sentence": "Immediate medical attention is imperative in stroke cases."
+    "sample_sentence": "Immediate medical attention is imperative in stroke cases.",
+    "distractors": ["futile", "frivolous", "garrulous"]
   },
   {
     "id": 283,
@@ -2544,7 +2826,8 @@
     "level": "C_advanced",
     "hebrew_translation": "פזיז, נמהר",
     "hebrew_definition": "שם תואר: פועל מתוך דחף רגעי בלי לשקול תוצאות",
-    "sample_sentence": "An impetuous decision cost him his savings."
+    "sample_sentence": "An impetuous decision cost him his savings.",
+    "distractors": ["insatiable", "eclectic", "ephemeral"]
   },
   {
     "id": 284,
@@ -2553,7 +2836,8 @@
     "level": "C_advanced",
     "hebrew_translation": "בלתי סביר",
     "hebrew_definition": "שם תואר: קשה להאמין לו ואינו נראה הגיוני",
-    "sample_sentence": "His excuse for missing the flight sounded completely implausible."
+    "sample_sentence": "His excuse for missing the flight sounded completely implausible.",
+    "distractors": ["insatiable", "gregarious", "intrepid"]
   },
   {
     "id": 285,
@@ -2562,7 +2846,8 @@
     "level": "C_advanced",
     "hebrew_translation": "שלא בכוונה, בשוגג",
     "hebrew_definition": "שם תואר: שקרה בלי כוונה תחילה אלא בהיסח הדעת",
-    "sample_sentence": "The software crash was caused by an inadvertent typing error."
+    "sample_sentence": "The software crash was caused by an inadvertent typing error.",
+    "distractors": ["intrepid", "insatiable", "efficacious"]
   },
   {
     "id": 286,
@@ -2571,7 +2856,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חד, נוקב",
     "hebrew_definition": "שם תואר: חודר ישר לעיקר בצורה חדה ובהירה",
-    "sample_sentence": "The journalist asked incisive questions during the press conference."
+    "sample_sentence": "The journalist asked incisive questions during the press conference.",
+    "distractors": ["indolent", "insatiable", "ephemeral"]
   },
   {
     "id": 287,
@@ -2580,7 +2866,8 @@
     "level": "C_advanced",
     "hebrew_translation": "לא מתאים, צורם",
     "hebrew_definition": "שם תואר: שאינו משתלב בסביבתו ונראה תלוש",
-    "sample_sentence": "A skyscraper looks incongruous in a sleepy fishing village."
+    "sample_sentence": "A skyscraper looks incongruous in a sleepy fishing village.",
+    "distractors": ["garrulous", "diligent", "judicious"]
   },
   {
     "id": 288,
@@ -2589,7 +2876,8 @@
     "level": "C_advanced",
     "hebrew_translation": "אדיש",
     "hebrew_definition": "שם תואר: שאינו מגלה שום עניין או דאגה",
-    "sample_sentence": "He remained indifferent to both praise and criticism."
+    "sample_sentence": "He remained indifferent to both praise and criticism.",
+    "distractors": ["ephemeral", "haphazard", "feasible"]
   },
   {
     "id": 289,
@@ -2598,7 +2886,8 @@
     "level": "C_advanced",
     "hebrew_translation": "עצל, בטלן",
     "hebrew_definition": "שם תואר: נוטה להימנע מכל מאמץ פיזי או שכלי",
-    "sample_sentence": "Sunny afternoons make even diligent students feel indolent."
+    "sample_sentence": "Sunny afternoons make even diligent students feel indolent.",
+    "distractors": ["meticulous", "judicious", "intrepid"]
   },
   {
     "id": 290,
@@ -2607,7 +2896,8 @@
     "level": "C_advanced",
     "hebrew_translation": "נשגב, בלתי ניתן לתיאור",
     "hebrew_definition": "שם תואר: כה מרהיב או קדוש שאי אפשר לבטאו במילים",
-    "sample_sentence": "The grand canyon sunset filled viewers with ineffable awe."
+    "sample_sentence": "The Grand Canyon sunset filled viewers with ineffable awe.",
+    "distractors": ["innocuous", "inadvertent", "implausible"]
   },
   {
     "id": 291,
@@ -2616,7 +2906,8 @@
     "level": "C_advanced",
     "hebrew_translation": "תמים, ישר",
     "hebrew_definition": "שם תואר: כן, פשוט וחסר כל כוונה להונות",
-    "sample_sentence": "Her ingenuous smile disarmed all critics in the room."
+    "sample_sentence": "Her ingenuous smile disarmed all critics in the room.",
+    "distractors": ["feasible", "haphazard", "imperative"]
   },
   {
     "id": 292,
@@ -2625,7 +2916,8 @@
     "level": "C_advanced",
     "hebrew_translation": "בלתי מזיק, תמים",
     "hebrew_definition": "שם תואר: שאינו גורם כל נזק או פגיעה",
-    "sample_sentence": "The comment was intended as an innocuous joke."
+    "sample_sentence": "The comment was intended as an innocuous joke.",
+    "distractors": ["imperative", "intrepid", "indolent"]
   },
   {
     "id": 293,
@@ -2634,7 +2926,8 @@
     "level": "C_advanced",
     "hebrew_translation": "שאינו יודע שובע",
     "hebrew_definition": "שם תואר: שאי אפשר להשביע או לספק את רצונו",
-    "sample_sentence": "The young student has an insatiable appetite for reading."
+    "sample_sentence": "The young student has an insatiable appetite for reading.",
+    "distractors": ["implausible", "inadvertent", "incisive"]
   },
   {
     "id": 294,
@@ -2643,7 +2936,8 @@
     "level": "C_advanced",
     "hebrew_translation": "בלתי מפוענח, חידתי",
     "hebrew_definition": "שם תואר: בלתי ניתן להבנה או לפענוח",
-    "sample_sentence": "His face remained completely inscrutable during questioning."
+    "sample_sentence": "His face remained completely inscrutable during questioning.",
+    "distractors": ["efficacious", "feasible", "futile"]
   },
   {
     "id": 295,
@@ -2652,7 +2946,8 @@
     "level": "C_advanced",
     "hebrew_translation": "חתרני, בוגדני",
     "hebrew_definition": "שם תואר: מתפשט בהדרגה ובחשאי וגורם נזק כבד",
-    "sample_sentence": "High blood pressure is an insidious health hazard."
+    "sample_sentence": "High blood pressure is an insidious health hazard.",
+    "distractors": ["innocuous", "intrepid", "indolent"]
   },
   {
     "id": 296,
@@ -2661,7 +2956,8 @@
     "level": "C_advanced",
     "hebrew_translation": "אמיץ לב, ללא חת",
     "hebrew_definition": "שם תואר: חסר פחד לנוכח סכנות גדולות",
-    "sample_sentence": "The intrepid explorer crossed the arctic tundra alone."
+    "sample_sentence": "The intrepid explorer crossed the Arctic tundra alone.",
+    "distractors": ["futile", "feasible", "haphazard"]
   },
   {
     "id": 297,
@@ -2670,7 +2966,8 @@
     "level": "C_advanced",
     "hebrew_translation": "שקול, נבון",
     "hebrew_definition": "שם תואר: מבוסס על שיקול דעת מעמיק וזהיר",
-    "sample_sentence": "A judicious investment strategy minimizes unnecessary risks."
+    "sample_sentence": "A judicious investment strategy minimizes unnecessary risks.",
+    "distractors": ["haphazard", "frivolous", "garrulous"]
   },
   {
     "id": 298,
@@ -2679,7 +2976,8 @@
     "level": "C_advanced",
     "hebrew_translation": "צלול, ברור",
     "hebrew_definition": "שם תואר: בהיר להבנה ומנוסח בצורה מובנת",
-    "sample_sentence": "The teacher gave a remarkably lucid explanation of calculus."
+    "sample_sentence": "The teacher gave a remarkably lucid explanation of calculus.",
+    "distractors": ["gregarious", "indolent", "intrepid"]
   },
   {
     "id": 299,
@@ -2688,7 +2986,8 @@
     "level": "C_advanced",
     "hebrew_translation": "דקדקן, קפדני",
     "hebrew_definition": "שם תואר: מקפיד על כל פרט קטן בדיוק רב",
-    "sample_sentence": "The artisan took meticulous care with each carving."
+    "sample_sentence": "The artisan took meticulous care with each carving.",
+    "distractors": ["haphazard", "futile", "lucid"]
   },
   {
     "id": 300,
@@ -2697,6 +2996,7 @@
     "level": "C_advanced",
     "hebrew_translation": "יומיומי, שגרתי",
     "hebrew_definition": "שם תואר: רגיל, פשוט וחסר ייחוד או עניין מיוחד",
-    "sample_sentence": "He was tired of the mundane routine of daily commuting."
+    "sample_sentence": "He was tired of the mundane routine of daily commuting.",
+    "distractors": ["lucid", "intrepid", "ineffable"]
   }
 ]

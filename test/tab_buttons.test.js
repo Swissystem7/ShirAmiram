@@ -14,10 +14,10 @@ test('only buttons with data-tab switch screens', () => {
 });
 
 test('the timed exam moves keyboard focus to the next question', () => {
-  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  const go = html.slice(html.indexOf('function amirnetGo'), html.indexOf('function amirnetTick'));
-  assert.match(go, /next\.querySelector\('\.quiz-opt'\)/);
-  assert.match(go, /focus\(\{ preventScroll: true \}\)/);
+  const ui = fs.readFileSync(path.join(__dirname, '..', 'src', 'exam_ui.js'), 'utf8');
+  const chapter = ui.slice(ui.indexOf('function nextChapter('), ui.indexOf('function examEnd('));
+  assert.match(chapter, /focusCard\(body\)/);
+  assert.match(ui.slice(ui.indexOf('function focusCard(')), /focus\(\{ preventScroll: true \}\)/);
 });
 
 test('opening a screen from a button inside the old screen moves focus to the new screen', () => {

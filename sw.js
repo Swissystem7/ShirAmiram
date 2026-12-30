@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
-const CACHE_NAME = 'shiramiram-cache-v32';
+const CACHE_NAME = 'shiramiram-cache-v33';
 
 const STATIC_ASSETS = [
   './',
@@ -58,6 +58,8 @@ const STATIC_ASSETS = [
   './src/audio_player.js',
   './src/exam_simulator.js',
   './src/amirnet_timed.js',
+  './src/exam_bank.js',
+  './src/exam_ui.js',
   './src/srs_leitner.js',
   './src/spaced_scheduler.js',
   './src/contextual_clue_analyzer.js',
@@ -86,6 +88,7 @@ const STATIC_ASSETS = [
   './data/imports/amiram_restatements.json',
   './data/imports/amiram_reading_passages.json',
   './data/imports/content_v2.json',
+  './data/exam/practice_bank.json',
   './data/suno_prompts/generated_songs.json',
   './shiramiram_vocab_full.json',
   './assets/icon-192.svg',
