@@ -394,7 +394,38 @@
     return (bank || 'quiz') + ':' + String(id);
   }
 
+  /**
+   * What the dashboard shows for the estimated score. The estimator fills missing data with
+   * defaults (50% accuracy, 20% retention), so before the first answer there is no score to show.
+   * @param {object} res - ShirAmiramAnalytics.calculateAmiramScore result.
+   * @param {object} cefr - ShirAmiramAnalytics.estimateCefr result.
+   * @param {number} cardCount - Words the learner has practised (quiz or flashcards).
+   */
+  function amiramScoreView(res, cefr, cardCount) {
+    const scored = res.sampleSize > 0;
+    return {
+      score: scored ? String(res.score) : '–',
+      reportScore: scored ? String(res.score) : 'עוד אין ציון',
+      cefr: scored ? cefr.cefr : '–',
+      badge: scored ? 'רמה ' + cefr.cefr + ' • ' + cefr.academicLevel : 'עוד אין ציון',
+      description: scored ? cefr.description : 'עונים על כמה שאלות בתרגול, והציון המשוער יופיע כאן.',
+      confidence: scored ? 'רמת מהימנות: ' + res.confidence + ' (' + res.sampleSize + ' דגימות)' : 'עוד לא ענית על שאלות',
+      cloze: scored ? res.metrics.clozeAccuracy + '%' : '–',
+      retention: cardCount > 0 ? res.metrics.retentionStrength + '%' : '–'
+    };
+  }
+
+  function showAmiramScore(byId, view) {
+    var fields = { 'amiram-score-display': 'score', 'amiram-cefr-badge': 'badge', 'amiram-academic-desc': 'description', 'amiram-confidence': 'confidence', 'metric-cloze': 'cloze', 'metric-retention': 'retention' };
+    Object.keys(fields).forEach(function (id) {
+      var node = byId(id);
+      if (node) node.textContent = view[fields[id]];
+    });
+  }
+
   return {
+    showAmiramScore: showAmiramScore,
+    amiramScoreView: amiramScoreView,
     formatAnswerConfidenceBadge: formatAnswerConfidenceBadge,
     quizCardKey: quizCardKey,
     calculateVocabMasteryStats: calculateVocabMasteryStats,

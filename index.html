@@ -309,6 +309,7 @@
         <!-- Questions will be injected -->
       </div>
       <p id="quiz-explanation" class="text-sm" aria-live="polite"></p>
+      <button id="quiz-next" type="button" class="hidden mt-2 px-3 py-1 bg-neon-purple rounded" style="min-height:44px">לשאלה הבאה</button>
       <div class="mt-4 text-xl font-bold" aria-live="polite">ציון: <span id="quiz-score">0</span>/<span id="quiz-total">0</span></div>
       <button id="quiz-reset" type="button" class="mt-2 px-3 py-1 bg-neon-purple rounded" style="min-height:44px">מתחילים מחדש</button>
     </section>
@@ -543,14 +544,14 @@
       <div class="p-6 bg-stage-800 rounded-xl border border-white/10 shadow-xl mb-4 text-center">
         <p class="text-xs text-muted uppercase tracking-wider mb-1">ציון אמיר"ם משוער (מדד 50–150)</p>
         <div class="flex items-center justify-center gap-2 my-2">
-          <span id="amiram-score-display" class="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-300 to-pink-400">50</span>
+          <span id="amiram-score-display" class="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-300 to-pink-400">–</span>
           <span class="text-xl text-muted font-bold">/ 150</span>
         </div>
         <div class="flex items-center justify-center gap-2 mt-2">
-          <span id="amiram-cefr-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-950 text-indigo-200 border border-indigo-700/60">רמה טרום בסיסי</span>
+          <span id="amiram-cefr-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-950 text-indigo-200 border border-indigo-700/60">עוד אין ציון</span>
         </div>
-        <p id="amiram-academic-desc" class="text-xs text-indigo-300 mt-2 font-medium">חיזוק מילים בסיסיות מומלץ לקראת מבחן ראשון</p>
-        <p id="amiram-confidence" class="text-xs text-muted mt-1 opacity-70">רמת מהימנות: נמוכה (מדגם ראשוני)</p>
+        <p id="amiram-academic-desc" class="text-xs text-indigo-300 mt-2 font-medium"></p>
+        <p id="amiram-confidence" class="text-xs text-muted mt-1 opacity-70"></p>
       </div>
 
       <!-- Metrics Grid -->
@@ -1299,6 +1300,8 @@
         + g.perSection.map((p, k) => '<p class="text-sm">פרק ' + (k + 1) + ' (' + esc(p.nameHe) + '): ' + p.correct + '/' + p.total + '</p>').join('')
         + '<p class="text-xs text-slate-400 mt-2">הערכה לתרגול בלבד, לא ציון אמירנט רשמי.</p></div>';
       $('amirnet-clock').textContent = '';
+      $('quiz-score').textContent = String(g.correct);
+      $('quiz-score').parentElement.classList.remove('hidden');
       $('reading-passage-container').classList.add('hidden');
     }
 
@@ -1352,6 +1355,9 @@
       quizIndex = 0;
       quizShownAt = Date.now();
       $('quiz-score').textContent = '0';
+      // The timed exam marks nothing until it ends, so a running "0" would be wrong.
+      $('quiz-score').parentElement.classList.toggle('hidden', examType === 'amirnet');
+      $('quiz-next').classList.add('hidden');
       $('quiz-total').textContent = String(quizPool.length);
       $('quiz-container').innerHTML = '';
       $('quiz-explanation').textContent = '';
@@ -1474,14 +1480,21 @@
             updateQuizProgress();
             const next = $('quiz-container').querySelector('[data-q-index="' + (i + 1) + '"]');
             if (next) {
-              setTimeout(() => {
+              // The explanation stays until the learner moves on.
+              const nextBtn = $('quiz-next');
+              nextBtn.onclick = () => {
+                nextBtn.classList.add('hidden');
                 div.classList.add('hidden');
                 next.classList.remove('hidden');
                 quizIndex = i + 1;
                 quizShownAt = Date.now();
                 updateQuizProgress();
                 $('quiz-explanation').textContent = '';
-              }, 650);
+                next.querySelector('.quiz-opt').focus({ preventScroll: true });
+                next.scrollIntoView({ block: 'nearest' });
+              };
+              nextBtn.classList.remove('hidden');
+              nextBtn.focus();
             }
           });
           optsBox.appendChild(btn);
@@ -2081,24 +2094,18 @@
         }
 
         const scoreRes = AN.calculateAmiramScore(state, pool);
-        const cefrRes = AN.estimateCefr(scoreRes.score);
+        const view = A.amiramScoreView(scoreRes, AN.estimateCefr(scoreRes.score), Object.keys(state.cards).length);
         const mastery = AN.summarizeMastery(pool, state.cards);
         const weakWords = AN.buildReviewQueue(state, pool, 6);
         lastSnapshot = {
-          score: scoreRes.score,
-          cefr: cefrRes.cefr,
+          score: view.reportScore,
+          cefr: view.cefr,
           mastered: mastery.A.mastered + mastery.B.mastered + mastery.C.mastered,
           total: mastery.A.total + mastery.B.total + mastery.C.total,
           weakWords: AN.buildReviewQueue(state, pool, 12).filter((w) => mistakesOf(w) > 0).slice(0, 6)
         };
 
-        if ($('amiram-score-display')) $('amiram-score-display').textContent = String(scoreRes.score);
-        if ($('amiram-cefr-badge')) $('amiram-cefr-badge').textContent = 'רמה ' + cefrRes.cefr + ' • ' + cefrRes.academicLevel;
-        if ($('amiram-academic-desc')) $('amiram-academic-desc').textContent = cefrRes.description;
-        if ($('amiram-confidence')) $('amiram-confidence').textContent = 'רמת מהימנות: ' + scoreRes.confidence + ' (' + scoreRes.sampleSize + ' דגימות)';
-
-        if ($('metric-cloze')) $('metric-cloze').textContent = scoreRes.metrics.clozeAccuracy + '%';
-        if ($('metric-retention')) $('metric-retention').textContent = scoreRes.metrics.retentionStrength + '%';
+        A.showAmiramScore($, view);
         if ($('metric-coverage')) $('metric-coverage').textContent = scoreRes.metrics.vocabularyCoverage + '%';
         if ($('metric-consistency')) $('metric-consistency').textContent = scoreRes.metrics.consistency + '%';
 
