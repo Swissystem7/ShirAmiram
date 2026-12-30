@@ -250,7 +250,26 @@
     };
   }
 
+  /** Every word the review pile may show beyond the 300: song words, and answers from the practice bank. */
+  function reviewWords(songWords, cloze) {
+    return (songWords || []).map(function (w) {
+      return { word: w.word, hebrew_translation: w.translation || '', hebrew_definition: w.explanation || '', sample_sentence: w.example || w.sample_sentence || '' };
+    }).concat((cloze || []).map(function (q) {
+      return { word: q.answer.toLowerCase(), level: q.level, hebrew_translation: q.options_he[q.options.indexOf(q.answer)], hebrew_definition: q.explanation, sample_sentence: q.question.replace(/_{2,}/, q.answer) };
+    }));
+  }
+  /** The word behind a stored quiz answer, or '' when the question was not about one word. */
+  function wordOfCard(cardId, vocab, cloze) {
+    var id = String(cardId);
+    var hit;
+    if (/^\d+$/.test(id)) hit = (vocab || []).find(function (w) { return String(w.id) === id; });
+    else if (id.indexOf('word:') === 0) return id.slice(5);
+    else if (id.indexOf('cloze:') === 0) hit = (cloze || []).find(function (q) { return q.id === id.slice(6); });
+    return hit ? hit.word || hit.answer.toLowerCase() : '';
+  }
+
   return {
+    reviewWords: reviewWords, wordOfCard: wordOfCard,
     LEVELS: LEVELS, MIN_ANSWERS: MIN_ANSWERS, WRITING: WRITING, SEEN_KEY: SEEN_KEY, PLACEMENT_KEY: PLACEMENT_KEY,
     shuffle: shuffle, loadSeen: loadSeen, markSeen: markSeen, pickFresh: pickFresh, ofLevel: ofLevel,
     estimate: estimate, levelForScore: levelForScore, levelOfCard: levelOfCard, estimateFromAttempts: estimateFromAttempts, estimateView: estimateView, LEVEL_HE: LEVEL_HE,

@@ -149,3 +149,26 @@ test('box 6 is the 30-day box, matching the last interval of spaced_scheduler', 
   assert.equal(Math.round((new Date(hard6.dueAt) - now) / 86400000), 15);
   assert.equal(SRS.calculateNextState(top, 'again', now).box, 1);
 });
+
+test('one card per word: song words, missed words and the 300 share one review pile', () => {
+  const SRS = require('../src/srs_leitner.js');
+  const B = require('../src/exam_bank.js');
+  const vocab = [{ id: 7, word: 'crucial', level: 'A_foundational' }, { id: 9, word: 'subtle', level: 'C_advanced' }];
+  const now = new Date('2026-12-30T10:00:00Z');
+  assert.equal(SRS.cardKey('Crucial', vocab), '7');
+  assert.equal(SRS.cardKey('peace', vocab), 'peace');
+  // A card that an earlier version saved by the word is found again.
+  let state = SRS.tidyKeys({ version: 1, cards: { crucial: { wordId: 'crucial', box: 3, dueAt: '2027-01-05T00:00:00Z' } } }, vocab);
+  assert.deepEqual(Object.keys(state.cards), ['7']);
+  assert.equal(SRS.queueWord(state, '7', { now }).cards['7'].box, 3, 'adding a known word does not reset it');
+  state = SRS.queueWord(state, '7', { now, missed: true });
+  assert.deepEqual([state.cards['7'].box, state.cards['7'].dueAt], [1, now.toISOString()]);
+  state = SRS.queueWord(state, 'peace', { now });
+  const extras = B.reviewWords([{ word: 'peace', translation: 'שלום', example: 'She found peace.' }, { word: 'crucial', translation: 'x' }, { word: 'calm', translation: 'רגוע' }], []);
+  const pool = SRS.reviewPool(vocab, extras, state.cards, 'C_advanced');
+  assert.deepEqual(pool.map((w) => w.word), ['peace', 'subtle', 'crucial'], 'own level first, and only extra words that were added');
+  assert.deepEqual(SRS.createSession(pool, state.cards, { now }).map((w) => w.word), ['peace', 'crucial', 'subtle']);
+  const cloze = [{ id: 'sc1', level: 'A_foundational', question: 'He ____ it.', answer: 'Evaded', options: ['Evaded', 'b', 'c', 'd'], options_he: ['התחמק', '', '', ''], explanation: '' }];
+  assert.deepEqual(['7', 'cloze:sc1', 'word:hope', 'reading:rc_1_q2'].map((k) => B.wordOfCard(k, vocab, cloze)), ['crucial', 'evaded', 'hope', '']);
+  assert.equal(B.reviewWords([], cloze)[0].sample_sentence, 'He Evaded it.');
+});

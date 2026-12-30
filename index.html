@@ -643,10 +643,9 @@
           <span id="weak-words-count" class="text-xs px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-800 font-bold">0 מילים</span>
         </div>
         <div id="weak-words-empty" class="hidden mt-3 p-5 rounded-lg border border-emerald-700/40 bg-gradient-to-br from-emerald-950/60 to-stage-900 text-center" role="status" aria-live="polite" aria-hidden="true">
-          <div class="text-3xl mb-2" aria-hidden="true">🎉</div>
-          <p id="weak-words-empty-message" class="font-bold text-emerald-300 mb-1">אין מילים חלשות לבחינה</p>
-          <p class="text-xs text-muted mb-4">כל הכבוד! המשיכו לתרגל במבחן או בשירים כדי לשמור על הרצף.</p>
-          <button id="weak-words-empty-cta" type="button" data-goto-tab="quiz" class="inline-flex items-center justify-center px-5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold w-full sm:w-auto" style="min-height: 44px; min-width: 44px;">חזרה לחידון המלא</button>
+                    <p id="weak-words-empty-message" class="font-bold text-emerald-300 mb-1">אין מילים חלשות לבחינה</p>
+          <p class="text-xs text-muted mb-4">מילה מתוך ה-300 שטעית בה תופיע כאן, וגם תחכה בכרטיסיות.</p>
+          <button id="weak-words-empty-cta" type="button" data-goto-tab="quiz" class="inline-flex items-center justify-center px-5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold w-full sm:w-auto" style="min-height: 44px; min-width: 44px;">לתרגול</button>
         </div>
         <div id="weak-words-list" class="space-y-2 mt-3">
           <p class="text-xs text-muted">עדיין אין מילים מסומנות לחיזוק. בצע מבחן או כרטיסיות כדי לעקוב אחר טעויות.</p>
@@ -714,7 +713,7 @@
 
         <!-- Word Inspector Card -->
         <div id="karaoke-word-inspector" class="p-3 bg-stage-900/90 rounded-lg border border-indigo-500/30 text-sm">
-          <p class="text-xs text-muted">לחצו על מילת אמיר"ם צבעונית בטלפרומפטר להשמעת הגייה, תרגום והוספה ל-SRS.</p>
+          <p class="text-xs text-muted">לחצו על מילת אמיר"ם צבעונית בטלפרומפטר להשמעת הגייה, תרגום והוספה לכרטיסיות.</p>
         </div>
       </div>
       <hr class="my-4 border-stage-800">
@@ -1029,7 +1028,9 @@
       if (!entry) return;
       $('insp-word').innerHTML = '<strong dir="ltr">' + esc(entry.word) + '</strong> <button type="button" id="btn-insp-speak" class="text-xs px-2 py-0.5 rounded bg-stage-900 text-indigo-300 hover:text-white" style="min-height:44px">🔊 השמע</button> – ' + esc(entry.translation)
         + '<br><em>סוג:</em> ' + esc(A.CATEGORY_HE[entry.category] || entry.category)
-        + '<br><em>דוגמה:</em> <span dir="ltr">' + esc(entry.sample_sentence) + '</span>';
+        + '<br><em>דוגמה:</em> <span dir="ltr">' + esc(entry.sample_sentence) + '</span>'
+        + '<br><button type="button" id="btn-insp-add" class="text-xs px-2 py-0.5 rounded bg-stage-900 text-indigo-300 hover:text-white" style="min-height:44px">הוספה לכרטיסיות</button>';
+      $('btn-insp-add').onclick = (e) => { queueForReview(entry.word); e.currentTarget.textContent = 'מחכה בכרטיסיות'; e.currentTarget.disabled = true; };
       const spk = $('btn-insp-speak');
       if (spk) spk.onclick = () => { if (window.ShirAmiramSpeech) window.ShirAmiramSpeech.speak(entry.word); };
     }); });
@@ -1352,6 +1353,18 @@
       return all.slice(0, 50);
     }
     // What src/exam_ui.js may use from this page.
+    // The review pile gets every missed word, and every word the learner adds from a song.
+    const SRSX = window.ShirAmiramSRS;
+    let reviewChanged = false;
+    SRSX.saveState(SRSX.tidyKeys(SRSX.loadState(), AMIRAM_VOCAB));
+    function reviewExtras() {
+      return EB.reviewWords((CONTENT ? CONTENT.words : []).concat(A.VOCAB), BANK ? BANK.cloze : []);
+    }
+    function queueForReview(word, missed) {
+      if (!word) return;
+      SRSX.saveState(SRSX.queueWord(SRSX.loadState(), SRSX.cardKey(word, AMIRAM_VOCAB), { missed: missed }));
+      reviewChanged = true;
+    }
     const examContext = {
       bank: () => BANK,
       failed: () => bankFailed,
@@ -1753,17 +1766,15 @@
               + '<div><strong class="text-base text-indigo-300" dir="ltr">' + esc(word) + '</strong> – <span class="font-bold text-white">' + esc(he) + '</span>'
               + '<p class="text-xs text-gray-300 mt-1">' + esc(def) + '</p></div>'
               + '<div class="flex gap-2">'
-              + '<button type="button" id="btn-add-word-srs" class="text-xs px-2.5 py-1 rounded bg-indigo-600 text-white font-bold hover:bg-indigo-500" style="min-height:44px">➕ הוסף ל-SRS</button>'
+              + '<button type="button" id="btn-add-word-srs" class="text-xs px-2.5 py-1 rounded bg-indigo-600 text-white font-bold hover:bg-indigo-500" style="min-height:44px">הוספה לכרטיסיות</button>'
               + '<button type="button" id="btn-speak-inspected" class="text-xs px-2 py-1 rounded bg-stage-800 text-indigo-300 font-bold hover:text-white" style="min-height:44px;min-width:44px">🔊</button>'
               + '</div></div>';
 
             const addSrsBtn = $('btn-add-word-srs');
             if (addSrsBtn && window.ShirAmiramSRS) {
               addSrsBtn.onclick = () => {
-                const srsState = window.ShirAmiramSRS.loadState();
-                srsState.cards[word] = srsState.cards[word] || window.ShirAmiramSRS.initProgress(word);
-                window.ShirAmiramSRS.saveState(srsState);
-                addSrsBtn.textContent = 'התווסף!';
+                queueForReview(word);
+                addSrsBtn.textContent = 'מחכה בכרטיסיות';
                 addSrsBtn.disabled = true;
               };
             }
@@ -1954,7 +1965,7 @@
         
         $('srs-counter').textContent = 'כרטיסייה ' + (srsIndex + 1) + ' מתוך ' + total;
         $('srs-box-badge').textContent = 'קופסה ' + (prog.box || 1) + ' מתוך ' + MAX_BOX + retentionLabel(prog);
-        $('srs-card-level').textContent = card.level ? ('רמה ' + card.level.replace('A_foundational', 'A').replace('B_intermediate', 'B').replace('C_advanced', 'C')) : 'רמה A';
+        $('srs-card-level').textContent = card.level ? ('רמה ' + card.level.replace('A_foundational', 'A').replace('B_intermediate', 'B').replace('C_advanced', 'C')) : 'מתוך שיר';
         // Active recall: the front shows the Hebrew meaning, and the word is typed before the card is turned.
         const wordEl = $('srs-card-word');
         if (recallMode) {
@@ -1985,7 +1996,10 @@
 
       function startSrsSession() {
         srsState = SRS.loadState(); // the word game may have rated cards since
-        const pool = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : (CONTENT ? CONTENT.words : A.VOCAB);
+        const words = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : (CONTENT ? CONTENT.words : A.VOCAB);
+        const placement = EB.loadPlacement();
+        const pool = SRS.reviewPool(words, reviewExtras(), srsState.cards, placement && placement.level);
+        reviewChanged = false;
         srsSession = SRS.createSession(pool, srsState.cards, {
           level: srsLevel === 'all' ? undefined : srsLevel,
           batchSize: 15
@@ -2058,7 +2072,7 @@
       const flashTabBtn = document.querySelector('[data-tab="flashcards"]');
       if (flashTabBtn) {
         flashTabBtn.addEventListener('click', () => {
-          if (!srsSession.length) startSrsSession();
+          if (!srsSession.length || reviewChanged) startSrsSession();
         });
       }
     })();
@@ -2075,6 +2089,7 @@
         AN.saveAnalyticsState(state);
         if (window.ShirAmiramProgressUI) window.ShirAmiramProgressUI.onAnswer(isRight);
         if (!isRight && window.ShirAmiramAliasUI) window.ShirAmiramAliasUI.noteMistake(cardId);
+        if (!isRight) queueForReview(EB.wordOfCard(cardId, AMIRAM_VOCAB, BANK ? BANK.cloze : []), true);
         renderDashboard();
       };
 

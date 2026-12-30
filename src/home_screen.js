@@ -176,6 +176,13 @@
 		return (st && st.cards) || {};
 	}
 
+	/** Learned words out of the 300: their cards are kept by number, extra words by the word itself. */
+	function learnedOfList(cards) {
+		return Object.keys(cards).filter(function (k) {
+			return /^\d+$/.test(k) && Number(cards[k].box) >= 2;
+		}).length;
+	}
+
 	function totalWords() {
 		var v = root.AMIRAM_VOCAB_DATA;
 		return Array.isArray(v) && v.length ? v.length : 300;
@@ -269,10 +276,12 @@
 		var p = progress();
 		var cards = srs();
 		var counts = srsCounts(cards, new Date());
+		counts.learned = learnedOfList(cards);
+		var S = root.ShirAmiramSRS;
 		var total = totalWords();
 		var words = songWords();
 		var newWords = words.filter(function (w) {
-			var c = cards[w];
+			var c = cards[S ? S.cardKey(w, root.AMIRAM_VOCAB_DATA) : w];
 			return !c || Number(c.box) < 2;
 		}).length;
 

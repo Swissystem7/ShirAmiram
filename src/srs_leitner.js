@@ -232,7 +232,51 @@
     };
   }
 
+  // ---------- One card per word, wherever the learner met it ----------
+  /** Words of the 300 keep their id; song words and practice-bank words are kept by the word itself. */
+  function cardKey(word, vocab) {
+    const w = String(word || '').trim().toLowerCase();
+    const hit = (Array.isArray(vocab) ? vocab : []).find((v) => v && String(v.word).toLowerCase() === w);
+    return hit && hit.id != null ? String(hit.id) : w;
+  }
+
+  /** Earlier versions saved a song word of the 300 under its text, where the flashcards never found it. */
+  function tidyKeys(state, vocab) {
+    const cards = {};
+    Object.keys((state && state.cards) || {}).forEach((key) => {
+      const next = /^\d+$/.test(key) ? key : cardKey(key, vocab);
+      if (!cards[next] || key === next) cards[next] = Object.assign({}, state.cards[key], { wordId: next });
+    });
+    return Object.assign({}, state, { cards });
+  }
+
+  /** Puts a word in the review pile, due now. A word already there keeps its place unless it was missed. */
+  function queueWord(state, key, opts = {}) {
+    const now = opts.now ? new Date(opts.now) : new Date();
+    const old = state.cards[key];
+    const card = old && !opts.missed ? old : Object.assign({}, old || initProgress(key, now), { box: 1, dueAt: now.toISOString() });
+    return Object.assign({}, state, { cards: Object.assign({}, state.cards, { [key]: card }) });
+  }
+
+  /** The 300 words, the learner's own level first, plus the extra words that are already in the pile. */
+  function reviewPool(vocab, extras, cards, firstLevel) {
+    const words = (vocab || []).slice();
+    if (firstLevel) words.sort((a, b) => (b.level === firstLevel) - (a.level === firstLevel));
+    const taken = {};
+    const more = (extras || []).filter((w) => {
+      const key = cardKey(w.word, vocab);
+      if (/^\d+$/.test(key) || taken[key] || !(cards || {})[key]) return false;
+      taken[key] = true;
+      return true;
+    }).map((w) => Object.assign({}, w, { id: cardKey(w.word, vocab) }));
+    return more.concat(words);
+  }
+
   return {
+    cardKey,
+    tidyKeys,
+    queueWord,
+    reviewPool,
     STORAGE_KEY,
     MAX_BOX,
     BOX_INTERVALS_DAYS,
