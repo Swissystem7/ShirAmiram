@@ -918,6 +918,7 @@
 :root[data-theme] #insp-word.player-pop.has-word {
 	margin-top: -18px;
 	padding: 18px;
+	display: flow-root;
 	background: var(--pop) !important;
 	color: var(--pop-ink);
 	box-shadow: var(--sh-float);
