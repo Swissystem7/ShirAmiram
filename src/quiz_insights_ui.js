@@ -92,8 +92,9 @@
 		else card.append(h, p);
 	}
 
-	function onAnswer(item, chosen, answer, right, fbEl) {
-		if (isWordMistake(answer, chosen, right)) {
+	// again: an answer that is shown once more after a refresh was already counted.
+	function onAnswer(item, chosen, answer, right, fbEl, again) {
+		if (!again && isWordMistake(answer, chosen, right)) {
 			save(addMistake(load(), answer, chosen));
 			renderDashboard();
 		}

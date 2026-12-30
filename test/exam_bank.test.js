@@ -136,3 +136,37 @@ test('the page offers every chapter type of the exam', () => {
     'new-mode-lecture', 'new-mode-continuation', 'new-mode-word_formation', 'new-mode-grammar', 'new-mode-writing']) assert.ok(html.includes('id="' + id + '"'), id);
   assert.doesNotMatch(html, /רמה C \(פטור\)/);
 });
+
+test('a round in progress comes back until it is finished, replaced or too old', () => {
+  const data = {};
+  const storage = { getItem: (k) => (k in data ? data[k] : null), setItem: (k, v) => { data[k] = v; } };
+  const at = (now) => ({ storage, now });
+  const hour = 3600000, t0 = 1e12;
+  assert.equal(B.latestRound(at(t0)), '');
+  B.saveRound('cloze:quick', { at: 3, given: ['a', 'b', 'c'] }, at(t0));
+  B.saveRound('amirnet', { at: 1 }, at(t0 + 1));
+  assert.deepEqual(B.loadRound('cloze:quick', at(t0 + hour)), { at: 3, given: ['a', 'b', 'c'] });
+  assert.equal(B.latestRound(at(t0 + hour)), 'amirnet');
+  // The exam waits three hours, practice waits a day.
+  assert.equal(B.loadRound('amirnet', at(t0 + 4 * hour)), null);
+  assert.equal(B.latestRound(at(t0 + 4 * hour)), 'cloze:quick');
+  assert.equal(B.loadRound('cloze:quick', at(t0 + 25 * hour)), null);
+  B.dropRound('cloze:quick', at(t0 + hour));
+  assert.equal(B.loadRound('cloze:quick', at(t0 + hour)), null);
+  // Only the newest rounds are kept.
+  for (let i = 0; i < 9; i++) B.saveRound('r' + i, { i }, at(t0 + hour + i));
+  assert.deepEqual([B.loadRound('r3', at(t0 + hour + 9)), B.loadRound('r4', at(t0 + hour + 9))], [null, { i: 4 }]);
+  // Broken or blocked storage never stops the page.
+  data[B.ROUNDS_KEY] = '{oops';
+  assert.equal(B.latestRound(at(t0)), '');
+  assert.equal(B.saveRound('x', {}, { storage: { getItem() { throw new Error('no'); }, setItem() { throw new Error('no'); } } }), false);
+});
+
+test('the page returns to a round after a refresh without counting its answers twice', () => {
+  const read = (f) => fs.readFileSync(path.join(__dirname, '..', f), 'utf8');
+  const html = read('index.html'), ui = read('src/exam_ui.js'), shell = read('src/ui_shell.js');
+  assert.match(html, /const last = EB\.latestRound\(\);\s*if \(last\) openRound\(last\);/);
+  assert.match(html, /if \(!again && typeof window\.recordQuizAttempt === 'function'\)/);
+  assert.match(ui, /if \(!again\) \{ ctx\.record\(q, 'new', right, i\); keep\(i\); \}/);
+  assert.match(shell, /hash === '#quiz' && bank && bank\.latestRound\(\)\) return;/);
+});
