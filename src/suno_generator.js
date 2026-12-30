@@ -890,7 +890,7 @@
 		const kinds = Object.hasOwn(PHRASES, p) ? PHRASES[p] : {};
 		for (const kind of Object.keys(kinds)) {
 			if (Object.hasOwn(kinds[kind], clean)) {
-				return { kind, text: kinds[kind][clean].replace("*", () => tag) };
+				return { kind, text: kinds[kind][clean].split("*").join(tag) };
 			}
 		}
 		if (p === "verb") return { kind: "any", text: `the verb “to ${tag}”` };
@@ -939,7 +939,7 @@
 				if (!ending || !sameEnding(lastWord(line), ending)) break;
 			}
 			ending = lastWord(line);
-			lines.push(phrase ? line.replace("{}", () => phrase.text) : line);
+			lines.push(phrase ? line.split("{}").join(phrase.text) : line);
 		});
 		return lines;
 	}
