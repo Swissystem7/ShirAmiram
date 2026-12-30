@@ -1482,6 +1482,8 @@
             if (examType === 'reading') EB.markSeen('reading', activeReadingPassage.id);
             else EB.markSeen(seenKind(item), item.id);
             btn.classList.add('selected', right ? 'is-right' : 'is-wrong');
+            // After a mistake the right option is marked too.
+            opts.forEach((o, k) => { if (typeof o === 'object' ? o.is_correct : typeof item.correct_index === 'number' ? k === item.correct_index : String(o) === String(answer)) optsBox.children[k].classList.add('is-right'); });
             fb.dataset.result = right ? 'ok' : 'bad';
             fb.className = 'quiz-fb mt-2 text-sm ' + (right ? 'text-green-400' : 'text-red-400');
             const answerMs = Date.now() - quizShownAt;

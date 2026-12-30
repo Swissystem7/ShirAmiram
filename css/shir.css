@@ -1697,6 +1697,15 @@
 	margin-top: 16px;
 }
 
+/* A running exam: nothing on the screen may end it by an accidental tap. */
+:root[data-theme] body.is-exam #quiz > .exam-types,
+body.is-exam #next-action {
+	display: none !important;
+}
+:root[data-theme] #quiz > .quiz-mode-bar {
+	margin-top: 10px;
+}
+
 /* ---------- Exam chapters, listening, writing and end screens (src/exam_ui.js) ---------- */
 #quiz .quiz-opts.is-long {
 	grid-template-columns: 1fr !important;
@@ -1708,6 +1717,8 @@
 }
 :root[data-theme] #quiz .quiz-opt.selected {
 	outline: 0;
+	box-shadow: none !important;
+	color: var(--ink) !important;
 	border-color: var(--green) !important;
 	background: var(--green-tint) !important;
 }
