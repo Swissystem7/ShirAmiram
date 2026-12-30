@@ -2084,6 +2084,14 @@ summary::after {
   align-self: flex-end;
   margin-top: -44px;
 }
+/* Clear of the explanation above it, and of the screen edge when it scrolls into view. */
+#quiz-next {
+  margin-top: 16px;
+  scroll-margin-bottom: 24px;
+}
+.quiz-score.hidden + #quiz-reset {
+  margin-top: 16px;
+}
 #quiz .next-step {
   margin-top: 20px;
 }

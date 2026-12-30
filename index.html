@@ -313,6 +313,7 @@
         <!-- Questions will be injected -->
       </div>
       <p id="quiz-explanation" aria-live="polite"></p>
+      <button id="quiz-next" type="button" class="hidden btn-main" style="min-height:44px">לשאלה הבאה</button>
       <div class="quiz-score" aria-live="polite">ציון: <span id="quiz-score">0</span>/<span id="quiz-total">0</span></div>
       <button id="quiz-reset" type="button" style="min-height:44px">מתחילים מחדש</button>
     </section>
@@ -548,14 +549,14 @@
       <div class="me-block score">
         <p class="score-label">ציון אמיר"ם משוער (מדד 50–150)</p>
         <div class="score-now">
-          <span id="amiram-score-display">50</span>
+          <span id="amiram-score-display">–</span>
           <span class="score-of">/ 150</span>
         </div>
         <div class="score-level">
-          <span id="amiram-cefr-badge">רמה טרום בסיסי</span>
+          <span id="amiram-cefr-badge">עוד אין ציון</span>
         </div>
-        <p id="amiram-academic-desc">חיזוק מילים בסיסיות מומלץ לקראת מבחן ראשון</p>
-        <p id="amiram-confidence">רמת מהימנות: נמוכה (מדגם ראשוני)</p>
+        <p id="amiram-academic-desc"></p>
+        <p id="amiram-confidence"></p>
       </div>
 
       <!-- Metrics Grid -->
@@ -1314,6 +1315,8 @@
         + g.perSection.map((p, k) => '<p class="quiz-done-part">פרק ' + (k + 1) + ' (' + esc(p.nameHe) + '): ' + p.correct + '/' + p.total + '</p>').join('')
         + '<p class="quiz-done-note">הערכה לתרגול בלבד, לא ציון אמירנט רשמי.</p></div>';
       $('amirnet-clock').textContent = '';
+      $('quiz-score').textContent = String(g.correct);
+      $('quiz-score').parentElement.classList.remove('hidden');
       $('reading-passage-container').classList.add('hidden');
     }
 
@@ -1367,6 +1370,9 @@
       quizIndex = 0;
       quizShownAt = Date.now();
       $('quiz-score').textContent = '0';
+      // The timed exam marks nothing until it ends, so a running "0" would be wrong.
+      $('quiz-score').parentElement.classList.toggle('hidden', examType === 'amirnet');
+      $('quiz-next').classList.add('hidden');
       $('quiz-total').textContent = String(quizPool.length);
       $('quiz-container').innerHTML = '';
       $('quiz-explanation').textContent = '';
@@ -1489,14 +1495,21 @@
             updateQuizProgress();
             const next = $('quiz-container').querySelector('[data-q-index="' + (i + 1) + '"]');
             if (next) {
-              setTimeout(() => {
+              // The explanation stays until the learner moves on.
+              const nextBtn = $('quiz-next');
+              nextBtn.onclick = () => {
+                nextBtn.classList.add('hidden');
                 div.classList.add('hidden');
                 next.classList.remove('hidden');
                 quizIndex = i + 1;
                 quizShownAt = Date.now();
                 updateQuizProgress();
                 $('quiz-explanation').textContent = '';
-              }, 650);
+                next.querySelector('.quiz-opt').focus({ preventScroll: true });
+                next.scrollIntoView({ block: 'nearest' });
+              };
+              nextBtn.classList.remove('hidden');
+              nextBtn.focus();
             }
           });
           optsBox.appendChild(btn);
@@ -2096,24 +2109,18 @@
         }
 
         const scoreRes = AN.calculateAmiramScore(state, pool);
-        const cefrRes = AN.estimateCefr(scoreRes.score);
+        const view = A.amiramScoreView(scoreRes, AN.estimateCefr(scoreRes.score), Object.keys(state.cards).length);
         const mastery = AN.summarizeMastery(pool, state.cards);
         const weakWords = AN.buildReviewQueue(state, pool, 6);
         lastSnapshot = {
-          score: scoreRes.score,
-          cefr: cefrRes.cefr,
+          score: view.reportScore,
+          cefr: view.cefr,
           mastered: mastery.A.mastered + mastery.B.mastered + mastery.C.mastered,
           total: mastery.A.total + mastery.B.total + mastery.C.total,
           weakWords: AN.buildReviewQueue(state, pool, 12).filter((w) => mistakesOf(w) > 0).slice(0, 6)
         };
 
-        if ($('amiram-score-display')) $('amiram-score-display').textContent = String(scoreRes.score);
-        if ($('amiram-cefr-badge')) $('amiram-cefr-badge').textContent = 'רמה ' + cefrRes.cefr + ' • ' + cefrRes.academicLevel;
-        if ($('amiram-academic-desc')) $('amiram-academic-desc').textContent = cefrRes.description;
-        if ($('amiram-confidence')) $('amiram-confidence').textContent = 'רמת מהימנות: ' + scoreRes.confidence + ' (' + scoreRes.sampleSize + ' דגימות)';
-
-        if ($('metric-cloze')) $('metric-cloze').textContent = scoreRes.metrics.clozeAccuracy + '%';
-        if ($('metric-retention')) $('metric-retention').textContent = scoreRes.metrics.retentionStrength + '%';
+        A.showAmiramScore($, view);
         if ($('metric-coverage')) $('metric-coverage').textContent = scoreRes.metrics.vocabularyCoverage + '%';
         if ($('metric-consistency')) $('metric-consistency').textContent = scoreRes.metrics.consistency + '%';
 
