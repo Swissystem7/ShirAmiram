@@ -1133,6 +1133,16 @@
   font-size: 16px;
   line-height: 24px;
 }
+@media (min-width: 900px) {
+  #deck-wrap {
+    max-width: 480px;
+    margin-inline: auto;
+  }
+}
+#deck-card :is(img, svg, canvas),
+#songs-list :is(img, svg, canvas) {
+  max-width: 100%;
+}
 #songs-list {
   margin-top: 20px;
   border-top: 1px solid var(--color-border);
@@ -4048,7 +4058,6 @@ body.is-exam .exam-row .exam-btn:not(.is-primary) {
     grid-column: 1 / -1;
   }
   #songs .field,
-  #deck-wrap,
   #btn-recommend {
     max-width: 560px;
   }
