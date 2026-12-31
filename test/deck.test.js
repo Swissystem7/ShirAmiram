@@ -79,3 +79,33 @@ test('the songs screen has the deck, its buttons and the module wired in', () =>
   assert.ok(sw.includes("'./src/deck.js'"));
   assert.match(html, /נשארו/);
 });
+
+test('summarize counts known, learning, fresh and the score from the same state', () => {
+  const songs = [{ id: 'a' }, { id: 'b' }, { id: 'c' }, { id: 'd' }, { id: 'e' }];
+  const now = 100 * DAY;
+  const state = {};
+  D.markKnown(state, 'a', now - DAY);
+  D.markKnown(state, 'b', now - 29 * DAY); // known, expires within a week
+  D.markKnown(state, 'c', now - 31 * DAY); // expired: counts as fresh again
+  D.markLearning(state, 'd', now - DAY);
+  const sum = D.summarize(songs, state, now);
+  assert.equal(sum.total, 5);
+  assert.equal(sum.known, 2);
+  assert.equal(sum.learning, 1);
+  assert.equal(sum.fresh, 2); // d is learning; c expired + e untouched
+  assert.equal(sum.expiringSoon, 1);
+  assert.equal(sum.score, 2 * 10 + 1 * 2);
+  assert.equal(sum.masteryPct, 40);
+  const empty = D.summarize([], {}, now);
+  assert.equal(empty.masteryPct, 0);
+  assert.equal(empty.score, 0);
+});
+
+test('the tracking board is wired under the deck', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const id of ['deck-board', 'board-score', 'board-bar-fill', 'board-stats']) {
+    assert.ok(html.includes(`id="${id}"`), id);
+  }
+  assert.ok(html.includes('D.summarize(songs, state, Date.now())'));
+  assert.ok(html.includes('לוח המעקב שלי'));
+});
