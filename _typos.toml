@@ -12,3 +12,8 @@ check-file = false
 [type.fontfacecss]
 extend-glob = ["fonts.css"]
 check-file = false
+
+# PNG icons (assets/icon-*.png) are binary; read as text they only yield false positives.
+[type.png]
+extend-glob = ["*.png"]
+check-file = false

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>שיראמיר״ם • פותחים את האפליקציה…</title>
+  <noscript><meta http-equiv="refresh" content="0;url=/?utm_source=qr&amp;utm_medium=print&amp;utm_campaign=shiramiram-launch&amp;utm_content=qr-sticker"></noscript>
+  <link rel="stylesheet" href="/css/volt.css">
+  <style>
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+    .go{display:inline-block;min-height:44px;margin-top:16px;padding:12px 20px;border-radius:var(--r-pill);background:var(--cta);color:var(--cta-ink);font-weight:700;text-decoration:none}
+  </style>
+  <!-- Vercel Web Analytics: one pageview of /go/shiramiram-qr = one QR scan. No cookies, no personal data. -->
+  <script>window.va=window.va||((...a)=>{window.vaq=window.vaq||[];window.vaq.push(a)});window.va('beforeSend',(e)=>{try{const u=new URL(e.url);for(const k of Array.from(u.searchParams.keys())){if(!k.startsWith('utm_'))u.searchParams.delete(k)}u.hash='';e.url=u.toString()}catch(_){}return e});</script>
+</head>
+<body>
+  <main>
+    <h1>שיראמיר״ם</h1>
+    <p>פותחים את האפליקציה…</p>
+    <a class="go" href="/?utm_source=qr&amp;utm_medium=print&amp;utm_campaign=shiramiram-launch&amp;utm_content=qr-sticker">לפתיחת שיראמיר״ם</a>
+  </main>
+  <script>
+    (() => {
+      const target = '/?utm_source=qr&utm_medium=print&utm_campaign=shiramiram-launch&utm_content=qr-sticker';
+      let done = false;
+      const go = () => {
+        if (!done) {
+          done = true;
+          location.replace(target);
+        }
+      };
+      const soon = () => setTimeout(go, 500);
+      window.va('event', { name: 'qr_scan', data: { app: 'shiramiram' } });
+      // The analytics script is served by Vercel, so it is loaded only over https (not on GitHub Pages or a local
+      // server). Redirect ~500 ms after it has loaded or failed, so the scan pageview is sent first; never wait over 2 s.
+      if (location.protocol === 'https:' && !/\.github\.io$/.test(location.hostname)) {
+        const s = document.createElement('script');
+        s.src = '/_vercel/insights/script.js';
+        s.addEventListener('load', soon);
+        s.addEventListener('error', soon);
+        document.head.appendChild(s);
+      } else {
+        soon();
+      }
+      setTimeout(go, 2000);
+    })();
+  </script>
+</body>
+</html>
