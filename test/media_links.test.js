@@ -121,3 +121,67 @@ test('offline, the players show a message instead of an iframe', () => {
   assert.match(html, /אין חיבור לרשת, ולכן הנגן לא נטען/);
   assert.match(html, /status\.append\(offline \? /);
 });
+
+test('Apple Music song links: the album id anchors the embed, the song id rides as ?i=', () => {
+  const cases = [
+    'https://music.apple.com/us/album/cruel-summer/1468058165?i=1468058171',
+    'https://music.apple.com/il/album/cruel-summer/1468058165?i=1468058171&l=he',
+    'https://geo.music.apple.com/tr/album/sadem/1071525189?i=1071525285&itsct=music_box_link&itscg=30200&app=music',
+    'https://embed.music.apple.com/de/album/lodz-ii/1819298083?i=1819298102',
+    'music.apple.com/us/album/cruel-summer/1468058165?i=1468058171'
+  ];
+  for (const c of cases) {
+    const r = parseMediaLink(c);
+    assert.ok(r, c);
+    assert.equal(r.provider, 'apple', c);
+    assert.equal(r.kind, 'song', c);
+    assert.match(r.embedUrl, /^https:\/\/embed\.music\.apple\.com\/[a-z]{2}\/album\/\d+\?i=\d+$/, c);
+    assert.match(r.openUrl, /^https:\/\/music\.apple\.com\/[a-z]{2}\/album\/\d+\?i=\d+$/, c);
+    assert.equal(r.id, r.embedUrl.split('?i=')[1], c);
+    assert.equal(r.albumId, r.embedUrl.match(/album\/(\d+)/)[1], c);
+    assert.equal(r.height, 175, c);
+    assert.ok(!r.embedUrl.includes('cruel-summer') && !r.embedUrl.includes('sadem'), 'the slug is never copied: ' + c);
+  }
+  const us = parseMediaLink(cases[0]);
+  assert.equal(us.country, 'us');
+  assert.equal(us.id, '1468058171');
+  assert.equal(us.albumId, '1468058165');
+  assert.equal(parseMediaLink(cases[1]).country, 'il');
+});
+
+test('Apple Music album and playlist links', () => {
+  const album = parseMediaLink('https://music.apple.com/us/album/appetite-for-destruction-super-deluxe/1377826053');
+  assert.equal(album.provider, 'apple');
+  assert.equal(album.kind, 'album');
+  assert.equal(album.id, '1377826053');
+  assert.equal(album.embedUrl, 'https://embed.music.apple.com/us/album/1377826053');
+  assert.equal(album.openUrl, 'https://music.apple.com/us/album/1377826053');
+  assert.equal(album.height, 450);
+  const curated = parseMediaLink('https://music.apple.com/us/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb');
+  assert.equal(curated.kind, 'playlist');
+  assert.equal(curated.embedUrl, 'https://embed.music.apple.com/us/playlist/pl.f4d106fed2bd41149aaacabb233eb5eb');
+  assert.equal(curated.height, 450);
+  const mine = parseMediaLink('https://music.apple.com/il/playlist/my-mix/pl.u-abc123XYZ');
+  assert.equal(mine.kind, 'playlist');
+  assert.equal(mine.country, 'il');
+});
+
+test('Apple Music links that cannot be rebuilt are rejected', () => {
+  const bad = [
+    'https://music.apple.com/us/song/cruel-summer/1468058171',
+    'https://music.apple.com/us/artist/taylor-swift/159260351',
+    'https://music.apple.com/us/album/cruel-summer/1468058165?i=abc',
+    'https://music.apple.com/us/album/cruel-summer/notanumber',
+    'https://music.apple.com/usa/album/cruel-summer/1468058165',
+    'https://music.apple.com/us/album/1468058165/extra/1468058171',
+    'https://music.apple.com.evil.example/us/album/x/1468058165?i=1468058171',
+    'https://music.apple.com/us/playlist/todays-hits/f4d106fed2bd41149aaacabb233eb5eb'
+  ];
+  for (const b of bad) assert.equal(parseMediaLink(b), null, b);
+});
+
+test('the link form offers Apple Music and the player has an Apple tab and box', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  for (const id of ['embed-tab-apple', 'apple-box']) assert.ok(html.includes(`id="${id}"`), id);
+  assert.match(html, /Apple Music/);
+});

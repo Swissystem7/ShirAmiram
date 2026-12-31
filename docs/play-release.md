@@ -4,7 +4,7 @@
 
 **שם החבילה במניפסט — `com.swissystem.shiramiram` — מאושר.** אבירן אישר אותו ב־2026-12-31, לפי המוסכמה `com.swissystem.*` (כמו `com.swissystem.melodymath`). לשירעמירם עוד אין רשומה ב־Play, ושם החבילה קבוע מרגע יצירת האפליקציה — לא משנים אותו אחר כך.
 
-בנייה (מחוץ לריפו, על המחשב של אבירן, כמו ב־TrainerHub): `bubblewrap init --manifest=./twa-manifest.json` ואז `bubblewrap build` — הפלט `app-release-bundle.aab`. ה־keystore נוצר מקומית (`keytool -genkeypair`) ולא נכנס לריפו. ההוראות המלאות לפקודות נמצאות ב־TrainerHub, ‏`scripts/build-twa.md` — אותו נוהל בדיוק.
+בנייה (מחוץ לריפו, על המחשב של אבירן, כמו ב־TrainerHub): מעתיקים את `twa-manifest.json` לתיקיית עבודה ומריצים `bubblewrap build` — הפלט `app-release-bundle.aab`. **לא** מריצים `bubblewrap init --manifest=./twa-manifest.json`: בגרסה הנוכחית של ה־CLI הוא מקבל רק URL של web manifest ונכשל על קובץ מקומי (נבדק בחזרת בנייה, 2026-12-31; ההסבר המלא ב־TrainerHub). ה־keystore נוצר מקומית (`keytool -genkeypair`) ולא נכנס לריפו. ההוראות המלאות לפקודות נמצאות ב־TrainerHub, ‏`scripts/build-twa.md` — אותו נוהל בדיוק.
 
 ## חמשת הצעדים (כל אחד עושה אבירן בעצמו ב־Play Console)
 

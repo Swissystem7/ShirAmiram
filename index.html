@@ -664,13 +664,13 @@
 
     <section id="songs" class="tab-content hidden">
       <p id="content-status" aria-live="polite">טוען תוכן…</p>
-      <p>כיסוי מבחן: <span id="exam-coverage">unknown</span> — לא נטען כיסוי שלא אומת. אין חיבור חשבון Spotify/YouTube Music; הקישורים וההטמעה הם ציבוריים בלבד.</p>
+      <p>כיסוי מבחן: <span id="exam-coverage">unknown</span> — לא נטען כיסוי שלא אומת. אין חיבור חשבון Spotify/YouTube Music/Apple Music; הקישורים וההטמעה הם ציבוריים בלבד.</p>
       <label class="field">מילות יעד (מופרדות בפסיק) <input id="target-words" type="text" dir="ltr" placeholder="peace, hope, dream"></label>
       <button id="btn-recommend" type="button" class="song-link">המלצות לפי מילות יעד</button>
       <div id="songs-list"></div>
       <form id="media-link-form" novalidate>
-        <label for="media-link-input">קישור לשיר מ-YouTube או מ-Spotify (או מזהה)</label>
-        <input id="media-link-input" type="url" inputmode="url" dir="ltr" autocomplete="off" spellcheck="false" placeholder="https://youtu.be/… / https://open.spotify.com/track/…">
+        <label for="media-link-input">קישור לשיר מ-YouTube, מ-Spotify או מ-Apple Music (או מזהה)</label>
+        <input id="media-link-input" type="url" inputmode="url" dir="ltr" autocomplete="off" spellcheck="false" placeholder="https://youtu.be/… / https://open.spotify.com/track/… / https://music.apple.com/…">
         <button id="media-link-btn" type="submit" class="song-link">הצגה בנגן</button>
         <p id="media-link-status" aria-live="polite"></p>
       </form>
@@ -678,9 +678,11 @@
         <fieldset class="ui-group embed-toggle" aria-label="בחירת נגן">
           <button type="button" id="embed-tab-spotify" aria-pressed="true">Spotify</button>
           <button type="button" id="embed-tab-youtube" aria-pressed="false">YouTube</button>
+          <button type="button" id="embed-tab-apple" aria-pressed="false">Apple Music</button>
         </fieldset>
         <div id="spotify-box" class="embed-frame-wrap spotify"></div>
         <div id="youtube-box" class="embed-frame-wrap youtube hidden"></div>
+        <div id="apple-box" class="embed-frame-wrap apple hidden"></div>
       </div>
 
       <!-- 30-Song Karaoke Teleprompter Engine -->
@@ -1634,15 +1636,9 @@
         +'<button type="button" class="song-link" data-spotify="'+esc(s.spotify_id||'')+'" data-play-song="'+s.id+'">הטמעת נגן</button> '
         +'<a class="song-link" target="_blank" rel="noopener" href="'+ym.url+'">'+(ym.kind==='direct'?'YouTube Music':'YouTube Music — חיפוש (אין מזהה מאומת)')+'</a></article>';
       }).join('');
-      function setEmbedTab(which) {
-        const sp = which === 'spotify';
-        $('embed-tab-spotify').setAttribute('aria-pressed', String(sp));
-        $('embed-tab-youtube').setAttribute('aria-pressed', String(!sp));
-        $('spotify-box').classList.toggle('hidden', !sp);
-        $('youtube-box').classList.toggle('hidden', sp);
-      }
       $('embed-tab-spotify').onclick = () => setEmbedTab('spotify');
       $('embed-tab-youtube').onclick = () => setEmbedTab('youtube');
+      $('embed-tab-apple').onclick = () => setEmbedTab('apple');
       document.querySelectorAll('[data-spotify]').forEach(b=>{ b.addEventListener('click',()=>{
         if (navigator.onLine === false) {
           // Offline the frame would only show the browser's error page: say so instead.
@@ -1664,9 +1660,16 @@
       if (openBuiltIn) openBuiltIn.addEventListener('click', () => showTab('song'));
     }
 
-    // Paste a YouTube or Spotify link (or ID) and play it in the player above. src/media_links.js validates
+    // Paste a YouTube, Spotify or Apple Music link (or ID) and play it in the player above. src/media_links.js validates
     // the ID; the URLs below are built from fixed origins, an allow-listed kind and the encoded ID, so the
     // pasted text never reaches the DOM as a URL or as HTML.
+    // Shared by the song cards and by the link form under them.
+    function setEmbedTab(which) {
+      for (const n of ['spotify', 'youtube', 'apple']) {
+        $('embed-tab-' + n).setAttribute('aria-pressed', String(which === n));
+        $(n + '-box').classList.toggle('hidden', which !== n);
+      }
+    }
     (function initMediaLinkForm() {
       const ML = window.ShirAmiramMediaLinks;
       const form = $('media-link-form');
@@ -1676,6 +1679,24 @@
       const YT_EMBED = 'https://www.youtube.com/embed/';
       function urlsFor(info) {
         const id = encodeURIComponent(info.id);
+        if (info.provider === 'apple') {
+          const cc = encodeURIComponent(info.country || 'us');
+          if (info.kind === 'song') {
+            const album = encodeURIComponent(info.albumId || '');
+            if (!album) return null;
+            return {
+              embed: 'https://embed.music.apple.com/' + cc + '/album/' + album + '?i=' + id,
+              open: 'https://music.apple.com/' + cc + '/album/' + album + '?i=' + id
+            };
+          }
+          if (info.kind === 'album' || info.kind === 'playlist') {
+            return {
+              embed: 'https://embed.music.apple.com/' + cc + '/' + info.kind + '/' + id,
+              open: 'https://music.apple.com/' + cc + '/' + info.kind + '/' + id
+            };
+          }
+          return null;
+        }
         if (info.provider === 'spotify') {
           const kind = SPOTIFY_KINDS[info.kind];
           if (!kind) return null;
@@ -1696,7 +1717,12 @@
         f.src = src;
         f.loading = 'lazy';
         f.width = '100%';
-        if (info.provider === 'spotify') {
+        if (info.provider === 'apple') {
+          f.title = 'Apple Music embed';
+          f.height = String(info.height || 175);
+          f.allow = 'autoplay *; encrypted-media *; fullscreen *; clipboard-write';
+          f.allowFullscreen = true;
+        } else if (info.provider === 'spotify') {
           f.title = 'Spotify embed';
           f.height = info.kind === 'track' ? '152' : '352';
           f.allow = 'encrypted-media';
@@ -1714,11 +1740,10 @@
         const urls = info ? urlsFor(info) : null;
         status.textContent = '';
         if (!urls) {
-          status.textContent = 'לא זוהה קישור לשיר. אפשר להדביק קישור מ-YouTube, YouTube Music או Spotify (שיר, אלבום או פלייליסט).';
+          status.textContent = 'לא זוהה קישור לשיר. אפשר להדביק קישור מ-YouTube, YouTube Music, Spotify או Apple Music (שיר, אלבום או פלייליסט).';
           return;
         }
-        const sp = info.provider === 'spotify';
-        const box = $(sp ? 'spotify-box' : 'youtube-box');
+        const box = $(info.provider + '-box');
         const offline = navigator.onLine === false;
         if (offline) {
           const note = document.createElement('p');
@@ -1729,11 +1754,8 @@
         } else {
           box.replaceChildren(frame(info, urls.embed));
         }
-        $('embed-tab-spotify').setAttribute('aria-pressed', String(sp));
-        $('embed-tab-youtube').setAttribute('aria-pressed', String(!sp));
-        $('spotify-box').classList.toggle('hidden', !sp);
-        $('youtube-box').classList.toggle('hidden', sp);
-        const name = sp ? 'Spotify' : (info.music ? 'YouTube Music' : 'YouTube');
+        setEmbedTab(info.provider);
+        const name = info.provider === 'spotify' ? 'Spotify' : info.provider === 'apple' ? 'Apple Music' : (info.music ? 'YouTube Music' : 'YouTube');
         status.append(offline ? 'אין חיבור לרשת. אפשר לפתוח את השיר אחר כך: ' : 'מנגן למטה. ');
         const a = document.createElement('a');
         a.className = 'song-link';
