@@ -2,7 +2,7 @@
 
 האפליקציה היא PWA ‏(‏`manifest.json` + ‏`sw.js`) על GitHub Pages ב־`swissystem7.github.io/ShirAmiram/`. לא הייתה בריפו שום אריזת Android; האריזה ל־Play היא TWA, והמניפסט שלה מוכן ב־`twa-manifest.json` בשורש הריפו.
 
-**שם החבילה במניפסט — `com.swissystem.shiramiram` — הוא מוצע, לא מאושר.** הוא נגזר מהמוסכמה שאבירן אישר (‏`com.swissystem.*`, כמו `com.swissystem.melodymath`), אבל לשירעמירם עוד אין רשומה ב־Play; אבירן מאשר את השם כשהוא יוצר את האפליקציה ב־Console, ואם יבחר שם אחר — מעדכנים את `twa-manifest.json` ואת רשומת השורש לפני כל בנייה.
+**שם החבילה במניפסט — `com.swissystem.shiramiram` — מאושר.** אבירן אישר אותו ב־2026-12-31, לפי המוסכמה `com.swissystem.*` (כמו `com.swissystem.melodymath`). לשירעמירם עוד אין רשומה ב־Play, ושם החבילה קבוע מרגע יצירת האפליקציה — לא משנים אותו אחר כך.
 
 בנייה (מחוץ לריפו, על המחשב של אבירן, כמו ב־TrainerHub): `bubblewrap init --manifest=./twa-manifest.json` ואז `bubblewrap build` — הפלט `app-release-bundle.aab`. ה־keystore נוצר מקומית (`keytool -genkeypair`) ולא נכנס לריפו. ההוראות המלאות לפקודות נמצאות ב־TrainerHub, ‏`scripts/build-twa.md` — אותו נוהל בדיוק.
 
