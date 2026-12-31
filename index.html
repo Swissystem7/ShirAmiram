@@ -32,6 +32,15 @@
     .deck-card.drag-right{outline:3px solid #22c55e;}
     .deck-card.drag-left{outline:3px solid #f59e0b;}
     .deck-actions{display:flex;gap:.5rem;justify-content:space-between;}
+    /* Wide screens: the deck sits in a centered ~480px column, and artwork
+       inside a card can never outgrow the card. Kept inline on purpose: this
+       must hold even when a cached external stylesheet is stale. */
+    @media (min-width: 900px){
+      #deck-wrap{max-width:480px;margin-inline:auto;}
+    }
+    #deck-card img, #deck-card svg, #deck-card canvas, #songs-list img, #songs-list svg, #songs-list canvas{max-width:100%;height:auto;}
+    .board-bar{height:.6rem;background:#1f2430;border-radius:999px;overflow:hidden;}
+    #board-bar-fill{height:100%;width:0;background:#22c55e;border-radius:999px;transition:width .3s ease;}
     .playlist-btn[aria-pressed="true"]{outline:2px solid #22d3ee;}
     .lyric-line{border-right:3px solid transparent;transition:background .2s;}
     button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #22d3ee;outline-offset:2px;}
@@ -687,6 +696,12 @@
           <button type="button" id="deck-no" class="song-link bg-stage-900 rounded">עוד לא</button>
           <button type="button" id="deck-undo" class="song-link bg-stage-900 rounded" disabled>ביטול הגרירה האחרונה</button>
           <button type="button" id="deck-yes" class="song-link bg-stage-900 rounded">יודע</button>
+        </div>
+        <div id="deck-board" class="mt-4 p-4 bg-stage-800 rounded">
+          <h3 class="font-bold mb-1">לוח המעקב שלי</h3>
+          <p id="board-score" class="mb-2">ניקוד: 0 · שליטה: 0%</p>
+          <div class="board-bar" role="img" aria-label="מד שליטה בספריית השירים"><div id="board-bar-fill"></div></div>
+          <ul id="board-stats" class="mt-2 space-y-1 text-sm"></ul>
         </div>
       </div>
       <div id="songs-list" class="space-y-3"></div>
@@ -1687,7 +1702,18 @@
       let round = [];
       let lastAction = null;
       function persist() { D.saveState(localStorage, state); }
+      function renderBoard() {
+        const sum = D.summarize(songs, state, Date.now());
+        $('board-score').textContent = 'ניקוד: ' + sum.score + ' · שליטה: ' + sum.masteryPct + '%';
+        $('board-bar-fill').style.width = sum.masteryPct + '%';
+        $('board-stats').innerHTML =
+          '<li>יודע: ' + sum.known + ' שירים</li>'
+          + '<li>בתהליך למידה: ' + sum.learning + ' שירים</li>'
+          + '<li>חדשים או חוזרים לחזרה: ' + sum.fresh + ' שירים</li>'
+          + (sum.expiringSoon ? '<li>חוזרים לחזרה תוך שבוע: ' + sum.expiringSoon + ' שירים</li>' : '');
+      }
       function render() {
+        renderBoard();
         $('deck-undo').disabled = !lastAction;
         const song = round.length ? byId.get(round[0]) : null;
         if (!song) {
