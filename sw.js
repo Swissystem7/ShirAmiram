@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
-const CACHE_NAME = 'shiramiram-cache-v32';
+const CACHE_NAME = 'shiramiram-cache-v33';
 
 const STATIC_ASSETS = [
   './',

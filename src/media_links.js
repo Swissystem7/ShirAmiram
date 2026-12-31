@@ -1,4 +1,4 @@
-// Recognise a YouTube or Spotify song link (or a bare ID) and build its public embed and open URLs.
+// Recognise a YouTube, Spotify or Apple Music song link (or a bare ID) and build its public embed and open URLs.
 // Client-side only: no API keys, no network calls. Anything that is not a recognised link returns null,
 // and every URL this module returns is rebuilt from a validated ID, never copied from the input.
 ((root, factory) => {
@@ -9,6 +9,10 @@
   const YT_LIST = /^[A-Za-z0-9_-]{10,64}$/;
   const SP_ID = /^[A-Za-z0-9]{22}$/;
   const SP_KINDS = ['track', 'album', 'playlist'];
+  const AM_HOSTS = ['music.apple.com', 'geo.music.apple.com', 'embed.music.apple.com'];
+  const AM_CC = /^[a-z]{2}$/;
+  const AM_ID = /^\d+$/;
+  const AM_PLAYLIST = /^pl\.[A-Za-z0-9._-]+$/;
   const YT_HOSTS = ['youtube.com', 'www.youtube.com', 'm.youtube.com', 'music.youtube.com', 'youtube-nocookie.com', 'www.youtube-nocookie.com'];
 
   // "90", "90s", "1m30s", "1h2m3s" -> seconds; anything else -> 0
@@ -61,6 +65,31 @@
     };
   }
 
+  // A song on Apple Music is shared as its album's link with the song id in
+  // the ?i= parameter, and Apple's own embed keeps that shape: the album id
+  // anchors the embed path and the song id rides as ?i=. The slug segment is
+  // decorative (Apple's oEmbed canonicalises it), so it is never copied into
+  // a returned URL. A bare /song/ link is not accepted: Apple's oEmbed
+  // rejects it (HTTP 400) and no embed can be rebuilt from a song id alone.
+  function appleMusic(kind, cc, id, songId) {
+    const base = `https://music.apple.com/${cc}`;
+    const embed = `https://embed.music.apple.com/${cc}`;
+    if (kind === 'song') {
+      return {
+        provider: 'apple', kind, id: songId, albumId: id, country: cc, start: 0, music: false,
+        embedUrl: `${embed}/album/${id}?i=${songId}`,
+        openUrl: `${base}/album/${id}?i=${songId}`,
+        height: 175
+      };
+    }
+    return {
+      provider: 'apple', kind, id, country: cc, start: 0, music: false,
+      embedUrl: `${embed}/${kind}/${id}`,
+      openUrl: `${base}/${kind}/${id}`,
+      height: 450
+    };
+  }
+
   function fromUrl(url) {
     const host = url.hostname.toLowerCase();
     const parts = url.pathname.split('/').filter(Boolean);
@@ -76,6 +105,21 @@
     }
     if (host === 'youtu.be') {
       return YT_ID.test(parts[0] || '') ? youtube(parts[0], parseStart(url.searchParams.get('t')), false) : null;
+    }
+    if (AM_HOSTS.includes(host)) {
+      // /{cc}/{kind}/{slug}/{id} — the slug is optional and never used; the id is the last segment.
+      if (parts.length < 3 || parts.length > 4) return null;
+      const cc = parts[0].toLowerCase();
+      if (!AM_CC.test(cc)) return null;
+      const kind = parts[1];
+      const id = parts[parts.length - 1];
+      if (kind === 'album' && AM_ID.test(id)) {
+        const song = url.searchParams.get('i');
+        if (song == null) return appleMusic('album', cc, id);
+        return AM_ID.test(song) ? appleMusic('song', cc, id, song) : null;
+      }
+      if (kind === 'playlist' && AM_PLAYLIST.test(id)) return appleMusic('playlist', cc, id);
+      return null;
     }
     if (host === 'open.spotify.com' || host === 'play.spotify.com') {
       // optional locale segment, e.g. /intl-he/track/<id>; embed links /embed/track/<id> are accepted too
