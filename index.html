@@ -1642,12 +1642,6 @@
         +'<button type="button" class="song-link bg-stage-900 rounded" data-spotify="'+esc(s.spotify_id||'')+'" data-play-song="'+s.id+'">הטמעת נגן</button> '
         +'<a class="song-link bg-stage-900 rounded" target="_blank" rel="noopener" href="'+ym.url+'">'+(ym.kind==='direct'?'YouTube Music':'YouTube Music — חיפוש (אין מזהה מאומת)')+'</a></article>';
       }).join('');
-      function setEmbedTab(which) {
-        for (const n of ['spotify', 'youtube', 'apple']) {
-          $('embed-tab-' + n).setAttribute('aria-pressed', String(which === n));
-          $(n + '-box').classList.toggle('hidden', which !== n);
-        }
-      }
       $('embed-tab-spotify').onclick = () => setEmbedTab('spotify');
       $('embed-tab-youtube').onclick = () => setEmbedTab('youtube');
       $('embed-tab-apple').onclick = () => setEmbedTab('apple');
@@ -1765,6 +1759,13 @@
     // Paste a YouTube, Spotify or Apple Music link (or ID) and play it in the player above. src/media_links.js validates
     // the ID; the URLs below are built from fixed origins, an allow-listed kind and the encoded ID, so the
     // pasted text never reaches the DOM as a URL or as HTML.
+    // Shared by the song cards and by the link form under them.
+    function setEmbedTab(which) {
+      for (const n of ['spotify', 'youtube', 'apple']) {
+        $('embed-tab-' + n).setAttribute('aria-pressed', String(which === n));
+        $(n + '-box').classList.toggle('hidden', which !== n);
+      }
+    }
     (function initMediaLinkForm() {
       const ML = window.ShirAmiramMediaLinks;
       const form = $('media-link-form');
