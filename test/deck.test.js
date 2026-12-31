@@ -72,6 +72,10 @@ test('the songs screen has the deck, its buttons and the module wired in', () =>
     assert.ok(html.includes(`id="${id}"`), id);
   }
   assert.match(html, /<script defer src="src\/deck\.js"><\/script>/);
+  // Swipe physics + KNOW / NOT-YET layers (the drag upgrade).
+  for (const marker of ['deck-stamp-know', 'deck-stamp-notyet', 'KNOW ✓', 'NOT YET', 'FLICK_VELOCITY', 'SWIPE_DISTANCE', 'flyOut', 'performance.now()']) {
+    assert.ok(html.includes(marker), 'missing swipe-physics marker: ' + marker);
+  }
   assert.ok(sw.includes("'./src/deck.js'"));
   assert.match(html, /נשארו/);
 });
