@@ -667,6 +667,22 @@
       <p>כיסוי מבחן: <span id="exam-coverage">unknown</span> — לא נטען כיסוי שלא אומת. אין חיבור חשבון Spotify/YouTube Music/Apple Music; הקישורים וההטמעה הם ציבוריים בלבד.</p>
       <label class="field">מילות יעד (מופרדות בפסיק) <input id="target-words" type="text" dir="ltr" placeholder="peace, hope, dream"></label>
       <button id="btn-recommend" type="button" class="song-link">המלצות לפי מילות יעד</button>
+      <div id="deck-wrap" class="song-deck">
+        <h3>חפיסת השירים — מה אתם כבר יודעים?</h3>
+        <p id="deck-status" aria-live="polite">טוען חפיסה…</p>
+        <div id="deck-stage">
+          <article id="deck-card" class="deck-card"></article>
+          <div id="deck-done" class="deck-done hidden">
+            <p>סיימתם את הסבב. שירים שסימנתם "עוד לא" יובילו את הסבב הבא; שירים שנלמדו יחזרו אחרי 30 יום.</p>
+            <button type="button" id="deck-new-round" class="song-link">התחלת סבב חדש</button>
+          </div>
+        </div>
+        <div class="deck-actions">
+          <button type="button" id="deck-no" class="song-link">עוד לא</button>
+          <button type="button" id="deck-undo" class="song-link" disabled>ביטול הגרירה האחרונה</button>
+          <button type="button" id="deck-yes" class="song-link">יודע</button>
+        </div>
+      </div>
       <div id="songs-list"></div>
       <form id="media-link-form" novalidate>
         <label for="media-link-input">קישור לשיר מ-YouTube, מ-Spotify או מ-Apple Music (או מזהה)</label>
@@ -869,6 +885,7 @@
   <script defer src="src/alias_engine.js"></script>
   <script defer src="src/alias_ui.js"></script>
   <script defer src="src/media_links.js"></script>
+  <script defer src="src/deck.js"></script>
   <script defer src="src/ui_shell.js"></script>
   <script defer src="src/home_screen.js"></script>
   <script defer src="src/turntable.js"></script>
@@ -1660,6 +1677,96 @@
       if (openBuiltIn) openBuiltIn.addEventListener('click', () => showTab('song'));
     }
 
+
+    // Swipe deck over the song list: drag right for "known", left for "not yet" — or use the
+    // buttons (same actions, keyboard/mouse friendly). State and deal order come from
+    // src/deck.js; one localStorage key, nothing leaves the device.
+    let deckStarted = false;
+    function initSongDeck(songs) {
+      const D = window.ShirAmiramDeck;
+      const card = $('deck-card');
+      if (!D || !card || deckStarted || !Array.isArray(songs) || !songs.length) return;
+      deckStarted = true;
+      const byId = new Map(songs.map((s) => [s.id, s]));
+      let state = D.loadState(localStorage);
+      let round = [];
+      let lastAction = null;
+      function persist() { D.saveState(localStorage, state); }
+      function render() {
+        $('deck-undo').disabled = !lastAction;
+        const song = round.length ? byId.get(round[0]) : null;
+        if (!song) {
+          card.classList.add('hidden');
+          $('deck-done').classList.remove('hidden');
+          $('deck-status').textContent = 'הסבב הסתיים.';
+          return;
+        }
+        $('deck-done').classList.add('hidden');
+        card.classList.remove('hidden');
+        card.style.transform = '';
+        card.classList.remove('drag-right', 'drag-left');
+        $('deck-status').textContent = 'נשארו ' + round.length + ' בסבב';
+        const words = (song.highlight_words || []).map((h) => '<li dir="ltr"><b>' + esc(h.word) + '</b> — <span dir="rtl">' + esc(h.he || '') + '</span></li>').join('');
+        card.innerHTML = '<h3 dir="ltr">' + esc(song.title) + ' — ' + esc(song.artist) + '</h3>'
+          + (words ? '<ul>' + words + '</ul>' : '')
+          + '<p>גררו ימינה אם אתם יודעים את השיר, שמאלה אם עוד לא — או השתמשו בכפתורים.</p>';
+      }
+      function startRound() {
+        round = D.buildQueue(songs, state, Date.now());
+        lastAction = null;
+        render();
+      }
+      function act(dir) {
+        if (!round.length) return;
+        const id = round[0];
+        const now = Date.now();
+        const prev = dir === 'right' ? D.markKnown(state, id, now) : D.markLearning(state, id, now);
+        lastAction = { id, prev, dir };
+        persist();
+        round.shift();
+        if (dir === 'left') round.push(id);
+        render();
+      }
+      function undo() {
+        if (!lastAction) return;
+        const { id, prev, dir } = lastAction;
+        lastAction = null;
+        D.restore(state, id, prev);
+        persist();
+        if (dir === 'left') {
+          const i = round.lastIndexOf(id);
+          if (i >= 0) round.splice(i, 1);
+        }
+        round.unshift(id);
+        render();
+      }
+      $('deck-yes').addEventListener('click', () => act('right'));
+      $('deck-no').addEventListener('click', () => act('left'));
+      $('deck-undo').addEventListener('click', undo);
+      $('deck-new-round').addEventListener('click', startRound);
+      let dragX = null;
+      card.addEventListener('pointerdown', (e) => { dragX = e.clientX; card.classList.add('dragging'); try { card.setPointerCapture(e.pointerId); } catch (err) {} });
+      card.addEventListener('pointermove', (e) => {
+        if (dragX == null) return;
+        const dx = e.clientX - dragX;
+        card.style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 18) + 'deg)';
+        card.classList.toggle('drag-right', dx > 40);
+        card.classList.toggle('drag-left', dx < -40);
+      });
+      function endDrag(e) {
+        if (dragX == null) return;
+        const dx = e.clientX - dragX;
+        dragX = null;
+        card.classList.remove('dragging');
+        if (dx >= 80) act('right');
+        else if (dx <= -80) act('left');
+        else render();
+      }
+      card.addEventListener('pointerup', endDrag);
+      card.addEventListener('pointercancel', () => { dragX = null; card.classList.remove('dragging'); render(); });
+      startRound();
+    }
+
     // Paste a YouTube, Spotify or Apple Music link (or ID) and play it in the player above. src/media_links.js validates
     // the ID; the URLs below are built from fixed origins, an allow-listed kind and the encoded ID, so the
     // pasted text never reaches the DOM as a URL or as HTML.
@@ -1894,7 +2001,7 @@
       try { steps[i](); } catch (e) { contentFailed(); return; }
       if (i + 1 < steps.length) setTimeout(() => fillFromContent(steps, i + 1), 0);
     }
-    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; if (EB.adoptOldQuiz(c.questions) && quizOpened && !quizResults.length) { openRound('cloze:full'); renderQuiz(); } window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => init30SongKaraoke(c.songs), () => refreshQuiz(examType === 'cloze' && quizMode === 'full')], 0), 0); }).catch(contentFailed);
+    if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; if (EB.adoptOldQuiz(c.questions) && quizOpened && !quizResults.length) { openRound('cloze:full'); renderQuiz(); } window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => initSongDeck(c.songs), () => init30SongKaraoke(c.songs), () => refreshQuiz(examType === 'cloze' && quizMode === 'full')], 0), 0); }).catch(contentFailed);
     $('btn-recommend').addEventListener('click', renderSongs);
     $('btn-suno').addEventListener('click', ()=>{
       const targets=$('target-words').value.split(',').map(s=>s.trim().toLowerCase()).filter(Boolean);

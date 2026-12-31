@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
-const CACHE_NAME = 'shiramiram-cache-v35';
+const CACHE_NAME = 'shiramiram-cache-v36';
 
 const STATIC_ASSETS = [
   './',
@@ -8,6 +8,8 @@ const STATIC_ASSETS = [
   './privacy.html',
   './css/style.css',
   './css/tailwind.css',
+  './css/volt.css',
+  './css/shir.css',
   './fonts/fonts.css',
   './fonts/heebo-hebrew.woff2',
   './fonts/heebo-latin.woff2',
@@ -22,6 +24,7 @@ const STATIC_ASSETS = [
   './src/home_screen.js',
   './src/turntable.js',
   './src/media_links.js',
+  './src/deck.js',
   './src/xp_engine.js',
   './src/study_streak_badges.js',
   './src/review_calendar_grid.js',
@@ -35,8 +38,6 @@ const STATIC_ASSETS = [
   './src/alias_clues_data.js',
   './src/alias_engine.js',
   './src/alias_ui.js',
-  './css/volt.css',
-  './css/shir.css',
   './src/amiram_vocab_data.js',
   './src/amiram_restatements_data.js',
   './src/amiram_reading_data.js',
