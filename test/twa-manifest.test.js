@@ -9,10 +9,10 @@ const root = path.join(__dirname, '..');
 const twa = JSON.parse(fs.readFileSync(path.join(root, 'twa-manifest.json'), 'utf8'));
 const web = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8'));
 
-test('twa-manifest identity: proposed package, real host and start path', () => {
-  // PROPOSED, not approved: com.swissystem.shiramiram follows the owner's
-  // com.swissystem.* convention, but no ShirAmiram AAB exists yet — the
-  // owner approves the name when he creates the app in Play Console.
+test('twa-manifest identity: approved package, real host and start path', () => {
+  // APPROVED: the owner approved com.swissystem.shiramiram on
+  // 2026-12-31 (the com.swissystem.* convention). No ShirAmiram AAB
+  // exists yet — the name is final from the moment the app is created.
   assert.equal(twa.packageId, 'com.swissystem.shiramiram');
   assert.equal(twa.host, 'swissystem7.github.io');
   assert.equal(twa.startUrl, '/ShirAmiram/');
