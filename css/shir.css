@@ -962,9 +962,48 @@
   border-radius: 50%;
   background: radial-gradient(circle at 50% 50%, var(--primary-950) 4px, var(--accent-300) 4.5px, var(--accent-300) 30px, var(--primary-800) 30.5px, var(--primary-800) 44px, var(--primary-700) 44.5px, var(--primary-800) 45.5px, var(--primary-800) 62px, var(--primary-700) 62.5px, var(--primary-800) 63.5px);
 }
+.deck-card.settle {
+  transition: transform 0.34s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+.deck-card.fly {
+  transition: transform 0.24s ease-in;
+}
 .deck-card.dragging {
   cursor: grabbing;
   transition: none;
+}
+/* The stamps sit on the side that stays in view while the card leaves */
+.deck-stamp {
+  position: absolute;
+  direction: ltr;
+  top: 104px;
+  z-index: 2;
+  padding: 6px 14px;
+  border: 3px solid;
+  border-radius: 10px;
+  background: var(--color-surface);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 32px;
+  letter-spacing: 0.04em;
+  opacity: 0;
+  pointer-events: none;
+}
+.deck-stamp-know {
+  left: 20px;
+  border-color: var(--color-primary);
+  color: var(--color-primary-text);
+  transform: rotate(-10deg);
+}
+.deck-stamp-know::after {
+  content: " ✓";
+  white-space: pre;
+}
+.deck-stamp-notyet {
+  right: 20px;
+  border-color: var(--color-accent-border);
+  color: var(--color-accent-text);
+  transform: rotate(10deg);
 }
 .deck-card.drag-right {
   border-color: var(--color-primary);
@@ -1048,7 +1087,7 @@
   visibility: hidden;
 }
 @media (prefers-reduced-motion: reduce) {
-  .deck-card {
+  .deck-card:is(*, .settle, .fly) {
     transition: none;
   }
 }

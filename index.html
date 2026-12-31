@@ -1707,7 +1707,8 @@
         card.classList.remove('drag-right', 'drag-left');
         $('deck-status').textContent = 'נשארו ' + round.length + ' בסבב';
         const words = (song.highlight_words || []).map((h) => '<li dir="ltr"><b>' + esc(h.word) + '</b> — <span dir="rtl">' + esc(h.he || '') + '</span></li>').join('');
-        card.innerHTML = '<h3 dir="ltr">' + esc(song.title) + ' — ' + esc(song.artist) + '</h3>'
+        card.innerHTML = '<span class="deck-stamp deck-stamp-know" aria-hidden="true">KNOW ✓</span><span class="deck-stamp deck-stamp-notyet" aria-hidden="true">NOT YET</span>'
+          + '<h3 dir="ltr">' + esc(song.title) + ' — ' + esc(song.artist) + '</h3>'
           + (words ? '<ul>' + words + '</ul>' : '')
           + '<p>גררו ימינה אם אתם יודעים את השיר, שמאלה אם עוד לא — או השתמשו בכפתורים.</p>';
       }
@@ -1740,30 +1741,78 @@
         round.unshift(id);
         render();
       }
-      $('deck-yes').addEventListener('click', () => act('right'));
-      $('deck-no').addEventListener('click', () => act('left'));
-      $('deck-undo').addEventListener('click', undo);
+      $('deck-yes').addEventListener('click', () => { if (!flying) act('right'); });
+      $('deck-no').addEventListener('click', () => { if (!flying) act('left'); });
+      $('deck-undo').addEventListener('click', () => { if (!flying) undo(); });
       $('deck-new-round').addEventListener('click', startRound);
+      // Swipe physics: the card follows the finger with a tilt, the KNOW / NOT
+      // YET layers fade in with the drag distance, and the release decides by
+      // distance (80px) OR by flick velocity - a fast short flick counts too.
+      const FLICK_VELOCITY = 0.45; // px per ms over the last stretch of the drag
+      const SWIPE_DISTANCE = 80;
       let dragX = null;
-      card.addEventListener('pointerdown', (e) => { dragX = e.clientX; card.classList.add('dragging'); try { card.setPointerCapture(e.pointerId); } catch (err) {} });
-      card.addEventListener('pointermove', (e) => {
-        if (dragX == null) return;
-        const dx = e.clientX - dragX;
-        card.style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 18) + 'deg)';
+      let dragSamples = [];
+      let flying = false; // the buttons and a new drag wait until the card has left
+      function stampOpacity(dx) { return Math.max(0, Math.min(1, (Math.abs(dx) - 16) / 56)); }
+      function paintDrag(dx) {
+        const rot = Math.max(-14, Math.min(14, dx / 18));
+        card.style.transform = 'translateX(' + dx + 'px) rotate(' + rot + 'deg)';
         card.classList.toggle('drag-right', dx > 40);
         card.classList.toggle('drag-left', dx < -40);
+        const know = card.querySelector('.deck-stamp-know');
+        const notYet = card.querySelector('.deck-stamp-notyet');
+        if (know) know.style.opacity = dx > 0 ? String(stampOpacity(dx)) : '0';
+        if (notYet) notYet.style.opacity = dx < 0 ? String(stampOpacity(dx)) : '0';
+      }
+      function settle() {
+        card.classList.add('settle');
+        card.style.transform = '';
+        card.classList.remove('drag-right', 'drag-left');
+        const know = card.querySelector('.deck-stamp-know');
+        const notYet = card.querySelector('.deck-stamp-notyet');
+        if (know) know.style.opacity = '0';
+        if (notYet) notYet.style.opacity = '0';
+        setTimeout(() => card.classList.remove('settle'), 360);
+      }
+      function flyOut(dir) {
+        const out = (dir === 'right' ? 1 : -1) * (card.offsetWidth + 80);
+        flying = true;
+        card.classList.add('fly');
+        card.style.transform = 'translateX(' + out + 'px) rotate(' + (dir === 'right' ? 16 : -16) + 'deg)';
+        setTimeout(() => { flying = false; card.classList.remove('fly'); act(dir); }, 240);
+      }
+      card.addEventListener('pointerdown', (e) => {
+        if (flying) return;
+        dragX = e.clientX;
+        dragSamples = [{ x: e.clientX, t: performance.now() }];
+        card.classList.add('dragging');
+        try { card.setPointerCapture(e.pointerId); } catch (err) {}
+      });
+      card.addEventListener('pointermove', (e) => {
+        if (dragX == null) return;
+        dragSamples.push({ x: e.clientX, t: performance.now() });
+        if (dragSamples.length > 6) dragSamples.shift();
+        paintDrag(e.clientX - dragX);
       });
       function endDrag(e) {
         if (dragX == null) return;
         const dx = e.clientX - dragX;
         dragX = null;
         card.classList.remove('dragging');
-        if (dx >= 80) act('right');
-        else if (dx <= -80) act('left');
-        else render();
+        let velocity = 0;
+        if (dragSamples.length > 1) {
+          const first = dragSamples[0];
+          const last = dragSamples[dragSamples.length - 1];
+          if (last.t > first.t) velocity = (last.x - first.x) / (last.t - first.t);
+        }
+        dragSamples = [];
+        const flick = Math.abs(velocity) >= FLICK_VELOCITY && Math.abs(dx) >= 24 && Math.sign(velocity) === Math.sign(dx);
+        if (dx >= SWIPE_DISTANCE || (flick && dx > 0)) flyOut('right');
+        else if (dx <= -SWIPE_DISTANCE || (flick && dx < 0)) flyOut('left');
+        else settle();
       }
       card.addEventListener('pointerup', endDrag);
-      card.addEventListener('pointercancel', () => { dragX = null; card.classList.remove('dragging'); render(); });
+      card.addEventListener('pointercancel', () => { dragX = null; dragSamples = []; card.classList.remove('dragging'); settle(); });
       startRound();
     }
 
