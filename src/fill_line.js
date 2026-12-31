@@ -61,6 +61,8 @@
         songId: item.song.id,
         title: item.song.title,
         artist: item.song.artist,
+        youtubeId: item.song.youtube_id || null,
+        example: item.word.example || '',
         word: item.word.word,
         he: item.word.he || '',
         explanation: item.word.explanation || '',

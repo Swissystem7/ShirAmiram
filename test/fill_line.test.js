@@ -31,6 +31,9 @@ test('buildRounds makes valid rounds from the real content', () => {
     assert.ok(r.line.includes('_____'));
     const song = content.songs.find((s) => s.id === r.songId);
     assert.ok(song, 'round song exists');
+    assert.equal(r.youtubeId, song.youtube_id || null);
+    assert.ok(r.example.includes(r.word), 'example carries the word in context');
+    assert.equal(F.blankOut(r.example, r.word), r.line);
     assert.ok(!(song.highlight_words || []).some((w) => r.options.some((o) => o !== r.word && o.toLowerCase() === w.word.toLowerCase())), 'distractors come from other songs');
   }
 });
@@ -57,6 +60,12 @@ test('the prototype page exists, is standalone and is not in the service worker'
   assert.ok(page.includes('src/deck.js'));
   assert.ok(page.includes('אב־טיפוס'));
   assert.ok(page.includes('markLearning'));
+  // The owner's three strengthenings: song cover as the card background,
+  // felt right/wrong moments (motion + colour pulse), and a used bottom
+  // half (progress segments, streak, the learned word in context).
+  for (const marker of ['g-cover-img', 'i.ytimg.com/vi/', 'pulse-ok', 'pulse-bad', 'shake', 'g-segments', 'g-streak', 'g-learned-ctx', 'showLearned']) {
+    assert.ok(page.includes(marker), 'missing strengthening marker: ' + marker);
+  }
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(!sw.includes('game-fill-line'), 'prototype must not be precached');
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
