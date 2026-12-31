@@ -72,10 +72,43 @@
     return prev;
   }
 
+  const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+  // Tracking board + score, derived only from the deck state: a song counts
+  // as known while its 30-day stamp is active; learning is any song marked
+  // "not yet" that is not currently known; everything else is new or due back.
+  // Score: 10 per known song, 2 per learning song (effort counts, mastery
+  // counts more). masteryPct is the share of the library currently known.
+  function summarize(songs, state, now) {
+    let known = 0;
+    let learning = 0;
+    let expiringSoon = 0;
+    (songs || []).forEach((song) => {
+      const e = state[song.id];
+      if (!e) return;
+      if (e.s === 'known' && now - e.at < KNOWN_TTL_MS) {
+        known++;
+        if (KNOWN_TTL_MS - (now - e.at) < WEEK_MS) expiringSoon++;
+      } else if (e.s === 'learning') {
+        learning++;
+      }
+    });
+    const total = (songs || []).length;
+    return {
+      total,
+      known,
+      learning,
+      fresh: total - known - learning,
+      expiringSoon,
+      score: known * 10 + learning * 2,
+      masteryPct: total ? Math.round((known / total) * 100) : 0
+    };
+  }
+
   function restore(state, id, prev) {
     if (prev) state[id] = { ...prev };
     else delete state[id];
   }
 
-  return { KEY, KNOWN_TTL_MS, emptyState, loadState, saveState, isKnownActive, buildQueue, markKnown, markLearning, restore };
+  return { KEY, KNOWN_TTL_MS, emptyState, loadState, saveState, isKnownActive, buildQueue, markKnown, markLearning, restore, summarize };
 });
