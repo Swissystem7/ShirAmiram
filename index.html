@@ -32,6 +32,13 @@
     .deck-card.drag-right{outline:3px solid #22c55e;}
     .deck-card.drag-left{outline:3px solid #f59e0b;}
     .deck-actions{display:flex;gap:.5rem;justify-content:space-between;}
+    /* Wide screens: the deck sits in a centered ~480px column, and artwork
+       inside a card can never outgrow the card. Kept inline on purpose: this
+       must hold even when a cached external stylesheet is stale. */
+    @media (min-width: 900px){
+      #deck-wrap{max-width:480px;margin-inline:auto;}
+    }
+    #deck-card img, #deck-card svg, #deck-card canvas, #songs-list img, #songs-list svg, #songs-list canvas{max-width:100%;height:auto;}
     .board-bar{height:.6rem;background:#1f2430;border-radius:999px;overflow:hidden;}
     #board-bar-fill{height:100%;width:0;background:#22c55e;border-radius:999px;transition:width .3s ease;}
     .playlist-btn[aria-pressed="true"]{outline:2px solid #22d3ee;}
