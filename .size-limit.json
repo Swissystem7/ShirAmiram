@@ -2,7 +2,7 @@
   {
     "name": "index.html",
     "path": "index.html",
-    "limit": "31.7 kB"
+    "limit": "32 kB"
   },
   {
     "name": "app.js",
@@ -12,7 +12,7 @@
   {
     "name": "src/*.js (all modules incl. data)",
     "path": "src/*.js",
-    "limit": "239 kB"
+    "limit": "240 kB"
   },
   {
     "name": "css/* (hand-written; the generated css/tailwind.css has its own entry)",

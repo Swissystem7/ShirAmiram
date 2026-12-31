@@ -682,6 +682,12 @@
           <button type="button" id="deck-undo" class="song-link" disabled>ביטול הגרירה האחרונה</button>
           <button type="button" id="deck-yes" class="song-link">יודע</button>
         </div>
+        <div id="deck-board">
+          <h3>לוח המעקב שלי</h3>
+          <p id="board-score">ניקוד: 0 · שליטה: 0%</p>
+          <div class="board-bar" role="img" aria-label="מד שליטה בספריית השירים"><div id="board-bar-fill"></div></div>
+          <ul id="board-stats"></ul>
+        </div>
       </div>
       <div id="songs-list"></div>
       <form id="media-link-form" novalidate>
@@ -1692,7 +1698,18 @@
       let round = [];
       let lastAction = null;
       function persist() { D.saveState(localStorage, state); }
+      function renderBoard() {
+        const sum = D.summarize(songs, state, Date.now());
+        $('board-score').textContent = 'ניקוד: ' + sum.score + ' · שליטה: ' + sum.masteryPct + '%';
+        $('board-bar-fill').style.width = sum.masteryPct + '%';
+        $('board-stats').innerHTML =
+          '<li>יודע: ' + sum.known + ' שירים</li>'
+          + '<li>בתהליך למידה: ' + sum.learning + ' שירים</li>'
+          + '<li>חדשים או חוזרים לחזרה: ' + sum.fresh + ' שירים</li>'
+          + (sum.expiringSoon ? '<li>חוזרים לחזרה תוך שבוע: ' + sum.expiringSoon + ' שירים</li>' : '');
+      }
       function render() {
+        renderBoard();
         $('deck-undo').disabled = !lastAction;
         const song = round.length ? byId.get(round[0]) : null;
         if (!song) {
