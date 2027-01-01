@@ -1695,3 +1695,71 @@
 :root[data-theme] #home > .home-review {
 	margin-top: 16px;
 }
+
+/* ---------- Desktop home (min-width: 1024px): two columns, width used ----------
+   Below 1024px the home keeps the approved single column untouched. On a
+   desktop the padding-made column (see the 900px rule above) widens to
+   1120px, the hero takes one column and the progress/actions stack takes
+   the other; the remaining tabs stay on a centered 880px column. */
+@media (min-width: 1024px) {
+	:root[data-theme] main {
+		padding-inline: max(24px, calc(50% - 560px));
+	}
+	:root[data-theme] main .tab-content:not(#home) {
+		max-width: 880px;
+		margin-inline: auto;
+	}
+	:root[data-theme] #home {
+		display: grid;
+		grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+		grid-template-areas:
+			"top top"
+			"title title"
+			"hero learned"
+			"hero review";
+		column-gap: 28px;
+		row-gap: 20px;
+	}
+	:root[data-theme] #home > .home-title,
+	:root[data-theme] #home > .home-stack,
+	:root[data-theme] #home > .home-learned,
+	:root[data-theme] #home > .home-review {
+		margin-top: 0;
+	}
+	:root[data-theme] #home .home-top {
+		grid-area: top;
+	}
+	:root[data-theme] #home .home-title {
+		grid-area: title;
+	}
+	:root[data-theme] #home .home-stack {
+		grid-area: hero;
+	}
+	:root[data-theme] #home .home-learned {
+		grid-area: learned;
+	}
+	:root[data-theme] #home .home-review {
+		grid-area: review;
+	}
+	:root[data-theme] #home .home-hero {
+		height: 100%;
+		min-height: 372px;
+	}
+	:root[data-theme] #home .home-art {
+		top: 84px;
+		width: 240px;
+		height: 156px;
+	}
+	:root[data-theme] #home .home-art .vinyl {
+		width: 156px;
+		height: 156px;
+		inset-inline-start: 84px;
+	}
+	:root[data-theme] #home .home-art .cover {
+		width: 156px;
+		height: 156px;
+	}
+	:root[data-theme] #home .home-song {
+		top: 256px;
+	}
+}
