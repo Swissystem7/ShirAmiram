@@ -1,0 +1,2702 @@
+[
+ {
+  "word": "prosperous",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "משגשג",
+  "hebrew_definition": "שם תואר: מצליח כלכלית או נהנה ממצב טוב ושפע",
+  "sample_sentence": "The prosperous company expanded into new markets.",
+  "synonyms": [
+   "wealthy",
+   "successful",
+   "thriving",
+   "flourishing"
+  ],
+  "en_def": "having a lot of money or success",
+  "taboo": [
+   "rich",
+   "money",
+   "business",
+   "growth"
+  ],
+  "taboo_he": [
+   "עשיר",
+   "כסף",
+   "עסק",
+   "צמיחה"
+  ]
+ },
+ {
+  "word": "protest",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "למחות",
+  "hebrew_definition": "פועל: להביע התנגדות פומבית לפעולה או החלטה",
+  "sample_sentence": "Citizens protested against the new tax law.",
+  "synonyms": [
+   "object",
+   "demonstrate",
+   "oppose",
+   "complain"
+  ],
+  "en_def": "to express strong disagreement publicly",
+  "taboo": [
+   "march",
+   "sign",
+   "against",
+   "crowd"
+  ],
+  "taboo_he": [
+   "צעדה",
+   "שלט",
+   "נגד",
+   "המון"
+  ]
+ },
+ {
+  "word": "proverb",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פתגם",
+  "hebrew_definition": "שם עצם: משפט קצר המביע חוכמה או אמת עממית",
+  "sample_sentence": "My grandmother always quotes an old proverb.",
+  "synonyms": [
+   "saying",
+   "adage",
+   "maxim",
+   "aphorism"
+  ],
+  "en_def": "a short well-known statement of truth or advice",
+  "taboo": [
+   "wise",
+   "old",
+   "lesson",
+   "quote"
+  ],
+  "taboo_he": [
+   "חכם",
+   "ישן",
+   "שיעור",
+   "ציטוט"
+  ]
+ },
+ {
+  "word": "provoke",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לעורר",
+  "hebrew_definition": "פועל: לגרום לתגובה חזקה כמו כעס או התנהגות",
+  "sample_sentence": "His rude comment provoked an angry reply.",
+  "synonyms": [
+   "incite",
+   "trigger",
+   "arouse",
+   "stimulate"
+  ],
+  "en_def": "to cause a reaction, especially a strong or angry one",
+  "taboo": [
+   "anger",
+   "cause",
+   "react",
+   "annoy"
+  ],
+  "taboo_he": [
+   "כעס",
+   "לגרום",
+   "תגובה",
+   "להרגיז"
+  ]
+ },
+ {
+  "word": "prowess",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מיומנות",
+  "hebrew_definition": "שם עצם: כישרון או יכולת גבוהה במיוחד בתחום מסוים",
+  "sample_sentence": "Her athletic prowess won her many medals.",
+  "synonyms": [
+   "skill",
+   "expertise",
+   "ability",
+   "talent"
+  ],
+  "en_def": "great skill or ability in a particular activity",
+  "taboo": [
+   "good",
+   "sport",
+   "win",
+   "expert"
+  ],
+  "taboo_he": [
+   "טוב",
+   "ספורט",
+   "לנצח",
+   "מומחה"
+  ]
+ },
+ {
+  "word": "publicize",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לפרסם",
+  "hebrew_definition": "פועל: להפוך מידע לידוע לציבור הרחב",
+  "sample_sentence": "The company publicized its new product launch.",
+  "synonyms": [
+   "advertise",
+   "promote",
+   "announce",
+   "broadcast"
+  ],
+  "en_def": "to make something known to the public",
+  "taboo": [
+   "news",
+   "media",
+   "tell",
+   "campaign"
+  ],
+  "taboo_he": [
+   "חדשות",
+   "תקשורת",
+   "לספר",
+   "קמפיין"
+  ]
+ },
+ {
+  "word": "punctuate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לנקד",
+  "hebrew_definition": "פועל: להוסיף סימני פיסוק למשפט או לטקסט",
+  "sample_sentence": "Please punctuate the sentence correctly.",
+  "synonyms": [
+   "mark",
+   "interrupt",
+   "accent",
+   "emphasize"
+  ],
+  "en_def": "to add punctuation marks to writing",
+  "taboo": [
+   "comma",
+   "period",
+   "sentence",
+   "grammar"
+  ],
+  "taboo_he": [
+   "פסיק",
+   "נקודה",
+   "משפט",
+   "דקדוק"
+  ]
+ },
+ {
+  "word": "punctuation",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פיסוק",
+  "hebrew_definition": "שם עצם: מערכת הסימנים המשמשים לסימון מבנה בטקסט כתוב",
+  "sample_sentence": "Correct punctuation makes writing clearer.",
+  "synonyms": [
+   "marks",
+   "symbols",
+   "notation",
+   "signs"
+  ],
+  "en_def": "the marks used in writing to separate sentences and clauses",
+  "taboo": [
+   "comma",
+   "period",
+   "question",
+   "exclamation"
+  ],
+  "taboo_he": [
+   "פסיק",
+   "נקודה",
+   "שאלה",
+   "קריאה"
+  ]
+ },
+ {
+  "word": "punish",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להעניש",
+  "hebrew_definition": "פועל: לגרום סבל או קנס כתוצאה ממעשה רע",
+  "sample_sentence": "The teacher will punish students who cheat.",
+  "synonyms": [
+   "penalize",
+   "discipline",
+   "chastise",
+   "sanction"
+  ],
+  "en_def": "to make someone suffer for a wrongdoing",
+  "taboo": [
+   "wrong",
+   "bad",
+   "consequence",
+   "jail"
+  ],
+  "taboo_he": [
+   "רע",
+   "גרוע",
+   "תוצאה",
+   "כלא"
+  ]
+ },
+ {
+  "word": "pupil",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "תלמיד",
+  "hebrew_definition": "שם עצם: ילד או אדם הלומד בבית ספר או אצל מורה",
+  "sample_sentence": "Each pupil received a new textbook.",
+  "synonyms": [
+   "student",
+   "learner",
+   "scholar",
+   "schoolchild"
+  ],
+  "en_def": "a person who is learning in a school",
+  "taboo": [
+   "school",
+   "teacher",
+   "class",
+   "learn"
+  ],
+  "taboo_he": [
+   "בית ספר",
+   "מורה",
+   "כיתה",
+   "ללמוד"
+  ]
+ },
+ {
+  "word": "purification",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "טיהור",
+  "hebrew_definition": "שם עצם: תהליך הסרת זיהומים או חטאים כדי להפוך לטהור",
+  "sample_sentence": "The water underwent purification before drinking.",
+  "synonyms": [
+   "cleansing",
+   "refining",
+   "filtering",
+   "sanitizing"
+  ],
+  "en_def": "the process of making something pure or clean",
+  "taboo": [
+   "clean",
+   "dirty",
+   "filter",
+   "remove"
+  ],
+  "taboo_he": [
+   "נקי",
+   "מלוכלך",
+   "מסנן",
+   "להסיר"
+  ]
+ },
+ {
+  "word": "purposely",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "בכוונה",
+  "hebrew_definition": "תואר הפועל: במודע ובתכנון מראש",
+  "sample_sentence": "He purposely left the door open.",
+  "synonyms": [
+   "intentionally",
+   "deliberately",
+   "knowingly",
+   "consciously"
+  ],
+  "en_def": "in a deliberate or intentional way",
+  "taboo": [
+   "plan",
+   "mean",
+   "accident",
+   "want"
+  ],
+  "taboo_he": [
+   "תוכנית",
+   "להתכוון",
+   "תאונה",
+   "לרצות"
+  ]
+ },
+ {
+  "word": "purse",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "ארנק",
+  "hebrew_definition": "שם עצם: תיק קטן לנשיאת כסף, כרטיסים וחפצים אישיים",
+  "sample_sentence": "She kept her keys in her purse.",
+  "synonyms": [
+   "handbag",
+   "wallet",
+   "clutch",
+   "bag"
+  ],
+  "en_def": "a small bag for carrying money and personal items",
+  "taboo": [
+   "money",
+   "carry",
+   "woman",
+   "pocket"
+  ],
+  "taboo_he": [
+   "כסף",
+   "לשאת",
+   "אישה",
+   "כיס"
+  ]
+ },
+ {
+  "word": "pursuit",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "רדיפה",
+  "hebrew_definition": "שם עצם: פעולה של מרדף אחרי מישהו או מטרה",
+  "sample_sentence": "The pursuit of happiness is a common theme.",
+  "synonyms": [
+   "chase",
+   "quest",
+   "search",
+   "hunt"
+  ],
+  "en_def": "the act of following or trying to achieve something",
+  "taboo": [
+   "run",
+   "follow",
+   "goal",
+   "police"
+  ],
+  "taboo_he": [
+   "לרוץ",
+   "לעקוב",
+   "מטרה",
+   "משטרה"
+  ]
+ },
+ {
+  "word": "puzzled",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מבולבל",
+  "hebrew_definition": "שם תואר: במצב של חוסר הבנה או תמיהה",
+  "sample_sentence": "She looked puzzled by the difficult question.",
+  "synonyms": [
+   "confused",
+   "baffled",
+   "perplexed",
+   "bewildered"
+  ],
+  "en_def": "unable to understand something",
+  "taboo": [
+   "understand",
+   "question",
+   "strange",
+   "think"
+  ],
+  "taboo_he": [
+   "להבין",
+   "שאלה",
+   "מוזר",
+   "לחשוב"
+  ]
+ },
+ {
+  "word": "quake",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "רעידת אדמה",
+  "hebrew_definition": "שם עצם: תנועה פתאומית ורעידה של האדמה",
+  "sample_sentence": "The quake damaged several buildings.",
+  "synonyms": [
+   "earthquake",
+   "tremor",
+   "shake",
+   "seism"
+  ],
+  "en_def": "a sudden shaking of the ground",
+  "taboo": [
+   "earth",
+   "shake",
+   "disaster",
+   "ground"
+  ],
+  "taboo_he": [
+   "אדמה",
+   "לרעוד",
+   "אסון",
+   "קרקע"
+  ]
+ },
+ {
+  "word": "qualify",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להעפיל",
+  "hebrew_definition": "פועל: לעמוד בתנאים הנדרשים להשתתפות או קבלה",
+  "sample_sentence": "She studied hard to qualify for the scholarship.",
+  "synonyms": [
+   "meet",
+   "pass",
+   "eligible",
+   "certify"
+  ],
+  "en_def": "to meet the necessary conditions or standards",
+  "taboo": [
+   "exam",
+   "requirement",
+   "pass",
+   "enter"
+  ],
+  "taboo_he": [
+   "מבחן",
+   "דרישה",
+   "לעבור",
+   "להיכנס"
+  ]
+ },
+ {
+  "word": "quantify",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לכמת",
+  "hebrew_definition": "פועל: למדוד או לבטא כמות או מספר מדויק",
+  "sample_sentence": "Scientists quantify the amount of pollution.",
+  "synonyms": [
+   "measure",
+   "calculate",
+   "assess",
+   "count"
+  ],
+  "en_def": "to express or measure the amount of something",
+  "taboo": [
+   "number",
+   "how much",
+   "data",
+   "statistics"
+  ],
+  "taboo_he": [
+   "מספר",
+   "כמה",
+   "נתונים",
+   "סטטיסטיקה"
+  ]
+ },
+ {
+  "word": "quarrelsome",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "ריבני",
+  "hebrew_definition": "שם תואר: נוטה להתווכח או לריב לעיתים קרובות",
+  "sample_sentence": "The quarrelsome neighbors argued every day.",
+  "synonyms": [
+   "argumentative",
+   "contentious",
+   "belligerent",
+   "combative"
+  ],
+  "en_def": "likely to argue or fight often",
+  "taboo": [
+   "fight",
+   "argue",
+   "angry",
+   "neighbor"
+  ],
+  "taboo_he": [
+   "לריב",
+   "להתווכח",
+   "כועס",
+   "שכן"
+  ]
+ },
+ {
+  "word": "quench",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרוות",
+  "hebrew_definition": "פועל: לספק או להשקיט צמא או רצון חזק",
+  "sample_sentence": "Cold water helped quench his thirst.",
+  "synonyms": [
+   "satisfy",
+   "slake",
+   "extinguish",
+   "suppress"
+  ],
+  "en_def": "to satisfy thirst or put out a fire",
+  "taboo": [
+   "thirst",
+   "drink",
+   "fire",
+   "stop"
+  ],
+  "taboo_he": [
+   "צמא",
+   "לשתות",
+   "אש",
+   "לעצור"
+  ]
+ },
+ {
+  "word": "radically",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "באופן קיצוני",
+  "hebrew_definition": "תואר הפועל: באופן יסודי וקיצוני מאוד",
+  "sample_sentence": "The plan was radically changed.",
+  "synonyms": [
+   "fundamentally",
+   "completely",
+   "drastically",
+   "extremely"
+  ],
+  "en_def": "in a fundamental or extreme way",
+  "taboo": [
+   "change",
+   "big",
+   "different",
+   "total"
+  ],
+  "taboo_he": [
+   "שינוי",
+   "גדול",
+   "שונה",
+   "מוחלט"
+  ]
+ },
+ {
+  "word": "rage",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "זעם",
+  "hebrew_definition": "שם עצם: כעס חזק מאוד ובלתי נשלט",
+  "sample_sentence": "He flew into a rage when he heard the news.",
+  "synonyms": [
+   "fury",
+   "anger",
+   "wrath",
+   "temper"
+  ],
+  "en_def": "violent and uncontrolled anger",
+  "taboo": [
+   "angry",
+   "mad",
+   "yell",
+   "emotion"
+  ],
+  "taboo_he": [
+   "כועס",
+   "משוגע",
+   "לצעוק",
+   "רגש"
+  ]
+ },
+ {
+  "word": "raid",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פשיטה",
+  "hebrew_definition": "שם עצם: התקפה פתאומית ומהירה של כוח על מטרה",
+  "sample_sentence": "Police conducted a raid on the warehouse.",
+  "synonyms": [
+   "attack",
+   "assault",
+   "invasion",
+   "strike"
+  ],
+  "en_def": "a sudden attack or search by police or military",
+  "taboo": [
+   "police",
+   "sudden",
+   "enter",
+   "search"
+  ],
+  "taboo_he": [
+   "משטרה",
+   "פתאומי",
+   "להיכנס",
+   "חיפוש"
+  ]
+ },
+ {
+  "word": "railroad",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "רכבת",
+  "hebrew_definition": "שם עצם: מערכת מסילות ורכבות להובלת נוסעים ומטענים",
+  "sample_sentence": "The railroad connected the two cities.",
+  "synonyms": [
+   "railway",
+   "train",
+   "tracks",
+   "line"
+  ],
+  "en_def": "a system of tracks and trains for transport",
+  "taboo": [
+   "train",
+   "track",
+   "travel",
+   "station"
+  ],
+  "taboo_he": [
+   "רכבת",
+   "מסילה",
+   "לנסוע",
+   "תחנה"
+  ]
+ },
+ {
+  "word": "rainfall",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "כמות גשם",
+  "hebrew_definition": "שם עצם: כמות המים היורדת כגשם באזור מסוים",
+  "sample_sentence": "Heavy rainfall caused flooding in the area.",
+  "synonyms": [
+   "precipitation",
+   "rain",
+   "shower",
+   "downpour"
+  ],
+  "en_def": "the amount of rain that falls in a place",
+  "taboo": [
+   "rain",
+   "wet",
+   "weather",
+   "fall"
+  ],
+  "taboo_he": [
+   "גשם",
+   "רטוב",
+   "מזג אוויר",
+   "לרדת"
+  ]
+ },
+ {
+  "word": "rainstorm",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "סופת גשם",
+  "hebrew_definition": "שם עצם: סערה חזקה המלווה בגשם כבד ורוח",
+  "sample_sentence": "We stayed inside during the rainstorm.",
+  "synonyms": [
+   "downpour",
+   "storm",
+   "deluge",
+   "tempest"
+  ],
+  "en_def": "a storm with heavy rain",
+  "taboo": [
+   "rain",
+   "storm",
+   "heavy",
+   "weather"
+  ],
+  "taboo_he": [
+   "גשם",
+   "סופה",
+   "כבד",
+   "מזג אוויר"
+  ]
+ },
+ {
+  "word": "randomly",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "באופן אקראי",
+  "hebrew_definition": "תואר הפועל: ללא תכנון או דפוס מסוים",
+  "sample_sentence": "The names were chosen randomly.",
+  "synonyms": [
+   "arbitrarily",
+   "haphazardly",
+   "casually",
+   "by chance"
+  ],
+  "en_def": "in a way that lacks a definite plan or pattern",
+  "taboo": [
+   "chance",
+   "any",
+   "no plan",
+   "pick"
+  ],
+  "taboo_he": [
+   "מזל",
+   "כלשהו",
+   "בלי תוכנית",
+   "לבחור"
+  ]
+ },
+ {
+  "word": "rarely",
+  "part_of_speech": "adverb",
+  "level": "A_foundational",
+  "hebrew_translation": "לעיתים רחוקות",
+  "hebrew_definition": "תואר הפועל: לא לעיתים קרובות, כמעט אף פעם",
+  "sample_sentence": "She rarely goes to the cinema.",
+  "synonyms": [
+   "seldom",
+   "infrequently",
+   "hardly",
+   "scarcely"
+  ],
+  "en_def": "not often; infrequently",
+  "taboo": [
+   "often",
+   "sometimes",
+   "never",
+   "time"
+  ],
+  "taboo_he": [
+   "לעיתים קרובות",
+   "לפעמים",
+   "אף פעם",
+   "זמן"
+  ]
+ },
+ {
+  "word": "rationalize",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להצדיק",
+  "hebrew_definition": "פועל: למצוא סיבות הגיוניות או תירוצים להתנהגות",
+  "sample_sentence": "He tried to rationalize his bad decision.",
+  "synonyms": [
+   "justify",
+   "explain",
+   "excuse",
+   "defend"
+  ],
+  "en_def": "to try to find logical reasons for something",
+  "taboo": [
+   "reason",
+   "excuse",
+   "logic",
+   "behavior"
+  ],
+  "taboo_he": [
+   "סיבה",
+   "תירוץ",
+   "היגיון",
+   "התנהגות"
+  ]
+ },
+ {
+  "word": "razor",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "תער",
+  "hebrew_definition": "שם עצם: כלי חד לחיתוך שיער או זקן",
+  "sample_sentence": "He used a razor to shave every morning.",
+  "synonyms": [
+   "blade",
+   "shaver",
+   "cutter",
+   "edge"
+  ],
+  "en_def": "a tool with a sharp blade for shaving",
+  "taboo": [
+   "shave",
+   "sharp",
+   "face",
+   "cut"
+  ],
+  "taboo_he": [
+   "לגלח",
+   "חד",
+   "פנים",
+   "לחתוך"
+  ]
+ },
+ {
+  "word": "react",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להגיב",
+  "hebrew_definition": "פועל: להתנהג או לפעול בתגובה למשהו",
+  "sample_sentence": "How did she react to the surprise?",
+  "synonyms": [
+   "respond",
+   "reply",
+   "behave",
+   "answer"
+  ],
+  "en_def": "to act in response to something",
+  "taboo": [
+   "response",
+   "feel",
+   "do",
+   "news"
+  ],
+  "taboo_he": [
+   "תגובה",
+   "להרגיש",
+   "לעשות",
+   "חדשות"
+  ]
+ },
+ {
+  "word": "readily",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "בקלות",
+  "hebrew_definition": "תואר הפועל: בלי קושי או היסוס",
+  "sample_sentence": "She readily agreed to help.",
+  "synonyms": [
+   "easily",
+   "willingly",
+   "quickly",
+   "promptly"
+  ],
+  "en_def": "without difficulty or hesitation",
+  "taboo": [
+   "easy",
+   "yes",
+   "fast",
+   "agree"
+  ],
+  "taboo_he": [
+   "קל",
+   "כן",
+   "מהר",
+   "להסכים"
+  ]
+ },
+ {
+  "word": "readiness",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מוכנות",
+  "hebrew_definition": "שם עצם: מצב של הכנה ונכונות לפעולה",
+  "sample_sentence": "The team showed readiness for the game.",
+  "synonyms": [
+   "preparedness",
+   "willingness",
+   "eagerness",
+   "alertness"
+  ],
+  "en_def": "the state of being ready or prepared",
+  "taboo": [
+   "ready",
+   "prepare",
+   "wait",
+   "start"
+  ],
+  "taboo_he": [
+   "מוכן",
+   "להכין",
+   "לחכות",
+   "להתחיל"
+  ]
+ },
+ {
+  "word": "reap",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לקצור",
+  "hebrew_definition": "פועל: לאסוף או לקבל את התוצאות של עבודה או זריעה",
+  "sample_sentence": "Farmers reap the crops in autumn.",
+  "synonyms": [
+   "harvest",
+   "gather",
+   "collect",
+   "gain"
+  ],
+  "en_def": "to cut and collect a crop; to receive a reward",
+  "taboo": [
+   "crop",
+   "harvest",
+   "field",
+   "result"
+  ],
+  "taboo_he": [
+   "יבול",
+   "קציר",
+   "שדה",
+   "תוצאה"
+  ]
+ },
+ {
+  "word": "reassurance",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "הרגעה",
+  "hebrew_definition": "שם עצם: מילים או פעולות המפחיתות חשש ונותנות ביטחון",
+  "sample_sentence": "She needed reassurance before the exam.",
+  "synonyms": [
+   "comfort",
+   "encouragement",
+   "support",
+   "assurance"
+  ],
+  "en_def": "words or actions that make someone feel less worried",
+  "taboo": [
+   "worry",
+   "calm",
+   "tell",
+   "ok"
+  ],
+  "taboo_he": [
+   "דאגה",
+   "רגוע",
+   "לספר",
+   "בסדר"
+  ]
+ },
+ {
+  "word": "rebel",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מורד",
+  "hebrew_definition": "שם עצם: אדם המתנגד לסמכות או שלטון",
+  "sample_sentence": "The rebel fought against the government.",
+  "synonyms": [
+   "revolutionary",
+   "insurgent",
+   "mutineer",
+   "dissenter"
+  ],
+  "en_def": "a person who fights against authority or control",
+  "taboo": [
+   "fight",
+   "against",
+   "government",
+   "war"
+  ],
+  "taboo_he": [
+   "ללחום",
+   "נגד",
+   "ממשלה",
+   "מלחמה"
+  ]
+ },
+ {
+  "word": "rebellion",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מרד",
+  "hebrew_definition": "שם עצם: פעולה מאורגנת של התנגדות לסמכות",
+  "sample_sentence": "The rebellion lasted for several months.",
+  "synonyms": [
+   "revolt",
+   "uprising",
+   "insurrection",
+   "mutiny"
+  ],
+  "en_def": "an organized resistance against authority",
+  "taboo": [
+   "fight",
+   "against",
+   "people",
+   "power"
+  ],
+  "taboo_he": [
+   "ללחום",
+   "נגד",
+   "אנשים",
+   "כוח"
+  ]
+ },
+ {
+  "word": "rebellious",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מרדני",
+  "hebrew_definition": "שם תואר: נוטה להתנגד לסמכות או לכללים",
+  "sample_sentence": "The rebellious teenager ignored the rules.",
+  "synonyms": [
+   "defiant",
+   "disobedient",
+   "unruly",
+   "insubordinate"
+  ],
+  "en_def": "showing a desire to resist authority",
+  "taboo": [
+   "rules",
+   "against",
+   "teen",
+   "obey"
+  ],
+  "taboo_he": [
+   "כללים",
+   "נגד",
+   "נער",
+   "לציית"
+  ]
+ },
+ {
+  "word": "reborn",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "נולד מחדש",
+  "hebrew_definition": "שם תואר: שנוצר או התחיל מחדש לאחר שינוי",
+  "sample_sentence": "After the crisis, the company felt reborn.",
+  "synonyms": [
+   "renewed",
+   "revived",
+   "regenerated",
+   "transformed"
+  ],
+  "en_def": "brought into existence again or renewed",
+  "taboo": [
+   "new",
+   "again",
+   "start",
+   "change"
+  ],
+  "taboo_he": [
+   "חדש",
+   "שוב",
+   "התחלה",
+   "שינוי"
+  ]
+ },
+ {
+  "word": "rebuttal",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "הפרכה",
+  "hebrew_definition": "שם עצם: תשובה או טיעון המפריך טענה קודמת",
+  "sample_sentence": "The lawyer presented a strong rebuttal.",
+  "synonyms": [
+   "refutation",
+   "counterargument",
+   "response",
+   "contradiction"
+  ],
+  "en_def": "a statement that says or proves that something is not true",
+  "taboo": [
+   "against",
+   "argument",
+   "prove",
+   "wrong"
+  ],
+  "taboo_he": [
+   "נגד",
+   "טיעון",
+   "להוכיח",
+   "שגוי"
+  ]
+ },
+ {
+  "word": "recession",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מיתון",
+  "hebrew_definition": "שם עצם: תקופה של ירידה בפעילות הכלכלית",
+  "sample_sentence": "Many jobs were lost during the recession.",
+  "synonyms": [
+   "downturn",
+   "slump",
+   "decline",
+   "depression"
+  ],
+  "en_def": "a period of temporary economic decline",
+  "taboo": [
+   "economy",
+   "bad",
+   "money",
+   "job"
+  ],
+  "taboo_he": [
+   "כלכלה",
+   "גרוע",
+   "כסף",
+   "עבודה"
+  ]
+ },
+ {
+  "word": "reciprocal",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "הדדי",
+  "hebrew_definition": "שם תואר: הדדי, כאשר שני צדדים נותנים ומקבלים באופן שווה",
+  "sample_sentence": "They have a reciprocal agreement.",
+  "synonyms": [
+   "mutual",
+   "shared",
+   "common",
+   "corresponding"
+  ],
+  "en_def": "given or felt by each toward the other",
+  "taboo": [
+   "both",
+   "same",
+   "each",
+   "agree"
+  ],
+  "taboo_he": [
+   "שניהם",
+   "אותו",
+   "כל אחד",
+   "להסכים"
+  ]
+ },
+ {
+  "word": "reciprocate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להשיב",
+  "hebrew_definition": "פועל: להגיב באותו אופן, להחזיר טובה או פעולה",
+  "sample_sentence": "She always reciprocates kindness with kindness.",
+  "synonyms": [
+   "return",
+   "respond",
+   "repay",
+   "exchange"
+  ],
+  "en_def": "to respond to an action with a similar one",
+  "taboo": [
+   "same",
+   "back",
+   "give",
+   "kind"
+  ],
+  "taboo_he": [
+   "אותו",
+   "חזרה",
+   "לתת",
+   "נחמד"
+  ]
+ },
+ {
+  "word": "recollection",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "זיכרון",
+  "hebrew_definition": "שם עצם: פעולה או יכולת של זכירה של אירוע מהעבר",
+  "sample_sentence": "His recollection of the event was clear.",
+  "synonyms": [
+   "memory",
+   "remembrance",
+   "recall",
+   "reminiscence"
+  ],
+  "en_def": "the ability to remember something or a memory",
+  "taboo": [
+   "remember",
+   "past",
+   "think",
+   "event"
+  ],
+  "taboo_he": [
+   "לזכור",
+   "עבר",
+   "לחשוב",
+   "אירוע"
+  ]
+ },
+ {
+  "word": "reconcile",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "ליישב",
+  "hebrew_definition": "פועל: לפתור חילוקי דעות ולהחזיר יחסים טובים",
+  "sample_sentence": "They tried to reconcile after the argument.",
+  "synonyms": [
+   "resolve",
+   "settle",
+   "harmonize",
+   "reunite"
+  ],
+  "en_def": "to restore friendly relations or make consistent",
+  "taboo": [
+   "friends",
+   "again",
+   "fight",
+   "peace"
+  ],
+  "taboo_he": [
+   "חברים",
+   "שוב",
+   "ריב",
+   "שלום"
+  ]
+ },
+ {
+  "word": "reconstruct",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשחזר",
+  "hebrew_definition": "פועל: לבנות מחדש או לשחזר מבנה או אירוע",
+  "sample_sentence": "Engineers will reconstruct the damaged bridge.",
+  "synonyms": [
+   "rebuild",
+   "restore",
+   "recreate",
+   "repair"
+  ],
+  "en_def": "to build or form something again",
+  "taboo": [
+   "build",
+   "again",
+   "fix",
+   "old"
+  ],
+  "taboo_he": [
+   "לבנות",
+   "שוב",
+   "לתקן",
+   "ישן"
+  ]
+ },
+ {
+  "word": "recover",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להחלים",
+  "hebrew_definition": "פועל: לחזור למצב בריא או טוב לאחר מחלה או הפסד",
+  "sample_sentence": "He is recovering from the surgery.",
+  "synonyms": [
+   "heal",
+   "recuperate",
+   "regain",
+   "restore"
+  ],
+  "en_def": "to get back to a normal state after illness or loss",
+  "taboo": [
+   "sick",
+   "better",
+   "hospital",
+   "get"
+  ],
+  "taboo_he": [
+   "חולה",
+   "טוב יותר",
+   "בית חולים",
+   "לקבל"
+  ]
+ },
+ {
+  "word": "recreate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשחזר",
+  "hebrew_definition": "פועל: ליצור מחדש או לשחזר חוויה או דבר",
+  "sample_sentence": "They tried to recreate the original recipe.",
+  "synonyms": [
+   "reproduce",
+   "replicate",
+   "rebuild",
+   "imitate"
+  ],
+  "en_def": "to make something again or create a copy",
+  "taboo": [
+   "again",
+   "make",
+   "same",
+   "copy"
+  ],
+  "taboo_he": [
+   "שוב",
+   "לעשות",
+   "אותו",
+   "עותק"
+  ]
+ },
+ {
+  "word": "recruit",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לגייס",
+  "hebrew_definition": "פועל: למצוא ולשכנע אנשים להצטרף לארגון או צבא",
+  "sample_sentence": "The army recruits new soldiers every year.",
+  "synonyms": [
+   "enlist",
+   "hire",
+   "enroll",
+   "draft"
+  ],
+  "en_def": "to find and persuade people to join a group",
+  "taboo": [
+   "join",
+   "army",
+   "new",
+   "people"
+  ],
+  "taboo_he": [
+   "להצטרף",
+   "צבא",
+   "חדש",
+   "אנשים"
+  ]
+ },
+ {
+  "word": "recur",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לחזור",
+  "hebrew_definition": "פועל: להתרחש שוב ושוב",
+  "sample_sentence": "The same problem continues to recur.",
+  "synonyms": [
+   "repeat",
+   "reoccur",
+   "return",
+   "happen again"
+  ],
+  "en_def": "to happen again or repeatedly",
+  "taboo": [
+   "again",
+   "same",
+   "problem",
+   "time"
+  ],
+  "taboo_he": [
+   "שוב",
+   "אותו",
+   "בעיה",
+   "זמן"
+  ]
+ },
+ {
+  "word": "recycle",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "למחזר",
+  "hebrew_definition": "פועל: לעבד פסולת לשימוש חוזר",
+  "sample_sentence": "We recycle paper and plastic every week.",
+  "synonyms": [
+   "reuse",
+   "reprocess",
+   "convert",
+   "salvage"
+  ],
+  "en_def": "to process waste so it can be used again",
+  "taboo": [
+   "waste",
+   "again",
+   "bin",
+   "environment"
+  ],
+  "taboo_he": [
+   "פסולת",
+   "שוב",
+   "פח",
+   "סביבה"
+  ]
+ },
+ {
+  "word": "redhead",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "אדמוני",
+  "hebrew_definition": "שם עצם: אדם בעל שיער אדום",
+  "sample_sentence": "The redhead stood out in the crowd.",
+  "synonyms": [
+   "ginger",
+   "red-haired",
+   "auburn",
+   "copperhead"
+  ],
+  "en_def": "a person with red hair",
+  "taboo": [
+   "hair",
+   "red",
+   "color",
+   "person"
+  ],
+  "taboo_he": [
+   "שיער",
+   "אדום",
+   "צבע",
+   "אדם"
+  ]
+ },
+ {
+  "word": "reflection",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "השתקפות",
+  "hebrew_definition": "שם עצם: תמונה המוחזרת ממשטח או מחשבה עמוקה",
+  "sample_sentence": "She saw her reflection in the mirror.",
+  "synonyms": [
+   "image",
+   "mirror",
+   "thought",
+   "consideration"
+  ],
+  "en_def": "an image reflected in a surface or careful thought",
+  "taboo": [
+   "mirror",
+   "see",
+   "think",
+   "glass"
+  ],
+  "taboo_he": [
+   "מראה",
+   "לראות",
+   "לחשוב",
+   "זכוכית"
+  ]
+ },
+ {
+  "word": "refugee",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פליט",
+  "hebrew_definition": "שם עצם: אדם שנאלץ לעזוב את מדינתו עקב סכנה או מלחמה",
+  "sample_sentence": "The refugee sought safety in another country.",
+  "synonyms": [
+   "exile",
+   "displaced",
+   "asylum seeker",
+   "fugitive"
+  ],
+  "en_def": "a person forced to leave their country due to war or danger",
+  "taboo": [
+   "war",
+   "leave",
+   "country",
+   "safe"
+  ],
+  "taboo_he": [
+   "מלחמה",
+   "לעזוב",
+   "מדינה",
+   "בטוח"
+  ]
+ },
+ {
+  "word": "refuse",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לסרב",
+  "hebrew_definition": "פועל: לומר לא או לדחות בקשה או הצעה",
+  "sample_sentence": "He refused to answer the question.",
+  "synonyms": [
+   "decline",
+   "reject",
+   "deny",
+   "turn down"
+  ],
+  "en_def": "to say no to a request or offer",
+  "taboo": [
+   "no",
+   "want",
+   "say",
+   "offer"
+  ],
+  "taboo_he": [
+   "לא",
+   "לרצות",
+   "לומר",
+   "הצעה"
+  ]
+ },
+ {
+  "word": "refute",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להפריך",
+  "hebrew_definition": "פועל: להוכיח שטענה או אמונה אינה נכונה",
+  "sample_sentence": "The scientist refuted the old theory.",
+  "synonyms": [
+   "disprove",
+   "rebut",
+   "contradict",
+   "invalidate"
+  ],
+  "en_def": "to prove that a statement is false",
+  "taboo": [
+   "wrong",
+   "prove",
+   "false",
+   "argument"
+  ],
+  "taboo_he": [
+   "שגוי",
+   "להוכיח",
+   "שקר",
+   "טיעון"
+  ]
+ },
+ {
+  "word": "regain",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להשיב",
+  "hebrew_definition": "פועל: להחזיר לעצמו משהו שאבד או נלקח",
+  "sample_sentence": "She worked hard to regain her strength.",
+  "synonyms": [
+   "recover",
+   "retrieve",
+   "reclaim",
+   "restore"
+  ],
+  "en_def": "to get something back that was lost",
+  "taboo": [
+   "back",
+   "lost",
+   "again",
+   "get"
+  ],
+  "taboo_he": [
+   "חזרה",
+   "אבד",
+   "שוב",
+   "לקבל"
+  ]
+ },
+ {
+  "word": "regime",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "משטר",
+  "hebrew_definition": "שם עצם: מערכת שלטון או ממשל במדינה",
+  "sample_sentence": "The new regime introduced reforms.",
+  "synonyms": [
+   "government",
+   "administration",
+   "rule",
+   "system"
+  ],
+  "en_def": "a system of government or ruling",
+  "taboo": [
+   "government",
+   "power",
+   "country",
+   "leader"
+  ],
+  "taboo_he": [
+   "ממשלה",
+   "כוח",
+   "מדינה",
+   "מנהיג"
+  ]
+ },
+ {
+  "word": "rehearsal",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "חזרה",
+  "hebrew_definition": "שם עצם: אימון או תרגול של הופעה לפני הביצוע הסופי",
+  "sample_sentence": "The actors had a rehearsal before the show.",
+  "synonyms": [
+   "practice",
+   "run-through",
+   "trial",
+   "preparation"
+  ],
+  "en_def": "a practice session for a performance",
+  "taboo": [
+   "practice",
+   "show",
+   "before",
+   "actors"
+  ],
+  "taboo_he": [
+   "תרגול",
+   "הצגה",
+   "לפני",
+   "שחקנים"
+  ]
+ },
+ {
+  "word": "rehearse",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לתרגל",
+  "hebrew_definition": "פועל: לתרגל הופעה או נאום מראש",
+  "sample_sentence": "They rehearse the play every afternoon.",
+  "synonyms": [
+   "practice",
+   "prepare",
+   "run through",
+   "drill"
+  ],
+  "en_def": "to practice a performance or speech",
+  "taboo": [
+   "practice",
+   "show",
+   "before",
+   "again"
+  ],
+  "taboo_he": [
+   "תרגול",
+   "הצגה",
+   "לפני",
+   "שוב"
+  ]
+ },
+ {
+  "word": "reign",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "למלוך",
+  "hebrew_definition": "פועל: לשלוט כמלך או כשליט לתקופה מסוימת",
+  "sample_sentence": "The queen reigned for many years.",
+  "synonyms": [
+   "rule",
+   "govern",
+   "command",
+   "dominate"
+  ],
+  "en_def": "to rule as a king or queen",
+  "taboo": [
+   "king",
+   "queen",
+   "rule",
+   "country"
+  ],
+  "taboo_he": [
+   "מלך",
+   "מלכה",
+   "לשלוט",
+   "מדינה"
+  ]
+ },
+ {
+  "word": "reinforce",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לחזק",
+  "hebrew_definition": "פועל: להוסיף כוח או תמיכה כדי לחזק משהו",
+  "sample_sentence": "They reinforced the wall with steel.",
+  "synonyms": [
+   "strengthen",
+   "support",
+   "bolster",
+   "fortify"
+  ],
+  "en_def": "to make stronger by adding support",
+  "taboo": [
+   "strong",
+   "add",
+   "support",
+   "more"
+  ],
+  "taboo_he": [
+   "חזק",
+   "להוסיף",
+   "תמיכה",
+   "יותר"
+  ]
+ },
+ {
+  "word": "reinvigorate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להחיות",
+  "hebrew_definition": "פועל: לתת אנרגיה או כוח מחודש למשהו או למישהו",
+  "sample_sentence": "The vacation reinvigorated the tired team.",
+  "synonyms": [
+   "revive",
+   "refresh",
+   "energize",
+   "renew"
+  ],
+  "en_def": "to give new energy or strength to",
+  "taboo": [
+   "energy",
+   "new",
+   "tired",
+   "again"
+  ],
+  "taboo_he": [
+   "אנרגיה",
+   "חדש",
+   "עייף",
+   "שוב"
+  ]
+ },
+ {
+  "word": "reject",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לדחות",
+  "hebrew_definition": "פועל: לסרב לקבל או לאשר משהו או מישהו",
+  "sample_sentence": "The committee rejected the proposal.",
+  "synonyms": [
+   "refuse",
+   "decline",
+   "dismiss",
+   "deny"
+  ],
+  "en_def": "to refuse to accept or consider something",
+  "taboo": [
+   "no",
+   "accept",
+   "idea",
+   "say"
+  ],
+  "taboo_he": [
+   "לא",
+   "לקבל",
+   "רעיון",
+   "לומר"
+  ]
+ },
+ {
+  "word": "relapse",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "הישנות",
+  "hebrew_definition": "שם עצם: חזרה למצב רע או מחלה לאחר שיפור",
+  "sample_sentence": "He suffered a relapse after stopping treatment.",
+  "synonyms": [
+   "recurrence",
+   "setback",
+   "regression",
+   "return"
+  ],
+  "en_def": "a return to a previous bad state or illness",
+  "taboo": [
+   "again",
+   "sick",
+   "worse",
+   "back"
+  ],
+  "taboo_he": [
+   "שוב",
+   "חולה",
+   "גרוע יותר",
+   "חזרה"
+  ]
+ },
+ {
+  "word": "relate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לקשר",
+  "hebrew_definition": "פועל: לחבר או להראות קשר בין דברים או אנשים",
+  "sample_sentence": "The story relates to her personal experience.",
+  "synonyms": [
+   "connect",
+   "link",
+   "associate",
+   "narrate"
+  ],
+  "en_def": "to show a connection or tell a story",
+  "taboo": [
+   "connect",
+   "story",
+   "same",
+   "about"
+  ],
+  "taboo_he": [
+   "לקשר",
+   "סיפור",
+   "אותו",
+   "על"
+  ]
+ },
+ {
+  "word": "relationship",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "מערכת יחסים",
+  "hebrew_definition": "שם עצם: הקשר בין אנשים, כמו חברות או אהבה",
+  "sample_sentence": "They have a close relationship.",
+  "synonyms": [
+   "connection",
+   "bond",
+   "association",
+   "tie"
+  ],
+  "en_def": "the way two people or things are connected",
+  "taboo": [
+   "friend",
+   "love",
+   "together",
+   "people"
+  ],
+  "taboo_he": [
+   "חבר",
+   "אהבה",
+   "יחד",
+   "אנשים"
+  ]
+ },
+ {
+  "word": "relax",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להירגע",
+  "hebrew_definition": "פועל: להפחית מתח ולהיות רגוע",
+  "sample_sentence": "She likes to relax by reading a book.",
+  "synonyms": [
+   "rest",
+   "unwind",
+   "calm",
+   "loosen"
+  ],
+  "en_def": "to become less tense or anxious",
+  "taboo": [
+   "rest",
+   "calm",
+   "stress",
+   "sit"
+  ],
+  "taboo_he": [
+   "מנוחה",
+   "רגוע",
+   "לחץ",
+   "לשבת"
+  ]
+ },
+ {
+  "word": "reliance",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "תלות",
+  "hebrew_definition": "שם עצם: תלות או הסתמכות על מישהו או משהו",
+  "sample_sentence": "Their reliance on oil is high.",
+  "synonyms": [
+   "dependence",
+   "trust",
+   "confidence",
+   "need"
+  ],
+  "en_def": "dependence on someone or something",
+  "taboo": [
+   "depend",
+   "need",
+   "trust",
+   "on"
+  ],
+  "taboo_he": [
+   "לתלות",
+   "צורך",
+   "אמון",
+   "על"
+  ]
+ },
+ {
+  "word": "relic",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "שריד",
+  "hebrew_definition": "שם עצם: חפץ או שריד עתיק מהעבר",
+  "sample_sentence": "The museum displays ancient relics.",
+  "synonyms": [
+   "artifact",
+   "remnant",
+   "antique",
+   "vestige"
+  ],
+  "en_def": "an old object that has survived from the past",
+  "taboo": [
+   "old",
+   "past",
+   "museum",
+   "ancient"
+  ],
+  "taboo_he": [
+   "ישן",
+   "עבר",
+   "מוזיאון",
+   "עתיק"
+  ]
+ },
+ {
+  "word": "relieve",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להקל",
+  "hebrew_definition": "פועל: להפחית כאב, מתח או בעיה",
+  "sample_sentence": "The medicine helped relieve the pain.",
+  "synonyms": [
+   "ease",
+   "alleviate",
+   "reduce",
+   "lessen"
+  ],
+  "en_def": "to make pain or a problem less severe",
+  "taboo": [
+   "pain",
+   "less",
+   "help",
+   "better"
+  ],
+  "taboo_he": [
+   "כאב",
+   "פחות",
+   "לעזור",
+   "טוב יותר"
+  ]
+ },
+ {
+  "word": "relocate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לעבור דירה",
+  "hebrew_definition": "פועל: לעבור למקום מגורים או עבודה חדש",
+  "sample_sentence": "The family decided to relocate to the city.",
+  "synonyms": [
+   "move",
+   "transfer",
+   "resettle",
+   "shift"
+  ],
+  "en_def": "to move to a new place",
+  "taboo": [
+   "move",
+   "new",
+   "place",
+   "house"
+  ],
+  "taboo_he": [
+   "לעבור",
+   "חדש",
+   "מקום",
+   "בית"
+  ]
+ },
+ {
+  "word": "reluctant",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מהסס",
+  "hebrew_definition": "שם תואר: לא רוצה או לא מוכן לעשות משהו",
+  "sample_sentence": "He was reluctant to speak in public.",
+  "synonyms": [
+   "unwilling",
+   "hesitant",
+   "resistant",
+   "averse"
+  ],
+  "en_def": "not eager or willing to do something",
+  "taboo": [
+   "want",
+   "no",
+   "hesitate",
+   "do"
+  ],
+  "taboo_he": [
+   "לרצות",
+   "לא",
+   "להסס",
+   "לעשות"
+  ]
+ },
+ {
+  "word": "rely",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להסתמך",
+  "hebrew_definition": "פועל: לסמוך על מישהו או משהו לעזרה או תמיכה",
+  "sample_sentence": "You can rely on me for help.",
+  "synonyms": [
+   "depend",
+   "trust",
+   "count",
+   "lean"
+  ],
+  "en_def": "to depend on someone or something",
+  "taboo": [
+   "depend",
+   "help",
+   "trust",
+   "need"
+  ],
+  "taboo_he": [
+   "לתלות",
+   "עזרה",
+   "אמון",
+   "צורך"
+  ]
+ },
+ {
+  "word": "remainder",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "שארית",
+  "hebrew_definition": "שם עצם: החלק שנותר אחרי שחלק אחר הוסר או נוצל",
+  "sample_sentence": "The remainder of the cake was saved for later.",
+  "synonyms": [
+   "rest",
+   "balance",
+   "leftover",
+   "residue"
+  ],
+  "en_def": "the part that is left after others are taken",
+  "taboo": [
+   "left",
+   "rest",
+   "after",
+   "part"
+  ],
+  "taboo_he": [
+   "נותר",
+   "שאר",
+   "אחרי",
+   "חלק"
+  ]
+ },
+ {
+  "word": "remarkable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מדהים",
+  "hebrew_definition": "שם תואר: יוצא דופן וראוי לתשומת לב מיוחדת",
+  "sample_sentence": "She made a remarkable recovery.",
+  "synonyms": [
+   "extraordinary",
+   "outstanding",
+   "notable",
+   "impressive"
+  ],
+  "en_def": "worthy of attention because unusual or exceptional",
+  "taboo": [
+   "amazing",
+   "good",
+   "special",
+   "wow"
+  ],
+  "taboo_he": [
+   "מדהים",
+   "טוב",
+   "מיוחד",
+   "וואו"
+  ]
+ },
+ {
+  "word": "remedy",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "תרופה",
+  "hebrew_definition": "שם עצם: טיפול או פתרון לבעיה או מחלה",
+  "sample_sentence": "Rest is the best remedy for a cold.",
+  "synonyms": [
+   "cure",
+   "treatment",
+   "solution",
+   "medicine"
+  ],
+  "en_def": "a treatment or solution for a problem or illness",
+  "taboo": [
+   "fix",
+   "medicine",
+   "sick",
+   "help"
+  ],
+  "taboo_he": [
+   "לתקן",
+   "תרופה",
+   "חולה",
+   "לעזור"
+  ]
+ },
+ {
+  "word": "renew",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לחדש",
+  "hebrew_definition": "פועל: להאריך תוקף או להתחיל מחדש",
+  "sample_sentence": "I need to renew my passport.",
+  "synonyms": [
+   "extend",
+   "refresh",
+   "revive",
+   "restore"
+  ],
+  "en_def": "to make something valid again or start afresh",
+  "taboo": [
+   "again",
+   "new",
+   "passport",
+   "continue"
+  ],
+  "taboo_he": [
+   "שוב",
+   "חדש",
+   "דרכון",
+   "להמשיך"
+  ]
+ },
+ {
+  "word": "renovate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשפץ",
+  "hebrew_definition": "פועל: לשפר ולתקן בניין או חדר ישן",
+  "sample_sentence": "They plan to renovate the old house.",
+  "synonyms": [
+   "restore",
+   "refurbish",
+   "remodel",
+   "repair"
+  ],
+  "en_def": "to repair and improve a building",
+  "taboo": [
+   "old",
+   "house",
+   "fix",
+   "new"
+  ],
+  "taboo_he": [
+   "ישן",
+   "בית",
+   "לתקן",
+   "חדש"
+  ]
+ },
+ {
+  "word": "renown",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תהילה",
+  "hebrew_definition": "שם עצם: מוניטין או פרסום חיובי נרחב",
+  "sample_sentence": "The artist gained international renown.",
+  "synonyms": [
+   "fame",
+   "reputation",
+   "celebrity",
+   "prestige"
+  ],
+  "en_def": "the quality of being widely known and respected",
+  "taboo": [
+   "famous",
+   "known",
+   "good",
+   "name"
+  ],
+  "taboo_he": [
+   "מפורסם",
+   "ידוע",
+   "טוב",
+   "שם"
+  ]
+ },
+ {
+  "word": "reorganize",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לארגן מחדש",
+  "hebrew_definition": "פועל: לסדר או לארגן מחדש באופן שונה",
+  "sample_sentence": "The company will reorganize its departments.",
+  "synonyms": [
+   "restructure",
+   "rearrange",
+   "reform",
+   "overhaul"
+  ],
+  "en_def": "to arrange or organize again in a different way",
+  "taboo": [
+   "again",
+   "order",
+   "change",
+   "plan"
+  ],
+  "taboo_he": [
+   "שוב",
+   "סדר",
+   "שינוי",
+   "תוכנית"
+  ]
+ },
+ {
+  "word": "repetition",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "חזרה",
+  "hebrew_definition": "שם עצם: פעולה של חזרה על דבר כמה פעמים",
+  "sample_sentence": "Repetition helps students remember facts.",
+  "synonyms": [
+   "repeat",
+   "recurrence",
+   "iteration",
+   "duplication"
+  ],
+  "en_def": "the action of repeating something",
+  "taboo": [
+   "again",
+   "same",
+   "many",
+   "practice"
+  ],
+  "taboo_he": [
+   "שוב",
+   "אותו",
+   "הרבה",
+   "תרגול"
+  ]
+ },
+ {
+  "word": "replica",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "העתק",
+  "hebrew_definition": "שם עצם: עותק מדויק של חפץ מקורי",
+  "sample_sentence": "The museum has a replica of the ancient statue.",
+  "synonyms": [
+   "copy",
+   "duplicate",
+   "reproduction",
+   "imitation"
+  ],
+  "en_def": "an exact copy of something",
+  "taboo": [
+   "copy",
+   "same",
+   "original",
+   "fake"
+  ],
+  "taboo_he": [
+   "עותק",
+   "אותו",
+   "מקורי",
+   "מזויף"
+  ]
+ },
+ {
+  "word": "repressive",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מדכא",
+  "hebrew_definition": "שם תואר: מדכא חופש ומגביל ביטוי או זכויות",
+  "sample_sentence": "The repressive government silenced critics.",
+  "synonyms": [
+   "oppressive",
+   "authoritarian",
+   "tyrannical",
+   "restrictive"
+  ],
+  "en_def": "limiting freedom and controlling people harshly",
+  "taboo": [
+   "control",
+   "free",
+   "bad",
+   "government"
+  ],
+  "taboo_he": [
+   "לשלוט",
+   "חופשי",
+   "גרוע",
+   "ממשלה"
+  ]
+ },
+ {
+  "word": "reproduce",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להתרבות",
+  "hebrew_definition": "פועל: ליצור עותק או להוליד צאצאים",
+  "sample_sentence": "Animals reproduce to continue their species.",
+  "synonyms": [
+   "copy",
+   "replicate",
+   "breed",
+   "duplicate"
+  ],
+  "en_def": "to produce a copy or offspring",
+  "taboo": [
+   "copy",
+   "baby",
+   "same",
+   "make"
+  ],
+  "taboo_he": [
+   "עותק",
+   "תינוק",
+   "אותו",
+   "לעשות"
+  ]
+ },
+ {
+  "word": "resemble",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להידמות",
+  "hebrew_definition": "פועל: להיראות או להיות דומה למישהו או משהו",
+  "sample_sentence": "She resembles her mother in many ways.",
+  "synonyms": [
+   "look like",
+   "be similar",
+   "mirror",
+   "echo"
+  ],
+  "en_def": "to look or be like someone or something",
+  "taboo": [
+   "like",
+   "same",
+   "look",
+   "similar"
+  ],
+  "taboo_he": [
+   "כמו",
+   "אותו",
+   "להיראות",
+   "דומה"
+  ]
+ },
+ {
+  "word": "resent",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לכעוס",
+  "hebrew_definition": "פועל: להרגיש כעס או מרירות כלפי מישהו או מצב",
+  "sample_sentence": "He resented the unfair treatment.",
+  "synonyms": [
+   "begrudge",
+   "dislike",
+   "feel bitter",
+   "object"
+  ],
+  "en_def": "to feel anger or bitterness about something",
+  "taboo": [
+   "angry",
+   "unfair",
+   "feel",
+   "bad"
+  ],
+  "taboo_he": [
+   "כועס",
+   "לא הוגן",
+   "להרגיש",
+   "רע"
+  ]
+ },
+ {
+  "word": "reservoir",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מאגר",
+  "hebrew_definition": "שם עצם: אגם מלאכותי או מאגר לאגירת מים",
+  "sample_sentence": "The city gets water from the reservoir.",
+  "synonyms": [
+   "lake",
+   "store",
+   "supply",
+   "pool"
+  ],
+  "en_def": "a large natural or artificial lake used as a water source",
+  "taboo": [
+   "water",
+   "lake",
+   "store",
+   "city"
+  ],
+  "taboo_he": [
+   "מים",
+   "אגם",
+   "לאחסן",
+   "עיר"
+  ]
+ },
+ {
+  "word": "resigned",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מפויס",
+  "hebrew_definition": "שם תואר: מקבל מצב רע בלי להתנגד או לקוות לשינוי",
+  "sample_sentence": "She was resigned to her fate.",
+  "synonyms": [
+   "accepting",
+   "patient",
+   "stoic",
+   "submissive"
+  ],
+  "en_def": "accepting something unpleasant without resistance",
+  "taboo": [
+   "accept",
+   "bad",
+   "give up",
+   "fate"
+  ],
+  "taboo_he": [
+   "לקבל",
+   "רע",
+   "לוותר",
+   "גורל"
+  ]
+ },
+ {
+  "word": "resist",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להתנגד",
+  "hebrew_definition": "פועל: להילחם נגד או לסרב להיכנע לכוח או פיתוי",
+  "sample_sentence": "She resisted the temptation to eat sweets.",
+  "synonyms": [
+   "oppose",
+   "withstand",
+   "fight",
+   "refuse"
+  ],
+  "en_def": "to fight against or refuse to accept something",
+  "taboo": [
+   "against",
+   "no",
+   "fight",
+   "strong"
+  ],
+  "taboo_he": [
+   "נגד",
+   "לא",
+   "ללחום",
+   "חזק"
+  ]
+ },
+ {
+  "word": "resolve",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לפתור",
+  "hebrew_definition": "פועל: למצוא פתרון לבעיה או מחלוקת",
+  "sample_sentence": "They resolved the conflict peacefully.",
+  "synonyms": [
+   "solve",
+   "settle",
+   "fix",
+   "determine"
+  ],
+  "en_def": "to find a solution to a problem or decide firmly",
+  "taboo": [
+   "problem",
+   "fix",
+   "solution",
+   "end"
+  ],
+  "taboo_he": [
+   "בעיה",
+   "לתקן",
+   "פתרון",
+   "סוף"
+  ]
+ },
+ {
+  "word": "resourceful",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "תושייתי",
+  "hebrew_definition": "שם תואר: מסוגל למצוא פתרונות יצירתיים לבעיות",
+  "sample_sentence": "The resourceful child built a toy from scraps.",
+  "synonyms": [
+   "inventive",
+   "clever",
+   "ingenious",
+   "adaptable"
+  ],
+  "en_def": "able to deal with difficult situations cleverly",
+  "taboo": [
+   "clever",
+   "solution",
+   "problem",
+   "idea"
+  ],
+  "taboo_he": [
+   "חכם",
+   "פתרון",
+   "בעיה",
+   "רעיון"
+  ]
+ },
+ {
+  "word": "respectfully",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "בכבוד",
+  "hebrew_definition": "תואר הפועל: באופן שמגלה כבוד והערכה",
+  "sample_sentence": "He spoke respectfully to the elders.",
+  "synonyms": [
+   "politely",
+   "courteously",
+   "deferentially",
+   "honorably"
+  ],
+  "en_def": "in a way that shows respect",
+  "taboo": [
+   "respect",
+   "polite",
+   "nice",
+   "manner"
+  ],
+  "taboo_he": [
+   "כבוד",
+   "מנומס",
+   "נחמד",
+   "אופן"
+  ]
+ },
+ {
+  "word": "restrain",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרסן",
+  "hebrew_definition": "פועל: למנוע ממישהו או ממשהו לנוע או לפעול בחופשיות",
+  "sample_sentence": "They had to restrain the excited dog.",
+  "synonyms": [
+   "hold back",
+   "control",
+   "restrict",
+   "contain"
+  ],
+  "en_def": "to prevent someone or something from doing something",
+  "taboo": [
+   "stop",
+   "hold",
+   "control",
+   "move"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "להחזיק",
+   "לשלוט",
+   "לזוז"
+  ]
+ },
+ {
+  "word": "restrict",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להגביל",
+  "hebrew_definition": "פועל: להגביל או לצמצם את האפשרות לעשות משהו",
+  "sample_sentence": "The rules restrict access to the area.",
+  "synonyms": [
+   "limit",
+   "confine",
+   "curtail",
+   "control"
+  ],
+  "en_def": "to limit the amount or extent of something",
+  "taboo": [
+   "limit",
+   "less",
+   "rule",
+   "stop"
+  ],
+  "taboo_he": [
+   "להגביל",
+   "פחות",
+   "כלל",
+   "לעצור"
+  ]
+ },
+ {
+  "word": "restriction",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "הגבלה",
+  "hebrew_definition": "שם עצם: כלל או תנאי המגביל פעולה או גישה",
+  "sample_sentence": "There is a restriction on parking here.",
+  "synonyms": [
+   "limitation",
+   "constraint",
+   "rule",
+   "limit"
+  ],
+  "en_def": "a rule or condition that limits something",
+  "taboo": [
+   "limit",
+   "rule",
+   "cannot",
+   "area"
+  ],
+  "taboo_he": [
+   "גבול",
+   "כלל",
+   "לא יכול",
+   "אזור"
+  ]
+ },
+ {
+  "word": "resumption",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "חידוש",
+  "hebrew_definition": "שם עצם: התחלה מחדש של פעילות לאחר הפסקה",
+  "sample_sentence": "The resumption of talks brought hope.",
+  "synonyms": [
+   "restart",
+   "continuation",
+   "renewal",
+   "recommencement"
+  ],
+  "en_def": "the action of starting something again after a pause",
+  "taboo": [
+   "again",
+   "start",
+   "after",
+   "stop"
+  ],
+  "taboo_he": [
+   "שוב",
+   "להתחיל",
+   "אחרי",
+   "לעצור"
+  ]
+ },
+ {
+  "word": "resurgence",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תחייה",
+  "hebrew_definition": "שם עצם: עלייה או חזרה מחודשת של פעילות או רגש",
+  "sample_sentence": "There was a resurgence of interest in the old music.",
+  "synonyms": [
+   "revival",
+   "comeback",
+   "renewal",
+   "upsurge"
+  ],
+  "en_def": "a new increase or return of something",
+  "taboo": [
+   "again",
+   "more",
+   "back",
+   "interest"
+  ],
+  "taboo_he": [
+   "שוב",
+   "יותר",
+   "חזרה",
+   "עניין"
+  ]
+ },
+ {
+  "word": "retain",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשמור",
+  "hebrew_definition": "פועל: להמשיך להחזיק או לזכור משהו",
+  "sample_sentence": "She retained the information well.",
+  "synonyms": [
+   "keep",
+   "maintain",
+   "preserve",
+   "hold"
+  ],
+  "en_def": "to continue to have or remember something",
+  "taboo": [
+   "keep",
+   "remember",
+   "hold",
+   "still"
+  ],
+  "taboo_he": [
+   "לשמור",
+   "לזכור",
+   "להחזיק",
+   "עדיין"
+  ]
+ },
+ {
+  "word": "retreat",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לסגת",
+  "hebrew_definition": "פועל: לנוע אחורה או לעזוב מקום מסוכן",
+  "sample_sentence": "The army was forced to retreat.",
+  "synonyms": [
+   "withdraw",
+   "pull back",
+   "recede",
+   "back away"
+  ],
+  "en_def": "to move back or away from a difficult situation",
+  "taboo": [
+   "back",
+   "away",
+   "leave",
+   "fight"
+  ],
+  "taboo_he": [
+   "אחורה",
+   "הלאה",
+   "לעזוב",
+   "ללחום"
+  ]
+ }
+]
