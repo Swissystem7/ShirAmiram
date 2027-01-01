@@ -58,3 +58,11 @@ test('derived counts: the story video number matches the songs pool today', () =
   assert.strictEqual(Number(m[1]), songsUnique.size,
     'the video must be re-rendered when the pool grows — its number is pinned to the pool');
 });
+
+test('derived counts: the store square derives its dictionary number from the data files', () => {
+  const script = read('docs/store/story-src/make_store_images.py');
+  assert.ok(script.includes('amiram-source-words.json'), 'the stills script reads the dictionary snapshot');
+  assert.ok(script.includes('amiram_vocab_full.json'), 'the stills script reads the bank');
+  assert.ok(!script.includes('113 מילים'), 'the songs-pool count does not pose as the dictionary count');
+  assert.ok(!/['"]196['"]/.test(script) && !script.includes('2,654'), 'neither coverage number is typed in the script');
+});
