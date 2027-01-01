@@ -123,7 +123,7 @@
         <div id="home-ring" class="home-ring" role="img" aria-label="מילים שלמדת"><span><b id="home-learned">0</b><small>מילים</small></span></div>
         <div class="home-learned-text">
           <h3>המילים שלמדת</h3>
-          <p id="home-goal">מתוך 350 מילות אמיר״ם</p>
+          <p id="home-goal">מתוך מילות אמיר״ם</p>
           <div id="home-week" class="home-week" role="img" aria-label="תרגול השבוע"></div>
         </div>
       </div>
@@ -623,11 +623,11 @@
 
       <!-- Level Mastery Breakdown -->
       <div class="p-4 bg-stage-800 rounded border border-white/5 mb-4 space-y-3">
-        <h3 class="font-bold text-sm text-indigo-200">שליטה באוצר מילים לפי רמות</h3>
+        <h3 class="font-bold text-sm text-indigo-200">שליטה באוצר מילים לפי רמות (<span id="levels-total">…</span> מילים)</h3>
         
         <div>
           <div class="flex justify-between text-xs mb-1">
-            <span>רמה A (בסיסי)</span>
+            <span>רמה A (בסיסי - <span id="level-a-count">…</span> מילים)</span>
             <span id="level-a-stats">0% שליטה</span>
           </div>
           <div class="w-full bg-stage-900 rounded-full h-2.5 overflow-hidden">
@@ -637,7 +637,7 @@
 
         <div>
           <div class="flex justify-between text-xs mb-1">
-            <span>רמה B (בינוני)</span>
+            <span>רמה B (בינוני - <span id="level-b-count">…</span> מילים)</span>
             <span id="level-b-stats">0% שליטה</span>
           </div>
           <div class="w-full bg-stage-900 rounded-full h-2.5 overflow-hidden">
@@ -647,7 +647,7 @@
 
         <div>
           <div class="flex justify-between text-xs mb-1">
-            <span>רמה C (מתקדם)</span>
+            <span>רמה C (מתקדם - <span id="level-c-count">…</span> מילים)</span>
             <span id="level-c-stats">0% שליטה</span>
           </div>
           <div class="w-full bg-stage-900 rounded-full h-2.5 overflow-hidden">
@@ -2417,6 +2417,10 @@
         const pctB = mastery.B.total ? Math.round((mastery.B.mastered / mastery.B.total) * 100) : 0;
         const pctC = mastery.C.total ? Math.round((mastery.C.mastered / mastery.C.total) * 100) : 0;
 
+        if ($('levels-total')) $('levels-total').textContent = String(mastery.A.total + mastery.B.total + mastery.C.total);
+        if ($('level-a-count')) $('level-a-count').textContent = String(mastery.A.total);
+        if ($('level-b-count')) $('level-b-count').textContent = String(mastery.B.total);
+        if ($('level-c-count')) $('level-c-count').textContent = String(mastery.C.total);
         if ($('level-a-stats')) $('level-a-stats').textContent = pctA + '% שליטה (' + mastery.A.mastered + '/' + mastery.A.total + ')';
         if ($('bar-level-a')) $('bar-level-a').style.width = pctA + '%';
 
