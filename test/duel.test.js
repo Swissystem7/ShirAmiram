@@ -92,3 +92,9 @@ test('duel: the deal is spread — never the same song or artist twice in a row'
   assert.ok(page.includes('height:100dvh'), 'the page is a viewport-height column');
   assert.ok(page.includes('#setup .primary{ margin-top:auto; }'), 'the start button pins to the bottom of the full-height setup card');
 });
+
+test('duel: the setup screen previews the first three dealt cards', () => {
+  const page = fs.readFileSync(path.join(root, 'game-duel.html'), 'utf8');
+  assert.ok(page.includes('id="setup-peek"'), 'the setup screen has a peek area');
+  assert.ok(page.includes("picked.cards.slice(0, 3)"), 'the peek renders the actual first three cards of the deal');
+});
