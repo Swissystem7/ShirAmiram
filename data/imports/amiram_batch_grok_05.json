@@ -1,0 +1,2702 @@
+[
+ {
+  "word": "decade",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "עשור",
+  "hebrew_definition": "שם עצם: תקופה של עשר שנים",
+  "sample_sentence": "The city changed dramatically over the past decade.",
+  "synonyms": [
+   "ten years",
+   "period",
+   "era",
+   "span"
+  ],
+  "en_def": "a period of ten years",
+  "taboo": [
+   "ten",
+   "years",
+   "century",
+   "time"
+  ],
+  "taboo_he": [
+   "עשר",
+   "שנים",
+   "מאה",
+   "זמן"
+  ]
+ },
+ {
+  "word": "decay",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להירקב",
+  "hebrew_definition": "פועל: להתקלקל או להירקב בהדרגה",
+  "sample_sentence": "The abandoned house began to decay after years of neglect.",
+  "synonyms": [
+   "rot",
+   "decompose",
+   "spoil",
+   "deteriorate"
+  ],
+  "en_def": "to rot or gradually break down",
+  "taboo": [
+   "rot",
+   "spoil",
+   "break",
+   "old"
+  ],
+  "taboo_he": [
+   "ריקבון",
+   "להתקלקל",
+   "שבור",
+   "ישן"
+  ]
+ },
+ {
+  "word": "deceased",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "נפטר",
+  "hebrew_definition": "שם תואר: אדם שכבר מת",
+  "sample_sentence": "The deceased left a large inheritance to his children.",
+  "synonyms": [
+   "dead",
+   "late",
+   "departed",
+   "passed"
+  ],
+  "en_def": "no longer alive; dead",
+  "taboo": [
+   "dead",
+   "death",
+   "died",
+   "funeral"
+  ],
+  "taboo_he": [
+   "מת",
+   "מוות",
+   "נפטר",
+   "לוויה"
+  ]
+ },
+ {
+  "word": "deceive",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרמות",
+  "hebrew_definition": "פועל: לגרום למישהו להאמין במשהו שקרי",
+  "sample_sentence": "The salesman tried to deceive customers about the product quality.",
+  "synonyms": [
+   "trick",
+   "mislead",
+   "fool",
+   "cheat"
+  ],
+  "en_def": "to make someone believe something untrue",
+  "taboo": [
+   "lie",
+   "false",
+   "trick",
+   "honest"
+  ],
+  "taboo_he": [
+   "שקר",
+   "שקרי",
+   "להטעות",
+   "כן"
+  ]
+ },
+ {
+  "word": "declare",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להכריז",
+  "hebrew_definition": "פועל: לומר משהו באופן רשמי או פומבי",
+  "sample_sentence": "The government will declare a national holiday next week.",
+  "synonyms": [
+   "announce",
+   "proclaim",
+   "state",
+   "assert"
+  ],
+  "en_def": "to announce something officially or publicly",
+  "taboo": [
+   "say",
+   "official",
+   "public",
+   "announce"
+  ],
+  "taboo_he": [
+   "לומר",
+   "רשמי",
+   "פומבי",
+   "להכריז"
+  ]
+ },
+ {
+  "word": "decorate",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לקשט",
+  "hebrew_definition": "פועל: להוסיף קישוטים או עיצוב למקום",
+  "sample_sentence": "They decided to decorate the room for the party.",
+  "synonyms": [
+   "adorn",
+   "embellish",
+   "ornament",
+   "beautify"
+  ],
+  "en_def": "to add decorations or make something look nicer",
+  "taboo": [
+   "pretty",
+   "party",
+   "paint",
+   "design"
+  ],
+  "taboo_he": [
+   "יפה",
+   "מסיבה",
+   "לצבוע",
+   "עיצוב"
+  ]
+ },
+ {
+  "word": "decorative",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "דקורטיבי",
+  "hebrew_definition": "שם תואר: מיועד לקישוט ולא לשימוש מעשי",
+  "sample_sentence": "The vase is purely decorative and not for flowers.",
+  "synonyms": [
+   "ornamental",
+   "aesthetic",
+   "fancy",
+   "embellishing"
+  ],
+  "en_def": "intended to look attractive rather than be useful",
+  "taboo": [
+   "pretty",
+   "beauty",
+   "useless",
+   "style"
+  ],
+  "taboo_he": [
+   "יפה",
+   "יופי",
+   "חסר תועלת",
+   "סגנון"
+  ]
+ },
+ {
+  "word": "dedicate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להקדיש",
+  "hebrew_definition": "פועל: לתת זמן או מאמץ למטרה מסוימת",
+  "sample_sentence": "She decided to dedicate her life to helping others.",
+  "synonyms": [
+   "devote",
+   "commit",
+   "give",
+   "consecrate"
+  ],
+  "en_def": "to give time, effort, or oneself to a purpose",
+  "taboo": [
+   "time",
+   "effort",
+   "purpose",
+   "life"
+  ],
+  "taboo_he": [
+   "זמן",
+   "מאמץ",
+   "מטרה",
+   "חיים"
+  ]
+ },
+ {
+  "word": "deduce",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להסיק",
+  "hebrew_definition": "פועל: להגיע למסקנה על סמך ראיות או היגיון",
+  "sample_sentence": "From the clues, the detective could deduce the thief's identity.",
+  "synonyms": [
+   "infer",
+   "conclude",
+   "reason",
+   "derive"
+  ],
+  "en_def": "to reach a conclusion based on evidence or reasoning",
+  "taboo": [
+   "think",
+   "clue",
+   "logic",
+   "guess"
+  ],
+  "taboo_he": [
+   "לחשוב",
+   "רמז",
+   "היגיון",
+   "לנחש"
+  ]
+ },
+ {
+  "word": "deeply",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "עמוקות",
+  "hebrew_definition": "תואר הפועל: בצורה עמוקה או חזקה",
+  "sample_sentence": "He was deeply affected by the news of the accident.",
+  "synonyms": [
+   "profoundly",
+   "intensely",
+   "greatly",
+   "strongly"
+  ],
+  "en_def": "in a strong or intense way",
+  "taboo": [
+   "strong",
+   "feel",
+   "emotion",
+   "much"
+  ],
+  "taboo_he": [
+   "חזק",
+   "להרגיש",
+   "רגש",
+   "הרבה"
+  ]
+ },
+ {
+  "word": "deer",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "צבי",
+  "hebrew_definition": "שם עצם: חיה ממשפחת הצביים החיה ביערות",
+  "sample_sentence": "A deer crossed the road in front of the car.",
+  "synonyms": [
+   "stag",
+   "doe",
+   "animal",
+   "wildlife"
+  ],
+  "en_def": "a wild animal with antlers that lives in forests",
+  "taboo": [
+   "animal",
+   "forest",
+   "antlers",
+   "hunt"
+  ],
+  "taboo_he": [
+   "חיה",
+   "יער",
+   "קרניים",
+   "ציד"
+  ]
+ },
+ {
+  "word": "defeat",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להביס",
+  "hebrew_definition": "פועל: לנצח יריב בתחרות או בקרב",
+  "sample_sentence": "The team managed to defeat their rivals in the final match.",
+  "synonyms": [
+   "beat",
+   "conquer",
+   "overcome",
+   "vanquish"
+  ],
+  "en_def": "to win against an opponent in a contest",
+  "taboo": [
+   "win",
+   "lose",
+   "game",
+   "enemy"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "להפסיד",
+   "משחק",
+   "אויב"
+  ]
+ },
+ {
+  "word": "defend",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להגן",
+  "hebrew_definition": "פועל: להגן על מישהו או משהו מפני סכנה",
+  "sample_sentence": "The lawyer will defend the client in court.",
+  "synonyms": [
+   "protect",
+   "guard",
+   "shield",
+   "support"
+  ],
+  "en_def": "to protect someone or something from attack or harm",
+  "taboo": [
+   "protect",
+   "attack",
+   "safe",
+   "help"
+  ],
+  "taboo_he": [
+   "להגן",
+   "לתקוף",
+   "בטוח",
+   "לעזור"
+  ]
+ },
+ {
+  "word": "defer",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לדחות",
+  "hebrew_definition": "פועל: לדחות משהו לזמן מאוחר יותר",
+  "sample_sentence": "They decided to defer the meeting until next month.",
+  "synonyms": [
+   "postpone",
+   "delay",
+   "put off",
+   "suspend"
+  ],
+  "en_def": "to put off or delay something until later",
+  "taboo": [
+   "later",
+   "wait",
+   "time",
+   "cancel"
+  ],
+  "taboo_he": [
+   "מאוחר",
+   "לחכות",
+   "זמן",
+   "לבטל"
+  ]
+ },
+ {
+  "word": "deficiency",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "חוסר",
+  "hebrew_definition": "שם עצם: מחסור במשהו נחוץ או ליקוי",
+  "sample_sentence": "The patient suffers from a vitamin deficiency.",
+  "synonyms": [
+   "lack",
+   "shortage",
+   "insufficiency",
+   "deficit"
+  ],
+  "en_def": "a lack or shortage of something needed",
+  "taboo": [
+   "lack",
+   "missing",
+   "not enough",
+   "shortage"
+  ],
+  "taboo_he": [
+   "חוסר",
+   "חסר",
+   "לא מספיק",
+   "מחסור"
+  ]
+ },
+ {
+  "word": "definite",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "ברור",
+  "hebrew_definition": "שם תואר: ברור ומוחלט ללא ספק",
+  "sample_sentence": "There is a definite improvement in her health.",
+  "synonyms": [
+   "certain",
+   "clear",
+   "sure",
+   "absolute"
+  ],
+  "en_def": "clearly true or fixed without doubt",
+  "taboo": [
+   "clear",
+   "sure",
+   "maybe",
+   "doubt"
+  ],
+  "taboo_he": [
+   "ברור",
+   "בטוח",
+   "אולי",
+   "ספק"
+  ]
+ },
+ {
+  "word": "deflate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרוקן",
+  "hebrew_definition": "פועל: לרוקן אוויר או להקטין ערך או גאווה",
+  "sample_sentence": "The balloon began to deflate slowly.",
+  "synonyms": [
+   "flatten",
+   "empty",
+   "reduce",
+   "humble"
+  ],
+  "en_def": "to let air out or reduce size or importance",
+  "taboo": [
+   "air",
+   "balloon",
+   "flat",
+   "shrink"
+  ],
+  "taboo_he": [
+   "אוויר",
+   "בלון",
+   "שטוח",
+   "להתכווץ"
+  ]
+ },
+ {
+  "word": "deform",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לעוות",
+  "hebrew_definition": "פועל: לשנות צורה באופן לא טבעי או מכוער",
+  "sample_sentence": "The heat can deform the plastic material.",
+  "synonyms": [
+   "distort",
+   "misshape",
+   "warp",
+   "disfigure"
+  ],
+  "en_def": "to change the natural shape of something",
+  "taboo": [
+   "shape",
+   "ugly",
+   "change",
+   "bend"
+  ],
+  "taboo_he": [
+   "צורה",
+   "מכוער",
+   "לשנות",
+   "לכופף"
+  ]
+ },
+ {
+  "word": "deformity",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "עיוות",
+  "hebrew_definition": "שם עצם: עיוות או מום בצורת הגוף",
+  "sample_sentence": "The accident left him with a permanent deformity.",
+  "synonyms": [
+   "distortion",
+   "malformation",
+   "abnormality",
+   "disfigurement"
+  ],
+  "en_def": "an abnormal or misshapen part of the body",
+  "taboo": [
+   "body",
+   "ugly",
+   "shape",
+   "birth"
+  ],
+  "taboo_he": [
+   "גוף",
+   "מכוער",
+   "צורה",
+   "לידה"
+  ]
+ },
+ {
+  "word": "degenerate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להתנוון",
+  "hebrew_definition": "פועל: להידרדר או לאבד איכות לאורך זמן",
+  "sample_sentence": "The discussion began to degenerate into an argument.",
+  "synonyms": [
+   "deteriorate",
+   "decline",
+   "worsen",
+   "decay"
+  ],
+  "en_def": "to become worse or lower in quality",
+  "taboo": [
+   "worse",
+   "bad",
+   "quality",
+   "down"
+  ],
+  "taboo_he": [
+   "גרוע",
+   "רע",
+   "איכות",
+   "למטה"
+  ]
+ },
+ {
+  "word": "delegate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להאציל",
+  "hebrew_definition": "פועל: להעביר סמכות או משימה לאדם אחר",
+  "sample_sentence": "The manager learned to delegate tasks to his team.",
+  "synonyms": [
+   "assign",
+   "entrust",
+   "transfer",
+   "hand over"
+  ],
+  "en_def": "to give authority or a task to someone else",
+  "taboo": [
+   "give",
+   "task",
+   "work",
+   "team"
+  ],
+  "taboo_he": [
+   "לתת",
+   "משימה",
+   "עבודה",
+   "צוות"
+  ]
+ },
+ {
+  "word": "deliberation",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "שיקול דעת",
+  "hebrew_definition": "שם עצם: תהליך של חשיבה ודיון זהיר לפני החלטה",
+  "sample_sentence": "After long deliberation, they chose the best option.",
+  "synonyms": [
+   "consideration",
+   "discussion",
+   "thought",
+   "reflection"
+  ],
+  "en_def": "careful thought and discussion before deciding",
+  "taboo": [
+   "think",
+   "decide",
+   "careful",
+   "talk"
+  ],
+  "taboo_he": [
+   "לחשוב",
+   "להחליט",
+   "זהיר",
+   "לדבר"
+  ]
+ },
+ {
+  "word": "delicate",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "עדין",
+  "hebrew_definition": "שם תואר: עדין, שביר או דורש טיפול זהיר",
+  "sample_sentence": "The delicate flowers need careful handling.",
+  "synonyms": [
+   "fragile",
+   "sensitive",
+   "fine",
+   "tender"
+  ],
+  "en_def": "easily damaged or requiring careful treatment",
+  "taboo": [
+   "break",
+   "soft",
+   "careful",
+   "weak"
+  ],
+  "taboo_he": [
+   "לשבור",
+   "רך",
+   "זהיר",
+   "חלש"
+  ]
+ },
+ {
+  "word": "delight",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "עונג",
+  "hebrew_definition": "שם עצם: תחושת שמחה או הנאה גדולה",
+  "sample_sentence": "The children watched the fireworks with delight.",
+  "synonyms": [
+   "joy",
+   "pleasure",
+   "happiness",
+   "enjoyment"
+  ],
+  "en_def": "great pleasure or joy",
+  "taboo": [
+   "happy",
+   "fun",
+   "smile",
+   "like"
+  ],
+  "taboo_he": [
+   "שמח",
+   "כיף",
+   "חיוך",
+   "לאהוב"
+  ]
+ },
+ {
+  "word": "delinquent",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "עבריין",
+  "hebrew_definition": "שם עצם: אדם, במיוחד צעיר, שעובר על החוק",
+  "sample_sentence": "The program aims to help juvenile delinquents reform.",
+  "synonyms": [
+   "offender",
+   "criminal",
+   "lawbreaker",
+   "miscreant"
+  ],
+  "en_def": "a person, often young, who commits crimes",
+  "taboo": [
+   "crime",
+   "young",
+   "bad",
+   "police"
+  ],
+  "taboo_he": [
+   "פשע",
+   "צעיר",
+   "רע",
+   "משטרה"
+  ]
+ },
+ {
+  "word": "delusion",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "אשליה",
+  "hebrew_definition": "שם עצם: אמונה שקרית או תפיסה מעוותת של המציאות",
+  "sample_sentence": "He lives under the delusion that he is famous.",
+  "synonyms": [
+   "illusion",
+   "misconception",
+   "fantasy",
+   "false belief"
+  ],
+  "en_def": "a false belief or idea that is not true",
+  "taboo": [
+   "false",
+   "believe",
+   "crazy",
+   "wrong"
+  ],
+  "taboo_he": [
+   "שקרי",
+   "להאמין",
+   "משוגע",
+   "שגוי"
+  ]
+ },
+ {
+  "word": "demean",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להשפיל",
+  "hebrew_definition": "פועל: להשפיל או להפחית את הכבוד של מישהו",
+  "sample_sentence": "His comments were meant to demean his colleagues.",
+  "synonyms": [
+   "belittle",
+   "humiliate",
+   "degrade",
+   "disrespect"
+  ],
+  "en_def": "to lower someone's dignity or respect",
+  "taboo": [
+   "insult",
+   "low",
+   "respect",
+   "bad"
+  ],
+  "taboo_he": [
+   "להעליב",
+   "נמוך",
+   "כבוד",
+   "רע"
+  ]
+ },
+ {
+  "word": "demented",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מטורף",
+  "hebrew_definition": "שם תואר: סובל משיגעון או דמנציה",
+  "sample_sentence": "The demented patient needed constant care.",
+  "synonyms": [
+   "insane",
+   "mad",
+   "crazy",
+   "deranged"
+  ],
+  "en_def": "mentally ill or irrational",
+  "taboo": [
+   "crazy",
+   "mind",
+   "sick",
+   "old"
+  ],
+  "taboo_he": [
+   "משוגע",
+   "מוח",
+   "חולה",
+   "זקן"
+  ]
+ },
+ {
+  "word": "demographic",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "דמוגרפי",
+  "hebrew_definition": "שם תואר: הקשור למאפייני אוכלוסייה כמו גיל או מוצא",
+  "sample_sentence": "The company studied the demographic trends of its customers.",
+  "synonyms": [
+   "population-related",
+   "statistical",
+   "social",
+   "census"
+  ],
+  "en_def": "relating to the characteristics of a population",
+  "taboo": [
+   "people",
+   "age",
+   "group",
+   "number"
+  ],
+  "taboo_he": [
+   "אנשים",
+   "גיל",
+   "קבוצה",
+   "מספר"
+  ]
+ },
+ {
+  "word": "denial",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "הכחשה",
+  "hebrew_definition": "שם עצם: סירוב להכיר באמת או באשמה",
+  "sample_sentence": "His denial of the facts surprised everyone.",
+  "synonyms": [
+   "refusal",
+   "rejection",
+   "disavowal",
+   "negation"
+  ],
+  "en_def": "the act of refusing to accept something as true",
+  "taboo": [
+   "no",
+   "refuse",
+   "truth",
+   "lie"
+  ],
+  "taboo_he": [
+   "לא",
+   "לסרב",
+   "אמת",
+   "שקר"
+  ]
+ },
+ {
+  "word": "denominator",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מכנה",
+  "hebrew_definition": "שם עצם: המספר התחתון בשבר",
+  "sample_sentence": "In the fraction 3/4, 4 is the denominator.",
+  "synonyms": [
+   "bottom number",
+   "divisor",
+   "base",
+   "fraction part"
+  ],
+  "en_def": "the bottom number in a fraction",
+  "taboo": [
+   "fraction",
+   "number",
+   "bottom",
+   "math"
+  ],
+  "taboo_he": [
+   "שבר",
+   "מספר",
+   "תחתון",
+   "מתמטיקה"
+  ]
+ },
+ {
+  "word": "densely",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "בצפיפות",
+  "hebrew_definition": "תואר הפועל: באופן צפוף או קרוב",
+  "sample_sentence": "The city is densely populated with tall buildings.",
+  "synonyms": [
+   "thickly",
+   "closely",
+   "compactly",
+   "heavily"
+  ],
+  "en_def": "in a way that is closely packed",
+  "taboo": [
+   "crowded",
+   "many",
+   "close",
+   "full"
+  ],
+  "taboo_he": [
+   "צפוף",
+   "הרבה",
+   "קרוב",
+   "מלא"
+  ]
+ },
+ {
+  "word": "dentist",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "רופא שיניים",
+  "hebrew_definition": "שם עצם: רופא המתמחה בטיפול בשיניים",
+  "sample_sentence": "I have an appointment with the dentist tomorrow.",
+  "synonyms": [
+   "tooth doctor",
+   "dental surgeon",
+   "orthodontist",
+   "oral specialist"
+  ],
+  "en_def": "a doctor who treats teeth and gums",
+  "taboo": [
+   "teeth",
+   "doctor",
+   "pain",
+   "clinic"
+  ],
+  "taboo_he": [
+   "שיניים",
+   "רופא",
+   "כאב",
+   "מרפאה"
+  ]
+ },
+ {
+  "word": "deny",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להכחיש",
+  "hebrew_definition": "פועל: לומר שמשהו אינו נכון או לסרב",
+  "sample_sentence": "She denied any involvement in the incident.",
+  "synonyms": [
+   "refuse",
+   "reject",
+   "contradict",
+   "disavow"
+  ],
+  "en_def": "to say that something is not true",
+  "taboo": [
+   "no",
+   "lie",
+   "truth",
+   "refuse"
+  ],
+  "taboo_he": [
+   "לא",
+   "שקר",
+   "אמת",
+   "לסרב"
+  ]
+ },
+ {
+  "word": "depart",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לעזוב",
+  "hebrew_definition": "פועל: לצאת או לעזוב מקום",
+  "sample_sentence": "The train will depart at exactly 9 a.m.",
+  "synonyms": [
+   "leave",
+   "exit",
+   "go",
+   "set off"
+  ],
+  "en_def": "to leave a place",
+  "taboo": [
+   "go",
+   "leave",
+   "station",
+   "time"
+  ],
+  "taboo_he": [
+   "ללכת",
+   "לעזוב",
+   "תחנה",
+   "זמן"
+  ]
+ },
+ {
+  "word": "depreciate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להפחית ערך",
+  "hebrew_definition": "פועל: לאבד ערך או להפחית את שווי משהו",
+  "sample_sentence": "Cars depreciate quickly after purchase.",
+  "synonyms": [
+   "devalue",
+   "lose value",
+   "decrease",
+   "diminish"
+  ],
+  "en_def": "to decrease in value over time",
+  "taboo": [
+   "value",
+   "money",
+   "less",
+   "old"
+  ],
+  "taboo_he": [
+   "ערך",
+   "כסף",
+   "פחות",
+   "ישן"
+  ]
+ },
+ {
+  "word": "derision",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "לעג",
+  "hebrew_definition": "שם עצם: לעג או זלזול פומבי",
+  "sample_sentence": "His idea was met with derision from the audience.",
+  "synonyms": [
+   "mockery",
+   "ridicule",
+   "scorn",
+   "contempt"
+  ],
+  "en_def": "contemptuous ridicule or mockery",
+  "taboo": [
+   "laugh",
+   "joke",
+   "stupid",
+   "make fun"
+  ],
+  "taboo_he": [
+   "לצחוק",
+   "בדיחה",
+   "טיפש",
+   "ללעוג"
+  ]
+ },
+ {
+  "word": "descend",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרדת",
+  "hebrew_definition": "פועל: לרדת כלפי מטה",
+  "sample_sentence": "The hikers began to descend the mountain before sunset.",
+  "synonyms": [
+   "go down",
+   "drop",
+   "fall",
+   "decline"
+  ],
+  "en_def": "to move or go downward",
+  "taboo": [
+   "down",
+   "mountain",
+   "fall",
+   "low"
+  ],
+  "taboo_he": [
+   "למטה",
+   "הר",
+   "ליפול",
+   "נמוך"
+  ]
+ },
+ {
+  "word": "deserve",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "מגיע",
+  "hebrew_definition": "פועל: להיות ראוי למשהו בזכות מעשים",
+  "sample_sentence": "She deserves the award for her hard work.",
+  "synonyms": [
+   "merit",
+   "earn",
+   "warrant",
+   "be worthy"
+  ],
+  "en_def": "to be worthy of something based on actions",
+  "taboo": [
+   "worth",
+   "get",
+   "work",
+   "right"
+  ],
+  "taboo_he": [
+   "ראוי",
+   "לקבל",
+   "עבודה",
+   "זכות"
+  ]
+ },
+ {
+  "word": "desirable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "רצוי",
+  "hebrew_definition": "שם תואר: רצוי או מושך",
+  "sample_sentence": "A good education is highly desirable for success.",
+  "synonyms": [
+   "attractive",
+   "appealing",
+   "wanted",
+   "preferable"
+  ],
+  "en_def": "worth having or wanting",
+  "taboo": [
+   "want",
+   "good",
+   "like",
+   "nice"
+  ],
+  "taboo_he": [
+   "לרצות",
+   "טוב",
+   "לאהוב",
+   "נחמד"
+  ]
+ },
+ {
+  "word": "desolate",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "שומם",
+  "hebrew_definition": "שם תואר: שומם, נטוש או עצוב מאוד",
+  "sample_sentence": "The desolate landscape had no trees or houses.",
+  "synonyms": [
+   "barren",
+   "deserted",
+   "bleak",
+   "abandoned"
+  ],
+  "en_def": "empty, abandoned, or lonely",
+  "taboo": [
+   "empty",
+   "alone",
+   "sad",
+   "desert"
+  ],
+  "taboo_he": [
+   "ריק",
+   "לבד",
+   "עצוב",
+   "מדבר"
+  ]
+ },
+ {
+  "word": "despair",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "ייאוש",
+  "hebrew_definition": "שם עצם: תחושת ייאוש או חוסר תקווה",
+  "sample_sentence": "She was filled with despair after the bad news.",
+  "synonyms": [
+   "hopelessness",
+   "despondency",
+   "misery",
+   "gloom"
+  ],
+  "en_def": "a feeling of complete hopelessness",
+  "taboo": [
+   "sad",
+   "hope",
+   "bad",
+   "cry"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "תקווה",
+   "רע",
+   "לבכות"
+  ]
+ },
+ {
+  "word": "desperate",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "נואש",
+  "hebrew_definition": "שם תואר: במצב של ייאוש או מוכן לכל דבר",
+  "sample_sentence": "He made a desperate attempt to save the child.",
+  "synonyms": [
+   "hopeless",
+   "frantic",
+   "urgent",
+   "reckless"
+  ],
+  "en_def": "feeling or showing despair and readiness for extreme action",
+  "taboo": [
+   "hopeless",
+   "try",
+   "bad",
+   "need"
+  ],
+  "taboo_he": [
+   "חסר תקווה",
+   "לנסות",
+   "רע",
+   "צריך"
+  ]
+ },
+ {
+  "word": "desperation",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "ייאוש",
+  "hebrew_definition": "שם עצם: מצב של ייאוש קיצוני",
+  "sample_sentence": "In desperation, she called for help.",
+  "synonyms": [
+   "hopelessness",
+   "despair",
+   "distress",
+   "anguish"
+  ],
+  "en_def": "a state of despair leading to extreme actions",
+  "taboo": [
+   "sad",
+   "help",
+   "bad",
+   "extreme"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "עזרה",
+   "רע",
+   "קיצוני"
+  ]
+ },
+ {
+  "word": "despise",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לבוז",
+  "hebrew_definition": "פועל: לבוז או לשנוא מאוד",
+  "sample_sentence": "He despises people who are dishonest.",
+  "synonyms": [
+   "hate",
+   "loathe",
+   "detest",
+   "scorn"
+  ],
+  "en_def": "to feel strong dislike or contempt for",
+  "taboo": [
+   "hate",
+   "dislike",
+   "bad",
+   "angry"
+  ],
+  "taboo_he": [
+   "לשנוא",
+   "לא לאהוב",
+   "רע",
+   "כועס"
+  ]
+ },
+ {
+  "word": "dessert",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "קינוח",
+  "hebrew_definition": "שם עצם: מנה מתוקה בסוף ארוחה",
+  "sample_sentence": "We had chocolate cake for dessert.",
+  "synonyms": [
+   "sweet",
+   "pudding",
+   "afters",
+   "treat"
+  ],
+  "en_def": "a sweet course eaten at the end of a meal",
+  "taboo": [
+   "sweet",
+   "cake",
+   "meal",
+   "end"
+  ],
+  "taboo_he": [
+   "מתוק",
+   "עוגה",
+   "ארוחה",
+   "סוף"
+  ]
+ },
+ {
+  "word": "destiny",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "גורל",
+  "hebrew_definition": "שם עצם: הגורל או העתיד שנקבע מראש",
+  "sample_sentence": "She believed it was her destiny to become a doctor.",
+  "synonyms": [
+   "fate",
+   "fortune",
+   "future",
+   "lot"
+  ],
+  "en_def": "the events that will necessarily happen to a person",
+  "taboo": [
+   "future",
+   "fate",
+   "happen",
+   "life"
+  ],
+  "taboo_he": [
+   "עתיד",
+   "גורל",
+   "לקרות",
+   "חיים"
+  ]
+ },
+ {
+  "word": "destructive",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "הרסני",
+  "hebrew_definition": "שם תואר: גורם להרס או נזק גדול",
+  "sample_sentence": "The destructive storm damaged many homes.",
+  "synonyms": [
+   "damaging",
+   "harmful",
+   "ruinous",
+   "devastating"
+  ],
+  "en_def": "causing great damage or destruction",
+  "taboo": [
+   "damage",
+   "break",
+   "bad",
+   "destroy"
+  ],
+  "taboo_he": [
+   "נזק",
+   "לשבור",
+   "רע",
+   "להרוס"
+  ]
+ },
+ {
+  "word": "detach",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לנתק",
+  "hebrew_definition": "פועל: לנתק או להפריד ממשהו",
+  "sample_sentence": "Please detach the form and send it back.",
+  "synonyms": [
+   "separate",
+   "disconnect",
+   "remove",
+   "unfasten"
+  ],
+  "en_def": "to separate or disconnect something",
+  "taboo": [
+   "separate",
+   "cut",
+   "off",
+   "remove"
+  ],
+  "taboo_he": [
+   "להפריד",
+   "לחתוך",
+   "כבוי",
+   "להסיר"
+  ]
+ },
+ {
+  "word": "detect",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לגלות",
+  "hebrew_definition": "פועל: לגלות או לזהות משהו קשה לראות",
+  "sample_sentence": "The sensor can detect even small amounts of smoke.",
+  "synonyms": [
+   "discover",
+   "find",
+   "notice",
+   "identify"
+  ],
+  "en_def": "to discover or notice something that is not obvious",
+  "taboo": [
+   "find",
+   "see",
+   "hidden",
+   "search"
+  ],
+  "taboo_he": [
+   "למצוא",
+   "לראות",
+   "מוסתר",
+   "לחפש"
+  ]
+ },
+ {
+  "word": "deteriorate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להידרדר",
+  "hebrew_definition": "פועל: להחמיר או לאבד איכות",
+  "sample_sentence": "His health began to deteriorate after the illness.",
+  "synonyms": [
+   "worsen",
+   "decline",
+   "degenerate",
+   "decay"
+  ],
+  "en_def": "to become progressively worse",
+  "taboo": [
+   "worse",
+   "bad",
+   "down",
+   "health"
+  ],
+  "taboo_he": [
+   "גרוע",
+   "רע",
+   "למטה",
+   "בריאות"
+  ]
+ },
+ {
+  "word": "detract",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לגרוע",
+  "hebrew_definition": "פועל: לגרוע או להפחית מערך או מיופי",
+  "sample_sentence": "The noise did not detract from the beauty of the place.",
+  "synonyms": [
+   "diminish",
+   "lessen",
+   "reduce",
+   "take away"
+  ],
+  "en_def": "to reduce the value or quality of something",
+  "taboo": [
+   "less",
+   "value",
+   "bad",
+   "remove"
+  ],
+  "taboo_he": [
+   "פחות",
+   "ערך",
+   "רע",
+   "להסיר"
+  ]
+ },
+ {
+  "word": "devastate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להרוס",
+  "hebrew_definition": "פועל: להרוס לחלוטין או לגרום לנזק גדול",
+  "sample_sentence": "The earthquake devastated the entire city.",
+  "synonyms": [
+   "destroy",
+   "ruin",
+   "wreck",
+   "ravage"
+  ],
+  "en_def": "to destroy or damage severely",
+  "taboo": [
+   "destroy",
+   "damage",
+   "bad",
+   "city"
+  ],
+  "taboo_he": [
+   "להרוס",
+   "נזק",
+   "רע",
+   "עיר"
+  ]
+ },
+ {
+  "word": "deviant",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "סוטה",
+  "hebrew_definition": "שם תואר: סוטה מהנורמה או מהמקובל",
+  "sample_sentence": "His deviant behavior worried his parents.",
+  "synonyms": [
+   "abnormal",
+   "unconventional",
+   "perverse",
+   "atypical"
+  ],
+  "en_def": "differing from the accepted norm",
+  "taboo": [
+   "normal",
+   "strange",
+   "bad",
+   "different"
+  ],
+  "taboo_he": [
+   "נורמלי",
+   "מוזר",
+   "רע",
+   "שונה"
+  ]
+ },
+ {
+  "word": "devise",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להמציא",
+  "hebrew_definition": "פועל: להמציא או לתכנן משהו חדש",
+  "sample_sentence": "They devised a plan to solve the problem.",
+  "synonyms": [
+   "invent",
+   "create",
+   "plan",
+   "design"
+  ],
+  "en_def": "to invent or carefully plan something",
+  "taboo": [
+   "plan",
+   "make",
+   "new",
+   "idea"
+  ],
+  "taboo_he": [
+   "תכנית",
+   "לעשות",
+   "חדש",
+   "רעיון"
+  ]
+ },
+ {
+  "word": "devoid",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "חסר",
+  "hebrew_definition": "שם תואר: חסר לחלוטין במשהו",
+  "sample_sentence": "The room was devoid of any furniture.",
+  "synonyms": [
+   "lacking",
+   "empty",
+   "without",
+   "bereft"
+  ],
+  "en_def": "completely without or lacking something",
+  "taboo": [
+   "empty",
+   "without",
+   "nothing",
+   "lack"
+  ],
+  "taboo_he": [
+   "ריק",
+   "בלי",
+   "כלום",
+   "חוסר"
+  ]
+ },
+ {
+  "word": "devote",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להקדיש",
+  "hebrew_definition": "פועל: להקדיש זמן או אנרגיה למטרה",
+  "sample_sentence": "He decided to devote more time to his family.",
+  "synonyms": [
+   "dedicate",
+   "commit",
+   "give",
+   "apply"
+  ],
+  "en_def": "to give time or effort to a purpose",
+  "taboo": [
+   "time",
+   "give",
+   "family",
+   "work"
+  ],
+  "taboo_he": [
+   "זמן",
+   "לתת",
+   "משפחה",
+   "עבודה"
+  ]
+ },
+ {
+  "word": "diagnose",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לאבחן",
+  "hebrew_definition": "פועל: לזהות מחלה או בעיה על סמך בדיקה",
+  "sample_sentence": "The doctor was able to diagnose the illness quickly.",
+  "synonyms": [
+   "identify",
+   "determine",
+   "detect",
+   "recognize"
+  ],
+  "en_def": "to identify a disease or problem by examination",
+  "taboo": [
+   "doctor",
+   "sick",
+   "find",
+   "test"
+  ],
+  "taboo_he": [
+   "רופא",
+   "חולה",
+   "למצוא",
+   "בדיקה"
+  ]
+ },
+ {
+  "word": "diagram",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "תרשים",
+  "hebrew_definition": "שם עצם: ציור או תרשים שמסביר משהו",
+  "sample_sentence": "The diagram shows how the machine works.",
+  "synonyms": [
+   "chart",
+   "drawing",
+   "illustration",
+   "sketch"
+  ],
+  "en_def": "a drawing that explains or shows something",
+  "taboo": [
+   "draw",
+   "picture",
+   "explain",
+   "show"
+  ],
+  "taboo_he": [
+   "לצייר",
+   "תמונה",
+   "להסביר",
+   "להראות"
+  ]
+ },
+ {
+  "word": "dialect",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "ניב",
+  "hebrew_definition": "שם עצם: צורה מקומית של שפה",
+  "sample_sentence": "She speaks with a strong regional dialect.",
+  "synonyms": [
+   "accent",
+   "vernacular",
+   "patois",
+   "local language"
+  ],
+  "en_def": "a form of a language spoken in a particular area",
+  "taboo": [
+   "language",
+   "speak",
+   "area",
+   "different"
+  ],
+  "taboo_he": [
+   "שפה",
+   "לדבר",
+   "אזור",
+   "שונה"
+  ]
+ },
+ {
+  "word": "dictate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להכתיב",
+  "hebrew_definition": "פועל: להכתיב או לצוות על מישהו מה לעשות",
+  "sample_sentence": "The manager likes to dictate every detail of the work.",
+  "synonyms": [
+   "order",
+   "command",
+   "prescribe",
+   "impose"
+  ],
+  "en_def": "to give orders or control something completely",
+  "taboo": [
+   "order",
+   "tell",
+   "control",
+   "boss"
+  ],
+  "taboo_he": [
+   "לצוות",
+   "לומר",
+   "לשלוט",
+   "בוס"
+  ]
+ },
+ {
+  "word": "dictator",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "דיקטטור",
+  "hebrew_definition": "שם עצם: שליט יחיד עם כוח מוחלט",
+  "sample_sentence": "The country suffered under the rule of a cruel dictator.",
+  "synonyms": [
+   "tyrant",
+   "autocrat",
+   "despot",
+   "ruler"
+  ],
+  "en_def": "a ruler with absolute power",
+  "taboo": [
+   "power",
+   "ruler",
+   "country",
+   "cruel"
+  ],
+  "taboo_he": [
+   "כוח",
+   "שליט",
+   "מדינה",
+   "אכזר"
+  ]
+ },
+ {
+  "word": "differentiate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להבדיל",
+  "hebrew_definition": "פועל: להבחין בין דברים שונים",
+  "sample_sentence": "It is hard to differentiate between the twins.",
+  "synonyms": [
+   "distinguish",
+   "separate",
+   "tell apart",
+   "discriminate"
+  ],
+  "en_def": "to recognize or show the difference between things",
+  "taboo": [
+   "different",
+   "same",
+   "see",
+   "compare"
+  ],
+  "taboo_he": [
+   "שונה",
+   "אותו",
+   "לראות",
+   "להשוות"
+  ]
+ },
+ {
+  "word": "dilemma",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "דילמה",
+  "hebrew_definition": "שם עצם: מצב של בחירה קשה בין שתי אפשרויות",
+  "sample_sentence": "She faced a dilemma about which job to accept.",
+  "synonyms": [
+   "problem",
+   "predicament",
+   "quandary",
+   "choice"
+  ],
+  "en_def": "a situation requiring a difficult choice",
+  "taboo": [
+   "choice",
+   "hard",
+   "problem",
+   "decide"
+  ],
+  "taboo_he": [
+   "בחירה",
+   "קשה",
+   "בעיה",
+   "להחליט"
+  ]
+ },
+ {
+  "word": "dim",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "עמום",
+  "hebrew_definition": "שם תואר: לא בהיר או חשוך חלקית",
+  "sample_sentence": "The room was dim because of the low light.",
+  "synonyms": [
+   "dark",
+   "faint",
+   "gloomy",
+   "dull"
+  ],
+  "en_def": "not bright or clearly lit",
+  "taboo": [
+   "dark",
+   "light",
+   "see",
+   "night"
+  ],
+  "taboo_he": [
+   "כהה",
+   "אור",
+   "לראות",
+   "לילה"
+  ]
+ },
+ {
+  "word": "disadvantage",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "חיסרון",
+  "hebrew_definition": "שם עצם: דבר שמקשה או פחות טוב",
+  "sample_sentence": "One disadvantage of the plan is its high cost.",
+  "synonyms": [
+   "drawback",
+   "downside",
+   "weakness",
+   "liability"
+  ],
+  "en_def": "something that makes a situation less favorable",
+  "taboo": [
+   "bad",
+   "problem",
+   "minus",
+   "hard"
+  ],
+  "taboo_he": [
+   "רע",
+   "בעיה",
+   "מינוס",
+   "קשה"
+  ]
+ },
+ {
+  "word": "disagreement",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "אי הסכמה",
+  "hebrew_definition": "שם עצם: חוסר הסכמה בין אנשים",
+  "sample_sentence": "There was a disagreement about the best approach.",
+  "synonyms": [
+   "argument",
+   "dispute",
+   "conflict",
+   "difference"
+  ],
+  "en_def": "a situation where people have different opinions",
+  "taboo": [
+   "argue",
+   "fight",
+   "no",
+   "opinion"
+  ],
+  "taboo_he": [
+   "להתווכח",
+   "להילחם",
+   "לא",
+   "דעה"
+  ]
+ },
+ {
+  "word": "disappoint",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לאכזב",
+  "hebrew_definition": "פועל: לגרום לאכזבה או תסכול",
+  "sample_sentence": "I didn't want to disappoint my parents.",
+  "synonyms": [
+   "let down",
+   "fail",
+   "frustrate",
+   "sadden"
+  ],
+  "en_def": "to fail to meet someone's expectations",
+  "taboo": [
+   "sad",
+   "hope",
+   "fail",
+   "expect"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "תקווה",
+   "להיכשל",
+   "לצפות"
+  ]
+ },
+ {
+  "word": "disapproving",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לא מסכים",
+  "hebrew_definition": "שם תואר: מביע אי הסכמה או ביקורת",
+  "sample_sentence": "She gave him a disapproving look.",
+  "synonyms": [
+   "critical",
+   "displeased",
+   "negative",
+   "unfavorable"
+  ],
+  "en_def": "showing that one does not approve",
+  "taboo": [
+   "no",
+   "bad",
+   "look",
+   "agree"
+  ],
+  "taboo_he": [
+   "לא",
+   "רע",
+   "מבט",
+   "להסכים"
+  ]
+ },
+ {
+  "word": "disciple",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תלמיד",
+  "hebrew_definition": "שם עצם: תלמיד או חסיד של מורה או רעיון",
+  "sample_sentence": "He was a loyal disciple of the famous teacher.",
+  "synonyms": [
+   "follower",
+   "student",
+   "adherent",
+   "pupil"
+  ],
+  "en_def": "a follower or student of a teacher or belief",
+  "taboo": [
+   "student",
+   "follow",
+   "teacher",
+   "learn"
+  ],
+  "taboo_he": [
+   "תלמיד",
+   "לעקוב",
+   "מורה",
+   "ללמוד"
+  ]
+ },
+ {
+  "word": "discipline",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "משמעת",
+  "hebrew_definition": "שם עצם: משמעת או שליטה עצמית",
+  "sample_sentence": "The coach demanded strict discipline from the players.",
+  "synonyms": [
+   "control",
+   "order",
+   "training",
+   "self-control"
+  ],
+  "en_def": "the practice of training people to obey rules",
+  "taboo": [
+   "rules",
+   "obey",
+   "strict",
+   "control"
+  ],
+  "taboo_he": [
+   "כללים",
+   "לציית",
+   "קפדני",
+   "שליטה"
+  ]
+ },
+ {
+  "word": "disclose",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לחשוף",
+  "hebrew_definition": "פועל: לחשוף או לגלות מידע סודי",
+  "sample_sentence": "The company refused to disclose its financial details.",
+  "synonyms": [
+   "reveal",
+   "divulge",
+   "expose",
+   "tell"
+  ],
+  "en_def": "to make secret information known",
+  "taboo": [
+   "secret",
+   "tell",
+   "show",
+   "hide"
+  ],
+  "taboo_he": [
+   "סוד",
+   "לומר",
+   "להראות",
+   "להסתיר"
+  ]
+ },
+ {
+  "word": "discontent",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "אי שביעות רצון",
+  "hebrew_definition": "שם עצם: תחושת אי שביעות רצון או תסכול",
+  "sample_sentence": "There was growing discontent among the workers.",
+  "synonyms": [
+   "dissatisfaction",
+   "unhappiness",
+   "displeasure",
+   "restlessness"
+  ],
+  "en_def": "a feeling of dissatisfaction",
+  "taboo": [
+   "unhappy",
+   "bad",
+   "complaint",
+   "not happy"
+  ],
+  "taboo_he": [
+   "לא מאושר",
+   "רע",
+   "תלונה",
+   "לא שמח"
+  ]
+ },
+ {
+  "word": "discord",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מחלוקת",
+  "hebrew_definition": "שם עצם: חוסר הסכמה או מריבה",
+  "sample_sentence": "The discord between the two groups led to a fight.",
+  "synonyms": [
+   "disagreement",
+   "conflict",
+   "strife",
+   "disharmony"
+  ],
+  "en_def": "disagreement or lack of harmony",
+  "taboo": [
+   "fight",
+   "argue",
+   "peace",
+   "together"
+  ],
+  "taboo_he": [
+   "להילחם",
+   "להתווכח",
+   "שלום",
+   "ביחד"
+  ]
+ },
+ {
+  "word": "discourage",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לייאש",
+  "hebrew_definition": "פועל: להרתיע או לגרום למישהו לאבד מוטיבציה",
+  "sample_sentence": "Don't let the failure discourage you.",
+  "synonyms": [
+   "deter",
+   "dishearten",
+   "demotivate",
+   "dissuade"
+  ],
+  "en_def": "to make someone less confident or willing",
+  "taboo": [
+   "stop",
+   "sad",
+   "no",
+   "try"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "עצוב",
+   "לא",
+   "לנסות"
+  ]
+ },
+ {
+  "word": "discriminate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להפלות",
+  "hebrew_definition": "פועל: להתייחס באפליה על בסיס הבדלים",
+  "sample_sentence": "It is illegal to discriminate based on race.",
+  "synonyms": [
+   "differentiate",
+   "distinguish",
+   "prejudice",
+   "bias"
+  ],
+  "en_def": "to treat people unfairly based on differences",
+  "taboo": [
+   "unfair",
+   "race",
+   "treat",
+   "different"
+  ],
+  "taboo_he": [
+   "לא הוגן",
+   "גזע",
+   "להתייחס",
+   "שונה"
+  ]
+ },
+ {
+  "word": "disdain",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "בוז",
+  "hebrew_definition": "שם עצם: תחושת בוז או זלזול",
+  "sample_sentence": "She looked at him with disdain.",
+  "synonyms": [
+   "contempt",
+   "scorn",
+   "disrespect",
+   "derision"
+  ],
+  "en_def": "a feeling of contempt or lack of respect",
+  "taboo": [
+   "hate",
+   "look",
+   "bad",
+   "respect"
+  ],
+  "taboo_he": [
+   "לשנוא",
+   "מבט",
+   "רע",
+   "כבוד"
+  ]
+ },
+ {
+  "word": "disgrace",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "חרפה",
+  "hebrew_definition": "שם עצם: מצב של חרפה או בושה גדולה",
+  "sample_sentence": "The scandal brought disgrace to the family.",
+  "synonyms": [
+   "shame",
+   "humiliation",
+   "dishonor",
+   "discredit"
+  ],
+  "en_def": "a state of shame or loss of respect",
+  "taboo": [
+   "shame",
+   "bad",
+   "family",
+   "scandal"
+  ],
+  "taboo_he": [
+   "בושה",
+   "רע",
+   "משפחה",
+   "שערורייה"
+  ]
+ },
+ {
+  "word": "disguise",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להסוות",
+  "hebrew_definition": "פועל: להסתיר זהות או מראה אמיתי",
+  "sample_sentence": "He used a costume to disguise himself at the party.",
+  "synonyms": [
+   "conceal",
+   "hide",
+   "mask",
+   "camouflage"
+  ],
+  "en_def": "to hide the true appearance or identity",
+  "taboo": [
+   "hide",
+   "costume",
+   "look",
+   "secret"
+  ],
+  "taboo_he": [
+   "להסתיר",
+   "תחפושת",
+   "מראה",
+   "סוד"
+  ]
+ },
+ {
+  "word": "disgust",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "גועל",
+  "hebrew_definition": "שם עצם: תחושת גועל או סלידה",
+  "sample_sentence": "The smell filled her with disgust.",
+  "synonyms": [
+   "revulsion",
+   "repulsion",
+   "loathing",
+   "aversion"
+  ],
+  "en_def": "a strong feeling of dislike or nausea",
+  "taboo": [
+   "bad",
+   "smell",
+   "hate",
+   "sick"
+  ],
+  "taboo_he": [
+   "רע",
+   "ריח",
+   "לשנוא",
+   "חולה"
+  ]
+ },
+ {
+  "word": "disinfection",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "חיטוי",
+  "hebrew_definition": "שם עצם: תהליך של הריגת חיידקים ומניעת זיהום",
+  "sample_sentence": "Proper disinfection is important in hospitals.",
+  "synonyms": [
+   "sterilization",
+   "cleaning",
+   "sanitization",
+   "decontamination"
+  ],
+  "en_def": "the process of cleaning to destroy germs",
+  "taboo": [
+   "clean",
+   "germs",
+   "hospital",
+   "kill"
+  ],
+  "taboo_he": [
+   "לנקות",
+   "חיידקים",
+   "בית חולים",
+   "להרוג"
+  ]
+ },
+ {
+  "word": "dislocate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לנקע",
+  "hebrew_definition": "פועל: להזיז עצם ממקומה או לנקע",
+  "sample_sentence": "He dislocated his shoulder during the game.",
+  "synonyms": [
+   "displace",
+   "dislodge",
+   "sprain",
+   "put out"
+  ],
+  "en_def": "to force a bone out of its normal position",
+  "taboo": [
+   "bone",
+   "shoulder",
+   "pain",
+   "move"
+  ],
+  "taboo_he": [
+   "עצם",
+   "כתף",
+   "כאב",
+   "להזיז"
+  ]
+ },
+ {
+  "word": "disloyal",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לא נאמן",
+  "hebrew_definition": "שם תואר: לא נאמן או בוגד",
+  "sample_sentence": "It is wrong to be disloyal to your friends.",
+  "synonyms": [
+   "unfaithful",
+   "treacherous",
+   "untrue",
+   "betraying"
+  ],
+  "en_def": "not loyal or faithful",
+  "taboo": [
+   "loyal",
+   "friend",
+   "betray",
+   "true"
+  ],
+  "taboo_he": [
+   "נאמן",
+   "חבר",
+   "לבגוד",
+   "אמיתי"
+  ]
+ },
+ {
+  "word": "dismiss",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לפטור",
+  "hebrew_definition": "פועל: לפטר או לבטל כלא חשוב",
+  "sample_sentence": "The teacher dismissed the class early.",
+  "synonyms": [
+   "reject",
+   "fire",
+   "ignore",
+   "discharge"
+  ],
+  "en_def": "to send away or treat as unimportant",
+  "taboo": [
+   "send",
+   "away",
+   "job",
+   "no"
+  ],
+  "taboo_he": [
+   "לשלוח",
+   "החוצה",
+   "עבודה",
+   "לא"
+  ]
+ },
+ {
+  "word": "disobey",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לא לציית",
+  "hebrew_definition": "פועל: לא לציית להוראה או לכלל",
+  "sample_sentence": "Children should not disobey their parents.",
+  "synonyms": [
+   "defy",
+   "rebel",
+   "ignore",
+   "violate"
+  ],
+  "en_def": "to refuse to follow an order or rule",
+  "taboo": [
+   "no",
+   "rules",
+   "listen",
+   "bad"
+  ],
+  "taboo_he": [
+   "לא",
+   "כללים",
+   "להקשיב",
+   "רע"
+  ]
+ },
+ {
+  "word": "disorder",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "אי סדר",
+  "hebrew_definition": "שם עצם: חוסר סדר או מחלה",
+  "sample_sentence": "The room was in complete disorder after the party.",
+  "synonyms": [
+   "chaos",
+   "mess",
+   "confusion",
+   "illness"
+  ],
+  "en_def": "a lack of order or a medical condition",
+  "taboo": [
+   "mess",
+   "clean",
+   "bad",
+   "sick"
+  ],
+  "taboo_he": [
+   "בלגן",
+   "לנקות",
+   "רע",
+   "חולה"
+  ]
+ },
+ {
+  "word": "disparage",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לזלזל",
+  "hebrew_definition": "פועל: לזלזל או להמעיט בערך של מישהו",
+  "sample_sentence": "It is unfair to disparage his achievements.",
+  "synonyms": [
+   "belittle",
+   "criticize",
+   "demean",
+   "undervalue"
+  ],
+  "en_def": "to speak of someone or something in a way that shows low opinion",
+  "taboo": [
+   "bad",
+   "say",
+   "low",
+   "criticize"
+  ],
+  "taboo_he": [
+   "רע",
+   "לומר",
+   "נמוך",
+   "לבקר"
+  ]
+ },
+ {
+  "word": "disparagement",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "זלזול",
+  "hebrew_definition": "שם עצם: אקט של זלזול או ביקורת משפילה",
+  "sample_sentence": "His speech was full of disparagement of his rivals.",
+  "synonyms": [
+   "belittlement",
+   "denigration",
+   "criticism",
+   "scorn"
+  ],
+  "en_def": "the act of speaking critically or disrespectfully",
+  "taboo": [
+   "bad",
+   "words",
+   "criticize",
+   "low"
+  ],
+  "taboo_he": [
+   "רע",
+   "מילים",
+   "לבקר",
+   "נמוך"
+  ]
+ },
+ {
+  "word": "dispatch",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לשלוח",
+  "hebrew_definition": "פועל: לשלוח במהירות או לטפל במהירות",
+  "sample_sentence": "They will dispatch a team to the site immediately.",
+  "synonyms": [
+   "send",
+   "ship",
+   "forward",
+   "transmit"
+  ],
+  "en_def": "to send someone or something quickly",
+  "taboo": [
+   "send",
+   "fast",
+   "team",
+   "go"
+  ],
+  "taboo_he": [
+   "לשלוח",
+   "מהר",
+   "צוות",
+   "ללכת"
+  ]
+ },
+ {
+  "word": "displacement",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "עקירה",
+  "hebrew_definition": "שם עצם: תזוזה ממקום או עקירה של אנשים",
+  "sample_sentence": "The war caused the displacement of thousands of people.",
+  "synonyms": [
+   "relocation",
+   "movement",
+   "shift",
+   "removal"
+  ],
+  "en_def": "the forced movement of people from their homes",
+  "taboo": [
+   "move",
+   "people",
+   "war",
+   "home"
+  ],
+  "taboo_he": [
+   "לזוז",
+   "אנשים",
+   "מלחמה",
+   "בית"
+  ]
+ },
+ {
+  "word": "disposable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "חד פעמי",
+  "hebrew_definition": "שם תואר: מיועד לשימוש חד פעמי ואז לזריקה",
+  "sample_sentence": "Use disposable gloves for the medical procedure.",
+  "synonyms": [
+   "throwaway",
+   "single-use",
+   "expendable",
+   "temporary"
+  ],
+  "en_def": "intended to be used once and then thrown away",
+  "taboo": [
+   "once",
+   "throw",
+   "use",
+   "plastic"
+  ],
+  "taboo_he": [
+   "פעם",
+   "לזרוק",
+   "שימוש",
+   "פלסטיק"
+  ]
+ },
+ {
+  "word": "dispose",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להיפטר",
+  "hebrew_definition": "פועל: להיפטר או לזרוק משהו",
+  "sample_sentence": "Please dispose of the waste properly.",
+  "synonyms": [
+   "discard",
+   "get rid of",
+   "throw away",
+   "eliminate"
+  ],
+  "en_def": "to get rid of something",
+  "taboo": [
+   "throw",
+   "waste",
+   "away",
+   "trash"
+  ],
+  "taboo_he": [
+   "לזרוק",
+   "פסולת",
+   "החוצה",
+   "אשפה"
+  ]
+ },
+ {
+  "word": "disprove",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להפריך",
+  "hebrew_definition": "פועל: להוכיח שמשהו אינו נכון",
+  "sample_sentence": "The scientist worked to disprove the old theory.",
+  "synonyms": [
+   "refute",
+   "discredit",
+   "invalidate",
+   "contradict"
+  ],
+  "en_def": "to prove that something is false",
+  "taboo": [
+   "false",
+   "prove",
+   "wrong",
+   "theory"
+  ],
+  "taboo_he": [
+   "שקרי",
+   "להוכיח",
+   "שגוי",
+   "תיאוריה"
+  ]
+ },
+ {
+  "word": "disregard",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להתעלם",
+  "hebrew_definition": "פועל: להתעלם או לא להתייחס למשהו",
+  "sample_sentence": "He chose to disregard the warning signs.",
+  "synonyms": [
+   "ignore",
+   "neglect",
+   "overlook",
+   "dismiss"
+  ],
+  "en_def": "to pay no attention to something",
+  "taboo": [
+   "ignore",
+   "no",
+   "see",
+   "warning"
+  ],
+  "taboo_he": [
+   "להתעלם",
+   "לא",
+   "לראות",
+   "אזהרה"
+  ]
+ },
+ {
+  "word": "disrupt",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להפריע",
+  "hebrew_definition": "פועל: להפריע או לשבש תהליך",
+  "sample_sentence": "The loud noise disrupted the meeting.",
+  "synonyms": [
+   "interrupt",
+   "disturb",
+   "interfere",
+   "upset"
+  ],
+  "en_def": "to interrupt or cause disorder in something",
+  "taboo": [
+   "stop",
+   "noise",
+   "meeting",
+   "break"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "רעש",
+   "פגישה",
+   "לשבור"
+  ]
+ },
+ {
+  "word": "dissect",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לנתח",
+  "hebrew_definition": "פועל: לחתוך ולנתח גוף או לבחון בפירוט",
+  "sample_sentence": "Students learn to dissect frogs in biology class.",
+  "synonyms": [
+   "cut up",
+   "analyze",
+   "examine",
+   "dissect"
+  ],
+  "en_def": "to cut something apart for study or analysis",
+  "taboo": [
+   "cut",
+   "body",
+   "study",
+   "biology"
+  ],
+  "taboo_he": [
+   "לחתוך",
+   "גוף",
+   "ללמוד",
+   "ביולוגיה"
+  ]
+ },
+ {
+  "word": "dissection",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "ניתוח",
+  "hebrew_definition": "שם עצם: פעולת החיתוך והניתוח של גוף",
+  "sample_sentence": "The dissection of the specimen took several hours.",
+  "synonyms": [
+   "analysis",
+   "cutting",
+   "examination",
+   "autopsy"
+  ],
+  "en_def": "the act of cutting something apart for examination",
+  "taboo": [
+   "cut",
+   "body",
+   "study",
+   "science"
+  ],
+  "taboo_he": [
+   "לחתוך",
+   "גוף",
+   "ללמוד",
+   "מדע"
+  ]
+ },
+ {
+  "word": "dissent",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מחלוקת",
+  "hebrew_definition": "שם עצם: אי הסכמה או התנגדות לדעה הרווחת",
+  "sample_sentence": "There was strong dissent among the members of the group.",
+  "synonyms": [
+   "disagreement",
+   "opposition",
+   "protest",
+   "discord"
+  ],
+  "en_def": "disagreement with an official or popular opinion",
+  "taboo": [
+   "disagree",
+   "no",
+   "group",
+   "opinion"
+  ],
+  "taboo_he": [
+   "לא להסכים",
+   "לא",
+   "קבוצה",
+   "דעה"
+  ]
+ },
+ {
+  "word": "dissolve",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להמיס",
+  "hebrew_definition": "פועל: להמיס בנוזל או לסיים ארגון",
+  "sample_sentence": "Sugar will dissolve in hot water.",
+  "synonyms": [
+   "melt",
+   "disintegrate",
+   "liquefy",
+   "end"
+  ],
+  "en_def": "to become liquid or to officially end something",
+  "taboo": [
+   "water",
+   "melt",
+   "sugar",
+   "end"
+  ],
+  "taboo_he": [
+   "מים",
+   "להמיס",
+   "סוכר",
+   "לסיים"
+  ]
+ },
+ {
+  "word": "distance",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "מרחק",
+  "hebrew_definition": "שם עצם: המרחק בין שני מקומות",
+  "sample_sentence": "The distance between the two cities is 200 kilometers.",
+  "synonyms": [
+   "space",
+   "gap",
+   "length",
+   "range"
+  ],
+  "en_def": "the amount of space between two things",
+  "taboo": [
+   "far",
+   "between",
+   "place",
+   "measure"
+  ],
+  "taboo_he": [
+   "רחוק",
+   "בין",
+   "מקום",
+   "למדוד"
+  ]
+ }
+]
