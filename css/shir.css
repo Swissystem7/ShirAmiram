@@ -1765,3 +1765,122 @@
 		top: 256px;
 	}
 }
+
+/* ——— Tab heroes: the three non-game tabs speak the games' language ———
+   Generated-gradient band (sun + stripes, like src/cover_art.js), a vinyl
+   disc peeking from the edge, ink #0B110C on the green family, accent
+   #78B685. Dashboard's profile header (.me) wears the same band. */
+.tab-hero {
+	position: relative;
+	overflow: hidden;
+	border-radius: 20px;
+	padding: 18px;
+	padding-inline-end: 84px;
+	margin-bottom: 14px;
+	color: #0b110c;
+	background:
+		radial-gradient(circle at 84% 18%, rgba(255, 244, 214, 0.85) 0 30px, rgba(255, 244, 214, 0) 58px),
+		repeating-linear-gradient(0deg, rgba(11, 17, 12, 0.13) 0 7px, transparent 7px 15px) bottom / 100% 32% no-repeat,
+		linear-gradient(155deg, hsl(140, 42%, 60%), hsl(152, 48%, 33%));
+}
+.tab-hero > * { position: relative; z-index: 1; }
+.practice-hero {
+	background:
+		radial-gradient(circle at 84% 18%, rgba(255, 244, 214, 0.85) 0 30px, rgba(255, 244, 214, 0) 58px),
+		repeating-linear-gradient(0deg, rgba(11, 17, 12, 0.13) 0 7px, transparent 7px 15px) bottom / 100% 32% no-repeat,
+		linear-gradient(155deg, hsl(96, 38%, 58%), hsl(128, 44%, 32%));
+}
+.tab-hero::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: -56px;
+	width: 96px;
+	height: 96px;
+	transform: translateY(-50%);
+	border-radius: 50%;
+	background: radial-gradient(circle, #0b110c 0 26%, #16281c 27% 58%, #0b110c 59% 100%);
+	box-shadow: inset 0 0 0 2px rgba(245, 248, 245, 0.14);
+	pointer-events: none;
+}
+.tab-hero-title {
+	margin: 0;
+	font-size: 26px;
+	font-weight: 800;
+	line-height: 1.15;
+}
+:root[data-theme] .tab-hero-title { color: #0b110c !important; }
+.tab-hero-line {
+	margin: 4px 0 0;
+	font-size: 13.5px;
+	font-weight: 600;
+	color: rgba(11, 17, 12, 0.78);
+}
+/* vocab: search + selected filters join the palette */
+#vocab-search {
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: 14px;
+	color: var(--ink);
+}
+#vocab .level-btn[aria-pressed="true"], #vocab .playlist-btn[aria-pressed="true"] {
+	background: #78b685 !important;
+	color: #0b110c !important;
+	border-color: transparent !important;
+}
+/* practice: the XP card gets the games' card edge */
+.xp-card { border: 1px solid var(--line); border-radius: 20px; }
+/* dashboard: the profile header wears the band */
+.me {
+	border-radius: 24px;
+	padding: 20px;
+	overflow: hidden;
+	color: #0b110c;
+	background:
+		radial-gradient(circle at 16% 18%, rgba(255, 244, 214, 0.8) 0 34px, rgba(255, 244, 214, 0) 66px),
+		repeating-linear-gradient(0deg, rgba(11, 17, 12, 0.1) 0 7px, transparent 7px 15px) bottom / 100% 26% no-repeat,
+		linear-gradient(155deg, hsl(150, 40%, 58%), hsl(158, 46%, 30%));
+}
+.me > * { position: relative; z-index: 1; }
+:root[data-theme] .me-title, .me-name { color: #0b110c; }
+.me-since, .me-level { color: rgba(11, 17, 12, 0.75); }
+.me-quote { color: #0b110c; }
+.me-ring {
+	background: #0b110c;
+	color: #78b685;
+	box-shadow: inset 0 0 0 2px rgba(120, 182, 133, 0.5);
+}
+.me-stat {
+	background: rgba(11, 17, 12, 0.88);
+	color: #f5f8f5;
+	border: 0;
+}
+.me-stat.is-warm { background: rgba(11, 17, 12, 0.88); }
+:root[data-theme] .me-title-row #theme-toggle {
+	background: rgba(11, 17, 12, 0.12);
+	border-color: rgba(11, 17, 12, 0.25);
+	color: #0b110c;
+}
+
+.me::after {
+	content: "";
+	position: absolute;
+	top: 12px;
+	right: -46px;
+	width: 104px;
+	height: 104px;
+	border-radius: 50%;
+	background: radial-gradient(circle, #0b110c 0 26%, #16281c 27% 58%, #0b110c 59% 100%);
+	box-shadow: inset 0 0 0 2px rgba(245, 248, 245, 0.14);
+	pointer-events: none;
+}
+:root[data-theme] .me-songs-title { color: #0b110c !important; }
+.me-song {
+	background: rgba(11, 17, 12, 0.88);
+	color: #f5f8f5;
+}
+.me-song-text small { color: rgba(245, 248, 245, 0.65); }
+.me-song-count {
+	background: rgba(120, 182, 133, 0.22);
+	color: #cdeeda;
+}

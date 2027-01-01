@@ -74,7 +74,7 @@ test('alias: the page is wired and isolated (stage 0 slice)', () => {
     assert.ok(page.includes('id="' + id + '"'), id);
   }
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.ok(!sw.includes('game-alias'), 'prototype must not be precached');
+  assert.ok(sw.includes('game-alias'), 'the game must be precached — a fresh install opens it offline');
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-alias'), 'prototype must not be linked from the app');
 });

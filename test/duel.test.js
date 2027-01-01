@@ -66,7 +66,7 @@ test('the duel page is standalone, strengthened like the family, and not wired i
   assert.ok(!page.includes("innerHTML = '<bdi>'"), 'player names must not be concatenated into innerHTML');
   assert.ok(!page.includes("'<span class=\"ok\">נכון, <bdi>'"), 'player names must not be concatenated into innerHTML');
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.ok(!sw.includes('game-duel'), 'prototype must not be precached');
+  assert.ok(sw.includes('game-duel'), 'the game must be precached — a fresh install opens it offline');
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-duel'), 'prototype must not be linked from the app');
 });

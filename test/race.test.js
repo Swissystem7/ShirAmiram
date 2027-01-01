@@ -65,7 +65,7 @@ test('the race page is standalone, strengthened like the family, and not wired i
     assert.ok(page.includes(marker), 'missing marker: ' + marker);
   }
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.ok(!sw.includes('game-race'), 'prototype must not be precached');
+  assert.ok(sw.includes('game-race'), 'the game must be precached — a fresh install opens it offline');
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-race'), 'prototype must not be linked from the app');
 });
