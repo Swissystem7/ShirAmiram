@@ -1,0 +1,2701 @@
+[
+ {
+  "word": "imagination",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "דמיון",
+  "hebrew_definition": "שם עצם: היכולת ליצור תמונות או רעיונות חדשים במוח",
+  "sample_sentence": "Children use their imagination when playing make-believe games.",
+  "synonyms": [
+   "creativity",
+   "fantasy",
+   "vision",
+   "invention"
+  ],
+  "en_def": "the ability to form new ideas or pictures in the mind",
+  "taboo": [
+   "mind",
+   "creative",
+   "idea",
+   "dream"
+  ],
+  "taboo_he": [
+   "מוח",
+   "יצירתי",
+   "רעיון",
+   "חלום"
+  ]
+ },
+ {
+  "word": "imaginative",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "בעל דמיון",
+  "hebrew_definition": "שם תואר: בעל יכולת ליצור רעיונות מקוריים וחדשניים",
+  "sample_sentence": "The imaginative writer created a whole new world in her novel.",
+  "synonyms": [
+   "creative",
+   "inventive",
+   "original",
+   "resourceful"
+  ],
+  "en_def": "having or showing creativity or inventiveness",
+  "taboo": [
+   "idea",
+   "original",
+   "creative",
+   "new"
+  ],
+  "taboo_he": [
+   "רעיון",
+   "מקורי",
+   "יצירתי",
+   "חדש"
+  ]
+ },
+ {
+  "word": "imitate",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לחקות",
+  "hebrew_definition": "פועל: לחקות את ההתנהגות או המראה של מישהו אחר",
+  "sample_sentence": "Young children often imitate their parents' actions.",
+  "synonyms": [
+   "copy",
+   "mimic",
+   "emulate",
+   "reproduce"
+  ],
+  "en_def": "to copy someone's behavior or appearance",
+  "taboo": [
+   "copy",
+   "same",
+   "like",
+   "follow"
+  ],
+  "taboo_he": [
+   "העתק",
+   "זהה",
+   "כמו",
+   "לעקוב"
+  ]
+ },
+ {
+  "word": "immense",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "עצום",
+  "hebrew_definition": "שם תואר: גדול מאוד או רחב במיוחד",
+  "sample_sentence": "The ocean is an immense body of water.",
+  "synonyms": [
+   "huge",
+   "vast",
+   "enormous",
+   "massive"
+  ],
+  "en_def": "extremely large or great",
+  "taboo": [
+   "big",
+   "size",
+   "large",
+   "great"
+  ],
+  "taboo_he": [
+   "גדול",
+   "גודל",
+   "רחב",
+   "ענק"
+  ]
+ },
+ {
+  "word": "immersion",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "טבילה",
+  "hebrew_definition": "שם עצם: שקיעה מלאה בנוזל או במצב מסוים",
+  "sample_sentence": "Language immersion helps students learn faster.",
+  "synonyms": [
+   "submersion",
+   "absorption",
+   "involvement",
+   "dipping"
+  ],
+  "en_def": "the act of being completely involved in something",
+  "taboo": [
+   "water",
+   "deep",
+   "full",
+   "cover"
+  ],
+  "taboo_he": [
+   "מים",
+   "עמוק",
+   "מלא",
+   "לכסות"
+  ]
+ },
+ {
+  "word": "immigrate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להגר",
+  "hebrew_definition": "פועל: לעבור לגור במדינה אחרת באופן קבוע",
+  "sample_sentence": "Many people immigrate to find better job opportunities.",
+  "synonyms": [
+   "migrate",
+   "relocate",
+   "settle",
+   "move"
+  ],
+  "en_def": "to come to live permanently in a foreign country",
+  "taboo": [
+   "country",
+   "move",
+   "live",
+   "foreign"
+  ],
+  "taboo_he": [
+   "מדינה",
+   "לעבור",
+   "לגור",
+   "זר"
+  ]
+ },
+ {
+  "word": "immoral",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לא מוסרי",
+  "hebrew_definition": "שם תואר: נוגד את כללי המוסר או האתיקה",
+  "sample_sentence": "Stealing is considered an immoral act.",
+  "synonyms": [
+   "unethical",
+   "wrong",
+   "sinful",
+   "corrupt"
+  ],
+  "en_def": "not conforming to accepted standards of morality",
+  "taboo": [
+   "right",
+   "wrong",
+   "ethics",
+   "bad"
+  ],
+  "taboo_he": [
+   "נכון",
+   "רע",
+   "מוסר",
+   "רע"
+  ]
+ },
+ {
+  "word": "impair",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לפגוע",
+  "hebrew_definition": "פועל: להחליש או לפגוע בתפקוד של משהו",
+  "sample_sentence": "Alcohol can impair your ability to drive safely.",
+  "synonyms": [
+   "damage",
+   "weaken",
+   "harm",
+   "hinder"
+  ],
+  "en_def": "to weaken or damage something",
+  "taboo": [
+   "hurt",
+   "less",
+   "function",
+   "damage"
+  ],
+  "taboo_he": [
+   "לפגוע",
+   "פחות",
+   "תפקוד",
+   "נזק"
+  ]
+ },
+ {
+  "word": "impart",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להעביר",
+  "hebrew_definition": "פועל: להעביר ידע, מידע או רגש למישהו",
+  "sample_sentence": "Teachers impart knowledge to their students every day.",
+  "synonyms": [
+   "convey",
+   "communicate",
+   "transmit",
+   "share"
+  ],
+  "en_def": "to make known or give information",
+  "taboo": [
+   "tell",
+   "give",
+   "knowledge",
+   "share"
+  ],
+  "taboo_he": [
+   "לספר",
+   "לתת",
+   "ידע",
+   "לחלוק"
+  ]
+ },
+ {
+  "word": "impartial",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "חסר פניות",
+  "hebrew_definition": "שם תואר: לא מעדיף צד אחד על פני אחר",
+  "sample_sentence": "A judge must remain impartial during the trial.",
+  "synonyms": [
+   "unbiased",
+   "fair",
+   "neutral",
+   "objective"
+  ],
+  "en_def": "treating all sides equally without favoritism",
+  "taboo": [
+   "fair",
+   "side",
+   "equal",
+   "judge"
+  ],
+  "taboo_he": [
+   "הוגן",
+   "צד",
+   "שווה",
+   "שופט"
+  ]
+ },
+ {
+  "word": "impartially",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "באופן חסר פניות",
+  "hebrew_definition": "תואר הפועל: באופן הוגן ללא העדפה של צד",
+  "sample_sentence": "The referee judged the match impartially.",
+  "synonyms": [
+   "fairly",
+   "neutrally",
+   "objectively",
+   "equally"
+  ],
+  "en_def": "in a way that is fair and without bias",
+  "taboo": [
+   "fair",
+   "equal",
+   "side",
+   "bias"
+  ],
+  "taboo_he": [
+   "הוגן",
+   "שווה",
+   "צד",
+   "הטיה"
+  ]
+ },
+ {
+  "word": "impatient",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "חסר סבלנות",
+  "hebrew_definition": "שם תואר: לא מוכן לחכות בסבלנות",
+  "sample_sentence": "The impatient customer demanded faster service.",
+  "synonyms": [
+   "restless",
+   "eager",
+   "hasty",
+   "anxious"
+  ],
+  "en_def": "having or showing a lack of patience",
+  "taboo": [
+   "wait",
+   "slow",
+   "time",
+   "hurry"
+  ],
+  "taboo_he": [
+   "לחכות",
+   "איטי",
+   "זמן",
+   "למהר"
+  ]
+ },
+ {
+  "word": "implicate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לערב",
+  "hebrew_definition": "פועל: להראות שמישהו מעורב במעשה פשע או רע",
+  "sample_sentence": "The evidence seemed to implicate the suspect.",
+  "synonyms": [
+   "involve",
+   "incriminate",
+   "connect",
+   "associate"
+  ],
+  "en_def": "to show that someone is involved in a crime",
+  "taboo": [
+   "crime",
+   "guilty",
+   "involve",
+   "blame"
+  ],
+  "taboo_he": [
+   "פשע",
+   "אשם",
+   "לערב",
+   "להאשים"
+  ]
+ },
+ {
+  "word": "implore",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להתחנן",
+  "hebrew_definition": "פועל: לבקש משהו בדחיפות וברגש חזק",
+  "sample_sentence": "She implored the doctor to help her child.",
+  "synonyms": [
+   "beg",
+   "plead",
+   "beseech",
+   "entreat"
+  ],
+  "en_def": "to beg someone earnestly or desperately",
+  "taboo": [
+   "ask",
+   "please",
+   "beg",
+   "help"
+  ],
+  "taboo_he": [
+   "לבקש",
+   "בבקשה",
+   "להתחנן",
+   "עזרה"
+  ]
+ },
+ {
+  "word": "imply",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרמוז",
+  "hebrew_definition": "פועל: להצביע על משהו בלי לומר אותו במפורש",
+  "sample_sentence": "His silence seemed to imply agreement.",
+  "synonyms": [
+   "suggest",
+   "indicate",
+   "hint",
+   "insinuate"
+  ],
+  "en_def": "to suggest something without saying it directly",
+  "taboo": [
+   "say",
+   "mean",
+   "hint",
+   "suggest"
+  ],
+  "taboo_he": [
+   "לומר",
+   "משמעות",
+   "רמז",
+   "להציע"
+  ]
+ },
+ {
+  "word": "impose",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להטיל",
+  "hebrew_definition": "פועל: לכפות משהו על מישהו בניגוד לרצונו",
+  "sample_sentence": "The government decided to impose higher taxes.",
+  "synonyms": [
+   "enforce",
+   "inflict",
+   "force",
+   "levy"
+  ],
+  "en_def": "to force something to be accepted or done",
+  "taboo": [
+   "force",
+   "make",
+   "rule",
+   "tax"
+  ],
+  "taboo_he": [
+   "לכפות",
+   "לגרום",
+   "כלל",
+   "מס"
+  ]
+ },
+ {
+  "word": "impress",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להרשים",
+  "hebrew_definition": "פועל: לגרום למישהו להרגיש הערצה או התפעלות",
+  "sample_sentence": "Her presentation managed to impress the audience.",
+  "synonyms": [
+   "amaze",
+   "influence",
+   "affect",
+   "strike"
+  ],
+  "en_def": "to make someone feel admiration or respect",
+  "taboo": [
+   "good",
+   "like",
+   "wow",
+   "talent"
+  ],
+  "taboo_he": [
+   "טוב",
+   "לאהוב",
+   "וואו",
+   "כישרון"
+  ]
+ },
+ {
+  "word": "impressive",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "מרשים",
+  "hebrew_definition": "שם תואר: גורם להתפעלות או הערצה",
+  "sample_sentence": "The view from the mountain was truly impressive.",
+  "synonyms": [
+   "remarkable",
+   "striking",
+   "notable",
+   "admirable"
+  ],
+  "en_def": "evoking admiration through size, quality, or skill",
+  "taboo": [
+   "good",
+   "great",
+   "amazing",
+   "wow"
+  ],
+  "taboo_he": [
+   "טוב",
+   "נהדר",
+   "מדהים",
+   "וואו"
+  ]
+ },
+ {
+  "word": "imprison",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לכלוא",
+  "hebrew_definition": "פועל: לשים מישהו בכלא כעונש",
+  "sample_sentence": "The judge decided to imprison the criminal for ten years.",
+  "synonyms": [
+   "incarcerate",
+   "confine",
+   "jail",
+   "lock up"
+  ],
+  "en_def": "to put or keep in prison",
+  "taboo": [
+   "jail",
+   "prison",
+   "lock",
+   "crime"
+  ],
+  "taboo_he": [
+   "כלא",
+   "בית סוהר",
+   "לנעול",
+   "פשע"
+  ]
+ },
+ {
+  "word": "imprisonment",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מאסר",
+  "hebrew_definition": "שם עצם: מצב של הימצאות בכלא כעונש",
+  "sample_sentence": "He was sentenced to five years of imprisonment.",
+  "synonyms": [
+   "incarceration",
+   "confinement",
+   "detention",
+   "custody"
+  ],
+  "en_def": "the state of being confined in prison",
+  "taboo": [
+   "jail",
+   "prison",
+   "sentence",
+   "years"
+  ],
+  "taboo_he": [
+   "כלא",
+   "בית סוהר",
+   "גזר דין",
+   "שנים"
+  ]
+ },
+ {
+  "word": "improvise",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לאלתר",
+  "hebrew_definition": "פועל: ליצור או לעשות משהו בלי הכנה מראש",
+  "sample_sentence": "The actor had to improvise when he forgot his lines.",
+  "synonyms": [
+   "ad-lib",
+   "extemporize",
+   "invent",
+   "create"
+  ],
+  "en_def": "to create or perform without preparation",
+  "taboo": [
+   "prepare",
+   "plan",
+   "spontaneous",
+   "make up"
+  ],
+  "taboo_he": [
+   "להכין",
+   "לתכנן",
+   "ספונטני",
+   "להמציא"
+  ]
+ },
+ {
+  "word": "impulse",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "דחף",
+  "hebrew_definition": "שם עצם: רצון פתאומי לעשות משהו בלי לחשוב",
+  "sample_sentence": "She bought the dress on impulse.",
+  "synonyms": [
+   "urge",
+   "instinct",
+   "whim",
+   "desire"
+  ],
+  "en_def": "a sudden strong wish to do something",
+  "taboo": [
+   "sudden",
+   "want",
+   "act",
+   "feel"
+  ],
+  "taboo_he": [
+   "פתאום",
+   "לרצות",
+   "לפעול",
+   "להרגיש"
+  ]
+ },
+ {
+  "word": "impulsively",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "באופן אימפולסיבי",
+  "hebrew_definition": "תואר הפועל: באופן פתאומי בלי לחשוב מראש",
+  "sample_sentence": "He impulsively quit his job without a plan.",
+  "synonyms": [
+   "spontaneously",
+   "hastily",
+   "recklessly",
+   "suddenly"
+  ],
+  "en_def": "in a way that is done without thinking",
+  "taboo": [
+   "sudden",
+   "think",
+   "plan",
+   "quick"
+  ],
+  "taboo_he": [
+   "פתאום",
+   "לחשוב",
+   "לתכנן",
+   "מהיר"
+  ]
+ },
+ {
+  "word": "inactivity",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "חוסר פעילות",
+  "hebrew_definition": "שם עצם: מצב של חוסר תנועה או פעולה",
+  "sample_sentence": "Prolonged inactivity can lead to health problems.",
+  "synonyms": [
+   "idleness",
+   "laziness",
+   "dormancy",
+   "passivity"
+  ],
+  "en_def": "the state of not being active",
+  "taboo": [
+   "active",
+   "move",
+   "do",
+   "nothing"
+  ],
+  "taboo_he": [
+   "פעיל",
+   "לזוז",
+   "לעשות",
+   "כלום"
+  ]
+ },
+ {
+  "word": "inadequate",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לא מספיק",
+  "hebrew_definition": "שם תואר: לא מספיק טוב או מספיק כמות",
+  "sample_sentence": "The food supply was inadequate for the large group.",
+  "synonyms": [
+   "insufficient",
+   "lacking",
+   "deficient",
+   "unsatisfactory"
+  ],
+  "en_def": "not enough or not good enough",
+  "taboo": [
+   "enough",
+   "good",
+   "lack",
+   "poor"
+  ],
+  "taboo_he": [
+   "מספיק",
+   "טוב",
+   "חוסר",
+   "גרוע"
+  ]
+ },
+ {
+  "word": "inadvertently",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "בטעות",
+  "hebrew_definition": "תואר הפועל: בלי כוונה או במקרה",
+  "sample_sentence": "She inadvertently deleted the important file.",
+  "synonyms": [
+   "accidentally",
+   "unintentionally",
+   "unwittingly",
+   "by mistake"
+  ],
+  "en_def": "without intention; accidentally",
+  "taboo": [
+   "accident",
+   "mistake",
+   "mean",
+   "on purpose"
+  ],
+  "taboo_he": [
+   "תאונה",
+   "טעות",
+   "לכוון",
+   "בכוונה"
+  ]
+ },
+ {
+  "word": "incidence",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "שכיחות",
+  "hebrew_definition": "שם עצם: מספר הפעמים שמשהו קורה",
+  "sample_sentence": "The incidence of the disease has decreased.",
+  "synonyms": [
+   "occurrence",
+   "frequency",
+   "rate",
+   "prevalence"
+  ],
+  "en_def": "the rate at which something happens",
+  "taboo": [
+   "how often",
+   "happen",
+   "number",
+   "rate"
+  ],
+  "taboo_he": [
+   "כמה פעמים",
+   "לקרות",
+   "מספר",
+   "קצב"
+  ]
+ },
+ {
+  "word": "incidentally",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "אגב",
+  "hebrew_definition": "תואר הפועל: דרך אגב, בהקשר משני",
+  "sample_sentence": "Incidentally, I saw your brother yesterday.",
+  "synonyms": [
+   "by the way",
+   "parenthetically",
+   "coincidentally",
+   "casually"
+  ],
+  "en_def": "used to introduce a related point or remark",
+  "taboo": [
+   "by the way",
+   "also",
+   "mention",
+   "extra"
+  ],
+  "taboo_he": [
+   "דרך אגב",
+   "גם",
+   "להזכיר",
+   "נוסף"
+  ]
+ },
+ {
+  "word": "incline",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לנטות",
+  "hebrew_definition": "פועל: לנטות לכיוון מסוים או להיות נוטה לעשות משהו",
+  "sample_sentence": "I incline to agree with your opinion.",
+  "synonyms": [
+   "tend",
+   "lean",
+   "slant",
+   "prefer"
+  ],
+  "en_def": "to have a tendency or preference toward something",
+  "taboo": [
+   "tend",
+   "likely",
+   "prefer",
+   "lean"
+  ],
+  "taboo_he": [
+   "לנטות",
+   "סביר",
+   "להעדיף",
+   "להישען"
+  ]
+ },
+ {
+  "word": "inclusive",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "כולל",
+  "hebrew_definition": "שם תואר: כולל את כל האנשים או הדברים הרלוונטיים",
+  "sample_sentence": "The club aims to be inclusive of all members.",
+  "synonyms": [
+   "comprehensive",
+   "all-encompassing",
+   "broad",
+   "universal"
+  ],
+  "en_def": "including everything or everyone",
+  "taboo": [
+   "include",
+   "all",
+   "everyone",
+   "open"
+  ],
+  "taboo_he": [
+   "לכלול",
+   "הכל",
+   "כולם",
+   "פתוח"
+  ]
+ },
+ {
+  "word": "incompetence",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "חוסר יכולת",
+  "hebrew_definition": "שם עצם: חוסר יכולת או כישורים לבצע משימה",
+  "sample_sentence": "His incompetence cost the company a lot of money.",
+  "synonyms": [
+   "inability",
+   "ineptitude",
+   "incapacity",
+   "unfitness"
+  ],
+  "en_def": "lack of ability to do something successfully",
+  "taboo": [
+   "unable",
+   "skill",
+   "bad",
+   "fail"
+  ],
+  "taboo_he": [
+   "לא מסוגל",
+   "כישור",
+   "גרוע",
+   "להיכשל"
+  ]
+ },
+ {
+  "word": "incomprehensible",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "בלתי מובן",
+  "hebrew_definition": "שם תואר: קשה מאוד או בלתי אפשרי להבין",
+  "sample_sentence": "The professor's lecture was incomprehensible to the students.",
+  "synonyms": [
+   "unintelligible",
+   "unclear",
+   "puzzling",
+   "opaque"
+  ],
+  "en_def": "impossible to understand",
+  "taboo": [
+   "understand",
+   "clear",
+   "hard",
+   "confusing"
+  ],
+  "taboo_he": [
+   "להבין",
+   "ברור",
+   "קשה",
+   "מבלבל"
+  ]
+ },
+ {
+  "word": "inconsistent",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לא עקבי",
+  "hebrew_definition": "שם תואר: לא תואם או לא קבוע לאורך זמן",
+  "sample_sentence": "His statements were inconsistent with the facts.",
+  "synonyms": [
+   "contradictory",
+   "erratic",
+   "variable",
+   "unstable"
+  ],
+  "en_def": "not staying the same; contradictory",
+  "taboo": [
+   "same",
+   "change",
+   "match",
+   "agree"
+  ],
+  "taboo_he": [
+   "זהה",
+   "לשנות",
+   "להתאים",
+   "להסכים"
+  ]
+ },
+ {
+  "word": "incorporate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשלב",
+  "hebrew_definition": "פועל: לכלול או לשלב דבר אחד בתוך אחר",
+  "sample_sentence": "The new design will incorporate modern technology.",
+  "synonyms": [
+   "include",
+   "integrate",
+   "combine",
+   "merge"
+  ],
+  "en_def": "to include something as part of a whole",
+  "taboo": [
+   "include",
+   "add",
+   "part",
+   "together"
+  ],
+  "taboo_he": [
+   "לכלול",
+   "להוסיף",
+   "חלק",
+   "יחד"
+  ]
+ },
+ {
+  "word": "indebted",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "חייב תודה",
+  "hebrew_definition": "שם תואר: חייב למישהו על עזרה או טובה שקיבל",
+  "sample_sentence": "I am deeply indebted to my mentor for her guidance.",
+  "synonyms": [
+   "grateful",
+   "obliged",
+   "beholden",
+   "thankful"
+  ],
+  "en_def": "owing gratitude or money to someone",
+  "taboo": [
+   "thank",
+   "owe",
+   "help",
+   "grateful"
+  ],
+  "taboo_he": [
+   "להודות",
+   "לחייב",
+   "עזרה",
+   "אסיר תודה"
+  ]
+ },
+ {
+  "word": "indefinitely",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "ללא הגבלת זמן",
+  "hebrew_definition": "תואר הפועל: למשך זמן בלתי מוגדר או בלתי מוגבל",
+  "sample_sentence": "The meeting was postponed indefinitely.",
+  "synonyms": [
+   "forever",
+   "endlessly",
+   "permanently",
+   "unlimitedly"
+  ],
+  "en_def": "for an unlimited or unspecified period of time",
+  "taboo": [
+   "forever",
+   "time",
+   "limit",
+   "always"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "זמן",
+   "גבול",
+   "תמיד"
+  ]
+ },
+ {
+  "word": "indication",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "סימן",
+  "hebrew_definition": "שם עצם: משהו שמראה או מצביע על דבר אחר",
+  "sample_sentence": "Dark clouds are an indication of rain.",
+  "synonyms": [
+   "sign",
+   "signal",
+   "evidence",
+   "hint"
+  ],
+  "en_def": "a sign or piece of information that shows something",
+  "taboo": [
+   "sign",
+   "show",
+   "mean",
+   "point"
+  ],
+  "taboo_he": [
+   "סימן",
+   "להראות",
+   "משמעות",
+   "להצביע"
+  ]
+ },
+ {
+  "word": "indifference",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "אדישות",
+  "hebrew_definition": "שם עצם: חוסר עניין או דאגה כלפי משהו",
+  "sample_sentence": "His indifference to the problem surprised everyone.",
+  "synonyms": [
+   "apathy",
+   "unconcern",
+   "detachment",
+   "disinterest"
+  ],
+  "en_def": "lack of interest or concern",
+  "taboo": [
+   "care",
+   "interest",
+   "feel",
+   "ignore"
+  ],
+  "taboo_he": [
+   "לדאוג",
+   "עניין",
+   "להרגיש",
+   "להתעלם"
+  ]
+ },
+ {
+  "word": "indigenous",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "ילידי",
+  "hebrew_definition": "שם תואר: שייך במקור למקום מסוים",
+  "sample_sentence": "The indigenous people have lived here for centuries.",
+  "synonyms": [
+   "native",
+   "aboriginal",
+   "local",
+   "original"
+  ],
+  "en_def": "originating or occurring naturally in a particular place",
+  "taboo": [
+   "native",
+   "original",
+   "local",
+   "from here"
+  ],
+  "taboo_he": [
+   "יליד",
+   "מקורי",
+   "מקומי",
+   "מכאן"
+  ]
+ },
+ {
+  "word": "induce",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לגרום",
+  "hebrew_definition": "פועל: לגרום למישהו לעשות משהו או להתרחש",
+  "sample_sentence": "The medicine can induce sleep.",
+  "synonyms": [
+   "cause",
+   "prompt",
+   "bring about",
+   "stimulate"
+  ],
+  "en_def": "to bring about or give rise to something",
+  "taboo": [
+   "cause",
+   "make",
+   "happen",
+   "lead to"
+  ],
+  "taboo_he": [
+   "לגרום",
+   "לעשות",
+   "לקרות",
+   "להוביל ל"
+  ]
+ },
+ {
+  "word": "industrious",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "חרוץ",
+  "hebrew_definition": "שם תואר: עובד קשה ומסור בעבודתו",
+  "sample_sentence": "The industrious student finished all her assignments early.",
+  "synonyms": [
+   "hardworking",
+   "diligent",
+   "assiduous",
+   "productive"
+  ],
+  "en_def": "hard-working and diligent",
+  "taboo": [
+   "work",
+   "hard",
+   "busy",
+   "effort"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "קשה",
+   "עסוק",
+   "מאמץ"
+  ]
+ },
+ {
+  "word": "inexpensive",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "זול",
+  "hebrew_definition": "שם תואר: לא יקר, בעל מחיר נמוך",
+  "sample_sentence": "This restaurant serves inexpensive but delicious food.",
+  "synonyms": [
+   "cheap",
+   "affordable",
+   "low-cost",
+   "budget"
+  ],
+  "en_def": "not costing a lot of money",
+  "taboo": [
+   "cheap",
+   "price",
+   "money",
+   "cost"
+  ],
+  "taboo_he": [
+   "זול",
+   "מחיר",
+   "כסף",
+   "עלות"
+  ]
+ },
+ {
+  "word": "infancy",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "ילדות מוקדמת",
+  "hebrew_definition": "שם עצם: תקופת החיים המוקדמת ביותר של תינוק",
+  "sample_sentence": "She has few memories from her infancy.",
+  "synonyms": [
+   "babyhood",
+   "early childhood",
+   "cradle",
+   "beginnings"
+  ],
+  "en_def": "the early stage of childhood or development",
+  "taboo": [
+   "baby",
+   "young",
+   "child",
+   "early"
+  ],
+  "taboo_he": [
+   "תינוק",
+   "צעיר",
+   "ילד",
+   "מוקדם"
+  ]
+ },
+ {
+  "word": "infected",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "נגוע",
+  "hebrew_definition": "שם תואר: נגוע בחיידקים או מחלה",
+  "sample_sentence": "The infected wound needed immediate treatment.",
+  "synonyms": [
+   "contaminated",
+   "diseased",
+   "affected",
+   "tainted"
+  ],
+  "en_def": "affected by a disease-causing organism",
+  "taboo": [
+   "sick",
+   "virus",
+   "bacteria",
+   "ill"
+  ],
+  "taboo_he": [
+   "חולה",
+   "וירוס",
+   "חיידק",
+   "לא בריא"
+  ]
+ },
+ {
+  "word": "infectious",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מידבק",
+  "hebrew_definition": "שם תואר: יכול לעבור מאדם לאדם או לגרום להדבקה",
+  "sample_sentence": "Her laughter was infectious and made everyone smile.",
+  "synonyms": [
+   "contagious",
+   "catching",
+   "communicable",
+   "spreading"
+  ],
+  "en_def": "likely to spread or influence others",
+  "taboo": [
+   "spread",
+   "catch",
+   "disease",
+   "pass on"
+  ],
+  "taboo_he": [
+   "להתפשט",
+   "לתפוס",
+   "מחלה",
+   "להעביר"
+  ]
+ },
+ {
+  "word": "inferior",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "נחות",
+  "hebrew_definition": "שם תואר: נמוך יותר באיכות או בערך",
+  "sample_sentence": "This product is inferior to the original version.",
+  "synonyms": [
+   "lesser",
+   "substandard",
+   "poor",
+   "lower"
+  ],
+  "en_def": "lower in quality or status",
+  "taboo": [
+   "worse",
+   "better",
+   "quality",
+   "low"
+  ],
+  "taboo_he": [
+   "גרוע יותר",
+   "טוב יותר",
+   "איכות",
+   "נמוך"
+  ]
+ },
+ {
+  "word": "infiltrate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לחדור",
+  "hebrew_definition": "פועל: להיכנס בסתר לארגון או למקום",
+  "sample_sentence": "Spies tried to infiltrate the enemy base.",
+  "synonyms": [
+   "penetrate",
+   "sneak into",
+   "permeate",
+   "enter secretly"
+  ],
+  "en_def": "to enter or gain access to an organization secretly",
+  "taboo": [
+   "enter",
+   "secret",
+   "spy",
+   "inside"
+  ],
+  "taboo_he": [
+   "להיכנס",
+   "סוד",
+   "מרגל",
+   "בפנים"
+  ]
+ },
+ {
+  "word": "infinite",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "אינסופי",
+  "hebrew_definition": "שם תואר: ללא גבול או סוף",
+  "sample_sentence": "The universe seems infinite to us.",
+  "synonyms": [
+   "endless",
+   "limitless",
+   "boundless",
+   "unlimited"
+  ],
+  "en_def": "without limits or end",
+  "taboo": [
+   "end",
+   "limit",
+   "forever",
+   "no end"
+  ],
+  "taboo_he": [
+   "סוף",
+   "גבול",
+   "לנצח",
+   "בלי סוף"
+  ]
+ },
+ {
+  "word": "inflammation",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "דלקת",
+  "hebrew_definition": "שם עצם: תגובת הגוף לנזק או זיהום הגורמת לנפיחות וכאב",
+  "sample_sentence": "The doctor treated the inflammation with medication.",
+  "synonyms": [
+   "swelling",
+   "irritation",
+   "soreness",
+   "redness"
+  ],
+  "en_def": "a localized physical condition with redness, swelling, and pain",
+  "taboo": [
+   "swell",
+   "pain",
+   "red",
+   "hurt"
+  ],
+  "taboo_he": [
+   "נפיחות",
+   "כאב",
+   "אדום",
+   "לכאוב"
+  ]
+ },
+ {
+  "word": "inflate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לנפח",
+  "hebrew_definition": "פועל: למלא באוויר או להגדיל באופן מלאכותי",
+  "sample_sentence": "Please inflate the balloons for the party.",
+  "synonyms": [
+   "blow up",
+   "expand",
+   "enlarge",
+   "pump up"
+  ],
+  "en_def": "to fill with air or gas so as to swell",
+  "taboo": [
+   "air",
+   "balloon",
+   "bigger",
+   "blow"
+  ],
+  "taboo_he": [
+   "אוויר",
+   "בלון",
+   "גדול יותר",
+   "לנשוף"
+  ]
+ },
+ {
+  "word": "infraction",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "עבירה",
+  "hebrew_definition": "שם עצם: הפרה של כלל או חוק",
+  "sample_sentence": "Speeding is a traffic infraction.",
+  "synonyms": [
+   "violation",
+   "breach",
+   "offense",
+   "transgression"
+  ],
+  "en_def": "a violation of a law or rule",
+  "taboo": [
+   "break",
+   "rule",
+   "law",
+   "wrong"
+  ],
+  "taboo_he": [
+   "לשבור",
+   "כלל",
+   "חוק",
+   "רע"
+  ]
+ },
+ {
+  "word": "ingest",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לבלוע",
+  "hebrew_definition": "פועל: לקחת מזון או חומר לתוך הגוף דרך הפה",
+  "sample_sentence": "Do not ingest this chemical.",
+  "synonyms": [
+   "swallow",
+   "consume",
+   "eat",
+   "take in"
+  ],
+  "en_def": "to take food or substances into the body",
+  "taboo": [
+   "eat",
+   "swallow",
+   "mouth",
+   "food"
+  ],
+  "taboo_he": [
+   "לאכול",
+   "לבלוע",
+   "פה",
+   "אוכל"
+  ]
+ },
+ {
+  "word": "ingredient",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "מרכיב",
+  "hebrew_definition": "שם עצם: אחד החומרים המשמשים להכנת מזון או מוצר",
+  "sample_sentence": "Sugar is a main ingredient in this cake.",
+  "synonyms": [
+   "component",
+   "element",
+   "constituent",
+   "part"
+  ],
+  "en_def": "one of the parts that make up a mixture",
+  "taboo": [
+   "recipe",
+   "part",
+   "make",
+   "food"
+  ],
+  "taboo_he": [
+   "מתכון",
+   "חלק",
+   "להכין",
+   "אוכל"
+  ]
+ },
+ {
+  "word": "inhabit",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לאכלס",
+  "hebrew_definition": "פועל: לגור במקום מסוים",
+  "sample_sentence": "Polar bears inhabit the Arctic region.",
+  "synonyms": [
+   "live in",
+   "occupy",
+   "reside in",
+   "dwell in"
+  ],
+  "en_def": "to live in a place",
+  "taboo": [
+   "live",
+   "home",
+   "place",
+   "stay"
+  ],
+  "taboo_he": [
+   "לגור",
+   "בית",
+   "מקום",
+   "להישאר"
+  ]
+ },
+ {
+  "word": "inhabitant",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "תושב",
+  "hebrew_definition": "שם עצם: אדם או יצור הגר במקום מסוים",
+  "sample_sentence": "The island has only a few inhabitants.",
+  "synonyms": [
+   "resident",
+   "dweller",
+   "occupant",
+   "native"
+  ],
+  "en_def": "a person or animal that lives in a particular place",
+  "taboo": [
+   "live",
+   "person",
+   "place",
+   "resident"
+  ],
+  "taboo_he": [
+   "לגור",
+   "אדם",
+   "מקום",
+   "תושב"
+  ]
+ },
+ {
+  "word": "inherit",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרשת",
+  "hebrew_definition": "פועל: לקבל רכוש או תכונות מקרוב משפחה שנפטר",
+  "sample_sentence": "She will inherit her grandmother's house.",
+  "synonyms": [
+   "receive",
+   "succeed to",
+   "come into",
+   "acquire"
+  ],
+  "en_def": "to receive money or property from someone who has died",
+  "taboo": [
+   "get",
+   "from parent",
+   "die",
+   "money"
+  ],
+  "taboo_he": [
+   "לקבל",
+   "מהורה",
+   "למות",
+   "כסף"
+  ]
+ },
+ {
+  "word": "inhibit",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לעכב",
+  "hebrew_definition": "פועל: למנוע או להאט תהליך או פעולה",
+  "sample_sentence": "Fear can inhibit learning.",
+  "synonyms": [
+   "hinder",
+   "restrain",
+   "prevent",
+   "suppress"
+  ],
+  "en_def": "to prevent or slow down a process or action",
+  "taboo": [
+   "stop",
+   "prevent",
+   "slow",
+   "block"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "למנוע",
+   "לאט",
+   "לחסום"
+  ]
+ },
+ {
+  "word": "inject",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להזריק",
+  "hebrew_definition": "פועל: להכניס נוזל לגוף באמצעות מחט",
+  "sample_sentence": "The nurse will inject the vaccine into your arm.",
+  "synonyms": [
+   "insert",
+   "administer",
+   "infuse",
+   "shot"
+  ],
+  "en_def": "to force a liquid into the body with a syringe",
+  "taboo": [
+   "needle",
+   "shot",
+   "medicine",
+   "arm"
+  ],
+  "taboo_he": [
+   "מחט",
+   "זריקה",
+   "תרופה",
+   "זרוע"
+  ]
+ },
+ {
+  "word": "innate",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מולד",
+  "hebrew_definition": "שם תואר: קיים מלידה, טבעי ולא נרכש",
+  "sample_sentence": "She has an innate talent for music.",
+  "synonyms": [
+   "inborn",
+   "natural",
+   "inherent",
+   "intrinsic"
+  ],
+  "en_def": "existing from birth; natural",
+  "taboo": [
+   "born",
+   "natural",
+   "from birth",
+   "talent"
+  ],
+  "taboo_he": [
+   "נולד",
+   "טבעי",
+   "מלידה",
+   "כישרון"
+  ]
+ },
+ {
+  "word": "inner",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "פנימי",
+  "hebrew_definition": "שם תואר: הנמצא בפנים או הקשור לעולם הפנימי",
+  "sample_sentence": "She tried to hide her inner feelings.",
+  "synonyms": [
+   "internal",
+   "inside",
+   "interior",
+   "inward"
+  ],
+  "en_def": "situated inside or further in",
+  "taboo": [
+   "inside",
+   "within",
+   "middle",
+   "deep"
+  ],
+  "taboo_he": [
+   "בפנים",
+   "בתוך",
+   "אמצע",
+   "עמוק"
+  ]
+ },
+ {
+  "word": "innocent",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "חף מפשע",
+  "hebrew_definition": "שם תואר: לא אשם בפשע או מעשה רע",
+  "sample_sentence": "The jury found the man innocent.",
+  "synonyms": [
+   "guiltless",
+   "blameless",
+   "pure",
+   "not guilty"
+  ],
+  "en_def": "not guilty of a crime or offense",
+  "taboo": [
+   "guilty",
+   "crime",
+   "blame",
+   "wrong"
+  ],
+  "taboo_he": [
+   "אשם",
+   "פשע",
+   "להאשים",
+   "רע"
+  ]
+ },
+ {
+  "word": "inquire",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לברר",
+  "hebrew_definition": "פועל: לשאול או לחפש מידע על משהו",
+  "sample_sentence": "I called to inquire about the job opening.",
+  "synonyms": [
+   "ask",
+   "query",
+   "investigate",
+   "question"
+  ],
+  "en_def": "to ask for information",
+  "taboo": [
+   "ask",
+   "question",
+   "information",
+   "find out"
+  ],
+  "taboo_he": [
+   "לשאול",
+   "שאלה",
+   "מידע",
+   "לברר"
+  ]
+ },
+ {
+  "word": "insanity",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "שיגעון",
+  "hebrew_definition": "שם עצם: מצב של מחלת נפש חמורה",
+  "sample_sentence": "The defense claimed temporary insanity.",
+  "synonyms": [
+   "madness",
+   "lunacy",
+   "mental illness",
+   "craziness"
+  ],
+  "en_def": "the state of being seriously mentally ill",
+  "taboo": [
+   "crazy",
+   "mind",
+   "mental",
+   "sick"
+  ],
+  "taboo_he": [
+   "משוגע",
+   "מוח",
+   "נפשי",
+   "חולה"
+  ]
+ },
+ {
+  "word": "insect",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "חרק",
+  "hebrew_definition": "שם עצם: בעל חיים קטן עם שש רגליים וגוף מחולק לשלושה חלקים",
+  "sample_sentence": "An insect crawled across the table.",
+  "synonyms": [
+   "bug",
+   "creature",
+   "arthropod",
+   "pest"
+  ],
+  "en_def": "a small animal with six legs and three body parts",
+  "taboo": [
+   "bug",
+   "fly",
+   "small",
+   "six legs"
+  ],
+  "taboo_he": [
+   "חרק",
+   "זבוב",
+   "קטן",
+   "שש רגליים"
+  ]
+ },
+ {
+  "word": "insist",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להתעקש",
+  "hebrew_definition": "פועל: לדרוש בתוקף שמשהו יקרה או יהיה נכון",
+  "sample_sentence": "She insisted on paying for dinner.",
+  "synonyms": [
+   "demand",
+   "assert",
+   "maintain",
+   "require"
+  ],
+  "en_def": "to demand something firmly",
+  "taboo": [
+   "demand",
+   "must",
+   "say",
+   "force"
+  ],
+  "taboo_he": [
+   "לדרוש",
+   "חייב",
+   "לומר",
+   "לכפות"
+  ]
+ },
+ {
+  "word": "inspect",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לבדוק",
+  "hebrew_definition": "פועל: לבחון בקפידה כדי למצוא בעיות או פרטים",
+  "sample_sentence": "The mechanic will inspect the car before the trip.",
+  "synonyms": [
+   "examine",
+   "check",
+   "scrutinize",
+   "review"
+  ],
+  "en_def": "to look at something carefully",
+  "taboo": [
+   "look",
+   "check",
+   "examine",
+   "careful"
+  ],
+  "taboo_he": [
+   "להסתכל",
+   "לבדוק",
+   "לבחון",
+   "זהיר"
+  ]
+ },
+ {
+  "word": "inspiration",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "השראה",
+  "hebrew_definition": "שם עצם: משהו או מישהו שגורם לרעיון או מוטיבציה",
+  "sample_sentence": "Nature is a great source of inspiration for artists.",
+  "synonyms": [
+   "motivation",
+   "stimulus",
+   "influence",
+   "muse"
+  ],
+  "en_def": "something that stimulates creative thought or action",
+  "taboo": [
+   "idea",
+   "motivate",
+   "artist",
+   "create"
+  ],
+  "taboo_he": [
+   "רעיון",
+   "להניע",
+   "אמן",
+   "ליצור"
+  ]
+ },
+ {
+  "word": "inspiring",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מעורר השראה",
+  "hebrew_definition": "שם תואר: גורם למוטיבציה או רעיונות חיוביים",
+  "sample_sentence": "Her speech was truly inspiring.",
+  "synonyms": [
+   "motivating",
+   "uplifting",
+   "encouraging",
+   "stimulating"
+  ],
+  "en_def": "having the effect of inspiring someone",
+  "taboo": [
+   "motivate",
+   "good",
+   "feel",
+   "encourage"
+  ],
+  "taboo_he": [
+   "להניע",
+   "טוב",
+   "להרגיש",
+   "לעודד"
+  ]
+ },
+ {
+  "word": "instantly",
+  "part_of_speech": "adverb",
+  "level": "A_foundational",
+  "hebrew_translation": "מיד",
+  "hebrew_definition": "תואר הפועל: באופן מיידי, בלי דיחוי",
+  "sample_sentence": "The message was delivered instantly.",
+  "synonyms": [
+   "immediately",
+   "at once",
+   "right away",
+   "promptly"
+  ],
+  "en_def": "at once; without any delay",
+  "taboo": [
+   "now",
+   "quick",
+   "immediately",
+   "fast"
+  ],
+  "taboo_he": [
+   "עכשיו",
+   "מהיר",
+   "מיד",
+   "מהר"
+  ]
+ },
+ {
+  "word": "instill",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להחדיר",
+  "hebrew_definition": "פועל: להטמיע רעיון או תכונה בהדרגה",
+  "sample_sentence": "Parents try to instill good values in their children.",
+  "synonyms": [
+   "implant",
+   "inculcate",
+   "infuse",
+   "teach"
+  ],
+  "en_def": "to gradually introduce an idea or feeling",
+  "taboo": [
+   "teach",
+   "put in",
+   "value",
+   "gradually"
+  ],
+  "taboo_he": [
+   "ללמד",
+   "להכניס",
+   "ערך",
+   "בהדרגה"
+  ]
+ },
+ {
+  "word": "insulate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לבודד",
+  "hebrew_definition": "פועל: להגן מפני חום, קור או השפעה חיצונית",
+  "sample_sentence": "We need to insulate the walls to keep the house warm.",
+  "synonyms": [
+   "protect",
+   "shield",
+   "isolate",
+   "cover"
+  ],
+  "en_def": "to protect from heat, cold, or noise",
+  "taboo": [
+   "protect",
+   "warm",
+   "cold",
+   "cover"
+  ],
+  "taboo_he": [
+   "להגן",
+   "חם",
+   "קר",
+   "לכסות"
+  ]
+ },
+ {
+  "word": "insult",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להעליב",
+  "hebrew_definition": "פועל: לומר או לעשות משהו שפוגע בכבודו של מישהו",
+  "sample_sentence": "It is rude to insult people.",
+  "synonyms": [
+   "offend",
+   "affront",
+   "slight",
+   "disrespect"
+  ],
+  "en_def": "to say or do something that shows disrespect",
+  "taboo": [
+   "rude",
+   "hurt",
+   "feelings",
+   "mean"
+  ],
+  "taboo_he": [
+   "גס",
+   "לפגוע",
+   "רגשות",
+   "רע"
+  ]
+ },
+ {
+  "word": "insure",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לבטח",
+  "hebrew_definition": "פועל: להגן מפני סיכון באמצעות ביטוח",
+  "sample_sentence": "You should insure your car against accidents.",
+  "synonyms": [
+   "protect",
+   "cover",
+   "guarantee",
+   "secure"
+  ],
+  "en_def": "to provide insurance for something",
+  "taboo": [
+   "insurance",
+   "protect",
+   "risk",
+   "money"
+  ],
+  "taboo_he": [
+   "ביטוח",
+   "להגן",
+   "סיכון",
+   "כסף"
+  ]
+ },
+ {
+  "word": "insurmountable",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "בלתי ניתן להתגברות",
+  "hebrew_definition": "שם תואר: קשה מדי להתגבר עליו",
+  "sample_sentence": "They faced an insurmountable obstacle.",
+  "synonyms": [
+   "impossible",
+   "unconquerable",
+   "insuperable",
+   "overwhelming"
+  ],
+  "en_def": "too great to be overcome",
+  "taboo": [
+   "impossible",
+   "overcome",
+   "hard",
+   "problem"
+  ],
+  "taboo_he": [
+   "בלתי אפשרי",
+   "להתגבר",
+   "קשה",
+   "בעיה"
+  ]
+ },
+ {
+  "word": "insurrection",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מרד",
+  "hebrew_definition": "שם עצם: מרד אלים נגד השלטון",
+  "sample_sentence": "The government put down the insurrection quickly.",
+  "synonyms": [
+   "rebellion",
+   "uprising",
+   "revolt",
+   "mutiny"
+  ],
+  "en_def": "a violent uprising against authority",
+  "taboo": [
+   "revolt",
+   "fight",
+   "government",
+   "against"
+  ],
+  "taboo_he": [
+   "מרד",
+   "להילחם",
+   "ממשלה",
+   "נגד"
+  ]
+ },
+ {
+  "word": "intact",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "שלם",
+  "hebrew_definition": "שם תואר: שלם ולא פגום",
+  "sample_sentence": "The package arrived intact.",
+  "synonyms": [
+   "whole",
+   "undamaged",
+   "complete",
+   "unbroken"
+  ],
+  "en_def": "not damaged or impaired",
+  "taboo": [
+   "broken",
+   "whole",
+   "damage",
+   "complete"
+  ],
+  "taboo_he": [
+   "שבור",
+   "שלם",
+   "נזק",
+   "מלא"
+  ]
+ },
+ {
+  "word": "intense",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "אינטנסיבי",
+  "hebrew_definition": "שם תואר: חזק מאוד או עז",
+  "sample_sentence": "The heat was intense during the summer.",
+  "synonyms": [
+   "extreme",
+   "strong",
+   "severe",
+   "powerful"
+  ],
+  "en_def": "of extreme force, degree, or strength",
+  "taboo": [
+   "strong",
+   "very",
+   "extreme",
+   "powerful"
+  ],
+  "taboo_he": [
+   "חזק",
+   "מאוד",
+   "קיצוני",
+   "עוצמתי"
+  ]
+ },
+ {
+  "word": "intention",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "כוונה",
+  "hebrew_definition": "שם עצם: המטרה או התוכנית לעשות משהו",
+  "sample_sentence": "It was never my intention to hurt you.",
+  "synonyms": [
+   "purpose",
+   "aim",
+   "plan",
+   "goal"
+  ],
+  "en_def": "an aim or plan",
+  "taboo": [
+   "plan",
+   "mean",
+   "want",
+   "goal"
+  ],
+  "taboo_he": [
+   "תוכנית",
+   "לכוון",
+   "לרצות",
+   "מטרה"
+  ]
+ },
+ {
+  "word": "intentional",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מכוון",
+  "hebrew_definition": "שם תואר: נעשה בכוונה תחילה",
+  "sample_sentence": "The damage was intentional, not accidental.",
+  "synonyms": [
+   "deliberate",
+   "planned",
+   "purposeful",
+   "willful"
+  ],
+  "en_def": "done on purpose",
+  "taboo": [
+   "purpose",
+   "mean",
+   "plan",
+   "on purpose"
+  ],
+  "taboo_he": [
+   "מטרה",
+   "לכוון",
+   "לתכנן",
+   "בכוונה"
+  ]
+ },
+ {
+  "word": "interjection",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "קריאה",
+  "hebrew_definition": "שם עצם: מילה או ביטוי שמביע רגש פתאומי",
+  "sample_sentence": "\"Wow!\" is an interjection.",
+  "synonyms": [
+   "exclamation",
+   "ejaculation",
+   "outburst",
+   "cry"
+  ],
+  "en_def": "a word or phrase used to express strong emotion",
+  "taboo": [
+   "wow",
+   "oh",
+   "emotion",
+   "sudden"
+  ],
+  "taboo_he": [
+   "וואו",
+   "או",
+   "רגש",
+   "פתאום"
+  ]
+ },
+ {
+  "word": "intermediary",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מתווך",
+  "hebrew_definition": "שם עצם: אדם או דבר שמתווך בין שני צדדים",
+  "sample_sentence": "He acted as an intermediary in the negotiations.",
+  "synonyms": [
+   "mediator",
+   "go-between",
+   "middleman",
+   "broker"
+  ],
+  "en_def": "a person who acts as a link between people",
+  "taboo": [
+   "between",
+   "middle",
+   "help",
+   "negotiate"
+  ],
+  "taboo_he": [
+   "בין",
+   "אמצע",
+   "לעזור",
+   "לנהל משא ומתן"
+  ]
+ },
+ {
+  "word": "interminable",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "אינסופי",
+  "hebrew_definition": "שם תואר: שנראה כאילו אין לו סוף, ארוך מדי",
+  "sample_sentence": "The speech felt interminable.",
+  "synonyms": [
+   "endless",
+   "never-ending",
+   "ceaseless",
+   "prolonged"
+  ],
+  "en_def": "endless or seemingly endless",
+  "taboo": [
+   "long",
+   "end",
+   "forever",
+   "boring"
+  ],
+  "taboo_he": [
+   "ארוך",
+   "סוף",
+   "לנצח",
+   "משעמם"
+  ]
+ },
+ {
+  "word": "interrupt",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "להפריע",
+  "hebrew_definition": "פועל: להפסיק מישהו באמצע דיבור או פעולה",
+  "sample_sentence": "Please do not interrupt while others are speaking.",
+  "synonyms": [
+   "disrupt",
+   "break in",
+   "cut off",
+   "interfere"
+  ],
+  "en_def": "to stop someone in the middle of what they are doing",
+  "taboo": [
+   "stop",
+   "talk",
+   "middle",
+   "break"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "לדבר",
+   "אמצע",
+   "לשבור"
+  ]
+ },
+ {
+  "word": "intersection",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "צומת",
+  "hebrew_definition": "שם עצם: המקום שבו שני כבישים או קווים נפגשים",
+  "sample_sentence": "Turn left at the next intersection.",
+  "synonyms": [
+   "crossing",
+   "junction",
+   "crossroads",
+   "meeting point"
+  ],
+  "en_def": "a point where two or more things cross",
+  "taboo": [
+   "cross",
+   "road",
+   "meet",
+   "corner"
+  ],
+  "taboo_he": [
+   "לחצות",
+   "כביש",
+   "להיפגש",
+   "פינה"
+  ]
+ },
+ {
+  "word": "intimidate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להפחיד",
+  "hebrew_definition": "פועל: לגרום למישהו לפחד או להרגיש חלש",
+  "sample_sentence": "The bully tried to intimidate the smaller children.",
+  "synonyms": [
+   "frighten",
+   "threaten",
+   "bully",
+   "scare"
+  ],
+  "en_def": "to frighten or overawe someone",
+  "taboo": [
+   "scare",
+   "fear",
+   "threat",
+   "bully"
+  ],
+  "taboo_he": [
+   "להפחיד",
+   "פחד",
+   "איום",
+   "בריון"
+  ]
+ },
+ {
+  "word": "intrusive",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "חודרני",
+  "hebrew_definition": "שם תואר: מפריע או חודר לפרטיות",
+  "sample_sentence": "The questions felt intrusive and personal.",
+  "synonyms": [
+   "invasive",
+   "nosy",
+   "interfering",
+   "prying"
+  ],
+  "en_def": "causing disruption or annoyance by being unwelcome",
+  "taboo": [
+   "private",
+   "annoy",
+   "enter",
+   "bother"
+  ],
+  "taboo_he": [
+   "פרטי",
+   "להפריע",
+   "להיכנס",
+   "להטריד"
+  ]
+ },
+ {
+  "word": "intuition",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "אינטואיציה",
+  "hebrew_definition": "שם עצם: היכולת להבין משהו בלי חשיבה הגיונית",
+  "sample_sentence": "She trusted her intuition about the decision.",
+  "synonyms": [
+   "instinct",
+   "gut feeling",
+   "hunch",
+   "insight"
+  ],
+  "en_def": "the ability to understand something immediately without reasoning",
+  "taboo": [
+   "feel",
+   "know",
+   "instinct",
+   "gut"
+  ],
+  "taboo_he": [
+   "להרגיש",
+   "לדעת",
+   "אינסטינקט",
+   "בטן"
+  ]
+ },
+ {
+  "word": "invade",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לפלוש",
+  "hebrew_definition": "פועל: להיכנס בכוח לארץ או לשטח של אחר",
+  "sample_sentence": "The army planned to invade the neighboring country.",
+  "synonyms": [
+   "attack",
+   "occupy",
+   "enter by force",
+   "conquer"
+  ],
+  "en_def": "to enter a place by force",
+  "taboo": [
+   "attack",
+   "army",
+   "country",
+   "force"
+  ],
+  "taboo_he": [
+   "לתקוף",
+   "צבא",
+   "מדינה",
+   "כוח"
+  ]
+ },
+ {
+  "word": "invader",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פולש",
+  "hebrew_definition": "שם עצם: אדם או צבא שפולש למקום",
+  "sample_sentence": "The invader was defeated by the local forces.",
+  "synonyms": [
+   "attacker",
+   "aggressor",
+   "intruder",
+   "conqueror"
+  ],
+  "en_def": "a person or group that enters a place by force",
+  "taboo": [
+   "attack",
+   "army",
+   "enter",
+   "enemy"
+  ],
+  "taboo_he": [
+   "לתקוף",
+   "צבא",
+   "להיכנס",
+   "אויב"
+  ]
+ },
+ {
+  "word": "invariably",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "תמיד",
+  "hebrew_definition": "תואר הפועל: תמיד, בלי יוצא מן הכלל",
+  "sample_sentence": "He is invariably late for meetings.",
+  "synonyms": [
+   "always",
+   "consistently",
+   "constantly",
+   "without fail"
+  ],
+  "en_def": "always; on every occasion",
+  "taboo": [
+   "always",
+   "every time",
+   "never fail",
+   "constant"
+  ],
+  "taboo_he": [
+   "תמיד",
+   "כל פעם",
+   "בלי כישלון",
+   "קבוע"
+  ]
+ },
+ {
+  "word": "inventor",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "ממציא",
+  "hebrew_definition": "שם עצם: אדם שיוצר או ממציא דבר חדש",
+  "sample_sentence": "Thomas Edison was a famous inventor.",
+  "synonyms": [
+   "creator",
+   "originator",
+   "designer",
+   "pioneer"
+  ],
+  "en_def": "a person who invents something",
+  "taboo": [
+   "create",
+   "new",
+   "idea",
+   "make"
+  ],
+  "taboo_he": [
+   "ליצור",
+   "חדש",
+   "רעיון",
+   "לעשות"
+  ]
+ },
+ {
+  "word": "invertebrate",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "חסר חוליות",
+  "hebrew_definition": "שם עצם: בעל חיים ללא עמוד שדרה",
+  "sample_sentence": "Jellyfish are invertebrates.",
+  "synonyms": [
+   "spineless animal",
+   "soft-bodied creature",
+   "non-vertebrate"
+  ],
+  "en_def": "an animal without a backbone",
+  "taboo": [
+   "backbone",
+   "spine",
+   "animal",
+   "no bones"
+  ],
+  "taboo_he": [
+   "עמוד שדרה",
+   "שדרה",
+   "בעל חיים",
+   "בלי עצמות"
+  ]
+ },
+ {
+  "word": "investigate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לחקור",
+  "hebrew_definition": "פועל: לבדוק באופן יסודי כדי לגלות עובדות",
+  "sample_sentence": "The police will investigate the crime.",
+  "synonyms": [
+   "examine",
+   "probe",
+   "inquire into",
+   "research"
+  ],
+  "en_def": "to carry out a systematic inquiry",
+  "taboo": [
+   "look into",
+   "find out",
+   "crime",
+   "check"
+  ],
+  "taboo_he": [
+   "לבדוק",
+   "לגלות",
+   "פשע",
+   "לבחון"
+  ]
+ },
+ {
+  "word": "invisible",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "בלתי נראה",
+  "hebrew_definition": "שם תואר: שלא ניתן לראות אותו",
+  "sample_sentence": "The glass was so clean it was almost invisible.",
+  "synonyms": [
+   "unseen",
+   "hidden",
+   "imperceptible",
+   "concealed"
+  ],
+  "en_def": "unable to be seen",
+  "taboo": [
+   "see",
+   "hidden",
+   "eyes",
+   "appear"
+  ],
+  "taboo_he": [
+   "לראות",
+   "מוסתר",
+   "עיניים",
+   "להופיע"
+  ]
+ },
+ {
+  "word": "invoke",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להפעיל",
+  "hebrew_definition": "פועל: לקרוא או להשתמש בכוח, חוק או שם",
+  "sample_sentence": "The lawyer invoked the constitution.",
+  "synonyms": [
+   "call upon",
+   "appeal to",
+   "cite",
+   "summon"
+  ],
+  "en_def": "to call on or refer to something for support",
+  "taboo": [
+   "call",
+   "use",
+   "law",
+   "name"
+  ],
+  "taboo_he": [
+   "לקרוא",
+   "להשתמש",
+   "חוק",
+   "שם"
+  ]
+ },
+ {
+  "word": "ironic",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "אירוני",
+  "hebrew_definition": "שם תואר: מצב שבו התוצאה הפוכה מהצפוי",
+  "sample_sentence": "It was ironic that the fire station burned down.",
+  "synonyms": [
+   "paradoxical",
+   "sarcastic",
+   "unexpected",
+   "contrary"
+  ],
+  "en_def": "happening in the opposite way to what is expected",
+  "taboo": [
+   "opposite",
+   "funny",
+   "expect",
+   "surprise"
+  ],
+  "taboo_he": [
+   "הפוך",
+   "מצחיק",
+   "לצפות",
+   "הפתעה"
+  ]
+ },
+ {
+  "word": "irregular",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לא סדיר",
+  "hebrew_definition": "שם תואר: לא רגיל או לא קבוע בצורה או בתדירות",
+  "sample_sentence": "The heartbeat was irregular.",
+  "synonyms": [
+   "uneven",
+   "abnormal",
+   "erratic",
+   "unusual"
+  ],
+  "en_def": "not even or regular in shape or occurrence",
+  "taboo": [
+   "normal",
+   "regular",
+   "even",
+   "usual"
+  ],
+  "taboo_he": [
+   "נורמלי",
+   "סדיר",
+   "אחיד",
+   "רגיל"
+  ]
+ },
+ {
+  "word": "irresistible",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "בלתי ניתן לעמוד בפניו",
+  "hebrew_definition": "שם תואר: כל כך מושך שאי אפשר לעמוד בפניו",
+  "sample_sentence": "The chocolate cake was irresistible.",
+  "synonyms": [
+   "tempting",
+   "compelling",
+   "overpowering",
+   "alluring"
+  ],
+  "en_def": "too attractive or powerful to be resisted",
+  "taboo": [
+   "want",
+   "tempt",
+   "cannot resist",
+   "attractive"
+  ],
+  "taboo_he": [
+   "לרצות",
+   "לפתות",
+   "לא יכול לעמוד",
+   "מושך"
+  ]
+ },
+ {
+  "word": "irrigation",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "השקיה",
+  "hebrew_definition": "שם עצם: אספקת מים לקרקע חקלאית",
+  "sample_sentence": "Irrigation systems help crops grow in dry areas.",
+  "synonyms": [
+   "watering",
+   "sprinkling",
+   "flooding",
+   "hydration"
+  ],
+  "en_def": "the supply of water to land for growing crops",
+  "taboo": [
+   "water",
+   "plants",
+   "farm",
+   "grow"
+  ],
+  "taboo_he": [
+   "מים",
+   "צמחים",
+   "חווה",
+   "לגדל"
+  ]
+ },
+ {
+  "word": "isle",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "אי",
+  "hebrew_definition": "שם עצם: אי קטן מוקף מים",
+  "sample_sentence": "They spent their vacation on a tropical isle.",
+  "synonyms": [
+   "island",
+   "islet",
+   "key",
+   "atoll"
+  ],
+  "en_def": "a small island",
+  "taboo": [
+   "island",
+   "water",
+   "sea",
+   "small land"
+  ],
+  "taboo_he": [
+   "אי",
+   "מים",
+   "ים",
+   "אדמה קטנה"
+  ]
+ }
+]
