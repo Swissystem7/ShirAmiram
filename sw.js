@@ -1,8 +1,9 @@
 // ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
-const CACHE_NAME = 'shiramiram-cache-v44';
+const CACHE_NAME = 'shiramiram-cache-v48';
 
 const STATIC_ASSETS = [
   './',
+  './data/exam/practice_bank.json',
   './index.html',
   './manifest.json',
   './css/style.css',
@@ -36,6 +37,8 @@ const STATIC_ASSETS = [
   './src/home_screen.js',
   './src/media_links.js',
   './src/deck.js',
+  './src/cover_art.js',
+  './src/word_pool.js',
   './src/xp_engine.js',
   './src/study_streak_badges.js',
   './src/review_calendar_grid.js',
@@ -57,7 +60,6 @@ const STATIC_ASSETS = [
   './src/amiram_restatements_data.js',
   './src/amiram_reading_data.js',
   './src/vocab.js',
-  './src/suno_generator.js',
   './src/audio_player.js',
   './src/exam_simulator.js',
   './src/amirnet_timed.js',
@@ -92,8 +94,6 @@ const STATIC_ASSETS = [
   './data/imports/amiram_restatements.json',
   './data/imports/amiram_reading_passages.json',
   './data/imports/content_v2.json',
-  './data/exam/practice_bank.json',
-  './data/suno_prompts/generated_songs.json',
   './shiramiram_vocab_full.json',
   './assets/icon-192.svg',
   './assets/icon-512.svg'

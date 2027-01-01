@@ -9,15 +9,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const PAGES = ['index.html'];
+// The app itself, and the pages that stand alone: the games and the Suno studio.
+const PAGES = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html')).sort();
 const MODULE_DIR = 'src';
 // Modules that existed, tested but not loaded by the page, when this check was added.
 const ALLOWLIST = [
-  // Loaded by the standalone game pages (game-*.html), which the app does not link to yet.
-  'src/alias.js',
-  'src/duel.js',
-  'src/fill_line.js',
-  'src/race.js',
   'src/adaptive_recommender.js',
   'src/assessment_producer.js',
   'src/audio_speed_pitch_calculator.js',

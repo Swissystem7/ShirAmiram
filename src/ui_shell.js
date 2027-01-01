@@ -7,7 +7,7 @@
   // Order follows the approved design: home, songs, words, practice, me (right to left).
   var GROUPS = [
     { id: 'home', label: 'בית', tabs: ['home'] },
-    { id: 'songs', label: 'שירים', tabs: ['song', 'songs', 'suno', 'karaoke'] },
+    { id: 'songs', label: 'שירים', tabs: ['song', 'songs', 'karaoke'] },
     { id: 'words', label: 'מילים', tabs: ['vocab'] },
     { id: 'practice', label: 'תרגול', tabs: ['practice', 'quiz', 'flashcards', 'alias'] },
     { id: 'progress', label: 'אני', tabs: ['dashboard'] }

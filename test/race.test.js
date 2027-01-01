@@ -58,10 +58,10 @@ test('a missed race word sends its song back to the deck as learning', () => {
 
 test('the race page is standalone, strengthened like the family, and not wired into the app', () => {
   const page = fs.readFileSync(path.join(root, 'game-race.html'), 'utf8');
-  for (const marker of ['src/race.js', 'src/deck.js', 'אב־טיפוס', 'markLearning', 'g-cover-img', 'i.ytimg.com/vi/', 'pulse-ok', 'shake', 'g-timer-fill', 'g-segments', 'g-streak', 'g-learned-ctx', '#78B685',
+  for (const marker of ['src/race.js', 'src/deck.js', 'אב־טיפוס', 'markLearning', 'src/cover_art.js', 'pulse-ok', 'shake', 'g-timer-fill', 'g-segments', 'g-streak', 'g-learned-ctx', '#78B685',
     // quality pass: keyboard focus visibility, atomic announcements, named timer,
     // declared language on the English options, measured caption colour
-    ':focus-visible', 'aria-atomic="true"', 'role="timer"', "b.lang = 'en'", 'decoding="async"', '#e8eef6', "$('g-next').focus()"]) {
+    ':focus-visible', 'aria-atomic="true"', 'role="timer"', "b.lang = 'en'", '#e8eef6', "$('g-next').focus()"]) {
     assert.ok(page.includes(marker), 'missing marker: ' + marker);
   }
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
