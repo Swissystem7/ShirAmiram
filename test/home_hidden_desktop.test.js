@@ -13,3 +13,15 @@ test('on a wide screen the home screen leaves when another tab opens', () => {
   assert.ok(html.indexOf('css/shir.css') < html.indexOf('css/exam.css'));
   if (/#home \{[^}]*display: grid/.test(shir)) assert.match(all, /#home\.hidden \{\s*display: none/);
 });
+
+test('every rule in the hand-written styles is closed', () => {
+  for (const name of ['shir.css', 'exam.css']) {
+    let depth = 0;
+    for (const c of read('css', name).replace(/\/\*[\s\S]*?\*\//g, '')) {
+      if (c === '{') depth++;
+      if (c === '}') depth--;
+      assert.ok(depth >= 0 && depth <= 3, name);
+    }
+    assert.equal(depth, 0, name);
+  }
+});

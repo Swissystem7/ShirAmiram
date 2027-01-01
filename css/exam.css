@@ -210,6 +210,7 @@ body.is-exam #next-action {
 	margin-top: 10px;
 	font-size: 16px;
 	line-height: 1.55;
+}
 
 /* The desktop home is a grid, and that rule outweighs .hidden: without this it stays above every other screen. */
 :root[data-theme] #home.hidden {
