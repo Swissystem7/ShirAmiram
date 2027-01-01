@@ -1,0 +1,2702 @@
+[
+ {
+  "word": "paramount",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "עליון",
+  "hebrew_definition": "שם תואר: בעל חשיבות עליונה או מרכזית ביותר",
+  "sample_sentence": "Safety is of paramount importance in the laboratory.",
+  "synonyms": [
+   "supreme",
+   "chief",
+   "primary",
+   "foremost"
+  ],
+  "en_def": "of the highest importance or rank",
+  "taboo": [
+   "important",
+   "main",
+   "top",
+   "priority"
+  ],
+  "taboo_he": [
+   "חשוב",
+   "עיקרי",
+   "עליון",
+   "עדיפות"
+  ]
+ },
+ {
+  "word": "pardon",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מחילה",
+  "hebrew_definition": "שם עצם: סליחה או מחילה על עבירה",
+  "sample_sentence": "The governor granted him a full pardon.",
+  "synonyms": [
+   "forgiveness",
+   "absolution",
+   "clemency",
+   "amnesty"
+  ],
+  "en_def": "the action of forgiving or being forgiven for an error or offense",
+  "taboo": [
+   "forgive",
+   "excuse",
+   "sorry",
+   "release"
+  ],
+  "taboo_he": [
+   "לסלוח",
+   "להתנצל",
+   "מצטער",
+   "שחרור"
+  ]
+ },
+ {
+  "word": "pathology",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "פתולוגיה",
+  "hebrew_definition": "שם עצם: ענף הרפואה העוסק במחלות ובתהליכים חולניים",
+  "sample_sentence": "The doctor specialized in the pathology of lung diseases.",
+  "synonyms": [
+   "disease study",
+   "morbid anatomy",
+   "etiology",
+   "nosology"
+  ],
+  "en_def": "the science of the causes and effects of diseases",
+  "taboo": [
+   "illness",
+   "disease",
+   "medical",
+   "study"
+  ],
+  "taboo_he": [
+   "מחלה",
+   "חולי",
+   "רפואי",
+   "לימוד"
+  ]
+ },
+ {
+  "word": "patience",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "סבלנות",
+  "hebrew_definition": "שם עצם: היכולת לסבול או לחכות בשקט ובלי כעס",
+  "sample_sentence": "Teaching children requires a lot of patience.",
+  "synonyms": [
+   "tolerance",
+   "endurance",
+   "forbearance",
+   "calmness"
+  ],
+  "en_def": "the capacity to accept or tolerate delay, trouble, or suffering without getting angry",
+  "taboo": [
+   "wait",
+   "calm",
+   "endure",
+   "tolerant"
+  ],
+  "taboo_he": [
+   "לחכות",
+   "רגוע",
+   "לסבול",
+   "סובלני"
+  ]
+ },
+ {
+  "word": "patiently",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "בסבלנות",
+  "hebrew_definition": "תואר הפועל: באופן סבלני ושקט",
+  "sample_sentence": "She waited patiently for the bus to arrive.",
+  "synonyms": [
+   "calmly",
+   "quietly",
+   "tolerantly",
+   "steadily"
+  ],
+  "en_def": "in a way that shows patience",
+  "taboo": [
+   "wait",
+   "calm",
+   "slow",
+   "endure"
+  ],
+  "taboo_he": [
+   "לחכות",
+   "רגוע",
+   "איטי",
+   "לסבול"
+  ]
+ },
+ {
+  "word": "peace",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "שלום",
+  "hebrew_definition": "שם עצם: מצב של שקט, היעדר מלחמה או הרמוניה",
+  "sample_sentence": "The two countries signed a treaty to ensure lasting peace.",
+  "synonyms": [
+   "harmony",
+   "tranquility",
+   "calm",
+   "serenity"
+  ],
+  "en_def": "freedom from disturbance; quiet and tranquility",
+  "taboo": [
+   "war",
+   "fight",
+   "quiet",
+   "calm"
+  ],
+  "taboo_he": [
+   "מלחמה",
+   "קרב",
+   "שקט",
+   "רגוע"
+  ]
+ },
+ {
+  "word": "peaceful",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "שלו",
+  "hebrew_definition": "שם תואר: מלא שלום, שקט והרמוניה",
+  "sample_sentence": "They enjoyed a peaceful afternoon by the lake.",
+  "synonyms": [
+   "calm",
+   "tranquil",
+   "serene",
+   "quiet"
+  ],
+  "en_def": "free from disturbance; tranquil",
+  "taboo": [
+   "war",
+   "fight",
+   "quiet",
+   "calm"
+  ],
+  "taboo_he": [
+   "מלחמה",
+   "קרב",
+   "שקט",
+   "רגוע"
+  ]
+ },
+ {
+  "word": "peach",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "אפרסק",
+  "hebrew_definition": "שם עצם: פרי מתוק ועסיסי בצבע כתום-צהוב",
+  "sample_sentence": "She ate a ripe peach for breakfast.",
+  "synonyms": [
+   "fruit",
+   "nectarine",
+   "drupe",
+   "stone fruit"
+  ],
+  "en_def": "a round juicy fruit with fuzzy skin and a stone",
+  "taboo": [
+   "fruit",
+   "sweet",
+   "orange",
+   "tree"
+  ],
+  "taboo_he": [
+   "פרי",
+   "מתוק",
+   "כתום",
+   "עץ"
+  ]
+ },
+ {
+  "word": "peddler",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "רוכל",
+  "hebrew_definition": "שם עצם: אדם המוכר סחורה ממקום למקום",
+  "sample_sentence": "The peddler sold fruits and vegetables in the street.",
+  "synonyms": [
+   "vendor",
+   "hawker",
+   "seller",
+   "merchant"
+  ],
+  "en_def": "a person who sells goods from place to place",
+  "taboo": [
+   "sell",
+   "street",
+   "goods",
+   "vendor"
+  ],
+  "taboo_he": [
+   "למכור",
+   "רחוב",
+   "סחורה",
+   "מוכר"
+  ]
+ },
+ {
+  "word": "pedestrian",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "הולך רגל",
+  "hebrew_definition": "שם עצם: אדם ההולך ברגל ולא ברכב",
+  "sample_sentence": "The pedestrian crossed the street carefully at the crosswalk.",
+  "synonyms": [
+   "walker",
+   "foot traveler",
+   "stroller",
+   "passerby"
+  ],
+  "en_def": "a person walking rather than traveling in a vehicle",
+  "taboo": [
+   "walk",
+   "street",
+   "car",
+   "foot"
+  ],
+  "taboo_he": [
+   "ללכת",
+   "רחוב",
+   "מכונית",
+   "רגל"
+  ]
+ },
+ {
+  "word": "peek",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להציץ",
+  "hebrew_definition": "פועל: להביט במהירות ובסתר",
+  "sample_sentence": "The child tried to peek through the keyhole.",
+  "synonyms": [
+   "glance",
+   "glimpse",
+   "peep",
+   "look"
+  ],
+  "en_def": "to look quickly or furtively",
+  "taboo": [
+   "look",
+   "secret",
+   "quick",
+   "see"
+  ],
+  "taboo_he": [
+   "להסתכל",
+   "סתר",
+   "מהיר",
+   "לראות"
+  ]
+ },
+ {
+  "word": "pepper",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "פלפל",
+  "hebrew_definition": "שם עצם: תבלין חריף או ירק בצבעים שונים",
+  "sample_sentence": "She added black pepper to the soup for flavor.",
+  "synonyms": [
+   "spice",
+   "seasoning",
+   "capsicum",
+   "chili"
+  ],
+  "en_def": "a hot-tasting powder or vegetable used for seasoning",
+  "taboo": [
+   "spicy",
+   "food",
+   "salt",
+   "hot"
+  ],
+  "taboo_he": [
+   "חריף",
+   "אוכל",
+   "מלח",
+   "חם"
+  ]
+ },
+ {
+  "word": "perch",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשבת",
+  "hebrew_definition": "פועל: לשבת או לנוח על מקום גבוה או צר",
+  "sample_sentence": "The bird perched on the branch and sang.",
+  "synonyms": [
+   "sit",
+   "rest",
+   "alight",
+   "roost"
+  ],
+  "en_def": "to sit or rest on something",
+  "taboo": [
+   "bird",
+   "branch",
+   "sit",
+   "high"
+  ],
+  "taboo_he": [
+   "ציפור",
+   "ענף",
+   "לשבת",
+   "גבוה"
+  ]
+ },
+ {
+  "word": "performer",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מבצע",
+  "hebrew_definition": "שם עצם: אדם המופיע בפני קהל, כמו שחקן או זמר",
+  "sample_sentence": "The performer received a standing ovation after the show.",
+  "synonyms": [
+   "actor",
+   "entertainer",
+   "artist",
+   "player"
+  ],
+  "en_def": "a person who entertains an audience",
+  "taboo": [
+   "stage",
+   "show",
+   "act",
+   "audience"
+  ],
+  "taboo_he": [
+   "במה",
+   "מופע",
+   "לשחק",
+   "קהל"
+  ]
+ },
+ {
+  "word": "permanently",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לצמיתות",
+  "hebrew_definition": "תואר הפועל: באופן קבוע וללא שינוי",
+  "sample_sentence": "He decided to move permanently to another country.",
+  "synonyms": [
+   "forever",
+   "enduringly",
+   "lastingly",
+   "constantly"
+  ],
+  "en_def": "in a way that lasts or continues without interruption",
+  "taboo": [
+   "forever",
+   "always",
+   "change",
+   "temporary"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "תמיד",
+   "שינוי",
+   "זמני"
+  ]
+ },
+ {
+  "word": "perpetually",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "תמידית",
+  "hebrew_definition": "תואר הפועל: באופן מתמיד ובלתי פוסק",
+  "sample_sentence": "She was perpetually late for meetings.",
+  "synonyms": [
+   "constantly",
+   "continually",
+   "endlessly",
+   "eternally"
+  ],
+  "en_def": "in a way that never ends or changes",
+  "taboo": [
+   "always",
+   "forever",
+   "constant",
+   "never"
+  ],
+  "taboo_he": [
+   "תמיד",
+   "לנצח",
+   "קבוע",
+   "אף פעם"
+  ]
+ },
+ {
+  "word": "perpetuate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להנציח",
+  "hebrew_definition": "פועל: לגרום למשהו להימשך או להישמר לנצח",
+  "sample_sentence": "The museum aims to perpetuate the memory of the artists.",
+  "synonyms": [
+   "preserve",
+   "maintain",
+   "continue",
+   "sustain"
+  ],
+  "en_def": "to make something continue indefinitely",
+  "taboo": [
+   "forever",
+   "keep",
+   "memory",
+   "continue"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "לשמור",
+   "זיכרון",
+   "להמשיך"
+  ]
+ },
+ {
+  "word": "persecution",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "רדיפה",
+  "hebrew_definition": "שם עצם: יחס עוין או אכזרי כלפי אדם או קבוצה",
+  "sample_sentence": "Many people fled the country due to religious persecution.",
+  "synonyms": [
+   "oppression",
+   "harassment",
+   "mistreatment",
+   "victimization"
+  ],
+  "en_def": "hostility and ill-treatment, especially because of race or beliefs",
+  "taboo": [
+   "hurt",
+   "attack",
+   "unfair",
+   "group"
+  ],
+  "taboo_he": [
+   "לפגוע",
+   "לתקוף",
+   "לא הוגן",
+   "קבוצה"
+  ]
+ },
+ {
+  "word": "persuasion",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "שכנוע",
+  "hebrew_definition": "שם עצם: פעולת שכנוע של מישהו להאמין או לעשות משהו",
+  "sample_sentence": "With gentle persuasion, she convinced him to join the team.",
+  "synonyms": [
+   "convincing",
+   "inducement",
+   "influence",
+   "coaxing"
+  ],
+  "en_def": "the action of persuading someone or of being persuaded",
+  "taboo": [
+   "convince",
+   "talk",
+   "believe",
+   "force"
+  ],
+  "taboo_he": [
+   "לשכנע",
+   "לדבר",
+   "להאמין",
+   "לכפות"
+  ]
+ },
+ {
+  "word": "pervasive",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "נפוץ",
+  "hebrew_definition": "שם תואר: המתפשט או הקיים בכל מקום",
+  "sample_sentence": "There was a pervasive smell of smoke in the building.",
+  "synonyms": [
+   "widespread",
+   "ubiquitous",
+   "prevalent",
+   "omnipresent"
+  ],
+  "en_def": "spreading widely throughout an area or group",
+  "taboo": [
+   "everywhere",
+   "spread",
+   "common",
+   "all"
+  ],
+  "taboo_he": [
+   "בכל מקום",
+   "להתפשט",
+   "נפוץ",
+   "הכל"
+  ]
+ },
+ {
+  "word": "pest",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מזיק",
+  "hebrew_definition": "שם עצם: יצור או אדם המפריע או מזיק",
+  "sample_sentence": "The farmer used traps to catch the pests in the field.",
+  "synonyms": [
+   "nuisance",
+   "vermin",
+   "annoyance",
+   "plague"
+  ],
+  "en_def": "a destructive insect or other animal that attacks crops or food",
+  "taboo": [
+   "bug",
+   "insect",
+   "damage",
+   "annoying"
+  ],
+  "taboo_he": [
+   "חרק",
+   "באג",
+   "נזק",
+   "מעצבן"
+  ]
+ },
+ {
+  "word": "petroleum",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "נפט",
+  "hebrew_definition": "שם עצם: חומר דלק נוזלי המופק מהאדמה",
+  "sample_sentence": "Petroleum is refined to produce gasoline and other fuels.",
+  "synonyms": [
+   "oil",
+   "crude oil",
+   "fuel",
+   "mineral oil"
+  ],
+  "en_def": "a liquid mixture of hydrocarbons present in certain rock strata",
+  "taboo": [
+   "oil",
+   "gas",
+   "fuel",
+   "earth"
+  ],
+  "taboo_he": [
+   "שמן",
+   "גז",
+   "דלק",
+   "אדמה"
+  ]
+ },
+ {
+  "word": "petty",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "קטנוני",
+  "hebrew_definition": "שם תואר: חסר חשיבות או קטן בערכו",
+  "sample_sentence": "They argued over petty details that did not matter.",
+  "synonyms": [
+   "trivial",
+   "minor",
+   "insignificant",
+   "small-minded"
+  ],
+  "en_def": "of little importance; trivial",
+  "taboo": [
+   "small",
+   "unimportant",
+   "minor",
+   "detail"
+  ],
+  "taboo_he": [
+   "קטן",
+   "לא חשוב",
+   "זעיר",
+   "פרט"
+  ]
+ },
+ {
+  "word": "phenomenon",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תופעה",
+  "hebrew_definition": "שם עצם: אירוע או עובדה הניתנת לצפייה, במיוחד יוצאת דופן",
+  "sample_sentence": "The northern lights are a natural phenomenon.",
+  "synonyms": [
+   "occurrence",
+   "event",
+   "wonder",
+   "spectacle"
+  ],
+  "en_def": "a fact or situation that is observed to exist or happen",
+  "taboo": [
+   "event",
+   "unusual",
+   "observe",
+   "nature"
+  ],
+  "taboo_he": [
+   "אירוע",
+   "יוצא דופן",
+   "לצפות",
+   "טבע"
+  ]
+ },
+ {
+  "word": "phobia",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פוביה",
+  "hebrew_definition": "שם עצם: פחד חזק ובלתי הגיוני ממשהו",
+  "sample_sentence": "She has a phobia of spiders and avoids them completely.",
+  "synonyms": [
+   "fear",
+   "aversion",
+   "dread",
+   "anxiety"
+  ],
+  "en_def": "an extreme or irrational fear of or aversion to something",
+  "taboo": [
+   "fear",
+   "scared",
+   "afraid",
+   "irrational"
+  ],
+  "taboo_he": [
+   "פחד",
+   "מפחד",
+   "חושש",
+   "לא הגיוני"
+  ]
+ },
+ {
+  "word": "physicist",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פיזיקאי",
+  "hebrew_definition": "שם עצם: מדען העוסק בפיזיקה",
+  "sample_sentence": "The physicist explained the theory of relativity to the students.",
+  "synonyms": [
+   "scientist",
+   "researcher",
+   "scholar",
+   "expert"
+  ],
+  "en_def": "an expert in or student of physics",
+  "taboo": [
+   "science",
+   "physics",
+   "study",
+   "research"
+  ],
+  "taboo_he": [
+   "מדע",
+   "פיזיקה",
+   "לימוד",
+   "מחקר"
+  ]
+ },
+ {
+  "word": "pigeon",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "יונה",
+  "hebrew_definition": "שם עצם: ציפור קטנה בצבע אפור או לבן הנפוצה בערים",
+  "sample_sentence": "A pigeon landed on the park bench and pecked at crumbs.",
+  "synonyms": [
+   "bird",
+   "dove",
+   "fowl",
+   "avian"
+  ],
+  "en_def": "a stout-bodied bird with a small head and short legs",
+  "taboo": [
+   "bird",
+   "city",
+   "gray",
+   "fly"
+  ],
+  "taboo_he": [
+   "ציפור",
+   "עיר",
+   "אפור",
+   "לעוף"
+  ]
+ },
+ {
+  "word": "pinch",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לצבוט",
+  "hebrew_definition": "פועל: ללחוץ או לאחוז חזק בין אצבעות",
+  "sample_sentence": "He pinched her arm playfully to get her attention.",
+  "synonyms": [
+   "squeeze",
+   "nip",
+   "grip",
+   "press"
+  ],
+  "en_def": "to grip tightly and sharply between finger and thumb",
+  "taboo": [
+   "squeeze",
+   "fingers",
+   "tight",
+   "hurt"
+  ],
+  "taboo_he": [
+   "ללחוץ",
+   "אצבעות",
+   "חזק",
+   "כאב"
+  ]
+ },
+ {
+  "word": "pit",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "בור",
+  "hebrew_definition": "שם עצם: חור או שקע עמוק באדמה",
+  "sample_sentence": "They dug a deep pit to bury the waste.",
+  "synonyms": [
+   "hole",
+   "cavity",
+   "excavation",
+   "depression"
+  ],
+  "en_def": "a large hole in the ground",
+  "taboo": [
+   "hole",
+   "deep",
+   "ground",
+   "dig"
+  ],
+  "taboo_he": [
+   "חור",
+   "עמוק",
+   "אדמה",
+   "לחפור"
+  ]
+ },
+ {
+  "word": "pivot",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להסתובב",
+  "hebrew_definition": "פועל: להסתובב סביב ציר או לשנות כיוון",
+  "sample_sentence": "The company had to pivot its strategy after the market changed.",
+  "synonyms": [
+   "turn",
+   "rotate",
+   "swivel",
+   "shift"
+  ],
+  "en_def": "to turn or rotate on a central point",
+  "taboo": [
+   "turn",
+   "change",
+   "center",
+   "direction"
+  ],
+  "taboo_he": [
+   "לפנות",
+   "לשנות",
+   "מרכז",
+   "כיוון"
+  ]
+ },
+ {
+  "word": "plaster",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "טיח",
+  "hebrew_definition": "שם עצם: חומר משחתי המשמש לכיסוי קירות",
+  "sample_sentence": "The workers applied fresh plaster to the walls.",
+  "synonyms": [
+   "coating",
+   "render",
+   "stucco",
+   "mortar"
+  ],
+  "en_def": "a soft mixture of lime, sand, and water for coating walls",
+  "taboo": [
+   "wall",
+   "cover",
+   "mixture",
+   "paint"
+  ],
+  "taboo_he": [
+   "קיר",
+   "לכסות",
+   "תערובת",
+   "צבע"
+  ]
+ },
+ {
+  "word": "plausible",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "סביר",
+  "hebrew_definition": "שם תואר: הנראה הגיוני או אפשרי",
+  "sample_sentence": "His explanation sounded plausible at first.",
+  "synonyms": [
+   "believable",
+   "credible",
+   "reasonable",
+   "likely"
+  ],
+  "en_def": "seeming reasonable or probable",
+  "taboo": [
+   "believe",
+   "possible",
+   "likely",
+   "true"
+  ],
+  "taboo_he": [
+   "להאמין",
+   "אפשרי",
+   "סביר",
+   "נכון"
+  ]
+ },
+ {
+  "word": "playwright",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מחזאי",
+  "hebrew_definition": "שם עצם: אדם הכותב מחזות לתיאטרון",
+  "sample_sentence": "Shakespeare is the most famous playwright in English literature.",
+  "synonyms": [
+   "dramatist",
+   "author",
+   "writer",
+   "scriptwriter"
+  ],
+  "en_def": "a person who writes plays",
+  "taboo": [
+   "write",
+   "play",
+   "theater",
+   "drama"
+  ],
+  "taboo_he": [
+   "לכתוב",
+   "מחזה",
+   "תיאטרון",
+   "דרמה"
+  ]
+ },
+ {
+  "word": "plead",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להתחנן",
+  "hebrew_definition": "פועל: לבקש או להתחנן בלהט",
+  "sample_sentence": "She pleaded with the judge for mercy.",
+  "synonyms": [
+   "beg",
+   "implore",
+   "appeal",
+   "entreat"
+  ],
+  "en_def": "to make an emotional appeal or argument",
+  "taboo": [
+   "beg",
+   "ask",
+   "mercy",
+   "court"
+  ],
+  "taboo_he": [
+   "להתחנן",
+   "לבקש",
+   "רחמים",
+   "בית משפט"
+  ]
+ },
+ {
+  "word": "pledge",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "התחייבות",
+  "hebrew_definition": "שם עצם: הבטחה רשמית או התחייבות",
+  "sample_sentence": "He made a pledge to donate to the charity every year.",
+  "synonyms": [
+   "promise",
+   "vow",
+   "commitment",
+   "oath"
+  ],
+  "en_def": "a solemn promise or undertaking",
+  "taboo": [
+   "promise",
+   "commit",
+   "give",
+   "word"
+  ],
+  "taboo_he": [
+   "הבטחה",
+   "להתחייב",
+   "לתת",
+   "מילה"
+  ]
+ },
+ {
+  "word": "plight",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מצוקה",
+  "hebrew_definition": "שם עצם: מצב קשה או מסוכן",
+  "sample_sentence": "The refugees described their plight to the aid workers.",
+  "synonyms": [
+   "predicament",
+   "difficulty",
+   "trouble",
+   "hardship"
+  ],
+  "en_def": "a dangerous, difficult, or otherwise unfortunate situation",
+  "taboo": [
+   "problem",
+   "difficult",
+   "situation",
+   "help"
+  ],
+  "taboo_he": [
+   "בעיה",
+   "קשה",
+   "מצב",
+   "עזרה"
+  ]
+ },
+ {
+  "word": "plunge",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לצלול",
+  "hebrew_definition": "פועל: לקפוץ או ליפול במהירות למטה",
+  "sample_sentence": "He decided to plunge into the cold water.",
+  "synonyms": [
+   "dive",
+   "jump",
+   "drop",
+   "fall"
+  ],
+  "en_def": "to jump or dive quickly and energetically",
+  "taboo": [
+   "jump",
+   "water",
+   "down",
+   "fall"
+  ],
+  "taboo_he": [
+   "לקפוץ",
+   "מים",
+   "למטה",
+   "ליפול"
+  ]
+ },
+ {
+  "word": "poacher",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "צייד בלתי חוקי",
+  "hebrew_definition": "שם עצם: אדם הצד או דג בניגוד לחוק",
+  "sample_sentence": "Park rangers arrested the poacher for killing protected animals.",
+  "synonyms": [
+   "illegal hunter",
+   "trespasser",
+   "wildlife thief",
+   "poaching criminal"
+  ],
+  "en_def": "a person who hunts or catches game or fish illegally",
+  "taboo": [
+   "hunt",
+   "illegal",
+   "animal",
+   "steal"
+  ],
+  "taboo_he": [
+   "לצוד",
+   "בלתי חוקי",
+   "חיה",
+   "לגנוב"
+  ]
+ },
+ {
+  "word": "poet",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "משורר",
+  "hebrew_definition": "שם עצם: אדם הכותב שירים",
+  "sample_sentence": "The poet read her latest work at the literary festival.",
+  "synonyms": [
+   "versifier",
+   "rhymer",
+   "lyricist",
+   "bard"
+  ],
+  "en_def": "a person who writes poems",
+  "taboo": [
+   "write",
+   "poem",
+   "rhyme",
+   "literature"
+  ],
+  "taboo_he": [
+   "לכתוב",
+   "שיר",
+   "חריזה",
+   "ספרות"
+  ]
+ },
+ {
+  "word": "poignant",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "נוגע ללב",
+  "hebrew_definition": "שם תואר: מעורר רגש עז של עצב או חמלה",
+  "sample_sentence": "The film had a poignant ending that moved the audience.",
+  "synonyms": [
+   "touching",
+   "moving",
+   "emotional",
+   "heartbreaking"
+  ],
+  "en_def": "evoking a keen sense of sadness or regret",
+  "taboo": [
+   "sad",
+   "emotion",
+   "touch",
+   "feel"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "רגש",
+   "לגעת",
+   "להרגיש"
+  ]
+ },
+ {
+  "word": "poisonous",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "רעיל",
+  "hebrew_definition": "שם תואר: המכיל רעל או מסוכן לבריאות",
+  "sample_sentence": "Some mushrooms are poisonous and should not be eaten.",
+  "synonyms": [
+   "toxic",
+   "venomous",
+   "deadly",
+   "harmful"
+  ],
+  "en_def": "capable of causing illness or death if taken into the body",
+  "taboo": [
+   "poison",
+   "dangerous",
+   "eat",
+   "toxic"
+  ],
+  "taboo_he": [
+   "רעל",
+   "מסוכן",
+   "לאכול",
+   "רעיל"
+  ]
+ },
+ {
+  "word": "polar",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "קוטבי",
+  "hebrew_definition": "שם תואר: הקשור לקטבים או למצבים מנוגדים לחלוטין",
+  "sample_sentence": "Polar bears live in the polar regions of the Arctic.",
+  "synonyms": [
+   "arctic",
+   "opposite",
+   "extreme",
+   "contrasting"
+  ],
+  "en_def": "relating to the North or South Pole; completely opposite",
+  "taboo": [
+   "north",
+   "cold",
+   "opposite",
+   "end"
+  ],
+  "taboo_he": [
+   "צפון",
+   "קר",
+   "מנוגד",
+   "קצה"
+  ]
+ },
+ {
+  "word": "pole",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "מוט",
+  "hebrew_definition": "שם עצם: מוט ארוך או קצה הציר של כדור הארץ",
+  "sample_sentence": "They used a long pole to reach the high window.",
+  "synonyms": [
+   "rod",
+   "stick",
+   "shaft",
+   "post"
+  ],
+  "en_def": "a long, slender, rounded piece of wood or metal",
+  "taboo": [
+   "long",
+   "stick",
+   "wood",
+   "end"
+  ],
+  "taboo_he": [
+   "ארוך",
+   "מקל",
+   "עץ",
+   "קצה"
+  ]
+ },
+ {
+  "word": "poorly",
+  "part_of_speech": "adverb",
+  "level": "A_foundational",
+  "hebrew_translation": "בצורה גרועה",
+  "hebrew_definition": "תואר הפועל: באופן לא טוב או לא מספיק",
+  "sample_sentence": "The team played poorly and lost the match.",
+  "synonyms": [
+   "badly",
+   "inadequately",
+   "unsatisfactorily",
+   "weakly"
+  ],
+  "en_def": "in a poor or unsatisfactory manner",
+  "taboo": [
+   "bad",
+   "weak",
+   "fail",
+   "not good"
+  ],
+  "taboo_he": [
+   "רע",
+   "חלש",
+   "להיכשל",
+   "לא טוב"
+  ]
+ },
+ {
+  "word": "populous",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מאוכלס",
+  "hebrew_definition": "שם תואר: בעל אוכלוסייה גדולה",
+  "sample_sentence": "Tokyo is one of the most populous cities in the world.",
+  "synonyms": [
+   "crowded",
+   "densely populated",
+   "packed",
+   "inhabited"
+  ],
+  "en_def": "having a large population; densely populated",
+  "taboo": [
+   "people",
+   "many",
+   "city",
+   "crowd"
+  ],
+  "taboo_he": [
+   "אנשים",
+   "הרבה",
+   "עיר",
+   "המון"
+  ]
+ },
+ {
+  "word": "portrait",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "דיוקן",
+  "hebrew_definition": "שם עצם: ציור או תצלום של אדם",
+  "sample_sentence": "She commissioned a portrait of her family.",
+  "synonyms": [
+   "picture",
+   "image",
+   "likeness",
+   "painting"
+  ],
+  "en_def": "a painting, drawing, or photograph of a person",
+  "taboo": [
+   "picture",
+   "person",
+   "paint",
+   "photo"
+  ],
+  "taboo_he": [
+   "תמונה",
+   "אדם",
+   "לצייר",
+   "צילום"
+  ]
+ },
+ {
+  "word": "portray",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לתאר",
+  "hebrew_definition": "פועל: לתאר או להציג מישהו או משהו באופן מסוים",
+  "sample_sentence": "The actor portrayed the hero with great emotion.",
+  "synonyms": [
+   "depict",
+   "represent",
+   "describe",
+   "show"
+  ],
+  "en_def": "to describe or represent someone or something in a particular way",
+  "taboo": [
+   "show",
+   "describe",
+   "act",
+   "character"
+  ],
+  "taboo_he": [
+   "להראות",
+   "לתאר",
+   "לשחק",
+   "דמות"
+  ]
+ },
+ {
+  "word": "possess",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להחזיק",
+  "hebrew_definition": "פועל: להיות בעלים של או להחזיק במשהו",
+  "sample_sentence": "She possesses a rare collection of stamps.",
+  "synonyms": [
+   "own",
+   "have",
+   "hold",
+   "control"
+  ],
+  "en_def": "to have or own something",
+  "taboo": [
+   "own",
+   "have",
+   "belong",
+   "property"
+  ],
+  "taboo_he": [
+   "להיות בעלים",
+   "יש",
+   "שייך",
+   "רכוש"
+  ]
+ },
+ {
+  "word": "possession",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "רכוש",
+  "hebrew_definition": "שם עצם: דבר שבבעלות מישהו",
+  "sample_sentence": "His most valuable possession was his grandfather's watch.",
+  "synonyms": [
+   "ownership",
+   "property",
+   "belonging",
+   "asset"
+  ],
+  "en_def": "the state of having, owning, or controlling something",
+  "taboo": [
+   "own",
+   "have",
+   "belong",
+   "item"
+  ],
+  "taboo_he": [
+   "להיות בעלים",
+   "יש",
+   "שייך",
+   "פריט"
+  ]
+ },
+ {
+  "word": "posterity",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "הדורות הבאים",
+  "hebrew_definition": "שם עצם: כל הדורות העתידיים של אנשים",
+  "sample_sentence": "They preserved the documents for posterity.",
+  "synonyms": [
+   "future generations",
+   "descendants",
+   "offspring",
+   "heirs"
+  ],
+  "en_def": "all future generations of people",
+  "taboo": [
+   "future",
+   "generation",
+   "children",
+   "later"
+  ],
+  "taboo_he": [
+   "עתיד",
+   "דור",
+   "ילדים",
+   "מאוחר"
+  ]
+ },
+ {
+  "word": "postpone",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לדחות",
+  "hebrew_definition": "פועל: לדחות אירוע למועד מאוחר יותר",
+  "sample_sentence": "They had to postpone the meeting due to bad weather.",
+  "synonyms": [
+   "delay",
+   "defer",
+   "put off",
+   "reschedule"
+  ],
+  "en_def": "to cause or arrange for something to take place at a later time",
+  "taboo": [
+   "delay",
+   "later",
+   "wait",
+   "cancel"
+  ],
+  "taboo_he": [
+   "לעכב",
+   "מאוחר",
+   "לחכות",
+   "לבטל"
+  ]
+ },
+ {
+  "word": "potent",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "עוצמתי",
+  "hebrew_definition": "שם תואר: בעל כוח או השפעה חזקה",
+  "sample_sentence": "The medicine is potent and should be taken carefully.",
+  "synonyms": [
+   "powerful",
+   "strong",
+   "effective",
+   "influential"
+  ],
+  "en_def": "having great power, influence, or effect",
+  "taboo": [
+   "strong",
+   "power",
+   "effect",
+   "force"
+  ],
+  "taboo_he": [
+   "חזק",
+   "כוח",
+   "השפעה",
+   "כח"
+  ]
+ },
+ {
+  "word": "pothole",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "בור בכביש",
+  "hebrew_definition": "שם עצם: שקע או חור בכביש הנגרם מבלאי",
+  "sample_sentence": "The car hit a large pothole and damaged the tire.",
+  "synonyms": [
+   "hole",
+   "crater",
+   "depression",
+   "rut"
+  ],
+  "en_def": "a deep hole in a road surface caused by wear or subsidence",
+  "taboo": [
+   "hole",
+   "road",
+   "car",
+   "damage"
+  ],
+  "taboo_he": [
+   "חור",
+   "כביש",
+   "מכונית",
+   "נזק"
+  ]
+ },
+ {
+  "word": "poultry",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "עופות",
+  "hebrew_definition": "שם עצם: עופות כמו תרנגולות או הודו המגודלים למאכל",
+  "sample_sentence": "The farm specializes in raising poultry for meat and eggs.",
+  "synonyms": [
+   "fowl",
+   "chickens",
+   "birds",
+   "domestic birds"
+  ],
+  "en_def": "domestic fowls collectively, especially those valued for their meat or eggs",
+  "taboo": [
+   "chicken",
+   "farm",
+   "meat",
+   "bird"
+  ],
+  "taboo_he": [
+   "תרנגולת",
+   "חווה",
+   "בשר",
+   "ציפור"
+  ]
+ },
+ {
+  "word": "praise",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "שבח",
+  "hebrew_definition": "שם עצם: הבעת הערכה או מחמאה",
+  "sample_sentence": "The teacher gave praise to the students for their hard work.",
+  "synonyms": [
+   "compliment",
+   "acclaim",
+   "commendation",
+   "approval"
+  ],
+  "en_def": "the expression of approval or admiration for someone or something",
+  "taboo": [
+   "good",
+   "compliment",
+   "say",
+   "nice"
+  ],
+  "taboo_he": [
+   "טוב",
+   "מחמאה",
+   "לומר",
+   "נחמד"
+  ]
+ },
+ {
+  "word": "prank",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מתיחה",
+  "hebrew_definition": "שם עצם: מעשה קונדס או בדיחה מעשית",
+  "sample_sentence": "The students played a harmless prank on their teacher.",
+  "synonyms": [
+   "trick",
+   "joke",
+   "hoax",
+   "gag"
+  ],
+  "en_def": "a practical joke or mischievous act",
+  "taboo": [
+   "joke",
+   "trick",
+   "funny",
+   "play"
+  ],
+  "taboo_he": [
+   "בדיחה",
+   "תעלול",
+   "מצחיק",
+   "לשחק"
+  ]
+ },
+ {
+  "word": "precedent",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תקדים",
+  "hebrew_definition": "שם עצם: מקרה קודם המשמש כדוגמה או כלל",
+  "sample_sentence": "The court decision set a new legal precedent.",
+  "synonyms": [
+   "example",
+   "model",
+   "pattern",
+   "guide"
+  ],
+  "en_def": "an earlier event or action that is regarded as an example or guide",
+  "taboo": [
+   "example",
+   "before",
+   "law",
+   "case"
+  ],
+  "taboo_he": [
+   "דוגמה",
+   "לפני",
+   "חוק",
+   "מקרה"
+  ]
+ },
+ {
+  "word": "preceding",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "קודם",
+  "hebrew_definition": "שם תואר: הבא לפני משהו אחר בזמן או בסדר",
+  "sample_sentence": "Please refer to the preceding chapter for more details.",
+  "synonyms": [
+   "previous",
+   "prior",
+   "earlier",
+   "foregoing"
+  ],
+  "en_def": "coming before something in order, position, or time",
+  "taboo": [
+   "before",
+   "previous",
+   "earlier",
+   "first"
+  ],
+  "taboo_he": [
+   "לפני",
+   "קודם",
+   "מוקדם",
+   "ראשון"
+  ]
+ },
+ {
+  "word": "precious",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "יקר",
+  "hebrew_definition": "שם תואר: בעל ערך רב או אהוב מאוד",
+  "sample_sentence": "Her grandmother's ring is a precious family heirloom.",
+  "synonyms": [
+   "valuable",
+   "dear",
+   "cherished",
+   "treasured"
+  ],
+  "en_def": "of great value; not to be wasted or treated carelessly",
+  "taboo": [
+   "valuable",
+   "expensive",
+   "love",
+   "important"
+  ],
+  "taboo_he": [
+   "יקר ערך",
+   "יקר",
+   "אהבה",
+   "חשוב"
+  ]
+ },
+ {
+  "word": "predestined",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "גזור מראש",
+  "hebrew_definition": "שם תואר: נקבע מראש על ידי גורל או כוח עליון",
+  "sample_sentence": "Some believe that their success was predestined.",
+  "synonyms": [
+   "fated",
+   "preordained",
+   "destined",
+   "foreordained"
+  ],
+  "en_def": "determined in advance by divine will or fate",
+  "taboo": [
+   "fate",
+   "future",
+   "decide",
+   "god"
+  ],
+  "taboo_he": [
+   "גורל",
+   "עתיד",
+   "להחליט",
+   "אלוהים"
+  ]
+ },
+ {
+  "word": "prediction",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "תחזית",
+  "hebrew_definition": "שם עצם: אמירה על מה שיקרה בעתיד",
+  "sample_sentence": "The weather prediction was accurate for the weekend.",
+  "synonyms": [
+   "forecast",
+   "prophecy",
+   "prognosis",
+   "foretelling"
+  ],
+  "en_def": "a statement about what will happen in the future",
+  "taboo": [
+   "future",
+   "guess",
+   "weather",
+   "say"
+  ],
+  "taboo_he": [
+   "עתיד",
+   "לנחש",
+   "מזג אוויר",
+   "לומר"
+  ]
+ },
+ {
+  "word": "predictive",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "חיזוי",
+  "hebrew_definition": "שם תואר: הקשור לחיזוי או המאפשר לחזות",
+  "sample_sentence": "The software uses predictive analytics to forecast sales.",
+  "synonyms": [
+   "forecasting",
+   "prognostic",
+   "anticipatory",
+   "prophetic"
+  ],
+  "en_def": "relating to or having the effect of predicting an event or result",
+  "taboo": [
+   "predict",
+   "future",
+   "guess",
+   "data"
+  ],
+  "taboo_he": [
+   "לחזות",
+   "עתיד",
+   "לנחש",
+   "נתונים"
+  ]
+ },
+ {
+  "word": "predominantly",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "בעיקר",
+  "hebrew_definition": "תואר הפועל: באופן עיקרי או ברובו",
+  "sample_sentence": "The region is predominantly agricultural.",
+  "synonyms": [
+   "mainly",
+   "chiefly",
+   "mostly",
+   "primarily"
+  ],
+  "en_def": "mainly; for the most part",
+  "taboo": [
+   "mainly",
+   "most",
+   "majority",
+   "chief"
+  ],
+  "taboo_he": [
+   "בעיקר",
+   "רוב",
+   "רוב",
+   "ראשי"
+  ]
+ },
+ {
+  "word": "preferable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "עדיף",
+  "hebrew_definition": "שם תואר: מועדף או טוב יותר מאופציה אחרת",
+  "sample_sentence": "A quiet evening at home is preferable to a noisy party.",
+  "synonyms": [
+   "better",
+   "preferred",
+   "superior",
+   "more desirable"
+  ],
+  "en_def": "more desirable or suitable",
+  "taboo": [
+   "better",
+   "prefer",
+   "choose",
+   "good"
+  ],
+  "taboo_he": [
+   "טוב יותר",
+   "להעדיף",
+   "לבחור",
+   "טוב"
+  ]
+ },
+ {
+  "word": "prehistoric",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "פרהיסטורי",
+  "hebrew_definition": "שם תואר: מהתקופה שלפני כתיבת ההיסטוריה",
+  "sample_sentence": "Archaeologists discovered prehistoric tools in the cave.",
+  "synonyms": [
+   "ancient",
+   "primitive",
+   "preliterate",
+   "antediluvian"
+  ],
+  "en_def": "relating to the period before written records",
+  "taboo": [
+   "old",
+   "before",
+   "history",
+   "ancient"
+  ],
+  "taboo_he": [
+   "ישן",
+   "לפני",
+   "היסטוריה",
+   "עתיק"
+  ]
+ },
+ {
+  "word": "prejudice",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "דעה קדומה",
+  "hebrew_definition": "שם עצם: דעה שלילית מוקדמת ולא מבוססת",
+  "sample_sentence": "Prejudice against certain groups still exists in society.",
+  "synonyms": [
+   "bias",
+   "discrimination",
+   "bigotry",
+   "preconception"
+  ],
+  "en_def": "preconceived opinion that is not based on reason or actual experience",
+  "taboo": [
+   "bias",
+   "unfair",
+   "opinion",
+   "judge"
+  ],
+  "taboo_he": [
+   "הטיה",
+   "לא הוגן",
+   "דעה",
+   "לשפוט"
+  ]
+ },
+ {
+  "word": "premature",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מוקדם מדי",
+  "hebrew_definition": "שם תואר: המתרחש לפני הזמן המתאים",
+  "sample_sentence": "The baby was born premature and needed special care.",
+  "synonyms": [
+   "early",
+   "untimely",
+   "hasty",
+   "precipitate"
+  ],
+  "en_def": "occurring or done before the usual or proper time",
+  "taboo": [
+   "early",
+   "soon",
+   "before",
+   "time"
+  ],
+  "taboo_he": [
+   "מוקדם",
+   "בקרוב",
+   "לפני",
+   "זמן"
+  ]
+ },
+ {
+  "word": "prescribe",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לרשום",
+  "hebrew_definition": "פועל: להמליץ או לרשום תרופה או טיפול",
+  "sample_sentence": "The doctor will prescribe antibiotics for the infection.",
+  "synonyms": [
+   "recommend",
+   "order",
+   "advise",
+   "authorize"
+  ],
+  "en_def": "to advise and authorize the use of a medicine or treatment",
+  "taboo": [
+   "doctor",
+   "medicine",
+   "tell",
+   "drug"
+  ],
+  "taboo_he": [
+   "רופא",
+   "תרופה",
+   "לומר",
+   "סם"
+  ]
+ },
+ {
+  "word": "presently",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "כעת",
+  "hebrew_definition": "תואר הפועל: בזמן הנוכחי או בקרוב",
+  "sample_sentence": "She is presently working on a new project.",
+  "synonyms": [
+   "currently",
+   "now",
+   "at present",
+   "soon"
+  ],
+  "en_def": "at the present time; now",
+  "taboo": [
+   "now",
+   "current",
+   "today",
+   "soon"
+  ],
+  "taboo_he": [
+   "עכשיו",
+   "נוכחי",
+   "היום",
+   "בקרוב"
+  ]
+ },
+ {
+  "word": "preserve",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשמר",
+  "hebrew_definition": "פועל: לשמור או להגן על משהו מפני נזק או הרס",
+  "sample_sentence": "They work to preserve the ancient forest.",
+  "synonyms": [
+   "protect",
+   "conserve",
+   "maintain",
+   "save"
+  ],
+  "en_def": "to maintain something in its original or existing state",
+  "taboo": [
+   "keep",
+   "protect",
+   "save",
+   "old"
+  ],
+  "taboo_he": [
+   "לשמור",
+   "להגן",
+   "להציל",
+   "ישן"
+  ]
+ },
+ {
+  "word": "preside",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לנהל",
+  "hebrew_definition": "פועל: לנהל או לעמוד בראש ישיבה או אירוע",
+  "sample_sentence": "The chairman will preside over the annual meeting.",
+  "synonyms": [
+   "chair",
+   "lead",
+   "officiate",
+   "direct"
+  ],
+  "en_def": "to be in the position of authority in a meeting or gathering",
+  "taboo": [
+   "lead",
+   "meeting",
+   "chair",
+   "control"
+  ],
+  "taboo_he": [
+   "להוביל",
+   "ישיבה",
+   "לשבת בראש",
+   "לשלוט"
+  ]
+ },
+ {
+  "word": "prestigious",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "יוקרתי",
+  "hebrew_definition": "שם תואר: בעל מוניטין גבוה וכבוד",
+  "sample_sentence": "She graduated from a prestigious university.",
+  "synonyms": [
+   "renowned",
+   "esteemed",
+   "distinguished",
+   "respected"
+  ],
+  "en_def": "inspiring respect and admiration; having high status",
+  "taboo": [
+   "famous",
+   "respect",
+   "high",
+   "status"
+  ],
+  "taboo_he": [
+   "מפורסם",
+   "כבוד",
+   "גבוה",
+   "מעמד"
+  ]
+ },
+ {
+  "word": "pretext",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "עילה",
+  "hebrew_definition": "שם עצם: סיבה כוזבת או תירוץ להסתרת המטרה האמיתית",
+  "sample_sentence": "He used a headache as a pretext to leave early.",
+  "synonyms": [
+   "excuse",
+   "pretense",
+   "guise",
+   "alibi"
+  ],
+  "en_def": "a reason given in justification of a course of action that is not the real reason",
+  "taboo": [
+   "excuse",
+   "false",
+   "reason",
+   "lie"
+  ],
+  "taboo_he": [
+   "תירוץ",
+   "שקרי",
+   "סיבה",
+   "שקר"
+  ]
+ },
+ {
+  "word": "prevalent",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "נפוץ",
+  "hebrew_definition": "שם תואר: נפוץ או שכיח בזמן או במקום מסוים",
+  "sample_sentence": "Flu is prevalent during the winter months.",
+  "synonyms": [
+   "widespread",
+   "common",
+   "prevailing",
+   "current"
+  ],
+  "en_def": "widespread in a particular area or at a particular time",
+  "taboo": [
+   "common",
+   "many",
+   "spread",
+   "usual"
+  ],
+  "taboo_he": [
+   "נפוץ",
+   "הרבה",
+   "להתפשט",
+   "רגיל"
+  ]
+ },
+ {
+  "word": "prey",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "טרף",
+  "hebrew_definition": "שם עצם: בעל חיים הנטרף על ידי טורף",
+  "sample_sentence": "The lion hunted its prey in the grasslands.",
+  "synonyms": [
+   "victim",
+   "quarry",
+   "target",
+   "game"
+  ],
+  "en_def": "an animal that is hunted and killed by another for food",
+  "taboo": [
+   "hunt",
+   "animal",
+   "eat",
+   "victim"
+  ],
+  "taboo_he": [
+   "לצוד",
+   "חיה",
+   "לאכול",
+   "קורבן"
+  ]
+ },
+ {
+  "word": "prick",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לדקור",
+  "hebrew_definition": "פועל: לדקור או לנקב עם חפץ חד",
+  "sample_sentence": "She pricked her finger while sewing.",
+  "synonyms": [
+   "pierce",
+   "stab",
+   "puncture",
+   "stick"
+  ],
+  "en_def": "to make a small hole in something with a sharp point",
+  "taboo": [
+   "needle",
+   "sharp",
+   "hurt",
+   "hole"
+  ],
+  "taboo_he": [
+   "מחט",
+   "חד",
+   "כאב",
+   "חור"
+  ]
+ },
+ {
+  "word": "priest",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "כהן",
+  "hebrew_definition": "שם עצם: איש דת המבצע טקסים דתיים",
+  "sample_sentence": "The priest conducted the wedding ceremony.",
+  "synonyms": [
+   "clergyman",
+   "minister",
+   "pastor",
+   "chaplain"
+  ],
+  "en_def": "an ordained minister of the Catholic, Orthodox, or Anglican Church",
+  "taboo": [
+   "church",
+   "religion",
+   "god",
+   "ceremony"
+  ],
+  "taboo_he": [
+   "כנסייה",
+   "דת",
+   "אלוהים",
+   "טקס"
+  ]
+ },
+ {
+  "word": "primitive",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "פרימיטיבי",
+  "hebrew_definition": "שם תואר: השייך לשלב מוקדם או פשוט של התפתחות",
+  "sample_sentence": "They lived in primitive conditions without electricity.",
+  "synonyms": [
+   "basic",
+   "crude",
+   "rudimentary",
+   "ancient"
+  ],
+  "en_def": "relating to or denoting a simple or early stage of development",
+  "taboo": [
+   "old",
+   "simple",
+   "basic",
+   "early"
+  ],
+  "taboo_he": [
+   "ישן",
+   "פשוט",
+   "בסיסי",
+   "מוקדם"
+  ]
+ },
+ {
+  "word": "privilege",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "זכות יתר",
+  "hebrew_definition": "שם עצם: זכות או יתרון מיוחד הניתן לקבוצה או לאדם",
+  "sample_sentence": "Education is a privilege that not everyone has.",
+  "synonyms": [
+   "advantage",
+   "right",
+   "benefit",
+   "prerogative"
+  ],
+  "en_def": "a special right, advantage, or immunity granted to a particular person or group",
+  "taboo": [
+   "special",
+   "right",
+   "advantage",
+   "have"
+  ],
+  "taboo_he": [
+   "מיוחד",
+   "זכות",
+   "יתרון",
+   "יש"
+  ]
+ },
+ {
+  "word": "probable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "סביר",
+  "hebrew_definition": "שם תואר: הסביר שיתרחש או נכון",
+  "sample_sentence": "It is probable that the train will be delayed.",
+  "synonyms": [
+   "likely",
+   "possible",
+   "expected",
+   "plausible"
+  ],
+  "en_def": "likely to be the case or to happen",
+  "taboo": [
+   "likely",
+   "maybe",
+   "chance",
+   "possible"
+  ],
+  "taboo_he": [
+   "סביר",
+   "אולי",
+   "סיכוי",
+   "אפשרי"
+  ]
+ },
+ {
+  "word": "probation",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מבחן",
+  "hebrew_definition": "שם עצם: תקופת ניסיון או פיקוח, במיוחד לאחר עבירה",
+  "sample_sentence": "He was released on probation after serving part of his sentence.",
+  "synonyms": [
+   "trial period",
+   "supervision",
+   "testing",
+   "conditional release"
+  ],
+  "en_def": "the release of an offender from detention, subject to a period of good behavior under supervision",
+  "taboo": [
+   "test",
+   "trial",
+   "prison",
+   "behavior"
+  ],
+  "taboo_he": [
+   "מבחן",
+   "ניסיון",
+   "כלא",
+   "התנהגות"
+  ]
+ },
+ {
+  "word": "probe",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לחקור",
+  "hebrew_definition": "פועל: לחקור או לבדוק לעומק",
+  "sample_sentence": "Reporters began to probe the scandal.",
+  "synonyms": [
+   "investigate",
+   "examine",
+   "inquire",
+   "explore"
+  ],
+  "en_def": "to investigate or examine thoroughly",
+  "taboo": [
+   "investigate",
+   "search",
+   "deep",
+   "question"
+  ],
+  "taboo_he": [
+   "לחקור",
+   "לחפש",
+   "עמוק",
+   "שאלה"
+  ]
+ },
+ {
+  "word": "profession",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מקצוע",
+  "hebrew_definition": "שם עצם: עיסוק הדורש הכשרה מיוחדת",
+  "sample_sentence": "She chose medicine as her profession.",
+  "synonyms": [
+   "occupation",
+   "career",
+   "vocation",
+   "field"
+  ],
+  "en_def": "a paid occupation, especially one that involves prolonged training and a formal qualification",
+  "taboo": [
+   "job",
+   "work",
+   "career",
+   "train"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "לעבוד",
+   "קריירה",
+   "לאמן"
+  ]
+ },
+ {
+  "word": "profitable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "רווחי",
+  "hebrew_definition": "שם תואר: המניב רווח כספי",
+  "sample_sentence": "The business became profitable after two years.",
+  "synonyms": [
+   "lucrative",
+   "beneficial",
+   "gainful",
+   "rewarding"
+  ],
+  "en_def": "yielding profit or financial gain",
+  "taboo": [
+   "money",
+   "profit",
+   "earn",
+   "business"
+  ],
+  "taboo_he": [
+   "כסף",
+   "רווח",
+   "להרוויח",
+   "עסק"
+  ]
+ },
+ {
+  "word": "profound",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "עמוק",
+  "hebrew_definition": "שם תואר: עמוק מאוד במשמעות או בהשפעה",
+  "sample_sentence": "The book had a profound effect on her thinking.",
+  "synonyms": [
+   "deep",
+   "intense",
+   "significant",
+   "far-reaching"
+  ],
+  "en_def": "very great or intense; having deep insight",
+  "taboo": [
+   "deep",
+   "strong",
+   "effect",
+   "think"
+  ],
+  "taboo_he": [
+   "עמוק",
+   "חזק",
+   "השפעה",
+   "לחשוב"
+  ]
+ },
+ {
+  "word": "profoundly",
+  "part_of_speech": "adverb",
+  "level": "C_advanced",
+  "hebrew_translation": "בעומק",
+  "hebrew_definition": "תואר הפועל: באופן עמוק מאוד",
+  "sample_sentence": "The news affected him profoundly.",
+  "synonyms": [
+   "deeply",
+   "intensely",
+   "greatly",
+   "significantly"
+  ],
+  "en_def": "in a profound way; deeply",
+  "taboo": [
+   "deep",
+   "strong",
+   "much",
+   "effect"
+  ],
+  "taboo_he": [
+   "עמוק",
+   "חזק",
+   "הרבה",
+   "השפעה"
+  ]
+ },
+ {
+  "word": "prohibit",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לאסור",
+  "hebrew_definition": "פועל: לאסור או למנוע באופן רשמי",
+  "sample_sentence": "The law prohibits smoking in public places.",
+  "synonyms": [
+   "forbid",
+   "ban",
+   "prevent",
+   "outlaw"
+  ],
+  "en_def": "to formally forbid something by law, rule, or other authority",
+  "taboo": [
+   "forbid",
+   "not allow",
+   "ban",
+   "stop"
+  ],
+  "taboo_he": [
+   "לאסור",
+   "לא לאפשר",
+   "לאסור",
+   "לעצור"
+  ]
+ },
+ {
+  "word": "proliferate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להתרבות",
+  "hebrew_definition": "פועל: להתרבות או להתפשט במהירות",
+  "sample_sentence": "Rumors began to proliferate on social media.",
+  "synonyms": [
+   "multiply",
+   "spread",
+   "increase",
+   "expand"
+  ],
+  "en_def": "to increase rapidly in number or amount",
+  "taboo": [
+   "grow",
+   "spread",
+   "many",
+   "fast"
+  ],
+  "taboo_he": [
+   "לגדול",
+   "להתפשט",
+   "הרבה",
+   "מהיר"
+  ]
+ },
+ {
+  "word": "prolific",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "פורה",
+  "hebrew_definition": "שם תואר: המייצר כמות גדולה של עבודות או צאצאים",
+  "sample_sentence": "She is a prolific writer with over fifty books.",
+  "synonyms": [
+   "productive",
+   "fertile",
+   "abundant",
+   "fruitful"
+  ],
+  "en_def": "producing much fruit or foliage or many offspring; present in large numbers",
+  "taboo": [
+   "produce",
+   "many",
+   "write",
+   "lots"
+  ],
+  "taboo_he": [
+   "לייצר",
+   "הרבה",
+   "לכתוב",
+   "הרבה"
+  ]
+ },
+ {
+  "word": "prolong",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להאריך",
+  "hebrew_definition": "פועל: להאריך את משך הזמן של משהו",
+  "sample_sentence": "They tried to prolong the vacation by one more day.",
+  "synonyms": [
+   "extend",
+   "lengthen",
+   "stretch",
+   "continue"
+  ],
+  "en_def": "to extend the duration of something",
+  "taboo": [
+   "longer",
+   "time",
+   "extend",
+   "more"
+  ],
+  "taboo_he": [
+   "ארוך יותר",
+   "זמן",
+   "להאריך",
+   "עוד"
+  ]
+ },
+ {
+  "word": "prominent",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "בולט",
+  "hebrew_definition": "שם תואר: בולט, חשוב או ידוע",
+  "sample_sentence": "He is a prominent figure in the scientific community.",
+  "synonyms": [
+   "famous",
+   "important",
+   "notable",
+   "distinguished"
+  ],
+  "en_def": "important; famous; projecting",
+  "taboo": [
+   "famous",
+   "important",
+   "known",
+   "stand out"
+  ],
+  "taboo_he": [
+   "מפורסם",
+   "חשוב",
+   "ידוע",
+   "לבלוט"
+  ]
+ },
+ {
+  "word": "prompt",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מהיר",
+  "hebrew_definition": "שם תואר: מהיר או מיידי בפעולה",
+  "sample_sentence": "Thank you for your prompt reply to my email.",
+  "synonyms": [
+   "quick",
+   "immediate",
+   "swift",
+   "punctual"
+  ],
+  "en_def": "done without delay; immediate",
+  "taboo": [
+   "fast",
+   "quick",
+   "soon",
+   "on time"
+  ],
+  "taboo_he": [
+   "מהיר",
+   "מהר",
+   "בקרוב",
+   "בזמן"
+  ]
+ },
+ {
+  "word": "propaganda",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תעמולה",
+  "hebrew_definition": "שם עצם: מידע מוטה שמטרתו להשפיע על דעת הקהל",
+  "sample_sentence": "The government used propaganda to gain public support.",
+  "synonyms": [
+   "publicity",
+   "promotion",
+   "misinformation",
+   "spin"
+  ],
+  "en_def": "information, especially of a biased or misleading nature, used to promote a political cause",
+  "taboo": [
+   "influence",
+   "bias",
+   "politics",
+   "lie"
+  ],
+  "taboo_he": [
+   "להשפיע",
+   "הטיה",
+   "פוליטיקה",
+   "שקר"
+  ]
+ },
+ {
+  "word": "propel",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להניע",
+  "hebrew_definition": "פועל: לדחוף או להניע קדימה",
+  "sample_sentence": "The rocket engines propel the spacecraft into orbit.",
+  "synonyms": [
+   "drive",
+   "push",
+   "thrust",
+   "launch"
+  ],
+  "en_def": "to drive, push, or cause to move in a particular direction",
+  "taboo": [
+   "push",
+   "move",
+   "forward",
+   "engine"
+  ],
+  "taboo_he": [
+   "לדחוף",
+   "לזוז",
+   "קדימה",
+   "מנוע"
+  ]
+ },
+ {
+  "word": "prophecy",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "נבואה",
+  "hebrew_definition": "שם עצם: אמירה על העתיד מפי נביא או מגיד עתידות",
+  "sample_sentence": "The ancient prophecy predicted the rise of a great leader.",
+  "synonyms": [
+   "prediction",
+   "foretelling",
+   "forecast",
+   "divination"
+  ],
+  "en_def": "a prediction of what will happen in the future",
+  "taboo": [
+   "future",
+   "predict",
+   "god",
+   "say"
+  ],
+  "taboo_he": [
+   "עתיד",
+   "לחזות",
+   "אלוהים",
+   "לומר"
+  ]
+ },
+ {
+  "word": "proponent",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תומך",
+  "hebrew_definition": "שם עצם: אדם התומך ברעיון או בהצעה",
+  "sample_sentence": "She is a strong proponent of renewable energy.",
+  "synonyms": [
+   "advocate",
+   "supporter",
+   "champion",
+   "promoter"
+  ],
+  "en_def": "a person who advocates a theory, proposal, or project",
+  "taboo": [
+   "support",
+   "agree",
+   "idea",
+   "favor"
+  ],
+  "taboo_he": [
+   "לתמוך",
+   "להסכים",
+   "רעיון",
+   "להעדיף"
+  ]
+ },
+ {
+  "word": "propose",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להציע",
+  "hebrew_definition": "פועל: להציע רעיון, תוכנית או נישואין",
+  "sample_sentence": "He proposed a new plan to improve efficiency.",
+  "synonyms": [
+   "suggest",
+   "recommend",
+   "offer",
+   "put forward"
+  ],
+  "en_def": "to put forward an idea or plan for consideration",
+  "taboo": [
+   "suggest",
+   "idea",
+   "offer",
+   "plan"
+  ],
+  "taboo_he": [
+   "להציע",
+   "רעיון",
+   "להציע",
+   "תוכנית"
+  ]
+ },
+ {
+  "word": "proposition",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "הצעה",
+  "hebrew_definition": "שם עצם: הצעה או רעיון המוצעים לשיקול",
+  "sample_sentence": "The business proposition seemed risky but promising.",
+  "synonyms": [
+   "proposal",
+   "suggestion",
+   "plan",
+   "offer"
+  ],
+  "en_def": "a statement or assertion that expresses a judgment or opinion",
+  "taboo": [
+   "suggest",
+   "idea",
+   "offer",
+   "plan"
+  ],
+  "taboo_he": [
+   "להציע",
+   "רעיון",
+   "להציע",
+   "תוכנית"
+  ]
+ },
+ {
+  "word": "prosper",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לשגשג",
+  "hebrew_definition": "פועל: להצליח ולהתפתח, במיוחד כלכלית",
+  "sample_sentence": "The company began to prosper after the new manager arrived.",
+  "synonyms": [
+   "thrive",
+   "succeed",
+   "flourish",
+   "grow"
+  ],
+  "en_def": "to succeed in material terms; be financially successful",
+  "taboo": [
+   "succeed",
+   "money",
+   "grow",
+   "rich"
+  ],
+  "taboo_he": [
+   "להצליח",
+   "כסף",
+   "לגדול",
+   "עשיר"
+  ]
+ },
+ {
+  "word": "prosperity",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "שגשוג",
+  "hebrew_definition": "שם עצם: מצב של הצלחה כלכלית ורווחה",
+  "sample_sentence": "The country enjoyed a period of economic prosperity.",
+  "synonyms": [
+   "success",
+   "wealth",
+   "affluence",
+   "thriving"
+  ],
+  "en_def": "the state of being prosperous; success or wealth",
+  "taboo": [
+   "success",
+   "money",
+   "rich",
+   "good"
+  ],
+  "taboo_he": [
+   "הצלחה",
+   "כסף",
+   "עשיר",
+   "טוב"
+  ]
+ }
+]
