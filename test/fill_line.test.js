@@ -70,7 +70,7 @@ test('the prototype page exists, is standalone and is not in the service worker'
     assert.ok(page.includes(marker), 'missing strengthening marker: ' + marker);
   }
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-  assert.ok(!sw.includes('game-fill-line'), 'prototype must not be precached');
+  assert.ok(sw.includes('game-fill-line'), 'the game must be precached — a fresh install opens it offline');
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-fill-line'), 'prototype must not be linked from the app');
 });
