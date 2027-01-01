@@ -650,8 +650,8 @@
       : '';
     var rec = A.recommendStage(rows, state);
     var label = 'התחילו מהשלב שמתאים לכם: שלב ' + rec.stage;
-    if (rec.reason === 'fresh') label += ' — עוד ' + p.fresh + ' מילים חדשות במאגר';
-    else if (rec.reason === 'learning') label += ' — ' + p.learning + ' מילים לחזק';
+    if (rec.reason === 'fresh') label += ' — יש מילים חדשות במאגר';
+    else if (rec.reason === 'learning') label += ' — יש מילים לחזק';
     else if (rec.reason === 'known') label += ' — הכול ידוע, לאתגר האמיתי';
     $('go-smart').textContent = label;
     $('go-smart').onclick = function () { startStage(rec.stage); };

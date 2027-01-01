@@ -115,7 +115,8 @@ test('games are wired to the unified pool — scripts, bank data and entry build
   }
   const alias = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
   assert.ok(alias.includes('מהן ממילון אמיר״ם'), 'the pool caption names the dictionary share');
-  assert.ok(alias.includes('מילים חדשות במאגר'), 'the smart-start button counts pool-fresh words');
+  assert.ok(alias.includes('יש מילים חדשות במאגר'), 'the smart-start button names the reason in words');
+  assert.ok(!alias.includes('עוד ' + "' + p.fresh + '"), 'the button never repeats the progress-line count');
   assert.ok(!alias.includes('rec.count'), 'no caption reads the deck-only recommendation count');
   assert.ok(!alias.includes('למיין בחפיסה'), 'the old deck wording is gone');
   assert.ok(!/במאגר 113|113 מילים/.test(alias), 'no caption stays frozen at 113');
