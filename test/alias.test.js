@@ -191,3 +191,12 @@ test('alias: pass-and-play wiring — names, pass screen, winner, result link (s
   assert.ok(page.includes("createElement('bdi')"), 'player names enter the DOM as text, never as HTML');
   assert.ok(!/innerHTML\\s*=\\s*[^;]*players/.test(page), 'no player data concatenated into innerHTML');
 });
+
+test('alias: stage 1 wears an album cover — the existing band, taller, with disc (slice 6)', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  assert.strictEqual((page.match(/id="g-cover"/g) || []).length, 1, 'exactly one g-cover — the original band');
+  assert.ok(page.includes('.cover.album { height:308px; }'), 'stage 1 stretches the band into a cover');
+  assert.ok(page.includes("classList.toggle('album', stage === 1)"), 'the album mode is stage-1 only');
+  assert.ok(page.includes('class="disc"'), 'a vinyl disc peeks from the sleeve');
+  assert.ok(page.includes('prefers-reduced-motion'), 'the disc spin respects reduced motion');
+});
