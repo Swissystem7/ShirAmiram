@@ -63,7 +63,10 @@ test('the prototype page exists, is standalone and is not in the service worker'
   // The owner's three strengthenings: song cover as the card background,
   // felt right/wrong moments (motion + colour pulse), and a used bottom
   // half (progress segments, streak, the learned word in context).
-  for (const marker of ['g-cover-img', 'i.ytimg.com/vi/', 'pulse-ok', 'pulse-bad', 'shake', 'g-segments', 'g-streak', 'g-learned-ctx', 'showLearned']) {
+  for (const marker of ['g-cover-img', 'i.ytimg.com/vi/', 'pulse-ok', 'pulse-bad', 'shake', 'g-segments', 'g-streak', 'g-learned-ctx', 'showLearned',
+    // quality pass: keyboard focus visibility, atomic announcements, declared
+    // language on the English options, measured caption colour
+    ':focus-visible', 'aria-atomic="true"', "b.lang = 'en'", 'decoding="async"', '#e8eef6', "$('g-next').focus()"]) {
     assert.ok(page.includes(marker), 'missing strengthening marker: ' + marker);
   }
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
