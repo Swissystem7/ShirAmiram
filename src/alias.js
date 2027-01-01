@@ -93,5 +93,129 @@
     return rounds;
   }
 
-  return { normalizeRow, stage0Swipe, buildRounds };
+
+  // ---------- deterministic matching (stages 1-2) ----------
+
+  // Lowercase, strip punctuation, collapse whitespace.
+  function normalize(text) {
+    return String(text == null ? '' : text)
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}\s]+/gu, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  const IRREGULARS = {
+    find: ['found'], speak: ['spoke', 'spoken'], break: ['broke', 'broken'],
+    shake: ['shook', 'shaken'], fall: ['fell', 'fallen'], fight: ['fought'],
+    overcome: ['overcame'], sing: ['sang', 'sung'], write: ['wrote', 'written'],
+    grow: ['grew', 'grown'], shine: ['shone'], take: ['took', 'taken'],
+    make: ['made'], feel: ['felt'], keep: ['kept'], leave: ['left'],
+    bring: ['brought'], teach: ['taught'], think: ['thought'],
+  };
+
+  function doubleFinal(w) {
+    return /^[a-z]{3,5}$/.test(w) && /[^aeiou][aeiou][^aeiouwxy]$/.test(w);
+  }
+
+  // The deterministic inflection set: base, plural/3rd person, past, -ing,
+  // plus a small irregular table. Over-generation is harmless — matching
+  // is whole-word, so a non-existent form simply never appears.
+  function formsFor(word) {
+    const w = normalize(word);
+    const forms = new Set();
+    if (!w) return forms;
+    forms.add(w);
+    if (w.includes(' ')) return forms;
+    if (/(s|x|z|ch|sh)$/.test(w)) forms.add(w + 'es');
+    else if (/[^aeiou]y$/.test(w)) forms.add(w.slice(0, -1) + 'ies');
+    else forms.add(w + 's');
+    if (w.endsWith('e')) forms.add(w + 'd');
+    else if (/[^aeiou]y$/.test(w)) forms.add(w.slice(0, -1) + 'ied');
+    else if (doubleFinal(w)) forms.add(w + w.slice(-1) + 'ed');
+    else forms.add(w + 'ed');
+    if (w.endsWith('ie')) forms.add(w.slice(0, -2) + 'ying');
+    else if (w.endsWith('e') && !w.endsWith('ee')) forms.add(w.slice(0, -1) + 'ing');
+    else if (doubleFinal(w)) forms.add(w + w.slice(-1) + 'ing');
+    else forms.add(w + 'ing');
+    for (const irr of IRREGULARS[w] || []) forms.add(irr);
+    return forms;
+  }
+
+  // Synonyms from the data itself: rows whose Hebrew gloss is identical
+  // are synonyms of each other (small/little both gloss קטן).
+  function glossPeers(rows) {
+    const byGloss = new Map();
+    for (const r of rows || []) {
+      const g = normalize(r.he);
+      if (!g) continue;
+      if (!byGloss.has(g)) byGloss.set(g, new Set());
+      byGloss.get(g).add(normalize(r.word));
+    }
+    const peers = new Map();
+    for (const set of byGloss.values()) {
+      if (set.size < 2) continue;
+      for (const w of set) {
+        if (!peers.has(w)) peers.set(w, new Set());
+        for (const other of set) if (other !== w) peers.get(w).add(other);
+      }
+    }
+    return peers;
+  }
+
+  // The recognition family for a word: its inflections, the variants the
+  // data file lists for it, and its gloss-synonyms with their inflections.
+  function familyFor(word, dataForms, peers) {
+    const fam = formsFor(word);
+    for (const f of dataForms || []) {
+      for (const x of formsFor(f)) fam.add(x);
+      fam.add(normalize(f));
+    }
+    const p = peers && peers.get(normalize(word));
+    if (p) for (const syn of p) for (const x of formsFor(syn)) fam.add(x);
+    return fam;
+  }
+
+  // Whole-word (or whole-phrase) match on normalized text; boundaries are
+  // string edges or spaces, so "support" never matches "supportive".
+  function matchInText(text, family) {
+    const t = ' ' + normalize(text) + ' ';
+    let best = null;
+    for (const f of family) {
+      if (!f) continue;
+      if (t.includes(' ' + f + ' ')) {
+        if (!best || f.length > best.length) best = f;
+      }
+    }
+    return best;
+  }
+
+  // Every pool word whose family appears in the text — the agent's ears.
+  function candidatesIn(text, families) {
+    const out = [];
+    for (const [word, fam] of families) {
+      const m = matchInText(text, fam);
+      if (m) out.push({ word, matched: m });
+    }
+    return out;
+  }
+
+  // Spelling check: normalized equality plus the first divergence point.
+  function checkSpelling(input, word) {
+    const a = normalize(input).replace(/ /g, '');
+    const b = normalize(word).replace(/ /g, '');
+    if (a === b) return { ok: true, diffAt: -1 };
+    let i = 0;
+    while (i < Math.min(a.length, b.length) && a[i] === b[i]) i++;
+    return { ok: false, diffAt: i };
+  }
+
+  // A miss in stages 1-2 writes markLearning for the word's song, at once.
+  // (A correct answer writes nothing — "known" is a stage-0 decision.)
+  function stageMiss(D, state, songId, now) {
+    return D.markLearning(state, songId, now);
+  }
+
+  return { normalizeRow, stage0Swipe, buildRounds, normalize, formsFor,
+    glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS };
 });

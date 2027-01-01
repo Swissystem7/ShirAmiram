@@ -78,3 +78,54 @@ test('alias: the page is wired and isolated (stage 0 slice)', () => {
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-alias'), 'prototype must not be linked from the app');
 });
+
+test('alias: normalize and formsFor build the inflection set', () => {
+  assert.equal(A.normalize('  Support,  ME! '), 'support me');
+  const support = A.formsFor('support');
+  for (const f of ['support', 'supports', 'supported', 'supporting']) assert.ok(support.has(f), f);
+  const change = A.formsFor('change');
+  assert.ok(change.has('changing') && !change.has('changeing'));
+  assert.ok(A.formsFor('find').has('found'), 'irregular past joins the set');
+  assert.ok(A.formsFor('worry').has('worries'));
+});
+
+test('alias: synonyms come from the data — identical Hebrew gloss, plus data variants', () => {
+  const rows = [
+    { word: 'small', he: 'קטן', songId: 1 }, { word: 'little', he: 'קטן', songId: 2 },
+    { word: 'brave', he: 'אמיץ', songId: 3 },
+  ];
+  const peers = A.glossPeers(rows);
+  assert.ok(peers.get('small').has('little'));
+  assert.equal(peers.get('brave'), undefined);
+  const fam = A.familyFor('support', ['backing'], null);
+  assert.ok(fam.has('backing') && fam.has('backing') && fam.has('supports'));
+});
+
+test('alias: matching is whole-word — no substring false positives', () => {
+  const fam = A.familyFor('support', [], null);
+  assert.equal(A.matchInText('this is supportive music', fam), null);
+  assert.equal(A.matchInText('he supports me always', fam), 'supports');
+  assert.equal(A.matchInText('SUPPORT!', fam), 'support');
+  const cands = A.candidatesIn('she found support in the song', new Map([
+    ['support', fam], ['find', A.familyFor('find', [], null)],
+  ]));
+  assert.deepEqual(cands.map((c) => c.word).sort(), ['find', 'support']);
+});
+
+test('alias: spelling check and the stage-miss write', () => {
+  assert.deepEqual(A.checkSpelling('Support', 'support'), { ok: true, diffAt: -1 });
+  assert.equal(A.checkSpelling('suport', 'support').diffAt, 3);
+  const st = {};
+  A.stageMiss(D, st, '9', 5);
+  assert.equal(st['9'].s, 'learning', 'a stage 1-2 miss is markLearning, never markKnown');
+});
+
+test('alias: the page carries stage 2 with the voice fallback (slice 2)', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  for (const id of ['go-stage2', 'btn-mic', 'btn-typed', 'btn-giveup', 'g-next', 'voice-note']) {
+    assert.ok(page.includes('id="' + id + '"'), id);
+  }
+  assert.ok(page.includes('SpeechRecognition'), 'voice path present');
+  assert.ok(page.includes('לא תומך בזיהוי קול'), 'the no-speech fallback explains itself');
+  assert.ok(page.includes('לא נקלט שום קול'), 'the silent-service watchdog explains itself');
+});
