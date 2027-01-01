@@ -60,9 +60,11 @@ test('the duel page is standalone, strengthened like the family, and not wired i
   for (const marker of ['src/duel.js', 'src/fill_line.js', 'src/deck.js', 'אב־טיפוס', 'markLearning', 'g-cover-img', 'i.ytimg.com/vi/', 'pulse-ok', 'shake', 'pass-go', 'g-segments', '#78B685',
     // quality pass: keyboard focus visibility and management, atomic
     // announcements, bidi-isolated player names, measured caption colour
-    ':focus-visible', 'aria-atomic="true"', "b.lang = 'en'", 'decoding="async"', '#e8eef6', '<bdi>', "$('pass-go').focus()", "$('g-next').focus()"]) {
+    ':focus-visible', 'aria-atomic="true"', "b.lang = 'en'", 'decoding="async"', '#e8eef6', "createElement('bdi')", "$('pass-go').focus()", "$('g-next').focus()"]) {
     assert.ok(page.includes(marker), 'missing marker: ' + marker);
   }
+  assert.ok(!page.includes("innerHTML = '<bdi>'"), 'player names must not be concatenated into innerHTML');
+  assert.ok(!page.includes("'<span class=\"ok\">נכון, <bdi>'"), 'player names must not be concatenated into innerHTML');
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   assert.ok(!sw.includes('game-duel'), 'prototype must not be precached');
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');

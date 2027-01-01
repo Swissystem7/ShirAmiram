@@ -283,7 +283,17 @@
       players[p].solved++;
       results[idx] = p;
       card.classList.add('pulse-ok');
-      $('g-feedback').innerHTML = '<span class="ok">נכון, <bdi>' + players[p].name + '</bdi>.</span> לימדת את הכרטיס — נקודה. ' + r.explanation;
+      var fb = $('g-feedback');
+      fb.innerHTML = '';
+      var okSpan = document.createElement('span');
+      okSpan.className = 'ok';
+      okSpan.appendChild(document.createTextNode('נכון, '));
+      var nameBdi = document.createElement('bdi');
+      nameBdi.textContent = players[p].name;
+      okSpan.appendChild(nameBdi);
+      okSpan.appendChild(document.createTextNode('.'));
+      fb.appendChild(okSpan);
+      fb.appendChild(document.createTextNode(' לימדת את הכרטיס — נקודה. ' + r.explanation));
     } else {
       results[idx] = -1;
       btn.classList.add('wrong');
@@ -304,7 +314,16 @@
       showOnly('end');
       var a = players[0], b = players[1];
       $('end-title').textContent = a.score === b.score ? 'תיקו ' + a.score + '–' + b.score : (a.score > b.score ? a.name : b.name) + ' מנצח ' + Math.max(a.score, b.score) + '–' + Math.min(a.score, b.score);
-      $('end-text').innerHTML = '<bdi>' + a.name + '</bdi> פתר ' + a.solved + ' כרטיסים, <bdi>' + b.name + '</bdi> פתר ' + b.solved + '. הכרטיסים שלא נפתרו נשארו ב"עוד לא" של החפיסה לסבב הבא.';
+      var et = $('end-text');
+      et.innerHTML = '';
+      var bdiA = document.createElement('bdi');
+      bdiA.textContent = a.name;
+      et.appendChild(bdiA);
+      et.appendChild(document.createTextNode(' פתר ' + a.solved + ' כרטיסים, '));
+      var bdiB = document.createElement('bdi');
+      bdiB.textContent = b.name;
+      et.appendChild(bdiB);
+      et.appendChild(document.createTextNode(' פתר ' + b.solved + '. הכרטיסים שלא נפתרו נשארו ב"עוד לא" של החפיסה לסבב הבא.'));
     }
   }
 
