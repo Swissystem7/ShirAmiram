@@ -194,6 +194,10 @@
 
     <!-- Vocabulary Tab -->
     <section id="vocab" class="tab-content hidden">
+      <div class="tab-hero vocab-hero">
+        <h2 class="tab-hero-title">אוצר מילים</h2>
+        <p class="tab-hero-line" id="vocab-hero-line">מילון אמיר״ם</p>
+      </div>
       <div class="flex flex-col gap-2 mb-4">
         <input id="vocab-search" type="search" placeholder="חפש מילים…" aria-label="חיפוש מילה" class="p-2 bg-stage-900 rounded text-neon-pink">
         <div class="flex flex-wrap items-center gap-2">
@@ -221,6 +225,10 @@
 
     <!-- Practice hub (v2 design): entry points to the practice modes -->
     <section id="practice" class="tab-content hidden">
+      <div class="tab-hero practice-hero">
+        <h2 class="tab-hero-title">תרגול</h2>
+        <p class="tab-hero-line" id="practice-hero-line"></p>
+      </div>
       <fieldset id="xp-widget" class="ui-group xp-card" aria-label="ההתקדמות שלי">
         <div class="xp-top">
           <span class="xp-level">שלב <b id="xp-level">1</b></span>
@@ -904,7 +912,23 @@
     let AMIRAM_RESTATEMENTS = window.AMIRAM_RESTATEMENTS_DATA || [];
     let AMIRAM_READING_PASSAGES = window.AMIRAM_READING_DATA || [];
 
+    var vocabSourceWords = null;
+    function fillVocabHero() {
+      var line = $('vocab-hero-line');
+      if (!line) return;
+      var bank = Array.isArray(AMIRAM_VOCAB) ? AMIRAM_VOCAB : [];
+      var text = bank.length + ' מילים במאגר';
+      if (vocabSourceWords && window.ShirAmiramHome && window.ShirAmiramHome.dictionaryCoverage) {
+        text += ' · ' + window.ShirAmiramHome.dictionaryCoverage(bank, vocabSourceWords).inDict + ' מהן במילון אמיר״ם';
+      } else if (!vocabSourceWords && window.fetch) {
+        fetch('data/amiram-source-words.json').then(function (r) { return r.json(); }).then(function (d) {
+          vocabSourceWords = (d && d.words) || d; fillVocabHero();
+        }).catch(function () {});
+      }
+      line.textContent = text;
+    }
     function renderVocab() {
+      fillVocabHero();
       const pool = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : A.VOCAB;
       const q = ($('vocab-search') ? $('vocab-search').value : '').trim().toLowerCase();
 
@@ -991,6 +1015,9 @@
     document.querySelectorAll('.level-btn').forEach((b) => { b.addEventListener('click', () => { currentLevel = b.dataset.level; renderVocab(); }); });
     $('vocab-filters').innerHTML = A.CATEGORIES.map((c) => '<button type="button" class="playlist-btn px-2 py-1 bg-neon-pink rounded" data-cat="' + c.id + '" aria-pressed="false">' + esc(c.he) + '</button>').join('');
     document.querySelectorAll('.playlist-btn').forEach((b) => { b.addEventListener('click', () => { category = b.dataset.cat; renderVocab(); }); });
+    fillVocabHero();
+    var practiceHeroLine = $('practice-hero-line');
+    if (practiceHeroLine) practiceHeroLine.textContent = document.querySelectorAll('#practice .hub-card').length + ' דרכי תרגול — בחרו לפי הזמן שיש לכם';
     $('vocab-search').addEventListener('input', renderVocab);
     if (!$('vocab').classList.contains('hidden')) { vocabBuilt = true; renderVocab(); }
 
