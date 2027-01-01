@@ -211,7 +211,7 @@
       var key = A.normalize(n.word);
       if (!families.has(key)) families.set(key, A.familyFor(n.word, n.forms, peers));
     });
-    $('pool-note').textContent = 'במאגר ' + rows.length + ' מילים מתוך ' +
+    $('pool-note').textContent = 'במאגר ' + A.uniqueWordCount(rows) + ' מילים מתוך ' +
       Object.keys(songsById).length + ' שירים.';
     refreshStart();
     if (!rows.length) {
