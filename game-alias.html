@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>עליאס — ShirAmiram</title>
+<style>
+  :root { --bg:#0B110C; --card:#131a14; --line:#263326; --ink:#eef4ee; --mut:#9db29d;
+          --accent:#78B685; --accent-ink:#0B110C; --bad:#e0655f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:"Heebo","Rubik",system-ui,sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:16px 14px 40px; }
+  h1 { font-size:1.5rem; margin:6px 0 2px; }
+  .sub { color:var(--mut); margin:0 0 14px; }
+  .card { position:relative; overflow:hidden; background:var(--card);
+          border:1px solid var(--line); border-radius:18px; margin-bottom:14px; }
+  .cover { position:relative; height:184px; background:#1c2a1e center/cover no-repeat; }
+  .cover .shade { position:absolute; inset-inline:0; bottom:0; padding:26px 16px 10px;
+          background:linear-gradient(transparent, rgba(5,10,6,.62) 55%, rgba(5,10,6,.85)); }
+  .cover .song { font-weight:800; font-size:1.15rem; color:#fff; }
+  .cover .from { color:#e8eef6; font-size:.85rem; }
+  .body { padding:16px; }
+  .word { font-size:2.1rem; font-weight:800; text-align:center; margin:4px 0 0; }
+  .he { text-align:center; color:var(--mut); font-size:1.15rem; margin:2px 0 10px; }
+  button { font:inherit; cursor:pointer; border-radius:12px; border:1px solid var(--line);
+           background:#1a241b; color:var(--ink); padding:12px 16px; }
+  button:disabled { opacity:.45; cursor:default; }
+  button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  .primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent);
+             font-weight:800; width:100%; font-size:1.05rem; }
+  .row { display:flex; gap:10px; } .row > * { flex:1; }
+  .stage-btn { text-align:start; width:100%; margin-bottom:10px; padding:14px 16px; }
+  .stage-btn b { font-size:1.1rem; display:block; }
+  .stage-btn span { color:var(--mut); font-size:.92rem; }
+  .heard { color:var(--mut); font-size:.9rem; min-height:1.3em; text-align:center; }
+  .hidden { display:none !important; }
+  .note { background:#1a241b; border:1px solid var(--line); border-radius:12px;
+          padding:10px 12px; color:var(--mut); font-size:.92rem; margin-bottom:12px; }
+  #g-card { touch-action:none; cursor:grab; }
+</style>
+</head>
+<body>
+<main>
+  <h1>עליאס</h1>
+  <p class="sub">אותן מילים, אותה חפיסה — שלב אחר שלב.</p>
+
+  <!-- ===== start / stage select ===== -->
+  <section id="scr-start">
+    <div id="data-note" class="note hidden"></div>
+    <button class="stage-btn" id="go-stage0">
+      <b>שלב 0 — כרטיסיות סוויפ (החפיסה עצמה)</b>
+      <span>ימינה "יודע את המילה", שמאלה "לא יודע" — בדיוק כמו החפיסה: "יודע" נשמר ל־30 יום, "לא יודע" חוזר לסבב.</span>
+    </button>
+    <p class="sub" id="pool-note"></p>
+  </section>
+
+  <!-- ===== stage 0 ===== -->
+  <section id="scr-play" class="hidden">
+    <p class="sub">שלב 0 — החפיסה עצמה</p>
+    <div class="card" id="g-card">
+      <div class="cover" id="g-cover">
+        <div class="shade"><div class="song" id="g-song"></div><div class="from" id="g-from"></div></div>
+      </div>
+      <div class="body">
+        <p class="word" id="w0" lang="en" dir="ltr"></p>
+        <p class="he" id="h0"></p>
+        <p class="heard">החליקו את הכרטיס, או השתמשו בכפתורים.</p>
+        <div class="row">
+          <button id="s0-no">לא יודע</button>
+          <button id="s0-undo">בטל</button>
+          <button id="s0-yes">יודע את המילה</button>
+        </div>
+        <p class="heard" id="s0-left" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="src/deck.js"></script>
+<script src="src/alias.js"></script>
+<script>
+(function () {
+  'use strict';
+  var D = window.ShirAmiramDeck, A = window.ShirAmiramAlias;
+  var $ = function (id) { return document.getElementById(id); };
+
+  var songsById = {}, rows = [];
+  var state = D.loadState(localStorage);
+  var rounds = [], idx = 0, lastAction = null;
+
+  function coverOf(r) {
+    return r.youtubeId ? 'https://i.ytimg.com/vi/' + r.youtubeId + '/hqdefault.jpg' : '';
+  }
+  function saveDeck() { D.saveState(localStorage, state); }
+
+  function boot(content, aliasRows) {
+    (content.songs || []).forEach(function (s) {
+      songsById[s.id] = { id: s.id, title: s.title, artist: s.artist, youtubeId: s.youtube_id || '' };
+    });
+    rows = aliasRows || [];
+    $('pool-note').textContent = 'במאגר ' + rows.length + ' מילים מתוך ' +
+      Object.keys(songsById).length + ' שירים.';
+    if (!rows.length) {
+      var n = $('data-note');
+      n.textContent = 'קובץ מילות העליאס (data/alias-words.json) לא נטען — אי אפשר לשחק כרגע.';
+      n.classList.remove('hidden');
+      $('go-stage0').disabled = true;
+    }
+  }
+  Promise.all([
+    fetch('data/imports/content_v2.json').then(function (r) { return r.json(); }),
+    fetch('data/alias-words.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+  ]).then(function (res) { boot(res[0], res[1]); })
+    .catch(function () { $('pool-note').textContent = 'טעינת הנתונים נכשלה — בדקו את החיבור ורעננו.'; });
+
+  function startStage0() {
+    state = D.loadState(localStorage);
+    rounds = A.buildRounds(rows, songsById, state, 30, Date.now(), Math.random, 'any');
+    if (!rounds.length) { alert('אין מילים זמינות כרגע.'); return; }
+    idx = 0; lastAction = null;
+    $('scr-start').classList.add('hidden');
+    $('scr-play').classList.remove('hidden');
+    render();
+  }
+  function render() {
+    var r = rounds[idx];
+    window.__round = r;
+    var url = coverOf(r);
+    $('g-cover').style.backgroundImage = url ? 'url("' + url + '")' : 'none';
+    $('g-song').textContent = r.title;
+    $('g-from').textContent = 'מהשיר · ' + r.artist;
+    $('w0').textContent = r.word;
+    $('h0').textContent = r.he;
+    $('s0-left').textContent = 'נשארו ' + (rounds.length - idx) + ' בסבב';
+    $('s0-undo').disabled = !lastAction;
+  }
+  function act(dir) {
+    var r = rounds[idx];
+    var prev = A.stage0Swipe(D, state, r.songId, dir, Date.now());
+    saveDeck();
+    lastAction = { songId: r.songId, prev: prev };
+    idx++;
+    if (idx >= rounds.length) {
+      $('scr-play').classList.add('hidden');
+      $('scr-start').classList.remove('hidden');
+      state = D.loadState(localStorage);
+      return;
+    }
+    render();
+  }
+  $('go-stage0').addEventListener('click', startStage0);
+  $('s0-yes').addEventListener('click', function () { act('know'); });
+  $('s0-no').addEventListener('click', function () { act('miss'); });
+  $('s0-undo').addEventListener('click', function () {
+    if (!lastAction || idx === 0) return;
+    D.restore(state, lastAction.songId, lastAction.prev);
+    saveDeck(); lastAction = null; idx--;
+    render();
+  });
+  // drag on the card: right = know, left = don't know (same handlers)
+  (function () {
+    var card = $('g-card'), startX = null;
+    card.addEventListener('pointerdown', function (e) { startX = e.clientX; });
+    card.addEventListener('pointerup', function (e) {
+      if (startX == null) return;
+      var dx = e.clientX - startX; startX = null;
+      if (dx > 70) act('know'); else if (dx < -70) act('miss');
+    });
+  })();
+
+  window.__alias = { state: function () { return state; } };
+})();
+</script>
+</body>
+</html>
