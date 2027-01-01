@@ -240,9 +240,9 @@
       if (!families.has(key)) families.set(key, A.familyFor(n.word, n.forms, peers));
     });
     var songRows = rows.filter(function (r) { return r.songId != null; });
-    $('pool-note').textContent = 'במאגר ' + A.uniqueWordCount(rows) + ' מילים · ' +
-      (A.uniqueWordCount(rows) - A.uniqueWordCount(songRows)) + ' ממילון אמיר״ם · ' +
-      A.uniqueWordCount(songRows) + ' מתוך ' + Object.keys(songsById).length + ' שירים.';
+    $('pool-note').textContent = A.uniqueWordCount(rows) + ' מילים · ' +
+      (A.uniqueWordCount(rows) - A.uniqueWordCount(songRows)) + ' מהן ממילון אמיר״ם · ' +
+      Object.keys(songsById).length + ' שירים';
     refreshStart();
     if (!rows.length) {
       var n = $('data-note');
@@ -650,8 +650,8 @@
       : '';
     var rec = A.recommendStage(rows, state);
     var label = 'התחילו מהשלב שמתאים לכם: שלב ' + rec.stage;
-    if (rec.reason === 'fresh') label += ' — עוד ' + rec.count + ' מילים למיין בחפיסה';
-    else if (rec.reason === 'learning') label += ' — ' + rec.count + ' מילים לחזק';
+    if (rec.reason === 'fresh') label += ' — עוד ' + p.fresh + ' מילים חדשות במאגר';
+    else if (rec.reason === 'learning') label += ' — ' + p.learning + ' מילים לחזק';
     else if (rec.reason === 'known') label += ' — הכול ידוע, לאתגר האמיתי';
     $('go-smart').textContent = label;
     $('go-smart').onclick = function () { startStage(rec.stage); };
