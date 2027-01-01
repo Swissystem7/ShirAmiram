@@ -195,8 +195,39 @@ test('alias: pass-and-play wiring — names, pass screen, winner, result link (s
 test('alias: stage 1 wears an album cover — the existing band, taller, with disc (slice 6)', () => {
   const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
   assert.strictEqual((page.match(/id="g-cover"/g) || []).length, 1, 'exactly one g-cover — the original band');
-  assert.ok(page.includes('.cover.album { height:308px; }'), 'stage 1 stretches the band into a cover');
+  assert.ok(page.includes('.cover.album { height:min(308px, 33dvh); min-height:140px; max-height:308px; }'), 'stage 1 stretches the band into a cover, capped by the screen height');
   assert.ok(page.includes("classList.toggle('album', stage === 1)"), 'the album mode is stage-1 only');
   assert.ok(page.includes('class="disc"'), 'a vinyl disc peeks from the sleeve');
   assert.ok(page.includes('prefers-reduced-motion'), 'the disc spin respects reduced motion');
+});
+
+test('alias QA: stage 1 hides the answer, pics live off the artwork, Hebrew UI, stage 0 counts swipes', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  // defect 4+5: the Hebrew gloss is the answer in stage 1 — it is hidden,
+  // and the pictograms sit in the stage body, not on the album art
+  assert.ok(page.includes("$('h1').classList.add('hidden')"), 'stage 1 hides the Hebrew gloss');
+  assert.ok(!page.includes('.cover .pics'), 'no pictogram overlay on the cover');
+  assert.ok(page.indexOf('id="g-pics"') > page.indexOf('id="st1"'), 'the pictograms live inside the stage-1 body');
+  // defect 8: no English placeholder in the Hebrew UI
+  assert.ok(!page.includes('or type your description'), 'the English placeholder is gone');
+  assert.ok(page.includes('כתבו כאן את התיאור'), 'the placeholder speaks Hebrew');
+  // defect 3: stage 0 shows live deck counters, not a frozen score
+  assert.ok(page.includes('id="m-deck"') && page.includes('id="d-known"') && page.includes('id="d-missed"'));
+  // defect 1: the page is a viewport-height column
+  assert.ok(page.includes('height:100dvh'));
+});
+
+test('alias QA: the deal is spread — never the same artist twice in a row', () => {
+  const content = JSON.parse(fs.readFileSync(path.join(root, 'data/imports/content_v2.json'), 'utf8'));
+  const rows = JSON.parse(fs.readFileSync(path.join(root, 'data/alias-words.json'), 'utf8'));
+  const songsById = {};
+  content.songs.forEach((s) => { songsById[s.id] = { id: s.id, title: s.title, artist: s.artist, youtubeId: s.youtube_id || '' }; });
+  for (const n of [10, 30]) {
+    const rounds = A.buildRounds(rows, songsById, {}, n, Date.now(), Math.random, 'any');
+    assert.strictEqual(rounds.length, n);
+    for (let i = 1; i < rounds.length; i++) {
+      assert.notStrictEqual(rounds[i].songId, rounds[i - 1].songId, 'same song back to back at ' + i);
+      assert.notStrictEqual(rounds[i].artist, rounds[i - 1].artist, 'same artist back to back at ' + i + ' (' + rounds[i].artist + ')');
+    }
+  }
 });
