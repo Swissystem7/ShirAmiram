@@ -175,3 +175,19 @@ test('alias: share row is plain links — facebook, whatsapp, instagram copy (sl
   assert.ok(page.includes('מעתיק קישור'), 'the Instagram button says honestly that it copies the link');
   assert.ok(!page.includes('FB.login') && !page.includes('facebook-jssdk'), 'no login SDK, no permissions');
 });
+
+test('alias: result codec round-trips Hebrew names and rejects garbage', () => {
+  const code = A.encodeResult({ p: ['אבי', 'דנה'], s: [300, 200], w: 0, n: 10, st: 2 });
+  assert.deepEqual(A.decodeResult(code), { p: ['אבי', 'דנה'], s: [300, 200], w: 0, n: 10, st: 2 });
+  assert.equal(A.decodeResult('garbage!!'), null);
+  assert.equal(A.decodeResult(''), null);
+});
+
+test('alias: pass-and-play wiring — names, pass screen, winner, result link (slice 5)', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  for (const id of ['p1-name', 'p2-name', 'scr-pass', 'pass-name', 'btn-pass', 'btn-copy-result', 'shared-banner']) {
+    assert.ok(page.includes('id="' + id + '"'), id);
+  }
+  assert.ok(page.includes("createElement('bdi')"), 'player names enter the DOM as text, never as HTML');
+  assert.ok(!/innerHTML\\s*=\\s*[^;]*players/.test(page), 'no player data concatenated into innerHTML');
+});

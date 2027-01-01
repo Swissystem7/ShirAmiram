@@ -256,7 +256,29 @@
     return { stage: 2, reason: 'known', count: p.known };
   }
 
+
+  // ---------- shared result in a link (no server) ----------
+
+  // The end-of-game result, base64url-encoded JSON in the URL hash.
+  function encodeResult(res) {
+    const json = JSON.stringify(res);
+    const b64 = typeof btoa !== 'undefined'
+      ? btoa(unescape(encodeURIComponent(json)))
+      : Buffer.from(json, 'utf8').toString('base64');
+    return b64.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function decodeResult(code) {
+    try {
+      const b64 = String(code).replace(/-/g, '+').replace(/_/g, '/');
+      const json = typeof atob !== 'undefined'
+        ? decodeURIComponent(escape(atob(b64)))
+        : Buffer.from(b64, 'base64').toString('utf8');
+      const res = JSON.parse(json);
+      return res && Array.isArray(res.p) && Array.isArray(res.s) ? res : null;
+    } catch (e) { return null; }
+  }
+
   return { normalizeRow, stage0Swipe, buildRounds, normalize, formsFor,
     glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS,
-    poolProgress, lastTouchedWord, recommendStage };
+    poolProgress, lastTouchedWord, recommendStage, encodeResult, decodeResult };
 });
