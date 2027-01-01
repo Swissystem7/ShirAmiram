@@ -58,3 +58,18 @@ test('derived counts: the story video number matches the songs pool today', () =
   assert.strictEqual(Number(m[1]), songsUnique.size,
     'the video must be re-rendered when the pool grows — its number is pinned to the pool');
 });
+
+test('derived counts: the home goal counts the bank against the dictionary — both numbers derived', () => {
+  const H = require(path.join(root, 'src/home_screen.js'));
+  const bank = JSON.parse(read('data/imports/amiram_vocab_full.json'));
+  const src = JSON.parse(read('data/amiram-source-words.json'));
+  const dict = new Set(src.words.map((w) => String(w).toLowerCase().trim()));
+  const expected = bank.filter((e) => dict.has(String(e.word).toLowerCase().trim())).length;
+  assert.deepEqual(H.dictionaryCoverage(bank, src.words), { inDict: expected, total: src.words.length },
+    'coverage is the bank ∩ dictionary count over the dictionary size, computed from the files');
+  const hs = read('src/home_screen.js');
+  assert.ok(hs.includes('data/amiram-source-words.json'), 'the goal line loads the dictionary snapshot at runtime');
+  assert.ok(!/\b196\b/.test(hs), 'the coverage count is never typed');
+  assert.ok(!/2654|2,654/.test(hs), 'the dictionary size is never typed');
+  assert.ok(!hs.includes('"מתוך " + total + " מילות'), 'the goal line no longer counts the bank against itself');
+});
