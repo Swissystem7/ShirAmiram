@@ -1,0 +1,284 @@
+// ShirAmiram alias game: the word pool from data/alias-words.json, dealt
+// through the deck (src/deck.js, key shiramiram-deck-v1).
+//
+// Stage 0 — the swipe cards — IS the deck: a right swipe writes markKnown
+// and a left swipe writes markLearning, by the deck's own rules. This is
+// deliberately unlike the three games (fill-line, race, duel) and unlike
+// this game's later stages, which write markLearning only: "known" is a
+// stage-0 decision, never a game reward.
+(function (root, factory) {
+  let deck = root && root.ShirAmiramDeck;
+  if (!deck && typeof require === 'function') {
+    try { deck = require('./deck.js'); } catch (e) { deck = null; }
+  }
+  const api = factory(deck);
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  if (root) root.ShirAmiramAlias = api;
+})(typeof self !== 'undefined' ? self : this, function (Deck) {
+  'use strict';
+
+  // One data row, normalized to the game's field names. The data file
+  // (data/alias-words.json) carries: word, he, songId, emoji[], variants[],
+  // parts[] (word-part strings, empty when the word does not split).
+  function normalizeRow(r) {
+    return {
+      word: r.word,
+      he: r.he,
+      songId: r.songId,
+      pictograms: r.emoji || [],
+      forms: r.variants || [],
+      parts: r.parts && r.parts.length ? r.parts : null,
+    };
+  }
+
+  // Stage 0 is the deck itself: 'know' is markKnown, 'miss' is
+  // markLearning — exactly the deck's rules, including the return of the
+  // previous entry so undo restores it precisely.
+  function stage0Swipe(D, state, songId, dir, now) {
+    if (dir === 'know') return D.markKnown(state, songId, now);
+    return D.markLearning(state, songId, now);
+  }
+
+  // Deal rounds from the word rows, in the deck's own queue order (learning
+  // first, then fresh, then expired-known). level 'easy' keeps only rows
+  // that carry pictograms. One word per song per pass, cycling the queue
+  // until count is reached or the pool runs out.
+  function buildRounds(rows, songsById, state, count, now, rng, level) {
+    if (!Deck) throw new Error('deck module required');
+    const songs = Object.values(songsById || {});
+    const queue = Deck.buildQueue(songs, state, now);
+    const bySong = new Map();
+    for (const r of rows || []) {
+      const row = normalizeRow(r);
+      if (level === 'easy' && !row.pictograms.length) continue;
+      if (!bySong.has(row.songId)) bySong.set(row.songId, []);
+      bySong.get(row.songId).push(row);
+    }
+    const rounds = [];
+    const used = new Set();
+    const cursor = new Map();
+    while (rounds.length < count) {
+      let progressed = false;
+      for (const entry of queue) {
+        if (rounds.length >= count) break;
+        const songId = entry && typeof entry === 'object' ? entry.id : entry;
+        const list = bySong.get(songId) || bySong.get(String(songId)) || [];
+        const start = cursor.get(songId) || 0;
+        for (let k = 0; k < list.length; k++) {
+          const idx = (start + k) % list.length;
+          const row = list[idx];
+          const key = songId + '|' + row.word;
+          if (used.has(key)) continue;
+          used.add(key);
+          cursor.set(songId, idx + 1);
+          const meta = songsById[songId] || songsById[String(songId)] || {};
+          rounds.push({
+            songId: row.songId,
+            word: row.word,
+            he: row.he,
+            example: row.example || '',
+            title: meta.title || '',
+            artist: meta.artist || '',
+            youtubeId: meta.youtubeId || '',
+            pictograms: row.pictograms,
+            parts: row.parts,
+            forms: row.forms,
+          });
+          progressed = true;
+          break;
+        }
+      }
+      if (!progressed) break;
+    }
+    return rounds;
+  }
+
+
+  // ---------- deterministic matching (stages 1-2) ----------
+
+  // Lowercase, strip punctuation, collapse whitespace.
+  function normalize(text) {
+    return String(text == null ? '' : text)
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}\s]+/gu, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  const IRREGULARS = {
+    find: ['found'], speak: ['spoke', 'spoken'], break: ['broke', 'broken'],
+    shake: ['shook', 'shaken'], fall: ['fell', 'fallen'], fight: ['fought'],
+    overcome: ['overcame'], sing: ['sang', 'sung'], write: ['wrote', 'written'],
+    grow: ['grew', 'grown'], shine: ['shone'], take: ['took', 'taken'],
+    make: ['made'], feel: ['felt'], keep: ['kept'], leave: ['left'],
+    bring: ['brought'], teach: ['taught'], think: ['thought'],
+  };
+
+  function doubleFinal(w) {
+    return /^[a-z]{3,5}$/.test(w) && /[^aeiou][aeiou][^aeiouwxy]$/.test(w);
+  }
+
+  // The deterministic inflection set: base, plural/3rd person, past, -ing,
+  // plus a small irregular table. Over-generation is harmless — matching
+  // is whole-word, so a non-existent form simply never appears.
+  function formsFor(word) {
+    const w = normalize(word);
+    const forms = new Set();
+    if (!w) return forms;
+    forms.add(w);
+    if (w.includes(' ')) return forms;
+    if (/(s|x|z|ch|sh)$/.test(w)) forms.add(w + 'es');
+    else if (/[^aeiou]y$/.test(w)) forms.add(w.slice(0, -1) + 'ies');
+    else forms.add(w + 's');
+    if (w.endsWith('e')) forms.add(w + 'd');
+    else if (/[^aeiou]y$/.test(w)) forms.add(w.slice(0, -1) + 'ied');
+    else if (doubleFinal(w)) forms.add(w + w.slice(-1) + 'ed');
+    else forms.add(w + 'ed');
+    if (w.endsWith('ie')) forms.add(w.slice(0, -2) + 'ying');
+    else if (w.endsWith('e') && !w.endsWith('ee')) forms.add(w.slice(0, -1) + 'ing');
+    else if (doubleFinal(w)) forms.add(w + w.slice(-1) + 'ing');
+    else forms.add(w + 'ing');
+    for (const irr of IRREGULARS[w] || []) forms.add(irr);
+    return forms;
+  }
+
+  // Synonyms from the data itself: rows whose Hebrew gloss is identical
+  // are synonyms of each other (small/little both gloss קטן).
+  function glossPeers(rows) {
+    const byGloss = new Map();
+    for (const r of rows || []) {
+      const g = normalize(r.he);
+      if (!g) continue;
+      if (!byGloss.has(g)) byGloss.set(g, new Set());
+      byGloss.get(g).add(normalize(r.word));
+    }
+    const peers = new Map();
+    for (const set of byGloss.values()) {
+      if (set.size < 2) continue;
+      for (const w of set) {
+        if (!peers.has(w)) peers.set(w, new Set());
+        for (const other of set) if (other !== w) peers.get(w).add(other);
+      }
+    }
+    return peers;
+  }
+
+  // The recognition family for a word: its inflections, the variants the
+  // data file lists for it, and its gloss-synonyms with their inflections.
+  function familyFor(word, dataForms, peers) {
+    const fam = formsFor(word);
+    for (const f of dataForms || []) {
+      for (const x of formsFor(f)) fam.add(x);
+      fam.add(normalize(f));
+    }
+    const p = peers && peers.get(normalize(word));
+    if (p) for (const syn of p) for (const x of formsFor(syn)) fam.add(x);
+    return fam;
+  }
+
+  // Whole-word (or whole-phrase) match on normalized text; boundaries are
+  // string edges or spaces, so "support" never matches "supportive".
+  function matchInText(text, family) {
+    const t = ' ' + normalize(text) + ' ';
+    let best = null;
+    for (const f of family) {
+      if (!f) continue;
+      if (t.includes(' ' + f + ' ')) {
+        if (!best || f.length > best.length) best = f;
+      }
+    }
+    return best;
+  }
+
+  // Every pool word whose family appears in the text — the agent's ears.
+  function candidatesIn(text, families) {
+    const out = [];
+    for (const [word, fam] of families) {
+      const m = matchInText(text, fam);
+      if (m) out.push({ word, matched: m });
+    }
+    return out;
+  }
+
+  // Spelling check: normalized equality plus the first divergence point.
+  function checkSpelling(input, word) {
+    const a = normalize(input).replace(/ /g, '');
+    const b = normalize(word).replace(/ /g, '');
+    if (a === b) return { ok: true, diffAt: -1 };
+    let i = 0;
+    while (i < Math.min(a.length, b.length) && a[i] === b[i]) i++;
+    return { ok: false, diffAt: i };
+  }
+
+  // A miss in stages 1-2 writes markLearning for the word's song, at once.
+  // (A correct answer writes nothing — "known" is a stage-0 decision.)
+  function stageMiss(D, state, songId, now) {
+    return D.markLearning(state, songId, now);
+  }
+
+
+  // ---------- start screen: progress + recommendation ----------
+
+  // Word-level progress from the song-level deck state: a song marked
+  // known counts all its pool words as known, and likewise for learning.
+  function poolProgress(rows, state) {
+    let known = 0, learning = 0, total = 0;
+    for (const r of rows || []) {
+      total++;
+      const e = state && state[r.songId];
+      if (!e) continue;
+      if (e.s === 'known') known++;
+      else if (e.s === 'learning') learning++;
+    }
+    return { known, learning, fresh: total - known - learning, total };
+  }
+
+  // The most recently touched word: the deck state is per song, so this
+  // is the first pool word of the song with the newest timestamp.
+  function lastTouchedWord(rows, state) {
+    let best = null;
+    for (const r of rows || []) {
+      const e = state && state[r.songId];
+      if (e && (!best || e.at > best.at)) best = { word: r.word, he: r.he, at: e.at, s: e.s, songId: r.songId };
+    }
+    return best;
+  }
+
+  // Which stage fits this player right now:
+  //  - unrated words remain -> stage 0 (sort the deck first)
+  //  - words are marked learning -> stage 1 (the gentle picture round)
+  //  - everything is known -> stage 2 (the real challenge)
+  function recommendStage(rows, state) {
+    const p = poolProgress(rows, state);
+    if (p.total === 0) return { stage: 0, reason: 'empty' };
+    if (p.fresh > 0) return { stage: 0, reason: 'fresh', count: p.fresh };
+    if (p.learning > 0) return { stage: 1, reason: 'learning', count: p.learning };
+    return { stage: 2, reason: 'known', count: p.known };
+  }
+
+
+  // ---------- shared result in a link (no server) ----------
+
+  // The end-of-game result, base64url-encoded JSON in the URL hash.
+  function encodeResult(res) {
+    const json = JSON.stringify(res);
+    const b64 = typeof btoa !== 'undefined'
+      ? btoa(unescape(encodeURIComponent(json)))
+      : Buffer.from(json, 'utf8').toString('base64');
+    return b64.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function decodeResult(code) {
+    try {
+      const b64 = String(code).replace(/-/g, '+').replace(/_/g, '/');
+      const json = typeof atob !== 'undefined'
+        ? decodeURIComponent(escape(atob(b64)))
+        : Buffer.from(b64, 'base64').toString('utf8');
+      const res = JSON.parse(json);
+      return res && Array.isArray(res.p) && Array.isArray(res.s) ? res : null;
+    } catch (e) { return null; }
+  }
+
+  return { normalizeRow, stage0Swipe, buildRounds, normalize, formsFor,
+    glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS,
+    poolProgress, lastTouchedWord, recommendStage, encodeResult, decodeResult };
+});

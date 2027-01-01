@@ -160,7 +160,7 @@
   }
 
   /**
-   * Level of a stored attempt, from its card id (app.js quizCardKey). Easy song words and the chapters
+   * Level of a stored attempt, from its card id (app.js quizCardKey). Easy song words, basic everyday words and the chapters
    * that hardly count in the real score return null, so they never move the estimate.
    */
   function levelOfCard(cardId, sources) {
@@ -168,7 +168,7 @@
     var id = String(cardId);
     var hit;
     function find(pool, key) { return (pool || []).find(function (x) { return x && String(x.id) === key; }); }
-    if (/^\d+$/.test(id)) { hit = find(s.vocab, id); return hit ? hit.level : null; }
+    if (/^\d+$/.test(id)) { hit = find(s.vocab, id); return hit && !hit.basic ? hit.level : null; }
     var cut = id.indexOf(':');
     var bank = id.slice(0, cut), key = id.slice(cut + 1);
     if (bank === 'cloze') { hit = find(s.cloze, key); return hit ? hit.level : null; }

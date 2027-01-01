@@ -13,6 +13,11 @@ const PAGES = ['index.html'];
 const MODULE_DIR = 'src';
 // Modules that existed, tested but not loaded by the page, when this check was added.
 const ALLOWLIST = [
+  // Loaded by the standalone game pages (game-*.html), which the app does not link to yet.
+  'src/alias.js',
+  'src/duel.js',
+  'src/fill_line.js',
+  'src/race.js',
   'src/adaptive_recommender.js',
   'src/assessment_producer.js',
   'src/audio_speed_pitch_calculator.js',

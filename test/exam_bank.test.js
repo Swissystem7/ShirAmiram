@@ -39,10 +39,11 @@ test('bank: every question has four different options, one answer and an explana
   for (const l of B.LEVELS) assert.equal(B.ofLevel(K.cloze, l).length, 24);
 });
 
-test('every one of the 300 words builds a question from its own checked wrong options', () => {
-  assert.equal(VOCAB.length, 300);
+test('every word of the list builds a question from its own checked wrong options', () => {
+  assert.ok(VOCAB.length >= 350);
   for (const w of VOCAB) {
-    assert.equal(new Set(w.distractors).size, 3, w.word);
+    assert.equal(new Set(w.distractors).size, 3, w.word + ': add three wrong options, checked so that only one answer fits its sentence');
+    assert.match(w.sample_sentence, new RegExp('\\b' + w.word + '\\b', 'i'), w.word + ': the sentence must hold the word as it stands in the list');
     const q = EX.buildQuestion(w, VOCAB);
     assert.equal(new Set(q.options).size, 4, w.word);
     assert.ok(q.options.includes(q.answer), w.word);
@@ -53,11 +54,11 @@ test('every one of the 300 words builds a question from its own checked wrong op
 test('rounds bring what was not met yet, until everything was met once', () => {
   const storage = fakeStore();
   const met = new Set();
-  for (let round = 0; round < 15; round++) {
+  for (let round = 0; round < Math.ceil(VOCAB.length / 20); round++) {
     const items = B.pickFresh('word', VOCAB, 20, { storage, random: seeded(round + 1) });
     items.forEach((w) => { met.add(w.id); B.markSeen('word', w.id, storage); });
   }
-  assert.equal(met.size, 300);
+  assert.equal(met.size, VOCAB.length);
 });
 
 test('placement: 12 questions from easy to hard, and the level follows the answers', () => {
@@ -84,6 +85,8 @@ test('estimate: a range inside 50-150, nothing under ten answers, hard questions
   const src = { vocab: VOCAB, cloze: K.cloze, restatements: REST, passages: PASSAGES };
   assert.equal(B.levelOfCard('cloze:' + K.cloze[0].id, src), K.cloze[0].level);
   assert.equal(B.levelOfCard('new:' + K.grammar[0].id, src), null, 'experimental chapters never move it');
+  const basic = VOCAB.find((w) => w.word === 'want');
+  assert.equal(B.levelOfCard(String(basic.id), src), null, 'basic everyday words never move it');
   const few = B.estimateView(B.estimateFromAttempts([{ mode: 'cloze', cardId: String(VOCAB[0].id), correct: true }], src));
   assert.equal(few.score, '–');
   assert.match(few.description, /עוד 9 שאלות/);

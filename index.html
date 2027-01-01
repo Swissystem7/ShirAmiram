@@ -123,7 +123,7 @@
         <div id="home-ring" class="home-ring" role="img" aria-label="מילים שלמדת"><span><b id="home-learned">0</b><small>מילים</small></span></div>
         <div class="home-learned-text">
           <h3>המילים שלמדת</h3>
-          <p id="home-goal">מתוך 300 מילות אמיר״ם</p>
+          <p id="home-goal">מתוך 350 מילות אמיר״ם</p>
           <div id="home-week" class="home-week" role="img" aria-label="תרגול השבוע"></div>
         </div>
       </div>
@@ -623,11 +623,11 @@
 
       <!-- Level Mastery Breakdown -->
       <div class="p-4 bg-stage-800 rounded border border-white/5 mb-4 space-y-3">
-        <h3 class="font-bold text-sm text-indigo-200">שליטה באוצר מילים לפי רמות (300 מילים)</h3>
+        <h3 class="font-bold text-sm text-indigo-200">שליטה באוצר מילים לפי רמות</h3>
         
         <div>
           <div class="flex justify-between text-xs mb-1">
-            <span>רמה A (בסיסי - 100 מילים)</span>
+            <span>רמה A (בסיסי)</span>
             <span id="level-a-stats">0% שליטה</span>
           </div>
           <div class="w-full bg-stage-900 rounded-full h-2.5 overflow-hidden">
@@ -637,7 +637,7 @@
 
         <div>
           <div class="flex justify-between text-xs mb-1">
-            <span>רמה B (בינוני - 100 מילים)</span>
+            <span>רמה B (בינוני)</span>
             <span id="level-b-stats">0% שליטה</span>
           </div>
           <div class="w-full bg-stage-900 rounded-full h-2.5 overflow-hidden">
@@ -647,7 +647,7 @@
 
         <div>
           <div class="flex justify-between text-xs mb-1">
-            <span>רמה C (מתקדם - 100 מילים)</span>
+            <span>רמה C (מתקדם)</span>
             <span id="level-c-stats">0% שליטה</span>
           </div>
           <div class="w-full bg-stage-900 rounded-full h-2.5 overflow-hidden">
@@ -664,7 +664,7 @@
         </div>
         <div id="weak-words-empty" class="hidden mt-3 p-5 rounded-lg border border-emerald-700/40 bg-gradient-to-br from-emerald-950/60 to-stage-900 text-center" role="status" aria-live="polite" aria-hidden="true">
                     <p id="weak-words-empty-message" class="font-bold text-emerald-300 mb-1">אין מילים חלשות לבחינה</p>
-          <p class="text-xs text-muted mb-4">מילה מתוך ה-300 שטעית בה תופיע כאן, וגם תחכה בכרטיסיות.</p>
+          <p class="text-xs text-muted mb-4">מילה מהרשימה שטעית בה תופיע כאן, וגם תחכה בכרטיסיות.</p>
           <button id="weak-words-empty-cta" type="button" data-goto-tab="quiz" class="inline-flex items-center justify-center px-5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold w-full sm:w-auto" style="min-height: 44px; min-width: 44px;">לתרגול</button>
         </div>
         <div id="weak-words-list" class="space-y-2 mt-3">
@@ -916,7 +916,7 @@
     const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
     // Tabs
-    // The 300-row word table is built the first time its screen opens, not at start-up (it is hidden then).
+    // The word table is built the first time its screen opens, not at start-up (it is hidden then).
     let vocabBuilt = false;
     let currentTab = null;
     let historyDepth = 0;
@@ -1347,7 +1347,7 @@
     if ($('quiz-mode-amiram-b')) $('quiz-mode-amiram-b').addEventListener('click', () => setQuizMode('amiram-b'));
     if ($('quiz-mode-amiram-c')) $('quiz-mode-amiram-c').addEventListener('click', () => setQuizMode('amiram-c'));
 
-    // Sentence completion: the app's own exam-level sentences plus a sentence for each of the 300 words.
+    // Sentence completion: the app's own exam-level sentences plus a sentence for each word of the list.
     function clozeSources() {
       const words = (Array.isArray(AMIRAM_VOCAB) ? AMIRAM_VOCAB : []).filter(w => w && w.word && w.sample_sentence);
       return { bank: BANK ? BANK.cloze : [], words: words };

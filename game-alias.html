@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>עליאס — ShirAmiram</title>
+<style>
+  :root { --bg:#0B110C; --card:#131a14; --line:#263326; --ink:#eef4ee; --mut:#9db29d;
+          --accent:#78B685; --accent-ink:#0B110C; --bad:#e0655f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:"Heebo","Rubik",system-ui,sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:16px 14px 40px; }
+  h1 { font-size:1.5rem; margin:6px 0 2px; }
+  .sub { color:var(--mut); margin:0 0 14px; }
+  .card { position:relative; overflow:hidden; background:var(--card);
+          border:1px solid var(--line); border-radius:18px; margin-bottom:14px; }
+  .cover { position:relative; height:184px; background:#1c2a1e center/cover no-repeat; }
+  .cover .shade { position:absolute; inset-inline:0; bottom:0; padding:26px 16px 10px;
+          background:linear-gradient(transparent, rgba(5,10,6,.62) 55%, rgba(5,10,6,.85)); }
+  .cover .song { font-weight:800; font-size:1.15rem; color:#fff; }
+  .cover .from { color:#e8eef6; font-size:.85rem; }
+  .body { padding:16px; }
+  .word { font-size:2.1rem; font-weight:800; text-align:center; margin:4px 0 0; }
+  .he { text-align:center; color:var(--mut); font-size:1.15rem; margin:2px 0 10px; }
+  button { font:inherit; cursor:pointer; border-radius:12px; border:1px solid var(--line);
+           background:#1a241b; color:var(--ink); padding:12px 16px; }
+  button:disabled { opacity:.45; cursor:default; }
+  button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  .primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent);
+             font-weight:800; width:100%; font-size:1.05rem; }
+  .row { display:flex; gap:10px; } .row > * { flex:1; }
+  .stage-btn { text-align:start; width:100%; margin-bottom:10px; padding:14px 16px; }
+  .stage-btn b { font-size:1.1rem; display:block; }
+  .stage-btn span { color:var(--mut); font-size:.92rem; }
+  .heard { color:var(--mut); font-size:.9rem; min-height:1.3em; text-align:center; }
+  .hidden { display:none !important; }
+  .note { background:#1a241b; border:1px solid var(--line); border-radius:12px;
+          padding:10px 12px; color:var(--mut); font-size:.92rem; margin-bottom:12px; }
+  #g-card { touch-action:none; cursor:grab; }
+  .pics { font-size:4.6rem; text-align:center; line-height:1.25; margin:10px 0 2px; letter-spacing:.1em; }
+  .parts { text-align:center; margin:8px 0; }
+  .parts span { display:inline-block; border:1px solid var(--line); border-radius:99px;
+                 padding:4px 14px; margin:0 4px; font-size:1.05rem; background:#1a241b; }
+  .primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent);
+             font-weight:800; width:100%; font-size:1.05rem; }
+  input[type="text"] { font:inherit; width:100%; padding:12px; border-radius:12px;
+           border:1px solid var(--line); background:#0e150e; color:var(--ink); margin-bottom:10px; }
+  textarea { font:inherit; width:100%; padding:12px; border-radius:12px; min-height:64px;
+           border:1px solid var(--line); background:#0e150e; color:var(--ink); margin-bottom:10px; }
+  #feedback { min-height:1.6em; text-align:center; font-weight:700; margin:10px 0; }
+  #feedback .ok { color:var(--accent); } #feedback .bad { color:var(--bad); }
+  .agent { text-align:center; color:var(--mut); min-height:1.5em; margin:6px 0; }
+  .agent b { color:var(--ink); }
+  .segs { display:flex; gap:5px; margin:12px 0 8px; }
+  .seg { flex:1; height:8px; border-radius:99px; background:#223022; }
+  .seg.done { background:var(--accent); } .seg.missed { background:var(--bad); }
+  .meta { display:flex; justify-content:space-between; color:var(--mut); font-size:.95rem; }
+  .meta b { color:var(--ink); }
+  .pulse-ok { animation:pok .5s ease; } .shake { animation:shk .4s ease; }
+  @keyframes pok { 0%{box-shadow:0 0 0 0 rgba(120,182,133,.0)} 40%{box-shadow:0 0 0 6px rgba(120,182,133,.55)} 100%{box-shadow:0 0 0 0 rgba(120,182,133,0)} }
+  @keyframes shk { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-7px)} 75%{transform:translateX(7px)} }
+  @media (prefers-reduced-motion: reduce) { .pulse-ok,.shake { animation:none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>עליאס</h1>
+  <p class="sub">אותן מילים, אותה חפיסה — שלב אחר שלב.</p>
+
+  <!-- ===== start / stage select ===== -->
+  <section id="scr-start">
+    <div id="data-note" class="note hidden"></div>
+    <div id="shared-banner" class="note hidden"></div>
+    <div class="row">
+      <input type="text" id="p1-name" placeholder="שחקן 1" aria-label="שם שחקן 1" autocomplete="off">
+      <input type="text" id="p2-name" placeholder="שחקן 2 (לתחרות)" aria-label="שם שחקן 2" autocomplete="off">
+    </div>
+    <button class="stage-btn" id="go-stage0">
+      <b>שלב 0 — כרטיסיות סוויפ (החפיסה עצמה)</b>
+      <span>ימינה "יודע את המילה", שמאלה "לא יודע" — בדיוק כמו החפיסה: "יודע" נשמר ל־30 יום, "לא יודע" חוזר לסבב.</span>
+    </button>
+    <button class="stage-btn" id="go-stage1">
+      <b>שלב 1 — תמונות</b>
+      <span>הכרטיס מציג תמונות שמתארות את המילה — והמילה עצמה נסתרת. מתארים בקול או בכתב עד שהסוכן מנחש.</span>
+    </button>
+    <button class="stage-btn" id="go-stage2">
+      <b>שלב 2 — מילים</b>
+      <span>רואים את המילה ומתארים אותה באנגלית, בקול או במקלדת. הסוכן מקשיב ומנחש.</span>
+    </button>
+    <p class="sub" id="pool-note"></p>
+    <div class="card"><div class="body">
+      <p style="margin:0 0 8px"><b>ההתקדמות שלכם בחפיסה</b></p>
+      <div style="height:12px;border-radius:99px;background:#223022;overflow:hidden">
+        <div id="prog-bar" style="height:100%;width:0%;background:var(--accent)"></div>
+      </div>
+      <p class="heard" id="prog-line" style="text-align:start;margin:10px 0 2px"></p>
+      <p class="heard" id="last-line" style="text-align:start;margin:0 0 12px"></p>
+      <button class="primary" id="go-smart">התחילו מהשלב שמתאים לכם</button>
+    </div></div>
+  </section>
+
+  <!-- ===== stage 0 ===== -->
+  <section id="scr-play" class="hidden">
+    <p class="sub" id="turn-line">שלב 0 — החפיסה עצמה</p>
+    <div class="card" id="g-card">
+      <div class="cover" id="g-cover">
+        <div class="shade"><div class="song" id="g-song"></div><div class="from" id="g-from"></div></div>
+      </div>
+      <div class="body">
+        <div id="st0">
+        <p class="word" id="w0" lang="en" dir="ltr"></p>
+        <p class="he" id="h0"></p>
+        <p class="heard">החליקו את הכרטיס, או השתמשו בכפתורים.</p>
+        <div class="row">
+          <button id="s0-no">לא יודע</button>
+          <button id="s0-undo">בטל</button>
+          <button id="s0-yes">יודע את המילה</button>
+        </div>
+        <p class="heard" id="s0-left" aria-live="polite"></p>
+        </div>
+        <!-- stage 1 -->
+        <div id="st1" class="hidden">
+          <p class="pics" id="g-pics" aria-label="תמונות שמתארות את המילה"></p>
+          <p class="he" id="h1"></p>
+          <button id="btn-parts" class="hidden" style="width:100%;margin-bottom:8px">פרקו את המילה לחלקים</button>
+          <p class="parts hidden" id="g-parts"></p>
+          <p class="heard" id="g-attempts"></p>
+        </div>
+        <!-- stage 2 -->
+        <div id="st2" class="hidden">
+          <p class="word" id="w2" lang="en" dir="ltr"></p>
+          <p class="he" id="h2"></p>
+        </div>
+        <div id="st12" class="hidden">
+          <p class="agent" id="agent-line" aria-live="polite">הסוכן מקשיב… תארו את המילה בקול או בכתב.</p>
+          <p class="heard" id="heard-line" lang="en"></p>
+          <div id="voice-note" class="note hidden"></div>
+          <div class="row" style="margin-bottom:10px">
+            <button id="btn-mic">🎤 התחילו לתאר בקול</button>
+            <button id="btn-giveup">לא יודעים — גלו לי</button>
+          </div>
+          <textarea id="typed" lang="en" placeholder="…or type your description here" aria-label="כתבו את התיאור באנגלית"></textarea>
+          <button id="btn-typed" style="width:100%">שלחו את התיאור</button>
+        </div><!-- /st12 -->
+        <div id="feedback" aria-live="polite" aria-atomic="true"></div>
+        <button class="primary hidden" id="g-next">הבא</button>
+      </div>
+    </div>
+    <div class="segs" id="g-segs" aria-hidden="true"></div>
+    <div class="meta"><span>ניקוד: <b id="g-score">0</b></span><span>רצף: <b id="g-streak">0</b></span><span id="g-count"></span></div>
+    <p class="heard" id="g-last"></p>
+  </section>
+
+  <!-- ===== pass the device ===== -->
+  <section id="scr-pass" class="hidden">
+    <div class="card"><div class="body" style="text-align:center;padding:28px 16px">
+      <p style="font-size:1.25rem;margin:0 0 6px">העבירו את המכשיר אל</p>
+      <p id="pass-name" style="font-size:1.7rem;font-weight:800;margin:0 0 18px"></p>
+      <button class="primary" id="btn-pass">זה אני — מתחילים</button>
+    </div></div>
+  </section>
+
+  <!-- ===== end ===== -->
+  <section id="scr-end" class="hidden">
+    <div class="card"><div class="body">
+      <h2 id="end-title" style="margin-top:0"></h2>
+      <p id="end-text"></p>
+      <button class="primary" id="btn-again">שחקו שוב</button>
+      <button id="btn-copy-result" style="width:100%;margin-top:10px">🔗 העתיקו קישור לתוצאה</button>
+      <p class="heard" style="margin-top:16px">הזמינו חברים למשחק:</p>
+      <div class="row">
+        <a id="share-fb" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none"><button style="width:100%">פייסבוק</button></a>
+        <a id="share-wa" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none"><button style="width:100%">וואטסאפ</button></a>
+        <button id="share-ig" style="flex:1">אינסטגרם (מעתיק קישור)</button>
+      </div>
+      <p class="heard" id="share-note" aria-live="polite"></p>
+    </div></div>
+  </section>
+</main>
+
+<script src="src/deck.js"></script>
+<script src="src/alias.js"></script>
+<script>
+(function () {
+  'use strict';
+  var D = window.ShirAmiramDeck, A = window.ShirAmiramAlias;
+  var $ = function (id) { return document.getElementById(id); };
+  var ROUNDS = 10;
+
+  var songsById = {}, rows = [], peers = null, families = new Map();
+  var state = D.loadState(localStorage);
+  var stage = 0, rounds = [], idx = 0, score = 0, streak = 0, best = 0;
+  var players = [], cur = 0;
+  var lastAction = null, recognition = null, listening = false, finished = false, attempts = 0;
+
+  function coverOf(r) {
+    return r.youtubeId ? 'https://i.ytimg.com/vi/' + r.youtubeId + '/hqdefault.jpg' : '';
+  }
+  function saveDeck() { D.saveState(localStorage, state); }
+
+  function boot(content, aliasRows) {
+    (content.songs || []).forEach(function (s) {
+      songsById[s.id] = { id: s.id, title: s.title, artist: s.artist, youtubeId: s.youtube_id || '' };
+    });
+    rows = aliasRows || [];
+    peers = A.glossPeers(rows);
+    families = new Map();
+    rows.forEach(function (r) {
+      var n = A.normalizeRow(r);
+      var key = A.normalize(n.word);
+      if (!families.has(key)) families.set(key, A.familyFor(n.word, n.forms, peers));
+    });
+    $('pool-note').textContent = 'במאגר ' + rows.length + ' מילים מתוך ' +
+      Object.keys(songsById).length + ' שירים.';
+    refreshStart();
+    if (!rows.length) {
+      var n = $('data-note');
+      n.textContent = 'קובץ מילות העליאס (data/alias-words.json) לא נטען — אי אפשר לשחק כרגע.';
+      n.classList.remove('hidden');
+      $('go-stage0').disabled = true;
+      $('go-stage2').disabled = true;
+    }
+  }
+  Promise.all([
+    fetch('data/imports/content_v2.json').then(function (r) { return r.json(); }),
+    fetch('data/alias-words.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+  ]).then(function (res) { boot(res[0], res[1]); })
+    .catch(function () { $('pool-note').textContent = 'טעינת הנתונים נכשלה — בדקו את החיבור ורעננו.'; });
+
+  function readPlayers() {
+    var n1 = $('p1-name').value.trim() || 'שחקן 1';
+    var n2 = $('p2-name').value.trim();
+    players = [{ name: n1, score: 0, solved: 0 }];
+    if (n2) players.push({ name: n2, score: 0, solved: 0 });
+    cur = 0;
+  }
+  function startStage(s) {
+    stage = s; score = 0; streak = 0; best = 0; idx = 0; finished = false;
+    if (s > 0) readPlayers();
+    state = D.loadState(localStorage);
+    rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, s === 1 ? 'easy' : 'any');
+    if (!rounds.length) { alert('אין מילים זמינות כרגע.'); return; }
+    lastAction = null;
+    $('scr-start').classList.add('hidden');
+    $('scr-end').classList.add('hidden');
+    if (s > 0 && players.length > 1) return showPass();
+    $('scr-play').classList.remove('hidden');
+    $('turn-line').textContent = s === 0 ? 'שלב 0 — החפיסה עצמה' : s === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים';
+    render();
+  }
+  function bdiName(name) {
+    var b = document.createElement('bdi');
+    b.textContent = name;
+    return b;
+  }
+  function showPass() {
+    $('scr-play').classList.add('hidden');
+    $('scr-pass').classList.remove('hidden');
+    var box = $('pass-name');
+    box.innerHTML = '';
+    box.appendChild(bdiName(players[cur].name));
+  }
+  $('btn-pass').addEventListener('click', function () {
+    $('scr-pass').classList.add('hidden');
+    $('scr-play').classList.remove('hidden');
+    $('turn-line').textContent = (stage === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים');
+    render();
+  });
+  function renderCard(r) {
+    var url = coverOf(r);
+    $('g-cover').style.backgroundImage = url ? 'url("' + url + '")' : 'none';
+    $('g-song').textContent = r.title;
+    $('g-from').textContent = 'מהשיר · ' + r.artist;
+  }
+  function renderSegs() {
+    var box = $('g-segs');
+    box.innerHTML = '';
+    if (stage === 0) return;
+    rounds.forEach(function (r) {
+      var d = document.createElement('div');
+      d.className = 'seg' + (r.result === 'ok' ? ' done' : r.result === 'miss' ? ' missed' : '');
+      box.appendChild(d);
+    });
+  }
+  function renderMeta() {
+    if (players.length > 1 && stage > 0) {
+      var tl = $('turn-line');
+      tl.textContent = (stage === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים') + ' · תור ';
+      tl.appendChild(bdiName(players[cur].name));
+    }
+    $('g-score').textContent = String(score);
+    $('g-streak').textContent = String(streak);
+    $('g-count').textContent = stage === 0 ? '' : 'כרטיס ' + (idx + 1) + ' מתוך ' + rounds.length;
+  }
+  function render() {
+    var r = rounds[idx]; finished = false;
+    window.__round = r;
+    renderCard(r);
+    attempts = 0;
+    $('st0').classList.toggle('hidden', stage !== 0);
+    $('st1').classList.toggle('hidden', stage !== 1);
+    $('st2').classList.toggle('hidden', stage !== 2);
+    $('st12').classList.toggle('hidden', stage === 0);
+    $('feedback').textContent = '';
+    $('g-next').classList.add('hidden');
+    if (stage === 0) {
+      $('w0').textContent = r.word;
+      $('h0').textContent = r.he;
+      $('s0-left').textContent = 'נשארו ' + (rounds.length - idx) + ' בסבב';
+      $('s0-undo').disabled = !lastAction;
+    } else if (stage === 1) {
+      $('g-pics').textContent = (r.pictograms || []).join(' ');
+      $('h1').textContent = r.he;
+      $('btn-parts').classList.toggle('hidden', !r.parts);
+      $('g-parts').classList.add('hidden');
+      $('g-parts').innerHTML = '';
+      renderAttempts();
+      $('agent-line').textContent = 'הסוכן מקשיב… תארו את מה שרואים בתמונות, בקול או בכתב.';
+      $('heard-line').textContent = '';
+      $('typed').value = '';
+    } else {
+      $('w2').textContent = r.word;
+      $('h2').textContent = r.he;
+      $('agent-line').textContent = 'הסוכן מקשיב… תארו את המילה בקול או בכתב.';
+      $('heard-line').textContent = '';
+      $('typed').value = '';
+    }
+    renderSegs(); renderMeta();
+  }
+
+  // ---------- stage 0: the deck itself ----------
+  function stage0Act(dir) {
+    var r = rounds[idx];
+    var prev = A.stage0Swipe(D, state, r.songId, dir, Date.now());
+    saveDeck();
+    lastAction = { songId: r.songId, prev: prev };
+    idx++;
+    if (idx >= rounds.length) {
+      $('scr-play').classList.add('hidden');
+      $('scr-start').classList.remove('hidden');
+      state = D.loadState(localStorage);
+      refreshStart();
+      return;
+    }
+    render();
+  }
+  $('s0-yes').addEventListener('click', function () { stage0Act('know'); });
+  $('s0-no').addEventListener('click', function () { stage0Act('miss'); });
+  $('s0-undo').addEventListener('click', function () {
+    if (!lastAction || idx === 0) return;
+    D.restore(state, lastAction.songId, lastAction.prev);
+    saveDeck(); lastAction = null; idx--;
+    render();
+  });
+  (function () {
+    var card = $('g-card'), startX = null;
+    card.addEventListener('pointerdown', function (e) { if (stage === 0) startX = e.clientX; });
+    card.addEventListener('pointerup', function (e) {
+      if (startX == null || stage !== 0) return;
+      var dx = e.clientX - startX; startX = null;
+      if (dx > 70) stage0Act('know'); else if (dx < -70) stage0Act('miss');
+    });
+  })();
+
+  function renderAttempts() {
+    $('g-attempts').textContent = stage === 1
+      ? 'ניסיון ' + (attempts + 1) + ' — מתארים עד שהסוכן מנחש.'
+      : '';
+  }
+  $('btn-parts').addEventListener('click', function () {
+    var r = rounds[idx];
+    if (!r.parts) return;
+    var box = $('g-parts');
+    box.innerHTML = '';
+    r.parts.forEach(function (part) {
+      var s = document.createElement('span');
+      s.lang = 'en'; s.textContent = part;
+      box.appendChild(s);
+    });
+    box.classList.remove('hidden');
+    $('btn-parts').classList.add('hidden');
+  });
+
+  // ---------- stages 1-2: describe, the agent guesses ----------
+  function processTranscript(text) {
+    if (finished || stage === 0) return;
+    var r = rounds[idx];
+    $('heard-line').textContent = text;
+    var fam = families.get(A.normalize(r.word)) || A.familyFor(r.word, r.forms, peers);
+    var hit = A.matchInText(text, fam);
+    if (hit) return succeed();
+    var cands = A.candidatesIn(text, families);
+    if (cands.length) {
+      var line = $('agent-line');
+      line.textContent = 'הניחוש של הסוכן: ';
+      var b = document.createElement('b');
+      b.lang = 'en'; b.textContent = cands[cands.length - 1].word;
+      line.appendChild(b);
+    }
+  }
+  function succeed() {
+    finished = true; stopListening();
+    var r = rounds[idx];
+    var pts = stage === 1 ? Math.max(25, 100 - 25 * attempts) : 100;
+    score += pts; streak++; best = Math.max(best, streak);
+    if (players.length) { players[cur].score += pts; players[cur].solved++; }
+    r.result = 'ok';
+    var card = $('g-card');
+    card.classList.remove('shake'); card.classList.add('pulse-ok');
+    setTimeout(function () { card.classList.remove('pulse-ok'); }, 550);
+    var fb = $('feedback');
+    fb.innerHTML = '';
+    var s = document.createElement('span'); s.className = 'ok';
+    s.appendChild(document.createTextNode('הסוכן ניחש נכון: '));
+    var b = document.createElement('b'); b.lang = 'en'; b.textContent = r.word;
+    s.appendChild(b); s.appendChild(document.createTextNode(' (+' + pts + ')'));
+    fb.appendChild(s);
+    $('g-last').textContent = r.word + ' — ' + r.he + (r.example ? ' · ' + r.example : '');
+    pronounce(r.word);
+    showNext();
+  }
+  function giveUp() {
+    if (finished) return;
+    finished = true; stopListening();
+    var r = rounds[idx];
+    A.stageMiss(D, state, r.songId, Date.now()); saveDeck();
+    streak = 0; r.result = 'miss';
+    var fb = $('feedback');
+    fb.innerHTML = '';
+    var s = document.createElement('span'); s.className = 'bad';
+    s.appendChild(document.createTextNode('המילה היא '));
+    var b = document.createElement('b'); b.lang = 'en'; b.textContent = r.word;
+    s.appendChild(b);
+    fb.appendChild(s);
+    fb.appendChild(document.createTextNode(' — ' + r.he + '. היא סומנה כ"עוד לא" בחפיסה.'));
+    $('g-last').textContent = r.word + ' — ' + r.he + (r.example ? ' · ' + r.example : '');
+    pronounce(r.word);
+    showNext();
+  }
+  function showNext() {
+    var b = $('g-next');
+    b.textContent = idx + 1 >= rounds.length ? 'לסיום' : 'הבא';
+    b.classList.remove('hidden'); b.focus();
+    renderSegs(); renderMeta();
+  }
+  $('g-next').addEventListener('click', function () {
+    idx++;
+    if (idx >= rounds.length) return endGame();
+    if (players.length > 1 && stage > 0) {
+      cur = (cur + 1) % players.length;
+      return showPass();
+    }
+    render();
+  });
+  $('btn-typed').addEventListener('click', function () {
+    var t = $('typed').value.trim();
+    if (!t || finished) return;
+    processTranscript(t);
+    if (!finished) {
+      var card = $('g-card');
+      card.classList.add('shake'); setTimeout(function () { card.classList.remove('shake'); }, 450);
+      $('agent-line').textContent = 'הסוכן לא ניחש עדיין — נסו לתאר אחרת.';
+      if (stage === 1) { attempts++; renderAttempts(); }
+    }
+  });
+  $('btn-giveup').addEventListener('click', giveUp);
+
+  // ---------- speech: recognition with a graceful fall to typing ----------
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var hearWatchdog = null, heardAnything = false;
+  function clearWatchdog() { if (hearWatchdog) { clearTimeout(hearWatchdog); hearWatchdog = null; } }
+  function voiceUnavailable(msg, keepMic) {
+    var n = $('voice-note');
+    n.textContent = msg || 'הדפדפן הזה לא תומך בזיהוי קול (בתוך TWA באנדרואיד זה תלוי במכשיר) — ממשיכים בהקלדה: כתבו את התיאור בתיבה למטה.';
+    n.classList.remove('hidden');
+    if (!keepMic) $('btn-mic').disabled = true;
+  }
+  function stopListening() {
+    listening = false; clearWatchdog();
+    if (recognition) { try { recognition.stop(); } catch (e) {} recognition = null; }
+    $('btn-mic').textContent = '🎤 התחילו לתאר בקול';
+  }
+  $('btn-mic').addEventListener('click', function () {
+    if (listening) { stopListening(); return; }
+    if (!SR) return voiceUnavailable();
+    try {
+      recognition = new SR();
+      recognition.lang = 'en-US';
+      recognition.interimResults = true;
+      recognition.continuous = true;
+      var finalText = '';
+      recognition.onresult = function (ev) {
+        heardAnything = true; clearWatchdog();
+        var interim = '';
+        for (var i = ev.resultIndex; i < ev.results.length; i++) {
+          if (ev.results[i].isFinal) finalText += ' ' + ev.results[i][0].transcript;
+          else interim += ' ' + ev.results[i][0].transcript;
+        }
+        processTranscript((finalText + ' ' + interim).trim());
+      };
+      recognition.onerror = function (ev) {
+        stopListening();
+        if (ev.error === 'not-allowed' || ev.error === 'service-not-allowed') {
+          voiceUnavailable('אין הרשאת מיקרופון — ממשיכים בהקלדה: כתבו את התיאור בתיבה למטה.');
+        } else if (ev.error !== 'aborted' && ev.error !== 'no-speech') {
+          voiceUnavailable('זיהוי הקול לא זמין במכשיר הזה כרגע — ממשיכים בהקלדה: כתבו את התיאור בתיבה למטה.');
+        }
+      };
+      recognition.onend = function () { if (listening) { listening = false; $('btn-mic').textContent = '🎤 התחילו לתאר בקול'; } };
+      recognition.start();
+      listening = true; heardAnything = false;
+      clearWatchdog();
+      hearWatchdog = setTimeout(function () {
+        if (listening && !heardAnything) {
+          stopListening();
+          voiceUnavailable('לא נקלט שום קול — ייתכן ששירות זיהוי הקול לא פעיל במכשיר הזה. ממשיכים בהקלדה: כתבו את התיאור בתיבה למטה. (אפשר גם לנסות שוב את המיקרופון.)', true);
+        }
+      }, 3000);
+      $('btn-mic').textContent = '⏹ סיימתי לתאר';
+    } catch (e) { voiceUnavailable(); }
+  });
+  function pronounce(word) {
+    try {
+      if (!window.speechSynthesis) return;
+      var u = new SpeechSynthesisUtterance(word);
+      u.lang = 'en-US';
+      speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+
+  // ---------- end ----------
+  function endGame() {
+    $('scr-play').classList.add('hidden');
+    $('scr-pass').classList.add('hidden');
+    $('scr-end').classList.remove('hidden');
+    var title = $('end-title'), text = $('end-text');
+    var solved = rounds.filter(function (r) { return r.result === 'ok'; }).length;
+    if (players.length > 1) {
+      var win = players[0].score === players[1].score ? -1
+        : (players[0].score > players[1].score ? 0 : 1);
+      title.innerHTML = '';
+      if (win === -1) title.textContent = 'תיקו!';
+      else {
+        title.appendChild(bdiName(players[win].name));
+        title.appendChild(document.createTextNode(' ניצח/ה!'));
+      }
+      text.innerHTML = '';
+      players.forEach(function (pl, i) {
+        if (i) text.appendChild(document.createTextNode(' · '));
+        text.appendChild(bdiName(pl.name));
+        text.appendChild(document.createTextNode(': ' + pl.solved + ' כרטיסים, ' + pl.score + ' נקודות'));
+      });
+      text.appendChild(document.createTextNode('. המילים שפספסתם נשארו ב"עוד לא" של החפיסה.'));
+      $('btn-copy-result').onclick = function () {
+        var code = A.encodeResult({ p: players.map(function (x) { return x.name; }),
+          s: players.map(function (x) { return x.score; }), w: win, n: rounds.length, st: stage });
+        var url = GAME_URL + '#r=' + code;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+        $('share-note').textContent = 'הקישור לתוצאה הועתק — שלחו אותו למתחרה.';
+      };
+    } else {
+      title.textContent = 'סיימתם!';
+      text.textContent = 'פתרתם ' + solved + ' מתוך ' + rounds.length + ' כרטיסים, ' +
+        score + ' נקודות, רצף שיא ' + best + '. המילים שפספסתם נשארו ב"עוד לא" של החפיסה.';
+      $('btn-copy-result').onclick = function () {
+        var code = A.encodeResult({ p: [players.length ? players[0].name : 'שחקן 1'], s: [score], w: 0, n: rounds.length, st: stage });
+        var url = GAME_URL + '#r=' + code;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+        $('share-note').textContent = 'הקישור לתוצאה הועתק.';
+      };
+    }
+  }
+  // a shared result link opens as a banner on the start screen
+  (function () {
+    var m = /#r=([A-Za-z0-9_-]+)/.exec(location.hash || '');
+    if (!m) return;
+    var res = A.decodeResult(m[1]);
+    if (!res) return;
+    var b = $('shared-banner');
+    b.innerHTML = '';
+    b.appendChild(document.createTextNode('תוצאה ששותפה איתכם (שלב ' + res.st + ', ' + res.n + ' כרטיסים): '));
+    res.p.forEach(function (name, i) {
+      if (i) b.appendChild(document.createTextNode(' · '));
+      b.appendChild(bdiName(name));
+      b.appendChild(document.createTextNode(' — ' + res.s[i] + ' נקודות'));
+    });
+    if (res.w >= 0 && res.p.length > 1) {
+      b.appendChild(document.createTextNode('. המנצח/ת: '));
+      b.appendChild(bdiName(res.p[res.w]));
+    }
+    b.classList.remove('hidden');
+  })();
+  $('btn-again').addEventListener('click', function () {
+    $('scr-end').classList.add('hidden');
+    $('scr-start').classList.remove('hidden');
+    state = D.loadState(localStorage);
+    refreshStart();
+  });
+  function refreshStart() {
+    var p = A.poolProgress(rows, state);
+    $('prog-bar').style.width = p.total ? Math.round(p.known / p.total * 100) + '%' : '0%';
+    $('prog-line').textContent = p.total
+      ? 'ידועות ' + p.known + ' · בלמידה ' + p.learning + ' · חדשות ' + p.fresh + ' — מתוך ' + p.total + ' מילים'
+      : 'ההתקדמות תופיע כאן אחרי הסיבוב הראשון.';
+    var last = A.lastTouchedWord(rows, state);
+    $('last-line').textContent = last
+      ? 'המילה האחרונה שנגעתם בה: ' + last.word + ' — ' + last.he + ' · ' + (last.s === 'known' ? 'סומנה כידועה' : 'סומנה כ"עוד לא"')
+      : '';
+    var rec = A.recommendStage(rows, state);
+    var label = 'התחילו מהשלב שמתאים לכם: שלב ' + rec.stage;
+    if (rec.reason === 'fresh') label += ' — עוד ' + rec.count + ' מילים למיין בחפיסה';
+    else if (rec.reason === 'learning') label += ' — ' + rec.count + ' מילים לחזק';
+    else if (rec.reason === 'known') label += ' — הכול ידוע, לאתגר האמיתי';
+    $('go-smart').textContent = label;
+    $('go-smart').onclick = function () { startStage(rec.stage); };
+  }
+  // ---------- share / invite (plain links, no login, no permissions) ----------
+  var GAME_URL = 'https://swissystem7.github.io/ShirAmiram/game-alias.html';
+  var SHARE_TEXT = 'בואו לשחק עליאס ב־ShirAmiram — מתארים מילים באנגלית, הסוכן מנחש:';
+  $('share-fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(GAME_URL);
+  $('share-wa').href = 'https://wa.me/?text=' + encodeURIComponent(SHARE_TEXT + ' ' + GAME_URL);
+  $('share-ig').addEventListener('click', function () {
+    // Instagram has no web share intent: copy the link, then open Instagram.
+    function done() { $('share-note').textContent = 'הקישור הועתק — הדביקו אותו באינסטגרם.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(GAME_URL).then(done, done);
+    } else { done(); }
+    window.open('https://www.instagram.com', '_blank', 'noopener');
+  });
+
+  $('go-stage0').addEventListener('click', function () { startStage(0); });
+  $('go-stage2').addEventListener('click', function () { startStage(2); });
+  $('go-stage1').addEventListener('click', function () { startStage(1); });
+
+  window.__alias = { processTranscript: processTranscript, state: function () { return state; } };
+})();
+</script>
+</body>
+</html>

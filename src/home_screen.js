@@ -176,7 +176,7 @@
 		return (st && st.cards) || {};
 	}
 
-	/** Learned words out of the 300: their cards are kept by number, extra words by the word itself. */
+	/** Learned words of the list: their cards are kept by number, extra words by the word itself. */
 	function learnedOfList(cards) {
 		return Object.keys(cards).filter(function (k) {
 			return /^\d+$/.test(k) && Number(cards[k].box) >= 2;
@@ -185,7 +185,7 @@
 
 	function totalWords() {
 		var v = root.AMIRAM_VOCAB_DATA;
-		return Array.isArray(v) && v.length ? v.length : 300;
+		return Array.isArray(v) && v.length ? v.length : 350;
 	}
 
 	function songWords() {

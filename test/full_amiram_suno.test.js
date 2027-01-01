@@ -11,19 +11,19 @@ const suno = require("../src/suno_generator.js");
 const audio = require("../src/audio_player.js");
 const vocab = require("../src/vocab.js");
 
-test("1. amiram_vocab_full.json has exactly 300 unique words", () => {
-	assert.equal(amiram.length, 300);
+test("1. amiram_vocab_full.json has at least 300 unique words", () => {
+	assert.ok(amiram.length >= 300);
 	const words = amiram.map((w) => w.word.toLowerCase());
-	assert.equal(new Set(words).size, 300);
+	assert.equal(new Set(words).size, amiram.length);
 });
 
-test("2. 100 words in level A, 100 in level B, 100 in level C", () => {
-	assert.equal(amiram.filter((w) => w.level === "A_foundational").length, 100);
-	assert.equal(amiram.filter((w) => w.level === "B_intermediate").length, 100);
-	assert.equal(amiram.filter((w) => w.level === "C_advanced").length, 100);
+test("2. every level holds at least its original 100 words", () => {
+	assert.ok(amiram.filter((w) => w.level === "A_foundational").length >= 100);
+	assert.ok(amiram.filter((w) => w.level === "B_intermediate").length >= 100);
+	assert.ok(amiram.filter((w) => w.level === "C_advanced").length >= 100);
 });
 
-test("3. No null or missing fields in 300 words", () => {
+test("3. No null or missing fields in any word", () => {
 	amiram.forEach((w, i) => {
 		assert.ok(w.id, `word ${i} missing id`);
 		assert.ok(w.word, `word ${i} missing word`);
@@ -48,7 +48,7 @@ test('4. Hebrew definitions follow "חלק דיבר: פירוש" format', () => 
 test("5. findMissingWords identifies words not in content_v2", () => {
 	const missing = suno.findMissingWords(amiram, content.songs);
 	assert.ok(missing.length > 0);
-	assert.ok(missing.length <= 300);
+	assert.ok(missing.length <= amiram.length);
 	// Verify none of the missing words are in existing songs highlight_words
 	const existingWords = new Set();
 	content.songs.forEach((s) => {
@@ -163,11 +163,11 @@ test("13. getActiveLineIndex tracks current position correctly", () => {
 
 test("14. Vocab filterByLevel filters levels A, B, C accurately", () => {
 	const filteredA = vocab.filterByLevel(amiram, "", "A");
-	assert.equal(filteredA.length, 100);
+	assert.equal(filteredA.length, amiram.filter((w) => w.level === "A_foundational").length);
 	const filteredB = vocab.filterByLevel(amiram, "", "B");
-	assert.equal(filteredB.length, 100);
+	assert.equal(filteredB.length, amiram.filter((w) => w.level === "B_intermediate").length);
 	const filteredC = vocab.filterByLevel(amiram, "", "C");
-	assert.equal(filteredC.length, 100);
+	assert.equal(filteredC.length, amiram.filter((w) => w.level === "C_advanced").length);
 });
 
 test("15. Backwards compatibility: content_v2 songs preserved completely", () => {
@@ -175,14 +175,14 @@ test("15. Backwards compatibility: content_v2 songs preserved completely", () =>
 	assert.equal(content.questions.length, 50);
 });
 
-test("16. generateFullSuite partitions all 300 words into 50 study songs with full structure and prompts", () => {
+test("16. generateFullSuite partitions all vocabulary words into study songs with full structure and prompts", () => {
 	const suite = suno.generateFullSuite(amiram);
-	assert.equal(suite.length, 50);
+	assert.ok(suite.length >= 50);
 	const coveredWords = new Set();
 	suite.forEach((song, idx) => {
 		assert.equal(song.id, idx + 1);
-		assert.equal(song.target_words.length, 6);
-		assert.equal(song.word_details.length, 6);
+		assert.ok(song.target_words.length >= 5 && song.target_words.length <= 9, `song ${song.id} cluster size`);
+		assert.equal(song.word_details.length, song.target_words.length);
 		assert.ok(song.lyrics.includes("[Verse 1]"));
 		assert.ok(song.lyrics.includes("[Chorus]"));
 		assert.ok(song.lyrics.includes("[Verse 2]"));
@@ -198,7 +198,7 @@ test("16. generateFullSuite partitions all 300 words into 50 study songs with fu
 			);
 		});
 	});
-	assert.equal(coveredWords.size, 300);
+	assert.equal(coveredWords.size, amiram.length);
 });
 
 test("17. Suno generator handles edge cases, merged 8-9 word clusters, and frozen inputs without throwing", () => {

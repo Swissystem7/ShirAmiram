@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>דו־קרב חפיסות — אב־טיפוס · ShirAmiram</title>
+<style>
+  :root{ --bg:#0c0f14; --card:#171c26; --ink:#f2f5f9; --muted:#9aa7b8; --line:#2a3242; --ok:#22c55e; --bad:#f87171; --accent:#a78bfa; --app:#78B685; --p1:#78B685; --p2:#f59e0b; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--ink); font-family:"Heebo","Rubik",system-ui,sans-serif; }
+  main{ max-width:480px; margin:0 auto; padding:16px 16px 32px; }
+  .badge{ display:inline-block; border:1px dashed var(--accent); color:var(--accent); border-radius:999px; padding:2px 10px; font-size:12px; margin-bottom:10px; }
+  h1{ font-size:22px; margin:0 0 4px; }
+  .sub{ color:var(--muted); font-size:14px; margin:0 0 16px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .body{ padding:16px; }
+  .cover{ position:relative; height:184px; background:#232a38; }
+  .cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  .cover .shade{ position:absolute; inset:0; background:linear-gradient(to top, rgba(10,12,16,.85) 0%, rgba(10,12,16,.18) 42%, rgba(10,12,16,0) 68%); }
+  .cover .who{ position:absolute; inset-inline:0; bottom:0; padding:10px 16px; }
+  .cover .who .from{ font-size:11px; letter-spacing:.08em; color:#e8eef6; text-transform:uppercase; margin:0 0 2px; }
+  .cover .who h2{ font-size:19px; margin:0; text-shadow:0 1px 8px rgba(0,0,0,.6); }
+  .turnbar{ display:flex; align-items:center; gap:8px; padding:10px 16px; border-bottom:1px solid var(--line); font-size:14px; }
+  .dot{ width:12px; height:12px; border-radius:99px; flex:none; }
+  .dot.p1{ background:var(--p1); } .dot.p2{ background:var(--p2); }
+  .turnbar b{ font-size:15px; }
+  .turnbar .pile{ margin-inline-start:auto; color:var(--muted); font-size:12px; }
+  .line{ font-size:20px; line-height:1.55; margin:0 0 18px; min-height:62px; }
+  .fill{ color:var(--ok); font-weight:800; display:inline-block; animation:pop .38s ease both; }
+  .opts{ display:grid; gap:10px; }
+  .opt{ appearance:none; border:1px solid var(--line); background:#10141d; color:var(--ink); border-radius:10px; padding:13px 14px; font-size:17px; cursor:pointer; text-align:left; transition:border-color .15s ease, background .15s ease; }
+  .opt:hover{ border-color:var(--app); }
+  .opt.right{ border-color:var(--ok); background:rgba(34,197,94,.15); animation:bounce .4s ease both; }
+  .opt.wrong{ border-color:var(--bad); background:rgba(248,113,113,.13); }
+  .opt[disabled]{ cursor:default; }
+  button:focus-visible, a:focus-visible, input:focus-visible{ outline:3px solid var(--app); outline-offset:2px; }
+  .feedback{ min-height:50px; margin-top:14px; font-size:15px; line-height:1.5; }
+  .feedback .ok{ color:var(--ok); font-weight:700; }
+  .feedback .bad{ color:var(--bad); font-weight:700; }
+  .card.shake{ animation:shake .45s ease both; }
+  .card.pulse-ok{ animation:ringOk .55s ease-out both; }
+  .card.pulse-bad{ animation:ringBad .55s ease-out both; }
+  @keyframes shake{ 10%,90%{transform:translateX(-2px);} 20%,80%{transform:translateX(3px);} 30%,50%,70%{transform:translateX(-5px);} 40%,60%{transform:translateX(5px);} }
+  @keyframes ringOk{ 0%{ box-shadow:0 0 0 0 rgba(34,197,94,.55);} 100%{ box-shadow:0 0 0 20px rgba(34,197,94,0);} }
+  @keyframes ringBad{ 0%{ box-shadow:0 0 0 0 rgba(248,113,113,.5);} 100%{ box-shadow:0 0 0 20px rgba(248,113,113,0);} }
+  @keyframes pop{ 0%{ transform:scale(.55);} 60%{ transform:scale(1.2);} 100%{ transform:scale(1);} }
+  @keyframes bounce{ 0%{ transform:scale(1);} 40%{ transform:scale(1.035);} 100%{ transform:scale(1);} }
+  @media (prefers-reduced-motion: reduce){ *{ animation:none !important; } }
+  label{ display:block; font-size:13px; color:var(--muted); margin:12px 0 6px; }
+  input[type="text"]{ width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--line); background:#10141d; color:var(--ink); font-size:16px; }
+  .primary{ appearance:none; border:0; border-radius:10px; padding:12px 20px; font-size:16px; font-weight:700; cursor:pointer; background:var(--app); color:#0B110C; width:100%; margin-top:18px; }
+  .passwrap{ text-align:center; padding:34px 16px; }
+  .passwrap .dot{ width:22px; height:22px; margin:0 auto 12px; }
+  .passwrap h2{ margin:0 0 6px; font-size:21px; }
+  .passwrap p{ color:var(--muted); margin:0; font-size:14px; }
+  .below{ margin-top:16px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 16px; }
+  .segments{ display:flex; gap:5px; margin-bottom:12px; }
+  .seg{ flex:1; height:7px; border-radius:99px; background:#232a38; }
+  .seg.p1{ background:var(--p1); } .seg.p2{ background:var(--p2); } .seg.missed{ background:#3a4356; }
+  .scoreboard{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .player{ border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+  .player.active{ border-color:currentColor; }
+  .player .nm{ display:flex; align-items:center; gap:7px; font-weight:700; font-size:15px; }
+  .player .sc{ font-size:24px; font-weight:800; margin-top:2px; }
+  .player .turn{ font-size:11px; color:var(--muted); }
+  .row{ display:flex; justify-content:space-between; align-items:center; margin-top:14px; }
+  .next, .again{ appearance:none; border:0; border-radius:10px; padding:11px 18px; font-size:15px; font-weight:700; cursor:pointer; background:var(--app); color:#0B110C; }
+  .next[hidden]{ display:none; }
+  a.back{ color:var(--muted); font-size:14px; }
+  .end h2{ margin:0 0 8px; font-size:20px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">אב־טיפוס — לא חלק מהאפליקציה</span>
+  <h1>דו־קרב חפיסות</h1>
+  <p class="sub">שני שחקנים, מכשיר אחד, ערימה אחת: כרטיסי ה"עוד לא" של החפיסה. כל אחד בתורו פותר כרטיס ומלמד אותו — נקודה על כל פתרון.</p>
+
+  <section class="card" id="setup" hidden>
+    <div class="body">
+      <p class="sub" id="setup-note" style="margin:0">טוען את החפיסה…</p>
+      <label for="name1">שחקן ראשון</label>
+      <input type="text" id="name1" value="שחקן 1" maxlength="20">
+      <label for="name2">שחקן שני</label>
+      <input type="text" id="name2" value="שחקן 2" maxlength="20">
+      <button type="button" class="primary" id="start">מתחילים</button>
+    </div>
+  </section>
+
+  <section class="card" id="pass" hidden>
+    <div class="passwrap">
+      <div class="dot" id="pass-dot"></div>
+      <h2 id="pass-title"></h2>
+      <p>השחקן השני — להסתכל הצידה. כשהמכשיר אצלך, לוחצים ומתחילים.</p>
+      <button type="button" class="primary" id="pass-go"></button>
+    </div>
+  </section>
+
+  <section class="card" id="game" hidden>
+    <div class="turnbar">
+      <span class="dot" id="turn-dot"></span>
+      <span>התור של <b id="turn-name"></b></span>
+      <span class="pile" id="turn-pile"></span>
+    </div>
+    <div class="cover" id="g-cover">
+      <img id="g-cover-img" alt="" decoding="async" hidden>
+      <div class="shade"></div>
+      <div class="who">
+        <p class="from">מהשיר</p>
+        <h2 id="g-song" dir="ltr"></h2>
+      </div>
+    </div>
+    <div class="body">
+      <p class="line" id="g-line" dir="ltr" lang="en"></p>
+      <div class="opts" id="g-opts"></div>
+      <div class="feedback" id="g-feedback" aria-live="polite" aria-atomic="true"></div>
+      <div class="row">
+        <span></span>
+        <button type="button" class="next" id="g-next" hidden>הבא</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="below" id="below" hidden>
+    <div class="segments" id="g-segments"></div>
+    <div class="scoreboard">
+      <div class="player" id="pl-0">
+        <div class="nm"><span class="dot p1"></span><span class="pname"></span></div>
+        <div class="sc">0</div>
+        <div class="turn"></div>
+      </div>
+      <div class="player" id="pl-1">
+        <div class="nm"><span class="dot p2"></span><span class="pname"></span></div>
+        <div class="sc">0</div>
+        <div class="turn"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card end" id="end" hidden>
+    <div class="body">
+      <h2 id="end-title"></h2>
+      <p id="end-text"></p>
+      <div class="row">
+        <button type="button" class="again" id="again">דו־קרב חוזר</button>
+        <a class="back" href="index.html">חזרה לאפליקציה</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="sub" id="loading">טוען שירים…</p>
+</main>
+<script src="src/deck.js"></script>
+<script src="src/fill_line.js"></script>
+<script src="src/duel.js"></script>
+<script>
+(function () {
+  var Duel = window.ShirAmiramDuel;
+  var D = window.ShirAmiramDeck;
+  var TOTAL = 10;
+  var cards = [], idx = 0, locked = false;
+  var players = [{ name: 'שחקן 1', score: 0, solved: 0 }, { name: 'שחקן 2', score: 0, solved: 0 }];
+  var results = []; // per card: 0/1 = player who solved, -1 = missed
+
+  function $(id) { return document.getElementById(id); }
+  function turn() { return idx % 2; }
+
+  function sendBackToDeck(songId) {
+    if (!D) return;
+    try {
+      var state = D.loadState(localStorage);
+      D.markLearning(state, songId, Date.now());
+      D.saveState(localStorage, state);
+    } catch (e) { /* storage unavailable: the game still works */ }
+  }
+
+  function hueFor(id) { return (Number(id || 1) * 47) % 360; }
+
+  function paintCover(r) {
+    var cover = $('g-cover');
+    cover.style.background = 'linear-gradient(135deg, hsl(' + hueFor(r.songId) + ',45%,30%), hsl(' + ((hueFor(r.songId) + 40) % 360) + ',50%,16%))';
+    var img = $('g-cover-img');
+    img.hidden = true;
+    img.removeAttribute('src');
+    if (r.youtubeId) {
+      img.onload = function () { img.hidden = false; };
+      img.onerror = function () { img.hidden = true; };
+      img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(r.youtubeId) + '/hqdefault.jpg';
+    }
+    $('g-song').textContent = r.title + ' — ' + r.artist;
+  }
+
+  function paintBoard() {
+    var segs = $('g-segments');
+    segs.innerHTML = '';
+    cards.forEach(function (_, i) {
+      var s = document.createElement('div');
+      s.className = 'seg' + (results[i] === 0 ? ' p1' : results[i] === 1 ? ' p2' : results[i] === -1 ? ' missed' : '');
+      segs.appendChild(s);
+    });
+    [0, 1].forEach(function (p) {
+      var el = $('pl-' + p);
+      el.querySelector('.pname').textContent = players[p].name;
+      el.querySelector('.sc').textContent = players[p].score;
+      el.querySelector('.turn').textContent = !$('game').hidden && turn() === p ? 'התור שלי' : '';
+      el.classList.toggle('active', !$('game').hidden && turn() === p);
+      el.style.color = p === 0 ? 'var(--p1)' : 'var(--p2)';
+      el.querySelector('.nm').style.color = 'var(--ink)';
+      el.querySelector('.sc').style.color = 'var(--ink)';
+    });
+  }
+
+  function showOnly(id) {
+    ['setup', 'pass', 'game', 'end'].forEach(function (x) { $(x).hidden = x !== id; });
+    $('below').hidden = id === 'setup' || id === 'end';
+  }
+
+  function showPass() {
+    var p = turn();
+    showOnly('pass');
+    $('pass-dot').className = 'dot ' + (p === 0 ? 'p1' : 'p2');
+    $('pass-title').textContent = 'המכשיר עובר ל' + (players[p].name.startsWith('שחקן') ? '־' : ' ') + players[p].name;
+    $('pass-go').textContent = 'אני ' + players[p].name + ' — מתחילים';
+    $('pass-go').focus();
+    paintBoard();
+  }
+
+  function renderCard() {
+    locked = false;
+    var r = cards[idx];
+    window.__round = r;
+    showOnly('game');
+    $('turn-dot').className = 'dot ' + (turn() === 0 ? 'p1' : 'p2');
+    $('turn-name').textContent = players[turn()].name;
+    $('turn-pile').textContent = 'כרטיס ' + (idx + 1) + ' מתוך ' + cards.length + (r.source === 'learning' ? ' · מה"עוד לא" של החפיסה' : '');
+    paintCover(r);
+    $('g-line').textContent = r.line;
+    $('g-feedback').innerHTML = '';
+    $('g-next').hidden = true;
+    $('game').classList.remove('shake', 'pulse-ok', 'pulse-bad');
+    var box = $('g-opts');
+    box.innerHTML = '';
+    r.options.forEach(function (opt, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'opt';
+      b.dir = 'ltr';
+      b.lang = 'en';
+      b.textContent = opt;
+      b.addEventListener('click', function () { answer(i, b); });
+      box.appendChild(b);
+    });
+    paintBoard();
+  }
+
+  function fillBlank(r) {
+    var line = $('g-line');
+    line.innerHTML = '';
+    var parts = r.line.split('_____');
+    line.appendChild(document.createTextNode(parts[0] || ''));
+    var s = document.createElement('span');
+    s.className = 'fill';
+    s.textContent = r.word;
+    line.appendChild(s);
+    line.appendChild(document.createTextNode(parts[1] || ''));
+  }
+
+  function answer(i, btn) {
+    if (locked) return;
+    locked = true;
+    var r = cards[idx];
+    var p = turn();
+    var good = i === r.answerIndex;
+    var buttons = $('g-opts').querySelectorAll('.opt');
+    buttons.forEach(function (b) { b.disabled = true; });
+    buttons[r.answerIndex].classList.add('right');
+    fillBlank(r);
+    var card = $('game');
+    card.classList.remove('shake', 'pulse-ok', 'pulse-bad');
+    void card.offsetWidth;
+    if (good) {
+      players[p].score++;
+      players[p].solved++;
+      results[idx] = p;
+      card.classList.add('pulse-ok');
+      var fb = $('g-feedback');
+      fb.innerHTML = '';
+      var okSpan = document.createElement('span');
+      okSpan.className = 'ok';
+      okSpan.appendChild(document.createTextNode('נכון, '));
+      var nameBdi = document.createElement('bdi');
+      nameBdi.textContent = players[p].name;
+      okSpan.appendChild(nameBdi);
+      okSpan.appendChild(document.createTextNode('.'));
+      fb.appendChild(okSpan);
+      fb.appendChild(document.createTextNode(' לימדת את הכרטיס — נקודה. ' + r.explanation));
+    } else {
+      results[idx] = -1;
+      btn.classList.add('wrong');
+      card.classList.add('shake', 'pulse-bad');
+      sendBackToDeck(r.songId);
+      $('g-feedback').innerHTML = '<span class="bad">לא הפעם.</span> המילה היא <b dir="ltr">' + r.word + '</b> (' + r.he + ') — הכרטיס נשאר ב"עוד לא". ' + r.explanation;
+    }
+    paintBoard();
+    $('g-next').hidden = false;
+    $('g-next').textContent = idx + 1 < cards.length ? 'הבא — מחליפים צד' : 'לסיכום';
+    $('g-next').focus();
+  }
+
+  function next() {
+    idx++;
+    if (idx < cards.length) showPass();
+    else {
+      showOnly('end');
+      var a = players[0], b = players[1];
+      $('end-title').textContent = a.score === b.score ? 'תיקו ' + a.score + '–' + b.score : (a.score > b.score ? a.name : b.name) + ' מנצח ' + Math.max(a.score, b.score) + '–' + Math.min(a.score, b.score);
+      var et = $('end-text');
+      et.innerHTML = '';
+      var bdiA = document.createElement('bdi');
+      bdiA.textContent = a.name;
+      et.appendChild(bdiA);
+      et.appendChild(document.createTextNode(' פתר ' + a.solved + ' כרטיסים, '));
+      var bdiB = document.createElement('bdi');
+      bdiB.textContent = b.name;
+      et.appendChild(bdiB);
+      et.appendChild(document.createTextNode(' פתר ' + b.solved + '. הכרטיסים שלא נפתרו נשארו ב"עוד לא" של החפיסה לסבב הבא.'));
+    }
+  }
+
+  $('start').addEventListener('click', function () {
+    players[0].name = $('name1').value.trim() || 'שחקן 1';
+    players[1].name = $('name2').value.trim() || 'שחקן 2';
+    idx = 0;
+    showPass();
+  });
+  $('pass-go').addEventListener('click', renderCard);
+  $('g-next').addEventListener('click', next);
+  $('again').addEventListener('click', function () { location.reload(); });
+
+  fetch('data/imports/content_v2.json').then(function (res) {
+    if (!res.ok) throw new Error('content');
+    return res.json();
+  }).then(function (content) {
+    var state = {};
+    try { state = D.loadState(localStorage); } catch (e) { state = {}; }
+    var picked = Duel.pickCards(content.songs, state, TOTAL, Date.now());
+    cards = picked.cards;
+    $('loading').hidden = true;
+    if (!cards.length) { $('loading').hidden = false; $('loading').textContent = 'לא נמצאו כרטיסים תקינים בתוכן.'; return; }
+    $('setup-note').textContent = picked.fromLearning > 0
+      ? 'בדו־קרב ' + cards.length + ' כרטיסים — ' + picked.fromLearning + ' מתוכם הם ה"עוד לא" של החפיסה, והם עולים ראשונים.'
+      : 'בדו־קרב ' + cards.length + ' כרטיסים. אין כרגע "עוד לא" בחפיסה, אז משחקים על שירים חדשים.';
+    showOnly('setup');
+  }).catch(function () {
+    $('loading').textContent = 'טעינת השירים נכשלה — האב־טיפוס צריך חיבור לשרת של האפליקציה.';
+  });
+})();
+</script>
+</body>
+</html>
