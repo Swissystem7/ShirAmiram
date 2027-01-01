@@ -49,7 +49,6 @@
     const rounds = [];
     const picked = shuffled(pool, rand);
     for (const item of picked) {
-      if (rounds.length >= (count || 10)) break;
       const ownWords = new Set((item.song.highlight_words || []).map((w) => String(w.word).toLowerCase()));
       const others = shuffled(
         Array.from(new Set(allWords.filter((w) => !ownWords.has(w.toLowerCase())))),
@@ -71,8 +70,30 @@
         answerIndex: options.indexOf(item.word.word)
       });
     }
-    return rounds;
+    return spreadByArtist(rounds).slice(0, count || 10);
   }
 
-  return { blankOut, buildRounds };
+  // The deal order players feel: never the same song twice in a row, and
+  // never the same artist twice in a row while a different artist is
+  // still waiting — three Beatles albums back to back reads as a broken
+  // shuffle even when the shuffle itself is fair. Greedy and stable:
+  // candidates keep their shuffled order inside each pick.
+  function spreadByArtist(rounds) {
+    const out = [];
+    const rest = rounds.slice();
+    let lastSong = null;
+    let lastArtist = null;
+    while (rest.length) {
+      let i = rest.findIndex((r) => r.songId !== lastSong && r.artist !== lastArtist);
+      if (i < 0) i = rest.findIndex((r) => r.songId !== lastSong);
+      if (i < 0) i = 0;
+      const r = rest.splice(i, 1)[0];
+      out.push(r);
+      lastSong = r.songId;
+      lastArtist = r.artist;
+    }
+    return out;
+  }
+
+  return { blankOut, buildRounds, spreadByArtist };
 });
