@@ -1,0 +1,212 @@
+/* ShirAmiram: screens of the exam version (src/exam_ui.js and the practice tab). Loaded after shir.css. */
+
+/* A running exam: nothing on the screen may end it by an accidental tap. */
+:root[data-theme] body.is-exam #quiz > .exam-types,
+body.is-exam #next-action {
+	display: none !important;
+}
+:root[data-theme] #quiz > .quiz-mode-bar {
+	margin-top: 10px;
+}
+
+/* ---------- Exam chapters, listening, writing and end screens (src/exam_ui.js) ---------- */
+#quiz .quiz-opts.is-long {
+	grid-template-columns: 1fr !important;
+}
+:root[data-theme] #quiz .quiz-opts.is-long .quiz-opt {
+	min-height: 52px;
+	font-size: 16px;
+	text-align: start;
+}
+:root[data-theme] #quiz .quiz-opt.selected {
+	outline: 0;
+	box-shadow: none !important;
+	color: var(--ink) !important;
+	border-color: var(--green) !important;
+	background: var(--green-tint) !important;
+}
+:root[data-theme] #quiz .quiz-opt.is-wrong {
+	border-color: var(--orange) !important;
+	background: var(--orange-tint) !important;
+}
+.exam-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 14px;
+}
+.exam-btn,
+.exam-row select {
+	min-height: 44px;
+	padding: 0 18px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: var(--surface);
+	color: var(--ink);
+	font: 600 15px var(--sans);
+}
+.exam-btn.is-primary {
+	border-color: transparent;
+	background: #287c42;
+	color: #fcfefc;
+}
+.exam-btn:disabled {
+	opacity: 0.45;
+}
+.exam-note {
+	margin-top: 8px;
+	font-size: 14px;
+	line-height: 1.5;
+	color: var(--ink-2);
+}
+.exam-end,
+.clip,
+.exam-review details {
+	margin-top: 12px;
+	padding: 18px;
+	border: 1px solid var(--line);
+	border-radius: 24px;
+	background: var(--surface);
+	color: var(--ink);
+}
+.exam-end h2,
+.exam-end h3,
+.exam-review h3 {
+	margin: 6px 0;
+	font: 800 20px/1.3 var(--display);
+}
+.exam-review h3 {
+	margin-top: 20px;
+}
+.exam-end ul {
+	margin-top: 10px;
+	padding-inline-start: 20px;
+	list-style: disc;
+	font-size: 15px;
+	line-height: 1.6;
+}
+.exam-big {
+	font: 800 40px/1.2 var(--display);
+	color: var(--accent-text);
+}
+.exam-line {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 9px 0;
+	border-bottom: 1px solid var(--line);
+	font-size: 15px;
+}
+.exam-line b {
+	flex: none;
+}
+:root[data-theme] #quiz .exam-input {
+	flex: 1;
+	width: 100%;
+	min-width: 0;
+	min-height: 48px;
+	margin-top: 10px;
+	padding: 10px 14px;
+	border: 1px solid var(--ink-2) !important;
+	border-radius: 16px;
+	background: var(--bg) !important;
+	color: var(--ink);
+	font: 500 17px/1.5 var(--sans);
+}
+:root[data-theme] #quiz .exam-row .exam-input {
+	min-width: 150px;
+	margin-top: 0;
+}
+.exam-base {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	margin-top: 10px;
+}
+.exam-count {
+	margin-top: 12px;
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--ink-2);
+}
+.exam-count[data-ok="true"] {
+	color: var(--accent-text);
+}
+.exam-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.exam-nav .exam-btn {
+	position: relative;
+	min-width: 44px;
+	padding: 0;
+}
+.exam-nav [data-done="true"] {
+	background: var(--green-tint);
+	color: var(--accent-text);
+}
+.exam-nav [aria-current] {
+	border: 2px solid var(--green);
+}
+.exam-nav [data-flag="true"]::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 2px;
+	width: 11px;
+	height: 11px;
+	border-radius: 50%;
+	background: var(--orange);
+}
+.exam-review summary {
+	cursor: pointer;
+	font-weight: 700;
+	line-height: 1.5;
+}
+.exam-review details > div,
+.exam-sample {
+	margin-top: 8px;
+	font-size: 15px;
+	line-height: 1.5;
+}
+.exam-review .is-answer,
+.quiz-gloss .is-answer {
+	color: var(--accent-text);
+}
+.quiz-gloss {
+	margin-top: 12px;
+	font-size: 15px;
+}
+.quiz-gloss > div {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 5px 0;
+	border-top: 1px solid var(--line);
+}
+[data-result="ok"] .quiz-gloss .is-answer {
+	color: inherit;
+}
+.clip-title {
+	font-weight: 700;
+}
+.clip-bar {
+	height: 8px;
+	margin-top: 14px;
+	border-radius: 4px;
+	background: var(--track);
+}
+.clip-bar i {
+	display: block;
+	width: 0;
+	height: 100%;
+	border-radius: 4px;
+	background: #287c42;
+	transition: width 0.3s;
+}
+.clip-text > div {
+	margin-top: 10px;
+	font-size: 16px;
+	line-height: 1.55;

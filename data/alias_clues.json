@@ -8788,5 +8788,4405 @@
    "עכשיו",
    "זמן"
   ]
+ },
+ "401": {
+  "word": "chapter",
+  "synonyms": [
+   "part",
+   "section",
+   "unit",
+   "episode"
+  ],
+  "en_def": "one main part of a book, or a period in a life",
+  "taboo": [
+   "book",
+   "class",
+   "first",
+   "read"
+  ],
+  "taboo_he": [
+   "ספר",
+   "חלק",
+   "לקרוא",
+   "כיתה"
+  ]
+ },
+ "402": {
+  "word": "loan",
+  "synonyms": [
+   "credit",
+   "advance",
+   "borrowed money",
+   "mortgage"
+  ],
+  "en_def": "money borrowed from a bank that must be paid back",
+  "taboo": [
+   "bank",
+   "house",
+   "buy",
+   "back"
+  ],
+  "taboo_he": [
+   "בנק",
+   "בית",
+   "כסף",
+   "להחזיר"
+  ]
+ },
+ "403": {
+  "word": "wide",
+  "synonyms": [
+   "broad",
+   "large",
+   "vast",
+   "open"
+  ],
+  "en_def": "measuring a lot from side to side, not narrow",
+  "taboo": [
+   "river",
+   "point",
+   "bridge",
+   "water"
+  ],
+  "taboo_he": [
+   "נהר",
+   "צר",
+   "גשר",
+   "מים"
+  ]
+ },
+ "404": {
+  "word": "sort",
+  "synonyms": [
+   "kind",
+   "type",
+   "arrange",
+   "order"
+  ],
+  "en_def": "a group of things that are alike",
+  "taboo": [
+   "music",
+   "like",
+   "hear",
+   "what"
+  ],
+  "taboo_he": [
+   "מוזיקה",
+   "איזה",
+   "קבוצה",
+   "דומה"
+  ]
+ },
+ "405": {
+  "word": "known",
+  "synonyms": [
+   "famous",
+   "recognized",
+   "noted",
+   "familiar"
+  ],
+  "en_def": "famous or familiar to many people",
+  "taboo": [
+   "singer",
+   "country",
+   "her",
+   "people"
+  ],
+  "taboo_he": [
+   "זמרת",
+   "מפורסם",
+   "אנשים",
+   "מדינה"
+  ]
+ },
+ "406": {
+  "word": "simple",
+  "synonyms": [
+   "easy",
+   "plain",
+   "basic",
+   "clear"
+  ],
+  "en_def": "easy to understand or do, not complicated",
+  "taboo": [
+   "instructions",
+   "clear",
+   "follow",
+   "steps"
+  ],
+  "taboo_he": [
+   "הוראות",
+   "קל",
+   "ברור",
+   "מסובך"
+  ]
+ },
+ "407": {
+  "word": "license",
+  "synonyms": [
+   "permit",
+   "permission",
+   "certificate",
+   "pass"
+  ],
+  "en_def": "an official document that allows you to do something",
+  "taboo": [
+   "drive",
+   "car",
+   "need",
+   "test"
+  ],
+  "taboo_he": [
+   "לנהוג",
+   "רכב",
+   "אישור",
+   "מבחן"
+  ]
+ },
+ "408": {
+  "word": "church",
+  "synonyms": [
+   "chapel",
+   "temple",
+   "congregation",
+   "parish"
+  ],
+  "en_def": "a building where Christians pray",
+  "taboo": [
+   "old",
+   "village",
+   "middle",
+   "stands"
+  ],
+  "taboo_he": [
+   "כפר",
+   "ישן",
+   "להתפלל",
+   "מגדל"
+  ]
+ },
+ "409": {
+  "word": "purchase",
+  "synonyms": [
+   "buy",
+   "acquisition",
+   "order",
+   "shopping"
+  ],
+  "en_def": "something you bought, or the act of buying",
+  "taboo": [
+   "receipt",
+   "keep",
+   "shop",
+   "thing"
+  ],
+  "taboo_he": [
+   "קבלה",
+   "לשמור",
+   "חנות",
+   "מוצר"
+  ]
+ },
+ "410": {
+  "word": "active",
+  "synonyms": [
+   "busy",
+   "energetic",
+   "working",
+   "alive"
+  ],
+  "en_def": "doing a lot, full of energy",
+  "taboo": [
+   "walking",
+   "morning",
+   "every",
+   "stays"
+  ],
+  "taboo_he": [
+   "הליכה",
+   "בוקר",
+   "אנרגיה",
+   "ספורט"
+  ]
+ },
+ "411": {
+  "word": "figure",
+  "synonyms": [
+   "number",
+   "shape",
+   "person",
+   "amount"
+  ],
+  "en_def": "an official number, or the shape of a person",
+  "taboo": [
+   "rise",
+   "ten",
+   "shows",
+   "chart"
+  ],
+  "taboo_he": [
+   "אחוז",
+   "עלייה",
+   "רשמי",
+   "גרף"
+  ]
+ },
+ "412": {
+  "word": "speed",
+  "synonyms": [
+   "rate",
+   "pace",
+   "swiftness",
+   "tempo"
+  ],
+  "en_def": "how fast something moves",
+  "taboo": [
+   "car",
+   "hundred",
+   "hour",
+   "road"
+  ],
+  "taboo_he": [
+   "רכב",
+   "קילומטרים",
+   "שעה",
+   "דרך"
+  ]
+ },
+ "413": {
+  "word": "advertise",
+  "synonyms": [
+   "promote",
+   "market",
+   "announce",
+   "publicize"
+  ],
+  "en_def": "to tell the public about a product so they buy it",
+  "taboo": [
+   "companies",
+   "television",
+   "products",
+   "sell"
+  ],
+  "taboo_he": [
+   "חברות",
+   "טלוויזיה",
+   "מוצר",
+   "לקנות"
+  ]
+ },
+ "414": {
+  "word": "kingdom",
+  "synonyms": [
+   "realm",
+   "monarchy",
+   "empire",
+   "land"
+  ],
+  "en_def": "a country ruled by a king or a queen",
+  "taboo": [
+   "queen",
+   "young",
+   "ruled",
+   "king"
+  ],
+  "taboo_he": [
+   "מלכה",
+   "צעירה",
+   "שלטון",
+   "ארמון"
+  ]
+ },
+ "415": {
+  "word": "stuff",
+  "synonyms": [
+   "things",
+   "material",
+   "items",
+   "belongings"
+  ],
+  "en_def": "things in general, without an exact name",
+  "taboo": [
+   "move",
+   "way",
+   "please",
+   "your"
+  ],
+  "taboo_he": [
+   "להזיז",
+   "מקום",
+   "תיק",
+   "בבקשה"
+  ]
+ },
+ "416": {
+  "word": "storage",
+  "synonyms": [
+   "keeping",
+   "space",
+   "warehouse",
+   "memory"
+  ],
+  "en_def": "keeping things in a place until they are needed",
+  "taboo": [
+   "phone",
+   "photos",
+   "all",
+   "enough"
+  ],
+  "taboo_he": [
+   "טלפון",
+   "תמונות",
+   "מקום",
+   "זיכרון"
+  ]
+ },
+ "417": {
+  "word": "availability",
+  "synonyms": [
+   "access",
+   "openness",
+   "supply",
+   "readiness"
+  ],
+  "en_def": "the state of being free and ready to use",
+  "taboo": [
+   "rooms",
+   "check",
+   "book",
+   "before"
+  ],
+  "taboo_he": [
+   "חדרים",
+   "לבדוק",
+   "להזמין",
+   "תפוס"
+  ]
+ },
+ "418": {
+  "word": "summary",
+  "synonyms": [
+   "overview",
+   "abstract",
+   "recap",
+   "outline"
+  ],
+  "en_def": "a short version that gives the main points",
+  "taboo": [
+   "article",
+   "short",
+   "write",
+   "main"
+  ],
+  "taboo_he": [
+   "מאמר",
+   "קצר",
+   "לכתוב",
+   "עיקרי"
+  ]
+ },
+ "419": {
+  "word": "growth",
+  "synonyms": [
+   "increase",
+   "expansion",
+   "development",
+   "rise"
+  ],
+  "en_def": "an increase in size, amount or power",
+  "taboo": [
+   "city",
+   "fast",
+   "ten years",
+   "saw"
+  ],
+  "taboo_he": [
+   "עיר",
+   "שנים",
+   "מהיר",
+   "כלכלה"
+  ]
+ },
+ "420": {
+  "word": "income",
+  "synonyms": [
+   "salary",
+   "earnings",
+   "pay",
+   "revenue"
+  ],
+  "en_def": "the money a person earns from work or business",
+  "taboo": [
+   "monthly",
+   "rent",
+   "food",
+   "covers"
+  ],
+  "taboo_he": [
+   "חודשי",
+   "שכירות",
+   "אוכל",
+   "עבודה"
+  ]
+ },
+ "421": {
+  "word": "cash",
+  "synonyms": [
+   "money",
+   "coins",
+   "notes",
+   "currency"
+  ],
+  "en_def": "money in notes and coins, not by card",
+  "taboo": [
+   "shop",
+   "small",
+   "only",
+   "accepts"
+  ],
+  "taboo_he": [
+   "חנות",
+   "אשראי",
+   "ארנק",
+   "שטרות"
+  ]
+ },
+ "422": {
+  "word": "overall",
+  "synonyms": [
+   "total",
+   "general",
+   "complete",
+   "whole"
+  ],
+  "en_def": "taking everything together",
+  "taboo": [
+   "cost",
+   "lower",
+   "expected",
+   "we"
+  ],
+  "taboo_he": [
+   "עלות",
+   "ציפינו",
+   "פחות",
+   "ביחד"
+  ]
+ },
+ "423": {
+  "word": "package",
+  "synonyms": [
+   "box",
+   "parcel",
+   "bundle",
+   "deal"
+  ],
+  "en_def": "a box or wrapped thing that is sent or sold as one",
+  "taboo": [
+   "arrived",
+   "morning",
+   "you",
+   "for"
+  ],
+  "taboo_he": [
+   "בוקר",
+   "הגיע",
+   "דואר",
+   "קופסה"
+  ]
+ },
+ "424": {
+  "word": "engine",
+  "synonyms": [
+   "motor",
+   "machine",
+   "locomotive",
+   "drive"
+  ],
+  "en_def": "the machine that makes a car or plane move",
+  "taboo": [
+   "car",
+   "old",
+   "stopped",
+   "working"
+  ],
+  "taboo_he": [
+   "רכב",
+   "ישן",
+   "הפסיק",
+   "מטוס"
+  ]
+ },
+ "425": {
+  "word": "administration",
+  "synonyms": [
+   "management",
+   "government",
+   "office",
+   "running"
+  ],
+  "en_def": "the people who manage an organization or a country",
+  "taboo": [
+   "announced",
+   "plan",
+   "schools",
+   "new"
+  ],
+  "taboo_he": [
+   "בתי ספר",
+   "תוכנית",
+   "מדינה",
+   "הכריזה"
+  ]
+ },
+ "426": {
+  "word": "screen",
+  "synonyms": [
+   "display",
+   "monitor",
+   "panel",
+   "shield"
+  ],
+  "en_def": "the flat part of a phone, computer or television",
+  "taboo": [
+   "phone",
+   "broken",
+   "my",
+   "watch"
+  ],
+  "taboo_he": [
+   "טלפון",
+   "שבור",
+   "מחשב",
+   "טלוויזיה"
+  ]
+ },
+ "427": {
+  "word": "season",
+  "synonyms": [
+   "period",
+   "time",
+   "winter",
+   "series"
+  ],
+  "en_def": "one of the four parts of the year, or a set of episodes",
+  "taboo": [
+   "winter",
+   "favorite",
+   "year",
+   "my"
+  ],
+  "taboo_he": [
+   "חורף",
+   "אהוב",
+   "שנה",
+   "סדרה"
+  ]
+ },
+ "428": {
+  "word": "effective",
+  "synonyms": [
+   "successful",
+   "powerful",
+   "working",
+   "strong"
+  ],
+  "en_def": "working well and giving the wanted result",
+  "taboo": [
+   "medicine",
+   "pain",
+   "against",
+   "very"
+  ],
+  "taboo_he": [
+   "תרופה",
+   "כאב",
+   "עובד",
+   "תוצאה"
+  ]
+ },
+ "429": {
+  "word": "organization",
+  "synonyms": [
+   "group",
+   "company",
+   "body",
+   "association"
+  ],
+  "en_def": "a group of people who work together for a shared purpose",
+  "taboo": [
+   "helps",
+   "children",
+   "world",
+   "around"
+  ],
+  "taboo_he": [
+   "ילדים",
+   "עולם",
+   "עזרה",
+   "מטרה"
+  ]
+ },
+ "430": {
+  "word": "casino",
+  "synonyms": [
+   "gambling hall",
+   "club",
+   "resort",
+   "games"
+  ],
+  "en_def": "a place where people gamble money on games",
+  "taboo": [
+   "open",
+   "night",
+   "all",
+   "stays"
+  ],
+  "taboo_he": [
+   "לילה",
+   "פתוח",
+   "משחקים",
+   "הימורים"
+  ]
+ },
+ "431": {
+  "word": "tour",
+  "synonyms": [
+   "trip",
+   "journey",
+   "visit",
+   "travel"
+  ],
+  "en_def": "a trip to visit places, often with a guide",
+  "taboo": [
+   "old city",
+   "took",
+   "we",
+   "bus"
+  ],
+  "taboo_he": [
+   "עיר עתיקה",
+   "מדריך",
+   "אוטובוס",
+   "צילום"
+  ]
+ },
+ "432": {
+  "word": "volume",
+  "synonyms": [
+   "amount",
+   "loudness",
+   "book",
+   "quantity"
+  ],
+  "en_def": "how loud a sound is, or how much space a thing takes",
+  "taboo": [
+   "turn down",
+   "please",
+   "radio",
+   "loud"
+  ],
+  "taboo_he": [
+   "להנמיך",
+   "בבקשה",
+   "רדיו",
+   "חזק"
+  ]
+ },
+ "433": {
+  "word": "silver",
+  "synonyms": [
+   "metal",
+   "grey",
+   "coins",
+   "jewelry"
+  ],
+  "en_def": "a valuable white metal, or its color",
+  "taboo": [
+   "ring",
+   "finger",
+   "wore",
+   "her"
+  ],
+  "taboo_he": [
+   "טבעת",
+   "אצבע",
+   "לבן",
+   "תכשיט"
+  ]
+ },
+ "434": {
+  "word": "solution",
+  "synonyms": [
+   "answer",
+   "fix",
+   "remedy",
+   "liquid"
+  ],
+  "en_def": "the answer to a problem or a puzzle",
+  "taboo": [
+   "problem",
+   "found",
+   "finally",
+   "we"
+  ],
+  "taboo_he": [
+   "בעיה",
+   "סוף סוף",
+   "מצאנו",
+   "תשובה"
+  ]
+ },
+ "435": {
+  "word": "addition",
+  "synonyms": [
+   "extra",
+   "plus",
+   "extension",
+   "sum"
+  ],
+  "en_def": "something that is added, or adding numbers together",
+  "taboo": [
+   "house",
+   "garden",
+   "small",
+   "bought"
+  ],
+  "taboo_he": [
+   "בית",
+   "גינה",
+   "קטנה",
+   "קנו"
+  ]
+ },
+ "436": {
+  "word": "supply",
+  "synonyms": [
+   "provide",
+   "stock",
+   "give",
+   "deliver"
+  ],
+  "en_def": "an amount of something needed that is ready to use",
+  "taboo": [
+   "water",
+   "cut",
+   "hours",
+   "two"
+  ],
+  "taboo_he": [
+   "מים",
+   "שעתיים",
+   "הופסק",
+   "חשמל"
+  ]
+ },
+ "437": {
+  "word": "lower",
+  "synonyms": [
+   "reduce",
+   "drop",
+   "less",
+   "below"
+  ],
+  "en_def": "in a place below others, or smaller in amount",
+  "taboo": [
+   "prices",
+   "winter",
+   "sale",
+   "are"
+  ],
+  "taboo_he": [
+   "מחירים",
+   "מכירה",
+   "חורף",
+   "פחות"
+  ]
+ },
+ "438": {
+  "word": "union",
+  "synonyms": [
+   "alliance",
+   "federation",
+   "workers",
+   "unity"
+  ],
+  "en_def": "an organization of workers, or a joining of states",
+  "taboo": [
+   "workers",
+   "joined",
+   "rights",
+   "protect"
+  ],
+  "taboo_he": [
+   "עובדים",
+   "זכויות",
+   "מפעל",
+   "הצטרפו"
+  ]
+ },
+ "439": {
+  "word": "according",
+  "synonyms": [
+   "as said by",
+   "following",
+   "per",
+   "based on"
+  ],
+  "en_def": "as stated by a person or a written source",
+  "taboo": [
+   "report",
+   "sales",
+   "rose",
+   "year"
+  ],
+  "taboo_he": [
+   "דוח",
+   "מכירות",
+   "עלו",
+   "שנה"
+  ]
+ },
+ "440": {
+  "word": "particular",
+  "synonyms": [
+   "specific",
+   "special",
+   "certain",
+   "exact"
+  ],
+  "en_def": "one specific one, not general",
+  "taboo": [
+   "song",
+   "hear",
+   "want",
+   "you"
+  ],
+  "taboo_he": [
+   "שיר",
+   "לשמוע",
+   "רוצה",
+   "אחד"
+  ]
+ },
+ "441": {
+  "word": "bush",
+  "synonyms": [
+   "shrub",
+   "plant",
+   "hedge",
+   "wilds"
+  ],
+  "en_def": "a low plant with many branches and leaves",
+  "taboo": [
+   "cat",
+   "hiding",
+   "under",
+   "leaves"
+  ],
+  "taboo_he": [
+   "חתול",
+   "התחבא",
+   "עלים",
+   "גינה"
+  ]
+ },
+ "442": {
+  "word": "military",
+  "synonyms": [
+   "army",
+   "armed forces",
+   "soldiers",
+   "defense"
+  ],
+  "en_def": "connected to the army and soldiers",
+  "taboo": [
+   "served",
+   "unit",
+   "three years",
+   "he"
+  ],
+  "taboo_he": [
+   "שירת",
+   "יחידה",
+   "שלוש שנים",
+   "חיילים"
+  ]
+ },
+ "443": {
+  "word": "huge",
+  "synonyms": [
+   "enormous",
+   "massive",
+   "giant",
+   "vast"
+  ],
+  "en_def": "very big",
+  "taboo": [
+   "house",
+   "sea",
+   "near",
+   "live"
+  ],
+  "taboo_he": [
+   "בית",
+   "ים",
+   "גודל",
+   "גדול"
+  ]
+ },
+ "444": {
+  "word": "cable",
+  "synonyms": [
+   "wire",
+   "cord",
+   "rope",
+   "line"
+  ],
+  "en_def": "a thick wire that carries electricity or information",
+  "taboo": [
+   "connect",
+   "back",
+   "screen",
+   "plug"
+  ],
+  "taboo_he": [
+   "לחבר",
+   "אחורי",
+   "מסך",
+   "חשמל"
+  ]
+ },
+ "445": {
+  "word": "object",
+  "synonyms": [
+   "thing",
+   "item",
+   "goal",
+   "article"
+  ],
+  "en_def": "a thing you can see and touch",
+  "taboo": [
+   "place",
+   "table",
+   "carefully",
+   "on"
+  ],
+  "taboo_he": [
+   "שולחן",
+   "בזהירות",
+   "לראות",
+   "לגעת"
+  ]
+ },
+ "446": {
+  "word": "length",
+  "synonyms": [
+   "distance",
+   "size",
+   "measure",
+   "duration"
+  ],
+  "en_def": "how long something is from end to end",
+  "taboo": [
+   "measure",
+   "table",
+   "buy",
+   "before"
+  ],
+  "taboo_he": [
+   "שולחן",
+   "למדוד",
+   "לקנות",
+   "מידה"
+  ]
+ },
+ "447": {
+  "word": "actually",
+  "synonyms": [
+   "really",
+   "in fact",
+   "truly",
+   "indeed"
+  ],
+  "en_def": "in truth, not as people might think",
+  "taboo": [
+   "prefer",
+   "tea",
+   "coffee",
+   "i"
+  ],
+  "taboo_he": [
+   "תה",
+   "קפה",
+   "מעדיף",
+   "באמת"
+  ]
+ },
+ "448": {
+  "word": "score",
+  "synonyms": [
+   "points",
+   "result",
+   "grade",
+   "tally"
+  ],
+  "en_def": "the number of points in a game or a test",
+  "taboo": [
+   "final",
+   "two",
+   "one",
+   "was"
+  ],
+  "taboo_he": [
+   "משחק",
+   "סופי",
+   "שתיים",
+   "אחת"
+  ]
+ },
+ "449": {
+  "word": "capital",
+  "synonyms": [
+   "city",
+   "money",
+   "funds",
+   "wealth"
+  ],
+  "en_def": "the main city of a country, or money for investing",
+  "taboo": [
+   "paris",
+   "france",
+   "is",
+   "of"
+  ],
+  "taboo_he": [
+   "פריז",
+   "צרפת",
+   "עיר",
+   "השקעה"
+  ]
+ },
+ "450": {
+  "word": "investment",
+  "synonyms": [
+   "funding",
+   "stake",
+   "venture",
+   "savings"
+  ],
+  "en_def": "putting money into something to gain more in the future",
+  "taboo": [
+   "buying",
+   "house",
+   "good",
+   "was"
+  ],
+  "taboo_he": [
+   "בית",
+   "קנייה",
+   "טובה",
+   "עתיד"
+  ]
+ },
+ "451": {
+  "word": "registration",
+  "synonyms": [
+   "sign-up",
+   "enrollment",
+   "listing",
+   "record"
+  ],
+  "en_def": "the act of putting your name on an official list",
+  "taboo": [
+   "course",
+   "sunday",
+   "opens",
+   "form"
+  ],
+  "taboo_he": [
+   "קורס",
+   "יום ראשון",
+   "נפתח",
+   "טופס"
+  ]
+ },
+ "452": {
+  "word": "artist",
+  "synonyms": [
+   "painter",
+   "creator",
+   "performer",
+   "sculptor"
+  ],
+  "en_def": "a person who creates paintings, music or other art",
+  "taboo": [
+   "painted",
+   "walls",
+   "school",
+   "colors"
+  ],
+  "taboo_he": [
+   "צייר",
+   "קירות",
+   "בית ספר",
+   "צבעים"
+  ]
+ },
+ "453": {
+  "word": "outside",
+  "synonyms": [
+   "outdoors",
+   "external",
+   "beyond",
+   "exterior"
+  ],
+  "en_def": "not inside a building or room",
+  "taboo": [
+   "children",
+   "playing",
+   "garden",
+   "air"
+  ],
+  "taboo_he": [
+   "ילדים",
+   "משחקים",
+   "גינה",
+   "אוויר"
+  ]
+ },
+ "454": {
+  "word": "mode",
+  "synonyms": [
+   "way",
+   "method",
+   "setting",
+   "style"
+  ],
+  "en_def": "a way of operating, or a setting on a device",
+  "taboo": [
+   "phone",
+   "silent",
+   "lesson",
+   "during"
+  ],
+  "taboo_he": [
+   "טלפון",
+   "שקט",
+   "שיעור",
+   "הגדרה"
+  ]
+ },
+ "455": {
+  "word": "structure",
+  "synonyms": [
+   "building",
+   "framework",
+   "form",
+   "design"
+  ],
+  "en_def": "the way something is built and organized",
+  "taboo": [
+   "bridge",
+   "strong",
+   "very",
+   "built"
+  ],
+  "taboo_he": [
+   "גשר",
+   "חזק",
+   "בנוי",
+   "ארגון"
+  ]
+ },
+ "456": {
+  "word": "fund",
+  "synonyms": [
+   "money",
+   "budget",
+   "capital",
+   "pool"
+  ],
+  "en_def": "an amount of money saved for a special purpose",
+  "taboo": [
+   "helps",
+   "students",
+   "studies",
+   "pay"
+  ],
+  "taboo_he": [
+   "סטודנטים",
+   "לימודים",
+   "עזרה",
+   "כסף"
+  ]
+ },
+ "457": {
+  "word": "summer",
+  "synonyms": [
+   "hot season",
+   "vacation time",
+   "july",
+   "warm months"
+  ],
+  "en_def": "the hot season of the year",
+  "taboo": [
+   "swim",
+   "sea",
+   "every",
+   "we"
+  ],
+  "taboo_he": [
+   "ים",
+   "שחייה",
+   "חם",
+   "חופש"
+  ]
+ },
+ "458": {
+  "word": "male",
+  "synonyms": [
+   "man",
+   "masculine",
+   "boy",
+   "gentleman"
+  ],
+  "en_def": "a person or animal of the sex that fathers young",
+  "taboo": [
+   "lion",
+   "mane",
+   "thick",
+   "has"
+  ],
+  "taboo_he": [
+   "אריה",
+   "רעמה",
+   "חיות",
+   "אדם"
+  ]
+ },
+ "459": {
+  "word": "distribution",
+  "synonyms": [
+   "delivery",
+   "sharing",
+   "spread",
+   "supply"
+  ],
+  "en_def": "giving things out to many people or places",
+  "taboo": [
+   "food",
+   "morning",
+   "took place",
+   "truck"
+  ],
+  "taboo_he": [
+   "אוכל",
+   "בוקר",
+   "אנשים",
+   "משאית"
+  ]
+ },
+ "460": {
+  "word": "editor",
+  "synonyms": [
+   "publisher",
+   "reviser",
+   "chief",
+   "proofreader"
+  ],
+  "en_def": "a person who checks and improves texts before they are printed",
+  "taboo": [
+   "fixed",
+   "mistakes",
+   "article",
+   "two"
+  ],
+  "taboo_he": [
+   "מאמר",
+   "טעויות",
+   "תיקן",
+   "עיתון"
+  ]
+ },
+ "461": {
+  "word": "inn",
+  "synonyms": [
+   "hotel",
+   "lodge",
+   "tavern",
+   "guesthouse"
+  ],
+  "en_def": "a small place where travelers can sleep, often in a village",
+  "taboo": [
+   "slept",
+   "small",
+   "lake",
+   "near"
+  ],
+  "taboo_he": [
+   "אגם",
+   "קטן",
+   "לישון",
+   "כפר"
+  ]
+ },
+ "462": {
+  "word": "cause",
+  "synonyms": [
+   "reason",
+   "source",
+   "make",
+   "bring about"
+  ],
+  "en_def": "the thing that makes something else happen",
+  "taboo": [
+   "fire",
+   "unknown",
+   "still",
+   "why"
+  ],
+  "taboo_he": [
+   "שריפה",
+   "לא ידוע",
+   "חקירה",
+   "למה"
+  ]
+ },
+ "463": {
+  "word": "cancer",
+  "synonyms": [
+   "tumor",
+   "disease",
+   "illness",
+   "growth"
+  ],
+  "en_def": "a serious illness where body cells grow without control",
+  "taboo": [
+   "doctors",
+   "cure",
+   "searching",
+   "for"
+  ],
+  "taboo_he": [
+   "רופאים",
+   "תרופה",
+   "מחקר",
+   "חולים"
+  ]
+ },
+ "464": {
+  "word": "spring",
+  "synonyms": [
+   "season",
+   "jump",
+   "fountain",
+   "march"
+  ],
+  "en_def": "the season between winter and summer, when flowers open",
+  "taboo": [
+   "flowers",
+   "bloom",
+   "everywhere",
+   "in"
+  ],
+  "taboo_he": [
+   "פרחים",
+   "פורחים",
+   "חורף",
+   "עונה"
+  ]
+ },
+ "465": {
+  "word": "foundation",
+  "synonyms": [
+   "base",
+   "basis",
+   "charity",
+   "groundwork"
+  ],
+  "en_def": "the solid part a building stands on, or an organization that gives money for good causes",
+  "taboo": [
+   "house",
+   "stone",
+   "made",
+   "of"
+  ],
+  "taboo_he": [
+   "בית",
+   "אבן",
+   "בסיס",
+   "בניין"
+  ]
+ },
+ "466": {
+  "word": "voice",
+  "synonyms": [
+   "sound",
+   "tone",
+   "speech",
+   "opinion"
+  ],
+  "en_def": "the sound a person makes when speaking or singing",
+  "taboo": [
+   "beautiful",
+   "singing",
+   "has",
+   "she"
+  ],
+  "taboo_he": [
+   "שירה",
+   "יפה",
+   "לדבר",
+   "לשיר"
+  ]
+ },
+ "467": {
+  "word": "friendly",
+  "synonyms": [
+   "kind",
+   "warm",
+   "nice",
+   "welcoming"
+  ],
+  "en_def": "kind and happy to help others",
+  "taboo": [
+   "teacher",
+   "new",
+   "patient",
+   "and"
+  ],
+  "taboo_he": [
+   "מורה",
+   "חדש",
+   "סבלני",
+   "נחמד"
+  ]
+ },
+ "468": {
+  "word": "schedule",
+  "synonyms": [
+   "timetable",
+   "plan",
+   "agenda",
+   "program"
+  ],
+  "en_def": "a list of events and the times they happen",
+  "taboo": [
+   "check",
+   "book",
+   "train",
+   "before"
+  ],
+  "taboo_he": [
+   "רכבת",
+   "להזמין",
+   "שעות",
+   "לבדוק"
+  ]
+ },
+ "469": {
+  "word": "independent",
+  "synonyms": [
+   "free",
+   "separate",
+   "self-reliant",
+   "autonomous"
+  ],
+  "en_def": "not depending on others, free to decide alone",
+  "taboo": [
+   "became",
+   "moved",
+   "own",
+   "flat"
+  ],
+  "taboo_he": [
+   "דירה",
+   "עברה",
+   "חופש",
+   "לבד"
+  ]
+ },
+ "470": {
+  "word": "physical",
+  "synonyms": [
+   "bodily",
+   "material",
+   "real",
+   "fitness"
+  ],
+  "en_def": "connected to the body, or real enough to touch",
+  "taboo": [
+   "running",
+   "healthy",
+   "activity",
+   "is"
+  ],
+  "taboo_he": [
+   "ריצה",
+   "בריא",
+   "פעילות",
+   "גוף"
+  ]
+ },
+ "471": {
+  "word": "medicine",
+  "synonyms": [
+   "drug",
+   "remedy",
+   "treatment",
+   "cure"
+  ],
+  "en_def": "a substance that heals illness, or the science of healing",
+  "taboo": [
+   "take",
+   "twice",
+   "day",
+   "food"
+  ],
+  "taboo_he": [
+   "פעמיים",
+   "יום",
+   "אוכל",
+   "מחלה"
+  ]
+ },
+ "472": {
+  "word": "unique",
+  "synonyms": [
+   "special",
+   "one of a kind",
+   "rare",
+   "single"
+  ],
+  "en_def": "the only one of its kind, with no other like it",
+  "taboo": [
+   "child",
+   "every",
+   "learning",
+   "way"
+  ],
+  "taboo_he": [
+   "ילד",
+   "למידה",
+   "דרך",
+   "אין עוד"
+  ]
+ },
+ "473": {
+  "word": "survey",
+  "synonyms": [
+   "questionnaire",
+   "study",
+   "poll",
+   "review"
+  ],
+  "en_def": "a set of questions asked to many people to learn their opinions",
+  "taboo": [
+   "showed",
+   "students",
+   "prefer",
+   "morning"
+  ],
+  "taboo_he": [
+   "סטודנטים",
+   "בוקר",
+   "שיעורים",
+   "דעה"
+  ]
+ },
+ "474": {
+  "word": "animal",
+  "synonyms": [
+   "creature",
+   "beast",
+   "pet",
+   "living thing"
+  ],
+  "en_def": "a living being that is not a plant or a person",
+  "taboo": [
+   "dog",
+   "friendly",
+   "is",
+   "a"
+  ],
+  "taboo_he": [
+   "כלב",
+   "ידידותי",
+   "חתול",
+   "צמח"
+  ]
+ },
+ "475": {
+  "word": "secure",
+  "synonyms": [
+   "safe",
+   "protected",
+   "lock",
+   "guard"
+  ],
+  "en_def": "protected from danger or stealing",
+  "taboo": [
+   "password",
+   "keep",
+   "place",
+   "your"
+  ],
+  "taboo_he": [
+   "סיסמה",
+   "מקום",
+   "לשמור",
+   "גניבה"
+  ]
+ },
+ "476": {
+  "word": "simply",
+  "synonyms": [
+   "just",
+   "only",
+   "easily",
+   "plainly"
+  ],
+  "en_def": "in an easy way, or only and nothing more",
+  "taboo": [
+   "add",
+   "water",
+   "soup",
+   "ready"
+  ],
+  "taboo_he": [
+   "מים",
+   "מרק",
+   "מוכן",
+   "להוסיף"
+  ]
+ },
+ "477": {
+  "word": "evidence",
+  "synonyms": [
+   "proof",
+   "signs",
+   "facts",
+   "clues"
+  ],
+  "en_def": "facts that show something is true",
+  "taboo": [
+   "police",
+   "found",
+   "scene",
+   "at"
+  ],
+  "taboo_he": [
+   "משטרה",
+   "זירה",
+   "מצאה",
+   "עובדות"
+  ]
+ },
+ "478": {
+  "word": "understand",
+  "synonyms": [
+   "know",
+   "grasp",
+   "see",
+   "comprehend"
+  ],
+  "en_def": "to get the meaning of something",
+  "taboo": [
+   "question",
+   "now",
+   "i",
+   "teacher"
+  ],
+  "taboo_he": [
+   "שאלה",
+   "עכשיו",
+   "משמעות",
+   "מורה"
+  ]
+ },
+ "479": {
+  "word": "option",
+  "synonyms": [
+   "choice",
+   "alternative",
+   "possibility",
+   "way"
+  ],
+  "en_def": "one of the things you can choose between",
+  "taboo": [
+   "staying",
+   "home",
+   "also",
+   "an"
+  ],
+  "taboo_he": [
+   "בית",
+   "להישאר",
+   "בחירה",
+   "גם"
+  ]
+ },
+ "480": {
+  "word": "master",
+  "synonyms": [
+   "expert",
+   "chief",
+   "main",
+   "teacher"
+  ],
+  "en_def": "a person with great skill in a craft or art",
+  "taboo": [
+   "violin",
+   "thirty years",
+   "of",
+   "he"
+  ],
+  "taboo_he": [
+   "כינור",
+   "שלושים שנה",
+   "מיומן",
+   "נגינה"
+  ]
+ },
+ "481": {
+  "word": "recently",
+  "synonyms": [
+   "lately",
+   "not long ago",
+   "newly",
+   "just"
+  ],
+  "en_def": "a short time ago, in the near past",
+  "taboo": [
+   "moved",
+   "new",
+   "apartment",
+   "we"
+  ],
+  "taboo_he": [
+   "דירה",
+   "חדשה",
+   "עברנו",
+   "שבוע"
+  ]
+ },
+ "482": {
+  "word": "probably",
+  "synonyms": [
+   "likely",
+   "maybe",
+   "perhaps",
+   "almost certainly"
+  ],
+  "en_def": "very likely, but not completely sure",
+  "taboo": [
+   "rain",
+   "tomorrow",
+   "will",
+   "it"
+  ],
+  "taboo_he": [
+   "גשם",
+   "מחר",
+   "סביר",
+   "מזג אוויר"
+  ]
+ },
+ "483": {
+  "word": "worldwide",
+  "synonyms": [
+   "global",
+   "international",
+   "everywhere",
+   "universal"
+  ],
+  "en_def": "in every part of the world",
+  "taboo": [
+   "song",
+   "became",
+   "hit",
+   "week"
+  ],
+  "taboo_he": [
+   "שיר",
+   "להיט",
+   "שבוע",
+   "הצלחה"
+  ]
+ },
+ "484": {
+  "word": "publisher",
+  "synonyms": [
+   "company",
+   "editor",
+   "producer",
+   "house"
+  ],
+  "en_def": "a company that prints and sells books or newspapers",
+  "taboo": [
+   "printed",
+   "ten thousand",
+   "copies",
+   "book"
+  ],
+  "taboo_he": [
+   "ספר",
+   "עותקים",
+   "הדפיס",
+   "חברה"
+  ]
+ },
+ "485": {
+  "word": "transfer",
+  "synonyms": [
+   "move",
+   "send",
+   "shift",
+   "pass"
+  ],
+  "en_def": "to move something or money from one place to another",
+  "taboo": [
+   "money",
+   "account",
+   "today",
+   "my"
+  ],
+  "taboo_he": [
+   "כסף",
+   "חשבון",
+   "בנק",
+   "היום"
+  ]
+ },
+ "486": {
+  "word": "introduction",
+  "synonyms": [
+   "opening",
+   "start",
+   "presentation",
+   "preface"
+  ],
+  "en_def": "the first part of a book or a talk",
+  "taboo": [
+   "read",
+   "before",
+   "first",
+   "chapter"
+  ],
+  "taboo_he": [
+   "ספר",
+   "פרק",
+   "ראשון",
+   "לקרוא"
+  ]
+ },
+ "487": {
+  "word": "wedding",
+  "synonyms": [
+   "marriage",
+   "ceremony",
+   "celebration",
+   "vows"
+  ],
+  "en_def": "the ceremony where two people marry, and its party",
+  "taboo": [
+   "garden",
+   "sea",
+   "took place",
+   "their"
+  ],
+  "taboo_he": [
+   "גינה",
+   "ים",
+   "טקס",
+   "זוג"
+  ]
+ },
+ "488": {
+  "word": "disease",
+  "synonyms": [
+   "illness",
+   "sickness",
+   "condition",
+   "infection"
+  ],
+  "en_def": "a state where the body is not healthy",
+  "taboo": [
+   "clean",
+   "water",
+   "helps",
+   "prevent"
+  ],
+  "taboo_he": [
+   "מים",
+   "נקיים",
+   "למנוע",
+   "גוף"
+  ]
+ },
+ "489": {
+  "word": "excellent",
+  "synonyms": [
+   "great",
+   "outstanding",
+   "superb",
+   "wonderful"
+  ],
+  "en_def": "very good, of the highest quality",
+  "taboo": [
+   "job",
+   "did",
+   "project",
+   "she"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "פרויקט",
+   "איכות",
+   "כל הכבוד"
+  ]
+ },
+ "490": {
+  "word": "command",
+  "synonyms": [
+   "order",
+   "control",
+   "instruction",
+   "rule"
+  ],
+  "en_def": "an order that must be obeyed, or control over an army",
+  "taboo": [
+   "officer",
+   "gave",
+   "stop",
+   "to"
+  ],
+  "taboo_he": [
+   "קצין",
+   "לעצור",
+   "חיילים",
+   "הוראה"
+  ]
+ },
+ "491": {
+  "word": "award",
+  "synonyms": [
+   "prize",
+   "honor",
+   "medal",
+   "grant"
+  ],
+  "en_def": "something given to a person for a special achievement",
+  "taboo": [
+   "film",
+   "won",
+   "festival",
+   "at"
+  ],
+  "taboo_he": [
+   "סרט",
+   "פסטיבל",
+   "זכה",
+   "קולנוע"
+  ]
+ },
+ "492": {
+  "word": "thus",
+  "synonyms": [
+   "so",
+   "therefore",
+   "in this way",
+   "as a result"
+  ],
+  "en_def": "in this way, and as a result of it",
+  "taboo": [
+   "saved",
+   "money",
+   "month",
+   "car"
+  ],
+  "taboo_he": [
+   "חסך",
+   "כסף",
+   "רכב",
+   "קנה"
+  ]
+ },
+ "493": {
+  "word": "interface",
+  "synonyms": [
+   "screen",
+   "connection",
+   "display",
+   "controls"
+  ],
+  "en_def": "the screen and controls you use to work with a program",
+  "taboo": [
+   "new",
+   "easier",
+   "use",
+   "to"
+  ],
+  "taboo_he": [
+   "חדש",
+   "קל",
+   "שימוש",
+   "כפתורים"
+  ]
+ },
+ "494": {
+  "word": "success",
+  "synonyms": [
+   "win",
+   "achievement",
+   "victory",
+   "triumph"
+  ],
+  "en_def": "reaching a goal, or a good result",
+  "taboo": [
+   "hard work",
+   "key",
+   "to",
+   "is"
+  ],
+  "taboo_he": [
+   "עבודה קשה",
+   "מפתח",
+   "מטרה",
+   "תוצאה"
+  ]
+ },
+ "495": {
+  "word": "operation",
+  "synonyms": [
+   "surgery",
+   "process",
+   "action",
+   "running"
+  ],
+  "en_def": "a large planned action, or medical surgery",
+  "taboo": [
+   "lasted",
+   "three hours",
+   "went well",
+   "the"
+  ],
+  "taboo_he": [
+   "שלוש שעות",
+   "עבר",
+   "בית חולים",
+   "רופא"
+  ]
+ },
+ "496": {
+  "word": "quite",
+  "synonyms": [
+   "fairly",
+   "rather",
+   "pretty",
+   "very"
+  ],
+  "en_def": "to a fairly large degree, or completely",
+  "taboo": [
+   "test",
+   "hard",
+   "passed",
+   "but"
+  ],
+  "taboo_he": [
+   "מבחן",
+   "קשה",
+   "עברתי",
+   "ממש"
+  ]
+ },
+ "497": {
+  "word": "forward",
+  "synonyms": [
+   "ahead",
+   "front",
+   "onward",
+   "future"
+  ],
+  "en_def": "toward the front, or toward the future",
+  "taboo": [
+   "step",
+   "please",
+   "see",
+   "everyone"
+  ],
+  "taboo_he": [
+   "צעד",
+   "לראות",
+   "כולם",
+   "בבקשה"
+  ]
+ },
+ "498": {
+  "word": "useful",
+  "synonyms": [
+   "helpful",
+   "handy",
+   "practical",
+   "valuable"
+  ],
+  "en_def": "helping a lot, bringing real benefit",
+  "taboo": [
+   "map",
+   "tourists",
+   "very",
+   "for"
+  ],
+  "taboo_he": [
+   "מפה",
+   "תיירים",
+   "עזרה",
+   "מאוד"
+  ]
+ },
+ "499": {
+  "word": "traffic",
+  "synonyms": [
+   "cars",
+   "jam",
+   "flow",
+   "vehicles"
+  ],
+  "en_def": "the cars and vehicles moving on the roads",
+  "taboo": [
+   "heavy",
+   "tel aviv",
+   "way",
+   "to"
+  ],
+  "taboo_he": [
+   "כבד",
+   "תל אביב",
+   "כביש",
+   "מכוניות"
+  ]
+ },
+ "500": {
+  "word": "strategy",
+  "synonyms": [
+   "plan",
+   "approach",
+   "method",
+   "tactic"
+  ],
+  "en_def": "a careful plan for reaching a long-term goal",
+  "taboo": [
+   "team",
+   "changed",
+   "second half",
+   "its"
+  ],
+  "taboo_he": [
+   "קבוצה",
+   "מחצית",
+   "תוכנית",
+   "מטרה"
+  ]
+ },
+ "501": {
+  "word": "valid",
+  "synonyms": [
+   "real",
+   "true",
+   "accepted",
+   "legal"
+  ],
+  "en_def": "correct and allowed by the rules, so it can be used",
+  "taboo": [
+   "ticket",
+   "month",
+   "one more",
+   "your"
+  ],
+  "taboo_he": [
+   "כרטיס",
+   "חודש",
+   "מותר",
+   "אמיתי"
+  ]
+ },
+ "502": {
+  "word": "senior",
+  "synonyms": [
+   "older",
+   "higher",
+   "chief",
+   "elder"
+  ],
+  "en_def": "higher in rank, or older",
+  "taboo": [
+   "doctor",
+   "hospital",
+   "at",
+   "she"
+  ],
+  "taboo_he": [
+   "רופאה",
+   "בית חולים",
+   "דרגה",
+   "מנוסה"
+  ]
+ },
+ "503": {
+  "word": "grand",
+  "synonyms": [
+   "great",
+   "large",
+   "splendid",
+   "majestic"
+  ],
+  "en_def": "big and impressive",
+  "taboo": [
+   "hotel",
+   "hall",
+   "weddings",
+   "for"
+  ],
+  "taboo_he": [
+   "מלון",
+   "אולם",
+   "חתונות",
+   "מרשים"
+  ]
+ },
+ "504": {
+  "word": "trial",
+  "synonyms": [
+   "test",
+   "court case",
+   "experiment",
+   "hearing"
+  ],
+  "en_def": "a test of something new, or a case in court",
+  "taboo": [
+   "medicine",
+   "new",
+   "still",
+   "in"
+  ],
+  "taboo_he": [
+   "תרופה",
+   "חדשה",
+   "עדיין",
+   "מחקר"
+  ]
+ },
+ "505": {
+  "word": "charge",
+  "synonyms": [
+   "price",
+   "accuse",
+   "attack",
+   "fee"
+  ],
+  "en_def": "the price asked for a service",
+  "taboo": [
+   "children",
+   "five",
+   "under",
+   "no"
+  ],
+  "taboo_he": [
+   "ילדים",
+   "חמש",
+   "חינם",
+   "שירות"
+  ]
+ },
+ "506": {
+  "word": "funds",
+  "synonyms": [
+   "money",
+   "capital",
+   "budget",
+   "resources"
+  ],
+  "en_def": "money that is available for a purpose",
+  "taboo": [
+   "school",
+   "raised",
+   "library",
+   "new"
+  ],
+  "taboo_he": [
+   "בית ספר",
+   "ספרייה",
+   "אסף",
+   "חדשה"
+  ]
+ },
+ "507": {
+  "word": "develop",
+  "synonyms": [
+   "grow",
+   "build",
+   "create",
+   "expand"
+  ],
+  "en_def": "to grow and improve slowly, or to build something new",
+  "taboo": [
+   "children",
+   "quickly",
+   "first years",
+   "in"
+  ],
+  "taboo_he": [
+   "ילדים",
+   "שנים",
+   "ראשונות",
+   "לגדול"
+  ]
+ },
+ "508": {
+  "word": "responsibility",
+  "synonyms": [
+   "duty",
+   "job",
+   "task",
+   "obligation"
+  ],
+  "en_def": "a duty to take care of something or someone",
+  "taboo": [
+   "dog",
+   "feeding",
+   "my",
+   "is"
+  ],
+  "taboo_he": [
+   "כלב",
+   "להאכיל",
+   "שלי",
+   "חובה"
+  ]
+ },
+ "509": {
+  "word": "publication",
+  "synonyms": [
+   "book",
+   "release",
+   "issue",
+   "printing"
+  ],
+  "en_def": "a book or newspaper that is printed, or the act of printing it",
+  "taboo": [
+   "first",
+   "came out",
+   "last year",
+   "her"
+  ],
+  "taboo_he": [
+   "ספר",
+   "ראשון",
+   "שנה",
+   "יצא"
+  ]
+ },
+ "510": {
+  "word": "relations",
+  "synonyms": [
+   "ties",
+   "links",
+   "contacts",
+   "dealings"
+  ],
+  "en_def": "the connections between people, groups or countries",
+  "taboo": [
+   "countries",
+   "two",
+   "good",
+   "have"
+  ],
+  "taboo_he": [
+   "מדינות",
+   "שתי",
+   "טובים",
+   "קשר"
+  ]
+ },
+ "511": {
+  "word": "session",
+  "synonyms": [
+   "meeting",
+   "period",
+   "sitting",
+   "class"
+  ],
+  "en_def": "a period of one activity, like a lesson or a meeting",
+  "taboo": [
+   "training",
+   "hour",
+   "one",
+   "lasts"
+  ],
+  "taboo_he": [
+   "אימון",
+   "שעה",
+   "נמשך",
+   "כל"
+  ]
+ },
+ "512": {
+  "word": "vacation",
+  "synonyms": [
+   "holiday",
+   "break",
+   "trip",
+   "rest"
+  ],
+  "en_def": "time away from work or studies for resting",
+  "taboo": [
+   "went",
+   "north",
+   "to",
+   "we"
+  ],
+  "taboo_he": [
+   "צפון",
+   "נסענו",
+   "מנוחה",
+   "עבודה"
+  ]
+ },
+ "513": {
+  "word": "academic",
+  "synonyms": [
+   "school",
+   "university",
+   "scholarly",
+   "study"
+  ],
+  "en_def": "connected to universities and higher study",
+  "taboo": [
+   "year",
+   "starts",
+   "october",
+   "in"
+  ],
+  "taboo_he": [
+   "שנה",
+   "אוקטובר",
+   "מתחילה",
+   "אוניברסיטה"
+  ]
+ },
+ "514": {
+  "word": "skin",
+  "synonyms": [
+   "hide",
+   "peel",
+   "surface",
+   "outer layer"
+  ],
+  "en_def": "the outer covering of the body",
+  "taboo": [
+   "sun",
+   "burn",
+   "summer",
+   "your"
+  ],
+  "taboo_he": [
+   "שמש",
+   "קיץ",
+   "לשרוף",
+   "גוף"
+  ]
+ },
+ "515": {
+  "word": "filter",
+  "synonyms": [
+   "strainer",
+   "screen",
+   "clean",
+   "sort"
+  ],
+  "en_def": "a tool that cleans a liquid or air, or picks part of things",
+  "taboo": [
+   "water",
+   "change",
+   "six months",
+   "every"
+  ],
+  "taboo_he": [
+   "מים",
+   "להחליף",
+   "חודשים",
+   "שישה"
+  ]
+ },
+ "516": {
+  "word": "vehicle",
+  "synonyms": [
+   "car",
+   "transport",
+   "truck",
+   "machine"
+  ],
+  "en_def": "a machine that travels on roads, like a car or a truck",
+  "taboo": [
+   "enter",
+   "park",
+   "may",
+   "no"
+  ],
+  "taboo_he": [
+   "פארק",
+   "להיכנס",
+   "אסור",
+   "מכונית"
+  ]
+ },
+ "517": {
+  "word": "otherwise",
+  "synonyms": [
+   "or else",
+   "differently",
+   "apart from that",
+   "in other ways"
+  ],
+  "en_def": "if not, or in a different way",
+  "taboo": [
+   "hurry",
+   "miss",
+   "train",
+   "we"
+  ],
+  "taboo_he": [
+   "למהר",
+   "רכבת",
+   "לפספס",
+   "אם לא"
+  ]
+ },
+ "518": {
+  "word": "rest",
+  "synonyms": [
+   "sleep",
+   "break",
+   "relax",
+   "remainder"
+  ],
+  "en_def": "a time of sleeping or relaxing, or what is left",
+  "taboo": [
+   "need",
+   "after",
+   "long trip",
+   "you"
+  ],
+  "taboo_he": [
+   "טיול",
+   "ארוך",
+   "צריך",
+   "שינה"
+  ]
+ },
+ "519": {
+  "word": "transportation",
+  "synonyms": [
+   "travel",
+   "vehicles",
+   "transit",
+   "movement"
+  ],
+  "en_def": "the ways people and goods move from place to place",
+  "taboo": [
+   "public",
+   "city",
+   "cheap",
+   "in"
+  ],
+  "taboo_he": [
+   "ציבורית",
+   "עיר",
+   "זולה",
+   "אוטובוסים"
+  ]
+ },
+ "520": {
+  "word": "sense",
+  "synonyms": [
+   "feeling",
+   "meaning",
+   "sight",
+   "awareness"
+  ],
+  "en_def": "one of the five ways the body feels the world, or understanding",
+  "taboo": [
+   "dogs",
+   "strong",
+   "smell",
+   "of"
+  ],
+  "taboo_he": [
+   "כלבים",
+   "ריח",
+   "חזק",
+   "הרחה"
+  ]
+ },
+ "521": {
+  "word": "internal",
+  "synonyms": [
+   "inside",
+   "inner",
+   "domestic",
+   "within"
+  ],
+  "en_def": "located inside something, not outside",
+  "taboo": [
+   "parts",
+   "machine",
+   "clean",
+   "are"
+  ],
+  "taboo_he": [
+   "מכונה",
+   "חלקים",
+   "נקיים",
+   "בפנים"
+  ]
+ },
+ "522": {
+  "word": "race",
+  "synonyms": [
+   "contest",
+   "people",
+   "run",
+   "ethnic group"
+  ],
+  "en_def": "a running or driving contest, or a group of people by origin",
+  "taboo": [
+   "won",
+   "two seconds",
+   "by",
+   "he"
+  ],
+  "taboo_he": [
+   "ניצח",
+   "שניות",
+   "שתיים",
+   "ריצה"
+  ]
+ },
+ "523": {
+  "word": "background",
+  "synonyms": [
+   "past",
+   "history",
+   "setting",
+   "backdrop"
+  ],
+  "en_def": "what stands behind the main thing, or a person's past",
+  "taboo": [
+   "mountains",
+   "snow",
+   "covered",
+   "with"
+  ],
+  "taboo_he": [
+   "הרים",
+   "שלג",
+   "מאחור",
+   "תמונה"
+  ]
+ },
+ "524": {
+  "word": "target",
+  "synonyms": [
+   "goal",
+   "aim",
+   "mark",
+   "objective"
+  ],
+  "en_def": "a thing you want to hit or to achieve",
+  "taboo": [
+   "finish",
+   "work",
+   "friday",
+   "by"
+  ],
+  "taboo_he": [
+   "לסיים",
+   "עבודה",
+   "יום שישי",
+   "שלנו"
+  ]
+ },
+ "525": {
+  "word": "maybe",
+  "synonyms": [
+   "perhaps",
+   "possibly",
+   "could be",
+   "might"
+  ],
+  "en_def": "possibly, not surely",
+  "taboo": [
+   "meet",
+   "tomorrow",
+   "instead",
+   "we"
+  ],
+  "taboo_he": [
+   "מחר",
+   "להיפגש",
+   "במקום",
+   "נראה"
+  ]
+ },
+ "526": {
+  "word": "southern",
+  "synonyms": [
+   "south",
+   "warm",
+   "lower",
+   "from the south"
+  ],
+  "en_def": "located in the south, or belonging to the south",
+  "taboo": [
+   "part",
+   "country",
+   "desert",
+   "mostly"
+  ],
+  "taboo_he": [
+   "מדינה",
+   "מדבר",
+   "חלק",
+   "חם"
+  ]
+ },
+ "527": {
+  "word": "winter",
+  "synonyms": [
+   "cold season",
+   "snow time",
+   "december",
+   "dark months"
+  ],
+  "en_def": "the cold season of the year",
+  "taboo": [
+   "rains",
+   "lot",
+   "here",
+   "in"
+  ],
+  "taboo_he": [
+   "גשם",
+   "הרבה",
+   "קר",
+   "מעיל"
+  ]
+ },
+ "528": {
+  "word": "debt",
+  "synonyms": [
+   "loan",
+   "owing",
+   "borrowed money",
+   "due"
+  ],
+  "en_def": "money that must be paid back to someone",
+  "taboo": [
+   "paid back",
+   "one year",
+   "his",
+   "in"
+  ],
+  "taboo_he": [
+   "החזיר",
+   "שנה",
+   "אחת",
+   "כסף"
+  ]
+ },
+ "529": {
+  "word": "core",
+  "synonyms": [
+   "center",
+   "heart",
+   "middle",
+   "essence"
+  ],
+  "en_def": "the middle and most important part of a thing",
+  "taboo": [
+   "apple",
+   "holds",
+   "seeds",
+   "the"
+  ],
+  "taboo_he": [
+   "תפוח",
+   "זרעים",
+   "אמצע",
+   "בפנים"
+  ]
+ },
+ "530": {
+  "word": "throughout",
+  "synonyms": [
+   "all over",
+   "during all",
+   "everywhere in",
+   "the whole time"
+  ],
+  "en_def": "in every part of a place, or during the whole time",
+  "taboo": [
+   "rained",
+   "night",
+   "the",
+   "it"
+  ],
+  "taboo_he": [
+   "גשם",
+   "לילה",
+   "כל הזמן",
+   "ירד"
+  ]
+ },
+ "531": {
+  "word": "wood",
+  "synonyms": [
+   "timber",
+   "forest",
+   "trees",
+   "lumber"
+  ],
+  "en_def": "the hard material that trees and furniture are made of",
+  "taboo": [
+   "table",
+   "made",
+   "of",
+   "is"
+  ],
+  "taboo_he": [
+   "שולחן",
+   "עשוי",
+   "רהיטים",
+   "כיסא"
+  ]
+ },
+ "532": {
+  "word": "studio",
+  "synonyms": [
+   "workshop",
+   "atelier",
+   "flat",
+   "room"
+  ],
+  "en_def": "an artist's work room, or a one-room flat",
+  "taboo": [
+   "paints",
+   "small",
+   "sea",
+   "near"
+  ],
+  "taboo_he": [
+   "ציור",
+   "קטן",
+   "ים",
+   "אמנית"
+  ]
+ },
+ "533": {
+  "word": "virtual",
+  "synonyms": [
+   "online",
+   "digital",
+   "simulated",
+   "near"
+  ],
+  "en_def": "existing on a computer or a network, not in the real world",
+  "taboo": [
+   "class",
+   "met",
+   "room",
+   "online"
+  ],
+  "taboo_he": [
+   "כיתה",
+   "נפגשה",
+   "רשת",
+   "מחשב"
+  ]
+ },
+ "534": {
+  "word": "device",
+  "synonyms": [
+   "gadget",
+   "machine",
+   "tool",
+   "phone"
+  ],
+  "en_def": "a tool or machine that does a certain job",
+  "taboo": [
+   "measures",
+   "temperature",
+   "room",
+   "this"
+  ],
+  "taboo_he": [
+   "טמפרטורה",
+   "חדר",
+   "מודד",
+   "זה"
+  ]
+ },
+ "535": {
+  "word": "remote",
+  "synonyms": [
+   "far",
+   "distant",
+   "isolated",
+   "control"
+  ],
+  "en_def": "very far from settled places",
+  "taboo": [
+   "live",
+   "village",
+   "mountains",
+   "in"
+  ],
+  "taboo_he": [
+   "כפר",
+   "הרים",
+   "רחוק",
+   "גרים"
+  ]
+ },
+ "536": {
+  "word": "external",
+  "synonyms": [
+   "outside",
+   "outer",
+   "foreign",
+   "surface"
+  ],
+  "en_def": "located on the outer side, not inside",
+  "taboo": [
+   "wall",
+   "house",
+   "needs",
+   "paint"
+  ],
+  "taboo_he": [
+   "בית",
+   "קיר",
+   "צבע",
+   "צריך"
+  ]
+ },
+ "537": {
+  "word": "theory",
+  "synonyms": [
+   "idea",
+   "explanation",
+   "hypothesis",
+   "belief"
+  ],
+  "en_def": "an explanation based on ideas that is not fully proven yet",
+  "taboo": [
+   "explains",
+   "birds",
+   "fly south",
+   "why"
+  ],
+  "taboo_he": [
+   "ציפורים",
+   "דרום",
+   "עפות",
+   "מסביר"
+  ]
+ },
+ "538": {
+  "word": "remove",
+  "synonyms": [
+   "take away",
+   "delete",
+   "clear",
+   "take off"
+  ],
+  "en_def": "to take something away from its place",
+  "taboo": [
+   "shoes",
+   "your",
+   "enter",
+   "before"
+  ],
+  "taboo_he": [
+   "נעליים",
+   "להיכנס",
+   "לפני",
+   "בית"
+  ]
+ },
+ "539": {
+  "word": "aid",
+  "synonyms": [
+   "help",
+   "support",
+   "assistance",
+   "relief"
+  ],
+  "en_def": "help in money, food or equipment",
+  "taboo": [
+   "country",
+   "sent",
+   "after",
+   "earthquake"
+  ],
+  "taboo_he": [
+   "מדינה",
+   "שלחה",
+   "רעידת אדמה",
+   "אוכל"
+  ]
+ },
+ "540": {
+  "word": "surface",
+  "synonyms": [
+   "top",
+   "outside",
+   "face",
+   "skin"
+  ],
+  "en_def": "the upper or outer side of a thing",
+  "taboo": [
+   "lake",
+   "calm",
+   "was",
+   "the"
+  ],
+  "taboo_he": [
+   "אגם",
+   "רגוע",
+   "מים",
+   "עליון"
+  ]
+ },
+ "541": {
+  "word": "visual",
+  "synonyms": [
+   "seen",
+   "sight",
+   "picture",
+   "eye"
+  ],
+  "en_def": "connected to seeing and to things you see",
+  "taboo": [
+   "book",
+   "full",
+   "examples",
+   "of"
+  ],
+  "taboo_he": [
+   "ספר",
+   "דוגמאות",
+   "מלא",
+   "עיניים"
+  ]
+ },
+ "542": {
+  "word": "variety",
+  "synonyms": [
+   "range",
+   "mix",
+   "diversity",
+   "choice"
+  ],
+  "en_def": "a selection of things of different kinds",
+  "taboo": [
+   "market",
+   "offers",
+   "wide",
+   "fruit"
+  ],
+  "taboo_he": [
+   "שוק",
+   "פירות",
+   "סוגים",
+   "מבחר"
+  ]
+ },
+ "543": {
+  "word": "civil",
+  "synonyms": [
+   "public",
+   "citizen",
+   "polite",
+   "non-military"
+  ],
+  "en_def": "connected to citizens, not to the army",
+  "taboo": [
+   "workers",
+   "run",
+   "city offices",
+   "the"
+  ],
+  "taboo_he": [
+   "עובדים",
+   "משרדים",
+   "עיר",
+   "לא צבא"
+  ]
+ },
+ "544": {
+  "word": "steel",
+  "synonyms": [
+   "metal",
+   "iron",
+   "strong",
+   "grey"
+  ],
+  "en_def": "a strong metal made from iron",
+  "taboo": [
+   "bridge",
+   "built",
+   "stone",
+   "and"
+  ],
+  "taboo_he": [
+   "גשר",
+   "אבן",
+   "בנוי",
+   "מתכת"
+  ]
+ },
+ "545": {
+  "word": "finally",
+  "synonyms": [
+   "at last",
+   "in the end",
+   "lastly",
+   "eventually"
+  ],
+  "en_def": "after a long wait, at the end",
+  "taboo": [
+   "hours",
+   "driving",
+   "arrived",
+   "we"
+  ],
+  "taboo_he": [
+   "נהיגה",
+   "שעות",
+   "הגענו",
+   "המתנה"
+  ]
+ },
+ "546": {
+  "word": "capacity",
+  "synonyms": [
+   "ability",
+   "space",
+   "volume",
+   "power"
+  ],
+  "en_def": "how much a thing can hold, or the ability to do something",
+  "taboo": [
+   "hall",
+   "two hundred",
+   "people",
+   "has"
+  ],
+  "taboo_he": [
+   "אולם",
+   "מאתיים",
+   "אנשים",
+   "להכיל"
+  ]
+ },
+ "547": {
+  "word": "respect",
+  "synonyms": [
+   "honor",
+   "regard",
+   "esteem",
+   "admiration"
+  ],
+  "en_def": "a good attitude toward a person for what they did or who they are",
+  "taboo": [
+   "students",
+   "show",
+   "teachers",
+   "their"
+  ],
+  "taboo_he": [
+   "תלמידים",
+   "מורים",
+   "יחס",
+   "מראים"
+  ]
+ },
+ "548": {
+  "word": "farm",
+  "synonyms": [
+   "ranch",
+   "fields",
+   "land",
+   "agriculture"
+  ],
+  "en_def": "a place where plants and animals are raised",
+  "taboo": [
+   "uncle",
+   "grows",
+   "tomatoes",
+   "his"
+  ],
+  "taboo_he": [
+   "דוד",
+   "עגבניות",
+   "מגדל",
+   "שדה"
+  ]
+ },
+ "549": {
+  "word": "progress",
+  "synonyms": [
+   "advance",
+   "improvement",
+   "growth",
+   "development"
+  ],
+  "en_def": "moving forward, or improving over time",
+  "taboo": [
+   "making",
+   "good",
+   "english",
+   "in"
+  ],
+  "taboo_he": [
+   "אנגלית",
+   "טובה",
+   "עושה",
+   "שיפור"
+  ]
+ },
+ "550": {
+  "word": "grant",
+  "synonyms": [
+   "give",
+   "award",
+   "fund",
+   "allow"
+  ],
+  "en_def": "an amount of money a government or a fund gives for a purpose",
+  "taboo": [
+   "student",
+   "received",
+   "research",
+   "her"
+  ],
+  "taboo_he": [
+   "סטודנטית",
+   "מחקר",
+   "קיבלה",
+   "קרן"
+  ]
+ },
+ "551": {
+  "word": "fiction",
+  "synonyms": [
+   "stories",
+   "novels",
+   "imagined tales",
+   "made-up"
+  ],
+  "en_def": "stories that are invented, not true facts",
+  "taboo": [
+   "reads",
+   "bed",
+   "night",
+   "every"
+  ],
+  "taboo_he": [
+   "סיפורים",
+   "לילה",
+   "מיטה",
+   "לקרוא"
+  ]
+ },
+ "552": {
+  "word": "sometimes",
+  "synonyms": [
+   "occasionally",
+   "at times",
+   "now and then",
+   "from time to time"
+  ],
+  "en_def": "on some occasions, not always",
+  "taboo": [
+   "dinner",
+   "six",
+   "eight",
+   "eat"
+  ],
+  "taboo_he": [
+   "ארוחת ערב",
+   "שש",
+   "שמונה",
+   "לא תמיד"
+  ]
+ },
+ "553": {
+  "word": "transport",
+  "synonyms": [
+   "carry",
+   "move",
+   "vehicles",
+   "shipping"
+  ],
+  "en_def": "moving people or goods from one place to another",
+  "taboo": [
+   "goods",
+   "sea",
+   "cheaper",
+   "by"
+  ],
+  "taboo_he": [
+   "סחורות",
+   "ים",
+   "זול",
+   "ספינה"
+  ]
+ },
+ "554": {
+  "word": "evaluation",
+  "synonyms": [
+   "assessment",
+   "judgment",
+   "review",
+   "grading"
+  ],
+  "en_def": "checking and judging the value or quality of something",
+  "taboo": [
+   "project",
+   "took",
+   "two weeks",
+   "the"
+  ],
+  "taboo_he": [
+   "פרויקט",
+   "שבועיים",
+   "לקח",
+   "בדיקה"
+  ]
+ },
+ "555": {
+  "word": "implementation",
+  "synonyms": [
+   "carrying out",
+   "execution",
+   "application",
+   "setup"
+  ],
+  "en_def": "putting a plan into action",
+  "taboo": [
+   "new plan",
+   "starts",
+   "january",
+   "in"
+  ],
+  "taboo_he": [
+   "תוכנית",
+   "חדשה",
+   "ינואר",
+   "מתחיל"
+  ]
+ },
+ "556": {
+  "word": "zone",
+  "synonyms": [
+   "area",
+   "region",
+   "district",
+   "sector"
+  ],
+  "en_def": "a marked part of a place for a certain purpose",
+  "taboo": [
+   "parking",
+   "school",
+   "near",
+   "no"
+  ],
+  "taboo_he": [
+   "חניה",
+   "בית ספר",
+   "אסור",
+   "ליד"
+  ]
+ },
+ "557": {
+  "word": "flat",
+  "synonyms": [
+   "apartment",
+   "level",
+   "smooth",
+   "plain"
+  ],
+  "en_def": "a small home inside a building, usually on one floor",
+  "taboo": [
+   "rent",
+   "small",
+   "station",
+   "near"
+  ],
+  "taboo_he": [
+   "שוכרים",
+   "תחנה",
+   "קטנה",
+   "בניין"
+  ]
+ },
+ "558": {
+  "word": "flow",
+  "synonyms": [
+   "stream",
+   "movement",
+   "current",
+   "run"
+  ],
+  "en_def": "the smooth movement of a liquid or of people",
+  "taboo": [
+   "river",
+   "slow",
+   "summer",
+   "in"
+  ],
+  "taboo_he": [
+   "נהר",
+   "קיץ",
+   "איטי",
+   "מים"
+  ]
+ },
+ "559": {
+  "word": "literature",
+  "synonyms": [
+   "books",
+   "writings",
+   "novels",
+   "poetry"
+  ],
+  "en_def": "books, poems and plays of value",
+  "taboo": [
+   "english",
+   "studies",
+   "university",
+   "at"
+  ],
+  "taboo_he": [
+   "אנגלית",
+   "אוניברסיטה",
+   "לומדת",
+   "שירה"
+  ]
+ },
+ "560": {
+  "word": "respective",
+  "synonyms": [
+   "own",
+   "individual",
+   "separate",
+   "corresponding"
+  ],
+  "en_def": "belonging to each one separately, in order",
+  "taboo": [
+   "two teams",
+   "went back",
+   "rooms",
+   "their"
+  ],
+  "taboo_he": [
+   "קבוצות",
+   "חדרים",
+   "חזרו",
+   "שתיים"
+  ]
+ },
+ "561": {
+  "word": "scale",
+  "synonyms": [
+   "size",
+   "range",
+   "measure",
+   "climb"
+  ],
+  "en_def": "the size of a thing in comparison, or a set of measurements",
+  "taboo": [
+   "map",
+   "drawn",
+   "ten thousand",
+   "one to"
+  ],
+  "taboo_he": [
+   "מפה",
+   "עשרת אלפים",
+   "אחד",
+   "יחס"
+  ]
+ },
+ "562": {
+  "word": "frame",
+  "synonyms": [
+   "border",
+   "structure",
+   "skeleton",
+   "case"
+  ],
+  "en_def": "the outer edge that holds a picture or a window",
+  "taboo": [
+   "picture",
+   "hangs",
+   "wooden",
+   "in"
+  ],
+  "taboo_he": [
+   "תמונה",
+   "תלויה",
+   "עץ",
+   "קיר"
+  ]
+ },
+ "563": {
+  "word": "path",
+  "synonyms": [
+   "trail",
+   "way",
+   "route",
+   "track"
+  ],
+  "en_def": "a narrow way for walking, or a direction of progress",
+  "taboo": [
+   "narrow",
+   "leads",
+   "forest",
+   "through"
+  ],
+  "taboo_he": [
+   "צר",
+   "יער",
+   "מוביל",
+   "הליכה"
+  ]
+ },
+ "564": {
+  "word": "chief",
+  "synonyms": [
+   "head",
+   "leader",
+   "main",
+   "boss"
+  ],
+  "en_def": "the most important or responsible person in a group",
+  "taboo": [
+   "police",
+   "spoke",
+   "reporters",
+   "to"
+  ],
+  "taboo_he": [
+   "משטרה",
+   "דיבר",
+   "כתבים",
+   "אחראי"
+  ]
+ },
+ "565": {
+  "word": "clean",
+  "synonyms": [
+   "wash",
+   "tidy",
+   "pure",
+   "clear"
+  ],
+  "en_def": "free of dirt, tidy",
+  "taboo": [
+   "room",
+   "keep",
+   "tidy",
+   "your"
+  ],
+  "taboo_he": [
+   "חדר",
+   "מסודר",
+   "לשמור",
+   "סדר"
+  ]
+ },
+ "566": {
+  "word": "switch",
+  "synonyms": [
+   "change",
+   "button",
+   "swap",
+   "turn"
+  ],
+  "en_def": "to change from one thing to another",
+  "taboo": [
+   "off",
+   "light",
+   "leave",
+   "when"
+  ],
+  "taboo_he": [
+   "אור",
+   "לצאת",
+   "לכבות",
+   "לעזוב"
+  ]
+ },
+ "567": {
+  "word": "relevant",
+  "synonyms": [
+   "connected",
+   "related",
+   "important",
+   "fitting"
+  ],
+  "en_def": "directly connected to the subject",
+  "taboo": [
+   "only",
+   "questions",
+   "asked",
+   "interview"
+  ],
+  "taboo_he": [
+   "שאלות",
+   "ראיון",
+   "נשאלו",
+   "נושא"
+  ]
+ },
+ "568": {
+  "word": "installation",
+  "synonyms": [
+   "setup",
+   "fitting",
+   "system",
+   "equipment"
+  ],
+  "en_def": "putting a system or a program in place so it works",
+  "taboo": [
+   "new software",
+   "took",
+   "hour",
+   "an"
+  ],
+  "taboo_he": [
+   "תוכנה",
+   "חדשה",
+   "שעה",
+   "לקחה"
+  ]
+ },
+ "569": {
+  "word": "demand",
+  "synonyms": [
+   "require",
+   "ask firmly",
+   "need",
+   "claim"
+  ],
+  "en_def": "a strong request, or how much buyers want a product",
+  "taboo": [
+   "high",
+   "small apartments",
+   "city",
+   "in"
+  ],
+  "taboo_he": [
+   "דירות",
+   "קטנות",
+   "עיר",
+   "גבוה"
+  ]
+ },
+ "570": {
+  "word": "square",
+  "synonyms": [
+   "plaza",
+   "box",
+   "four-sided",
+   "fair"
+  ],
+  "en_def": "a shape with four equal sides, or an open place in a town",
+  "taboo": [
+   "met",
+   "main",
+   "town",
+   "of"
+  ],
+  "taboo_he": [
+   "נפגשנו",
+   "עיר",
+   "ראשית",
+   "מקום"
+  ]
+ },
+ "571": {
+  "word": "advance",
+  "synonyms": [
+   "progress",
+   "move forward",
+   "loan",
+   "early"
+  ],
+  "en_def": "moving forward, or money paid before its time",
+  "taboo": [
+   "army",
+   "made",
+   "slow",
+   "river"
+  ],
+  "taboo_he": [
+   "צבא",
+   "נהר",
+   "איטית",
+   "לכיוון"
+  ]
+ },
+ "572": {
+  "word": "diet",
+  "synonyms": [
+   "food plan",
+   "eating",
+   "nutrition",
+   "regimen"
+  ],
+  "en_def": "the food a person usually eats, or an eating plan for health",
+  "taboo": [
+   "healthy",
+   "includes",
+   "vegetables",
+   "fruit"
+  ],
+  "taboo_he": [
+   "בריאה",
+   "ירקות",
+   "פירות",
+   "אוכל"
+  ]
+ },
+ "573": {
+  "word": "army",
+  "synonyms": [
+   "military",
+   "soldiers",
+   "forces",
+   "troops"
+  ],
+  "en_def": "the organized military force of a country",
+  "taboo": [
+   "protects",
+   "borders",
+   "country",
+   "the"
+  ],
+  "taboo_he": [
+   "גבולות",
+   "מדינה",
+   "מגן",
+   "חיילים"
+  ]
+ },
+ "574": {
+  "word": "auction",
+  "synonyms": [
+   "sale",
+   "bidding",
+   "offer",
+   "market"
+  ],
+  "en_def": "a sale where the price rises by the buyers' offers",
+  "taboo": [
+   "painting",
+   "sold",
+   "million dollars",
+   "for"
+  ],
+  "taboo_he": [
+   "ציור",
+   "מיליון",
+   "דולר",
+   "נמכר"
+  ]
+ },
+ "575": {
+  "word": "sheet",
+  "synonyms": [
+   "page",
+   "paper",
+   "bed cover",
+   "layer"
+  ],
+  "en_def": "a thin flat piece of paper, or a cover for a bed",
+  "taboo": [
+   "write",
+   "answers",
+   "clean",
+   "paper"
+  ],
+  "taboo_he": [
+   "תשובות",
+   "נייר",
+   "לכתוב",
+   "נקי"
+  ]
+ },
+ "576": {
+  "word": "firm",
+  "synonyms": [
+   "company",
+   "solid",
+   "hard",
+   "strict"
+  ],
+  "en_def": "a business, often of lawyers or advisers",
+  "taboo": [
+   "works",
+   "law",
+   "city",
+   "at"
+  ],
+  "taboo_he": [
+   "עורכי דין",
+   "עיר",
+   "עובדת",
+   "משרד"
+  ]
+ },
+ "577": {
+  "word": "species",
+  "synonyms": [
+   "kind",
+   "type",
+   "sort",
+   "class"
+  ],
+  "en_def": "a group of animals or plants of the same kind",
+  "taboo": [
+   "bird",
+   "lives",
+   "africa",
+   "only"
+  ],
+  "taboo_he": [
+   "ציפור",
+   "אפריקה",
+   "חיה",
+   "קבוצה"
+  ]
+ },
+ "578": {
+  "word": "resort",
+  "synonyms": [
+   "hotel",
+   "vacation place",
+   "turn to",
+   "spa"
+  ],
+  "en_def": "a holiday place with a hotel and activities",
+  "taboo": [
+   "beach",
+   "three pools",
+   "has",
+   "by"
+  ],
+  "taboo_he": [
+   "חוף",
+   "בריכות",
+   "שלוש",
+   "מלון"
+  ]
+ },
+ "579": {
+  "word": "facility",
+  "synonyms": [
+   "building",
+   "center",
+   "service",
+   "equipment"
+  ],
+  "en_def": "a building or place that gives a certain service",
+  "taboo": [
+   "sports",
+   "includes",
+   "gym",
+   "pool"
+  ],
+  "taboo_he": [
+   "ספורט",
+   "חדר כושר",
+   "בריכה",
+   "כולל"
+  ]
+ },
+ "580": {
+  "word": "random",
+  "synonyms": [
+   "chance",
+   "accidental",
+   "unplanned",
+   "any"
+  ],
+  "en_def": "happening without a plan or an order",
+  "taboo": [
+   "computer",
+   "chose",
+   "number",
+   "a"
+  ],
+  "taboo_he": [
+   "מחשב",
+   "בחר",
+   "מספר",
+   "סדר"
+  ]
+ },
+ "581": {
+  "word": "minister",
+  "synonyms": [
+   "official",
+   "secretary",
+   "priest",
+   "leader"
+  ],
+  "en_def": "a member of the government in charge of one field",
+  "taboo": [
+   "education",
+   "visited",
+   "school",
+   "our"
+  ],
+  "taboo_he": [
+   "חינוך",
+   "ביקר",
+   "בית ספר",
+   "ממשלה"
+  ]
+ },
+ "582": {
+  "word": "monitor",
+  "synonyms": [
+   "screen",
+   "watch",
+   "check",
+   "track"
+  ],
+  "en_def": "a computer screen, or a machine that measures and shows",
+  "taboo": [
+   "shows",
+   "heart rate",
+   "patient",
+   "the"
+  ],
+  "taboo_he": [
+   "קצב לב",
+   "חולה",
+   "מראה",
+   "מחשב"
+  ]
+ },
+ "583": {
+  "word": "couple",
+  "synonyms": [
+   "pair",
+   "two",
+   "partners",
+   "few"
+  ],
+  "en_def": "two people together, or two things",
+  "taboo": [
+   "young",
+   "sat",
+   "bench",
+   "lake"
+  ],
+  "taboo_he": [
+   "צעיר",
+   "ספסל",
+   "אגם",
+   "ישבו"
+  ]
+ },
+ "584": {
+  "word": "situation",
+  "synonyms": [
+   "state",
+   "condition",
+   "position",
+   "circumstances"
+  ],
+  "en_def": "all the circumstances at a certain time",
+  "taboo": [
+   "work",
+   "improving",
+   "slowly",
+   "at"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "משתפר",
+   "לאט",
+   "זמן"
+  ]
+ },
+ "585": {
+  "word": "currency",
+  "synonyms": [
+   "money",
+   "cash",
+   "coins",
+   "notes"
+  ],
+  "en_def": "the official money of a country",
+  "taboo": [
+   "local",
+   "shekel",
+   "is",
+   "the"
+  ],
+  "taboo_he": [
+   "מקומי",
+   "שקל",
+   "מדינה",
+   "כסף"
+  ]
+ },
+ "586": {
+  "word": "palm",
+  "synonyms": [
+   "hand",
+   "tree",
+   "inside",
+   "date tree"
+  ],
+  "en_def": "the inner part of the hand, or a tall tropical tree",
+  "taboo": [
+   "held",
+   "coin",
+   "hand",
+   "his"
+  ],
+  "taboo_he": [
+   "מטבע",
+   "החזיק",
+   "עץ",
+   "גבוה"
+  ]
+ },
+ "587": {
+  "word": "actual",
+  "synonyms": [
+   "real",
+   "true",
+   "existing",
+   "genuine"
+  ],
+  "en_def": "real and existing, not imagined",
+  "taboo": [
+   "cost",
+   "higher",
+   "price",
+   "than"
+  ],
+  "taboo_he": [
+   "עלות",
+   "גבוהה",
+   "מחיר",
+   "ראינו"
+  ]
+ },
+ "588": {
+  "word": "stone",
+  "synonyms": [
+   "rock",
+   "pebble",
+   "gem",
+   "brick"
+  ],
+  "en_def": "a hard piece of rock",
+  "taboo": [
+   "children",
+   "threw",
+   "water",
+   "into"
+  ],
+  "taboo_he": [
+   "ילדים",
+   "זרקו",
+   "מים",
+   "קשה"
+  ]
+ },
+ "589": {
+  "word": "commerce",
+  "synonyms": [
+   "trade",
+   "business",
+   "buying and selling",
+   "market"
+  ],
+  "en_def": "buying and selling goods and services",
+  "taboo": [
+   "internet",
+   "grows",
+   "every year",
+   "grows"
+  ],
+  "taboo_he": [
+   "אינטרנט",
+   "גדל",
+   "שנה",
+   "קנייה"
+  ]
+ },
+ "590": {
+  "word": "perhaps",
+  "synonyms": [
+   "maybe",
+   "possibly",
+   "could be",
+   "might"
+  ],
+  "en_def": "not sure, possibly yes",
+  "taboo": [
+   "train",
+   "arrive",
+   "on time",
+   "will"
+  ],
+  "taboo_he": [
+   "רכבת",
+   "תגיע",
+   "זמן",
+   "מקווה"
+  ]
+ },
+ "591": {
+  "word": "satellite",
+  "synonyms": [
+   "spacecraft",
+   "orbiter",
+   "moon",
+   "dish"
+  ],
+  "en_def": "a machine that circles a planet in space, or a moon",
+  "taboo": [
+   "sends",
+   "photos",
+   "earth",
+   "of"
+  ],
+  "taboo_he": [
+   "שולח",
+   "תמונות",
+   "כדור הארץ",
+   "חלל"
+  ]
+ },
+ "592": {
+  "word": "village",
+  "synonyms": [
+   "small town",
+   "hamlet",
+   "settlement",
+   "community"
+  ],
+  "en_def": "a small settlement, smaller than a town",
+  "taboo": [
+   "only",
+   "three hundred",
+   "people",
+   "has"
+  ],
+  "taboo_he": [
+   "שלוש מאות",
+   "אנשים",
+   "קטן",
+   "שלה"
+  ]
+ },
+ "593": {
+  "word": "amateur",
+  "synonyms": [
+   "beginner",
+   "hobbyist",
+   "non-professional",
+   "learner"
+  ],
+  "en_def": "a person who does an activity for fun, not as a job",
+  "taboo": [
+   "photographer",
+   "good camera",
+   "with",
+   "a"
+  ],
+  "taboo_he": [
+   "צלם",
+   "מצלמה",
+   "טובה",
+   "כיף"
+  ]
+ },
+ "594": {
+  "word": "pain",
+  "synonyms": [
+   "hurt",
+   "ache",
+   "suffering",
+   "soreness"
+  ],
+  "en_def": "an unpleasant feeling in the body",
+  "taboo": [
+   "feel",
+   "sharp",
+   "back",
+   "in"
+  ],
+  "taboo_he": [
+   "גב",
+   "חד",
+   "מרגיש",
+   "רופא"
+  ]
+ },
+ "595": {
+  "word": "particularly",
+  "synonyms": [
+   "especially",
+   "mainly",
+   "notably",
+   "in particular"
+  ],
+  "en_def": "more than anything else",
+  "taboo": [
+   "enjoy",
+   "songs",
+   "first album",
+   "from"
+  ],
+  "taboo_he": [
+   "נהנה",
+   "שירים",
+   "אלבום",
+   "ראשון"
+  ]
+ },
+ "596": {
+  "word": "easily",
+  "synonyms": [
+   "simply",
+   "without difficulty",
+   "readily",
+   "smoothly"
+  ],
+  "en_def": "without difficulty, in a simple way",
+  "taboo": [
+   "passed",
+   "test",
+   "she",
+   "the"
+  ],
+  "taboo_he": [
+   "מבחן",
+   "עברה",
+   "הצליחה",
+   "פשוט"
+  ]
+ },
+ "597": {
+  "word": "edge",
+  "synonyms": [
+   "border",
+   "side",
+   "rim",
+   "margin"
+  ],
+  "en_def": "the outermost line of a thing",
+  "taboo": [
+   "stand away",
+   "platform",
+   "of",
+   "the"
+  ],
+  "taboo_he": [
+   "רציף",
+   "לעמוד",
+   "רחוק",
+   "תחנה"
+  ]
+ },
+ "598": {
+  "word": "root",
+  "synonyms": [
+   "base",
+   "source",
+   "origin",
+   "underground part"
+  ],
+  "en_def": "the part of a plant under the ground, or the source of a thing",
+  "taboo": [
+   "tree",
+   "broke",
+   "sidewalk",
+   "the"
+  ],
+  "taboo_he": [
+   "עץ",
+   "שבר",
+   "מדרכה",
+   "אדמה"
+  ]
+ },
+ "599": {
+  "word": "balance",
+  "synonyms": [
+   "stability",
+   "equality",
+   "remainder",
+   "scale"
+  ],
+  "en_def": "a state where two sides are equal, or the money left in an account",
+  "taboo": [
+   "keep",
+   "stand",
+   "one foot",
+   "on"
+  ],
+  "taboo_he": [
+   "לעמוד",
+   "רגל",
+   "אחת",
+   "לשמור"
+  ]
+ },
+ "600": {
+  "word": "graduate",
+  "synonyms": [
+   "finish studies",
+   "alumnus",
+   "complete",
+   "receive a degree"
+  ],
+  "en_def": "to finish university studies with success",
+  "taboo": [
+   "will",
+   "university",
+   "next summer",
+   "from"
+  ],
+  "taboo_he": [
+   "אוניברסיטה",
+   "קיץ",
+   "הבא",
+   "תואר"
+  ]
  }
 }

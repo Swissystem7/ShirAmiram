@@ -10,9 +10,23 @@
     "limit": "7 kB"
   },
   {
-    "name": "src/*.js (all modules incl. data)",
-    "path": "src/*.js",
-    "limit": "275 kB"
+    "name": "src/*.js without the word list",
+    "path": [
+      "src/*.js",
+      "!src/amiram_vocab_data.js",
+      "!src/alias_clues_data.js",
+      "!src/word_practice.js"
+    ],
+    "limit": "230 kB"
+  },
+  {
+    "name": "the word list (grows with each batch of dictionary words)",
+    "path": [
+      "src/amiram_vocab_data.js",
+      "src/alias_clues_data.js",
+      "src/word_practice.js"
+    ],
+    "limit": "300 kB"
   },
   {
     "name": "css/* (hand-written; the generated css/tailwind.css has its own entry)",
