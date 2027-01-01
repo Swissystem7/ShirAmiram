@@ -58,14 +58,17 @@ test('3. summarizeMastery accurately categorizes words across A, B, and C levels
   };
 
   const summary = Analytics.summarizeMastery(vocab, cards);
-  assert.equal(summary.A.total, 100);
-  assert.equal(summary.B.total, 100);
-  assert.equal(summary.C.total, 100);
-  assert.equal(summary.overall.total, 300);
+  const totalA = vocab.filter(w => w.level === 'A_foundational').length;
+  const totalB = vocab.filter(w => w.level === 'B_intermediate').length;
+  const totalC = vocab.filter(w => w.level === 'C_advanced').length;
+  assert.equal(summary.A.total, totalA);
+  assert.equal(summary.B.total, totalB);
+  assert.equal(summary.C.total, totalC);
+  assert.equal(summary.overall.total, vocab.length);
 
   assert.equal(summary.A.mastered, 1);
   assert.equal(summary.A.learning, 1);
-  assert.equal(summary.A.unseen, 98);
+  assert.equal(summary.A.unseen, totalA - 2);
   assert.equal(summary.B.mastered, 1);
   assert.equal(summary.C.learning, 1);
   assert.equal(summary.overall.mastered, 2);

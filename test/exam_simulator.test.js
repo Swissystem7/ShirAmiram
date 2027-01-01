@@ -72,9 +72,9 @@ test('6. createExam handles empty or invalid vocab gracefully', () => {
   assert.deepEqual(Exam.createExam(undefined, 'mixed_25'), []);
 });
 
-test('7. every generated question across 300 words is well-formed', () => {
+test('7. every generated question across all vocabulary words is well-formed', () => {
   const allQuestions = vocab.map(w => Exam.buildQuestion(w, vocab));
-  assert.equal(allQuestions.length, 300);
+  assert.equal(allQuestions.length, vocab.length);
   allQuestions.forEach(q => {
     assert.ok(q.question.includes('______'), `Missing cloze for ${q.word}`);
     assert.equal(q.options.length, 4, `Options length != 4 for ${q.word}`);
