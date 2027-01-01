@@ -28169,5 +28169,4383 @@
    "להציל",
    "ילד"
   ]
+ },
+ "1282": {
+  "word": "bore",
+  "synonyms": [
+   "tire",
+   "weary",
+   "fatigue",
+   "dull"
+  ],
+  "en_def": "to make someone feel tired and uninterested",
+  "taboo": [
+   "tiresome",
+   "dull",
+   "yawn",
+   "uninterested"
+  ],
+  "taboo_he": [
+   "משועמם",
+   "משעמם",
+   "פיהוק",
+   "חסר עניין"
+  ]
+ },
+ "1283": {
+  "word": "botanist",
+  "synonyms": [
+   "plant scientist",
+   "herbalist",
+   "phytologist",
+   "florist"
+  ],
+  "en_def": "a scientist who studies plants",
+  "taboo": [
+   "plants",
+   "flowers",
+   "garden",
+   "biology"
+  ],
+  "taboo_he": [
+   "צמחים",
+   "פרחים",
+   "גן",
+   "ביולוגיה"
+  ]
+ },
+ "1284": {
+  "word": "bounce",
+  "synonyms": [
+   "rebound",
+   "spring",
+   "jump",
+   "hop"
+  ],
+  "en_def": "to spring back after hitting a surface",
+  "taboo": [
+   "ball",
+   "jump",
+   "elastic",
+   "trampoline"
+  ],
+  "taboo_he": [
+   "כדור",
+   "קפיצה",
+   "אלסטי",
+   "טרמפולינה"
+  ]
+ },
+ "1285": {
+  "word": "brainwash",
+  "synonyms": [
+   "indoctrinate",
+   "manipulate",
+   "condition",
+   "program"
+  ],
+  "en_def": "to force someone to accept beliefs by repeated pressure",
+  "taboo": [
+   "mind",
+   "control",
+   "propaganda",
+   "cult"
+  ],
+  "taboo_he": [
+   "שטיפה",
+   "שליטה",
+   "תעמולה",
+   "כת"
+  ]
+ },
+ "1286": {
+  "word": "breed",
+  "synonyms": [
+   "raise",
+   "rear",
+   "cultivate",
+   "propagate"
+  ],
+  "en_def": "to produce offspring or develop animals for specific traits",
+  "taboo": [
+   "animals",
+   "dogs",
+   "offspring",
+   "farm"
+  ],
+  "taboo_he": [
+   "בעלי חיים",
+   "כלבים",
+   "צאצאים",
+   "חווה"
+  ]
+ },
+ "1287": {
+  "word": "brick",
+  "synonyms": [
+   "block",
+   "stone",
+   "masonry",
+   "tile"
+  ],
+  "en_def": "a rectangular block of clay used in building",
+  "taboo": [
+   "wall",
+   "building",
+   "clay",
+   "construction"
+  ],
+  "taboo_he": [
+   "קיר",
+   "בניין",
+   "חימר",
+   "בנייה"
+  ]
+ },
+ "1288": {
+  "word": "briefly",
+  "synonyms": [
+   "shortly",
+   "concisely",
+   "quickly",
+   "momentarily"
+  ],
+  "en_def": "for a short time or in few words",
+  "taboo": [
+   "short",
+   "quick",
+   "time",
+   "summary"
+  ],
+  "taboo_he": [
+   "קצר",
+   "מהיר",
+   "זמן",
+   "סיכום"
+  ]
+ },
+ "1289": {
+  "word": "brilliant",
+  "synonyms": [
+   "genius",
+   "outstanding",
+   "radiant",
+   "superb"
+  ],
+  "en_def": "exceptionally clever or shining brightly",
+  "taboo": [
+   "smart",
+   "clever",
+   "bright",
+   "excellent"
+  ],
+  "taboo_he": [
+   "חכם",
+   "פיקח",
+   "בהיר",
+   "מצוין"
+  ]
+ },
+ "1290": {
+  "word": "broaden",
+  "synonyms": [
+   "expand",
+   "widen",
+   "enlarge",
+   "extend"
+  ],
+  "en_def": "to make something wider or more extensive",
+  "taboo": [
+   "wide",
+   "expand",
+   "increase",
+   "scope"
+  ],
+  "taboo_he": [
+   "רחב",
+   "התרחבות",
+   "להגדיל",
+   "היקף"
+  ]
+ },
+ "1291": {
+  "word": "budget",
+  "synonyms": [
+   "funds",
+   "allocation",
+   "plan",
+   "allowance"
+  ],
+  "en_def": "a plan for spending and income",
+  "taboo": [
+   "money",
+   "spend",
+   "finance",
+   "cost"
+  ],
+  "taboo_he": [
+   "כסף",
+   "להוציא",
+   "פיננסים",
+   "עלות"
+  ]
+ },
+ "1292": {
+  "word": "bully",
+  "synonyms": [
+   "tormentor",
+   "aggressor",
+   "oppressor",
+   "tyrant"
+  ],
+  "en_def": "a person who uses strength to harm or intimidate others",
+  "taboo": [
+   "mean",
+   "threaten",
+   "victim",
+   "school"
+  ],
+  "taboo_he": [
+   "רע",
+   "לאיים",
+   "קורבן",
+   "בית ספר"
+  ]
+ },
+ "1293": {
+  "word": "burden",
+  "synonyms": [
+   "load",
+   "weight",
+   "responsibility",
+   "strain"
+  ],
+  "en_def": "something difficult or heavy to carry or deal with",
+  "taboo": [
+   "heavy",
+   "difficult",
+   "problem",
+   "carry"
+  ],
+  "taboo_he": [
+   "כבד",
+   "קשה",
+   "בעיה",
+   "לשאת"
+  ]
+ },
+ "1294": {
+  "word": "burglar",
+  "synonyms": [
+   "thief",
+   "robber",
+   "intruder",
+   "housebreaker"
+  ],
+  "en_def": "a person who enters a building illegally to steal",
+  "taboo": [
+   "steal",
+   "break-in",
+   "house",
+   "crime"
+  ],
+  "taboo_he": [
+   "לגנוב",
+   "פריצה",
+   "בית",
+   "פשע"
+  ]
+ },
+ "1295": {
+  "word": "butcher",
+  "synonyms": [
+   "meat cutter",
+   "slaughterer",
+   "vendor",
+   "processor"
+  ],
+  "en_def": "a person who cuts and sells meat",
+  "taboo": [
+   "meat",
+   "shop",
+   "cut",
+   "blood"
+  ],
+  "taboo_he": [
+   "בשר",
+   "חנות",
+   "לחתוך",
+   "דם"
+  ]
+ },
+ "1296": {
+  "word": "cabin",
+  "synonyms": [
+   "hut",
+   "cottage",
+   "lodge",
+   "shack"
+  ],
+  "en_def": "a small simple house, usually made of wood",
+  "taboo": [
+   "wood",
+   "small",
+   "house",
+   "forest"
+  ],
+  "taboo_he": [
+   "עץ",
+   "קטן",
+   "בית",
+   "יער"
+  ]
+ },
+ "1297": {
+  "word": "cadaver",
+  "synonyms": [
+   "corpse",
+   "body",
+   "remains",
+   "dead body"
+  ],
+  "en_def": "a dead human body used for medical study",
+  "taboo": [
+   "dead",
+   "body",
+   "anatomy",
+   "morgue"
+  ],
+  "taboo_he": [
+   "מת",
+   "גוף",
+   "אנטומיה",
+   "חדר מתים"
+  ]
+ },
+ "1298": {
+  "word": "cage",
+  "synonyms": [
+   "enclosure",
+   "pen",
+   "coop",
+   "crate"
+  ],
+  "en_def": "a structure of bars for confining animals",
+  "taboo": [
+   "bars",
+   "animal",
+   "trap",
+   "prison"
+  ],
+  "taboo_he": [
+   "סורגים",
+   "חיה",
+   "מלכודת",
+   "כלא"
+  ]
+ },
+ "1299": {
+  "word": "camel",
+  "synonyms": [
+   "dromedary",
+   "bactrian",
+   "beast",
+   "pack animal"
+  ],
+  "en_def": "a large desert animal with one or two humps",
+  "taboo": [
+   "desert",
+   "hump",
+   "water",
+   "sand"
+  ],
+  "taboo_he": [
+   "מדבר",
+   "דבשת",
+   "מים",
+   "חול"
+  ]
+ },
+ "1300": {
+  "word": "canal",
+  "synonyms": [
+   "waterway",
+   "channel",
+   "ditch",
+   "passage"
+  ],
+  "en_def": "an artificial waterway for boats or irrigation",
+  "taboo": [
+   "water",
+   "boat",
+   "artificial",
+   "river"
+  ],
+  "taboo_he": [
+   "מים",
+   "סירה",
+   "מלאכותי",
+   "נהר"
+  ]
+ },
+ "1301": {
+  "word": "candid",
+  "synonyms": [
+   "frank",
+   "honest",
+   "open",
+   "straightforward"
+  ],
+  "en_def": "truthful and straightforward in speech",
+  "taboo": [
+   "honest",
+   "truth",
+   "open",
+   "direct"
+  ],
+  "taboo_he": [
+   "ישירות",
+   "אמת",
+   "פתוח",
+   "ישיר"
+  ]
+ },
+ "1302": {
+  "word": "canvass",
+  "synonyms": [
+   "survey",
+   "poll",
+   "solicit",
+   "campaign"
+  ],
+  "en_def": "to seek opinions or support by visiting people",
+  "taboo": [
+   "door",
+   "votes",
+   "survey",
+   "election"
+  ],
+  "taboo_he": [
+   "דלת",
+   "קולות",
+   "סקר",
+   "בחירות"
+  ]
+ },
+ "1303": {
+  "word": "capitalize",
+  "synonyms": [
+   "exploit",
+   "profit",
+   "utilize",
+   "fund"
+  ],
+  "en_def": "to take advantage of something or write in capital letters",
+  "taboo": [
+   "advantage",
+   "money",
+   "letter",
+   "profit"
+  ],
+  "taboo_he": [
+   "יתרון",
+   "כסף",
+   "אות",
+   "רווח"
+  ]
+ },
+ "1304": {
+  "word": "careless",
+  "synonyms": [
+   "negligent",
+   "reckless",
+   "sloppy",
+   "inattentive"
+  ],
+  "en_def": "not giving enough attention or care",
+  "taboo": [
+   "mistake",
+   "accident",
+   "ignore",
+   "sloppy"
+  ],
+  "taboo_he": [
+   "טעות",
+   "תאונה",
+   "להתעלם",
+   "מרושל"
+  ]
+ },
+ "1305": {
+  "word": "cargo",
+  "synonyms": [
+   "freight",
+   "load",
+   "shipment",
+   "goods"
+  ],
+  "en_def": "goods carried by a ship, plane, or vehicle",
+  "taboo": [
+   "ship",
+   "goods",
+   "transport",
+   "container"
+  ],
+  "taboo_he": [
+   "ספינה",
+   "סחורות",
+   "הובלה",
+   "מכולה"
+  ]
+ },
+ "1306": {
+  "word": "carpet",
+  "synonyms": [
+   "rug",
+   "mat",
+   "floor covering",
+   "runner"
+  ],
+  "en_def": "a thick fabric covering for floors",
+  "taboo": [
+   "floor",
+   "soft",
+   "clean",
+   "room"
+  ],
+  "taboo_he": [
+   "רצפה",
+   "רך",
+   "לנקות",
+   "חדר"
+  ]
+ },
+ "1307": {
+  "word": "cashier",
+  "synonyms": [
+   "teller",
+   "clerk",
+   "checkout operator",
+   "attendant"
+  ],
+  "en_def": "a person who handles payments at a store",
+  "taboo": [
+   "money",
+   "store",
+   "pay",
+   "counter"
+  ],
+  "taboo_he": [
+   "כסף",
+   "חנות",
+   "לשלם",
+   "דלפק"
+  ]
+ },
+ "1308": {
+  "word": "caste",
+  "synonyms": [
+   "class",
+   "rank",
+   "hierarchy",
+   "status"
+  ],
+  "en_def": "a rigid social class based on birth",
+  "taboo": [
+   "social",
+   "birth",
+   "hierarchy",
+   "India"
+  ],
+  "taboo_he": [
+   "חברתי",
+   "לידה",
+   "היררכיה",
+   "הודו"
+  ]
+ },
+ "1309": {
+  "word": "categorize",
+  "synonyms": [
+   "classify",
+   "sort",
+   "group",
+   "organize"
+  ],
+  "en_def": "to put things into groups based on type",
+  "taboo": [
+   "group",
+   "sort",
+   "type",
+   "organize"
+  ],
+  "taboo_he": [
+   "קבוצה",
+   "למיין",
+   "סוג",
+   "לארגן"
+  ]
+ },
+ "1310": {
+  "word": "cater",
+  "synonyms": [
+   "provide",
+   "supply",
+   "serve",
+   "accommodate"
+  ],
+  "en_def": "to provide food or services for an event",
+  "taboo": [
+   "food",
+   "party",
+   "event",
+   "serve"
+  ],
+  "taboo_he": [
+   "אוכל",
+   "מסיבה",
+   "אירוע",
+   "לשרת"
+  ]
+ },
+ "1311": {
+  "word": "caterpillar",
+  "synonyms": [
+   "larva",
+   "grub",
+   "worm",
+   "chrysalis"
+  ],
+  "en_def": "the larva stage of a butterfly or moth",
+  "taboo": [
+   "butterfly",
+   "insect",
+   "leaf",
+   "crawl"
+  ],
+  "taboo_he": [
+   "פרפר",
+   "חרק",
+   "עלה",
+   "לזחול"
+  ]
+ },
+ "1312": {
+  "word": "cathedral",
+  "synonyms": [
+   "church",
+   "basilica",
+   "minster",
+   "chapel"
+  ],
+  "en_def": "a large and important Christian church",
+  "taboo": [
+   "church",
+   "big",
+   "religious",
+   "building"
+  ],
+  "taboo_he": [
+   "כנסייה",
+   "גדול",
+   "דתי",
+   "בניין"
+  ]
+ },
+ "1313": {
+  "word": "cattle",
+  "synonyms": [
+   "cows",
+   "livestock",
+   "herd",
+   "bovines"
+  ],
+  "en_def": "cows and bulls raised on a farm",
+  "taboo": [
+   "cows",
+   "farm",
+   "milk",
+   "grass"
+  ],
+  "taboo_he": [
+   "פרות",
+   "חווה",
+   "חלב",
+   "עשב"
+  ]
+ },
+ "1314": {
+  "word": "cautious",
+  "synonyms": [
+   "careful",
+   "wary",
+   "prudent",
+   "vigilant"
+  ],
+  "en_def": "careful to avoid danger or mistakes",
+  "taboo": [
+   "careful",
+   "danger",
+   "risk",
+   "slow"
+  ],
+  "taboo_he": [
+   "זהירות",
+   "סכנה",
+   "סיכון",
+   "איטי"
+  ]
+ },
+ "1315": {
+  "word": "cave",
+  "synonyms": [
+   "grotto",
+   "hollow",
+   "den",
+   "tunnel"
+  ],
+  "en_def": "a large natural underground chamber",
+  "taboo": [
+   "rock",
+   "dark",
+   "mountain",
+   "bat"
+  ],
+  "taboo_he": [
+   "סלע",
+   "חשוך",
+   "הר",
+   "עטלף"
+  ]
+ },
+ "1316": {
+  "word": "caviar",
+  "synonyms": [
+   "roe",
+   "fish eggs",
+   "delicacy",
+   "luxury food"
+  ],
+  "en_def": "salted fish eggs eaten as a luxury food",
+  "taboo": [
+   "fish",
+   "eggs",
+   "expensive",
+   "luxury"
+  ],
+  "taboo_he": [
+   "דג",
+   "ביצים",
+   "יקר",
+   "יוקרה"
+  ]
+ },
+ "1317": {
+  "word": "cavity",
+  "synonyms": [
+   "hole",
+   "hollow",
+   "gap",
+   "void"
+  ],
+  "en_def": "a hole or empty space, especially in a tooth",
+  "taboo": [
+   "tooth",
+   "hole",
+   "dentist",
+   "decay"
+  ],
+  "taboo_he": [
+   "שן",
+   "חור",
+   "רופא שיניים",
+   "ריקבון"
+  ]
+ },
+ "1318": {
+  "word": "cemetery",
+  "synonyms": [
+   "graveyard",
+   "burial ground",
+   "necropolis",
+   "churchyard"
+  ],
+  "en_def": "a place where dead people are buried",
+  "taboo": [
+   "dead",
+   "graves",
+   "burial",
+   "tomb"
+  ],
+  "taboo_he": [
+   "מתים",
+   "קברים",
+   "קבורה",
+   "קבר"
+  ]
+ },
+ "1319": {
+  "word": "cereal",
+  "synonyms": [
+   "breakfast food",
+   "grain",
+   "porridge",
+   "flakes"
+  ],
+  "en_def": "a breakfast food made from grains",
+  "taboo": [
+   "breakfast",
+   "milk",
+   "grain",
+   "bowl"
+  ],
+  "taboo_he": [
+   "ארוחת בוקר",
+   "חלב",
+   "דגן",
+   "קערה"
+  ]
+ },
+ "1320": {
+  "word": "ceremony",
+  "synonyms": [
+   "ritual",
+   "rite",
+   "service",
+   "celebration"
+  ],
+  "en_def": "a formal event with traditional customs",
+  "taboo": [
+   "wedding",
+   "formal",
+   "event",
+   "tradition"
+  ],
+  "taboo_he": [
+   "חתונה",
+   "רשמי",
+   "אירוע",
+   "מסורת"
+  ]
+ },
+ "1321": {
+  "word": "certainty",
+  "synonyms": [
+   "assurance",
+   "conviction",
+   "confidence",
+   "sureness"
+  ],
+  "en_def": "the state of being completely sure",
+  "taboo": [
+   "sure",
+   "certain",
+   "doubt",
+   "know"
+  ],
+  "taboo_he": [
+   "בטוח",
+   "ודאי",
+   "ספק",
+   "לדעת"
+  ]
+ },
+ "1322": {
+  "word": "certify",
+  "synonyms": [
+   "confirm",
+   "verify",
+   "attest",
+   "validate"
+  ],
+  "en_def": "to officially confirm something is true or valid",
+  "taboo": [
+   "official",
+   "confirm",
+   "document",
+   "approve"
+  ],
+  "taboo_he": [
+   "רשמי",
+   "תעודה",
+   "מסמך",
+   "חתימה"
+  ]
+ },
+ "1323": {
+  "word": "characteristic",
+  "synonyms": [
+   "trait",
+   "feature",
+   "quality",
+   "attribute"
+  ],
+  "en_def": "a typical quality or feature of something",
+  "taboo": [
+   "trait",
+   "feature",
+   "typical",
+   "quality"
+  ],
+  "taboo_he": [
+   "תכונה",
+   "ייחודי",
+   "טיפוסי",
+   "איכות"
+  ]
+ },
+ "1324": {
+  "word": "characterize",
+  "synonyms": [
+   "describe",
+   "depict",
+   "portray",
+   "define"
+  ],
+  "en_def": "to describe the main qualities of something",
+  "taboo": [
+   "describe",
+   "traits",
+   "typical",
+   "define"
+  ],
+  "taboo_he": [
+   "לתאר",
+   "תכונות",
+   "טיפוסי",
+   "להגדיר"
+  ]
+ },
+ "1325": {
+  "word": "chariot",
+  "synonyms": [
+   "cart",
+   "carriage",
+   "vehicle",
+   "wagon"
+  ],
+  "en_def": "an ancient two-wheeled vehicle pulled by horses",
+  "taboo": [
+   "horses",
+   "ancient",
+   "wheels",
+   "battle"
+  ],
+  "taboo_he": [
+   "סוסים",
+   "עתיק",
+   "גלגלים",
+   "קרב"
+  ]
+ },
+ "1326": {
+  "word": "charm",
+  "synonyms": [
+   "appeal",
+   "attraction",
+   "amulet",
+   "spell"
+  ],
+  "en_def": "a quality that attracts or a small object for luck",
+  "taboo": [
+   "attractive",
+   "luck",
+   "personality",
+   "magic"
+  ],
+  "taboo_he": [
+   "מושך",
+   "מזל",
+   "אישיות",
+   "קמע"
+  ]
+ },
+ "1327": {
+  "word": "chase",
+  "synonyms": [
+   "pursue",
+   "follow",
+   "hunt",
+   "run after"
+  ],
+  "en_def": "to run after someone or something to catch it",
+  "taboo": [
+   "run",
+   "catch",
+   "follow",
+   "dog"
+  ],
+  "taboo_he": [
+   "לרוץ",
+   "לתפוס",
+   "לעקוב",
+   "כלב"
+  ]
+ },
+ "1328": {
+  "word": "cheat",
+  "synonyms": [
+   "deceive",
+   "trick",
+   "swindle",
+   "defraud"
+  ],
+  "en_def": "to act dishonestly to gain an advantage",
+  "taboo": [
+   "dishonest",
+   "lie",
+   "exam",
+   "unfair"
+  ],
+  "taboo_he": [
+   "לא הוגן",
+   "לשקר",
+   "מבחן",
+   "לא הוגן"
+  ]
+ },
+ "1329": {
+  "word": "cheer",
+  "synonyms": [
+   "encourage",
+   "applaud",
+   "shout",
+   "support"
+  ],
+  "en_def": "to shout encouragement or approval",
+  "taboo": [
+   "crowd",
+   "happy",
+   "game",
+   "loud"
+  ],
+  "taboo_he": [
+   "קהל",
+   "שמח",
+   "משחק",
+   "רועש"
+  ]
+ },
+ "1330": {
+  "word": "cheerful",
+  "synonyms": [
+   "happy",
+   "joyful",
+   "upbeat",
+   "merry"
+  ],
+  "en_def": "happy and optimistic",
+  "taboo": [
+   "happy",
+   "smile",
+   "positive",
+   "joy"
+  ],
+  "taboo_he": [
+   "שמח",
+   "חיוך",
+   "חיובי",
+   "שמחה"
+  ]
+ },
+ "1331": {
+  "word": "chiefly",
+  "synonyms": [
+   "mainly",
+   "primarily",
+   "mostly",
+   "principally"
+  ],
+  "en_def": "mainly or for the most part",
+  "taboo": [
+   "mainly",
+   "mostly",
+   "primary",
+   "reason"
+  ],
+  "taboo_he": [
+   "לרוב",
+   "ברוב המקרים",
+   "עיקרי",
+   "סיבה"
+  ]
+ },
+ "1332": {
+  "word": "circulate",
+  "synonyms": [
+   "spread",
+   "flow",
+   "distribute",
+   "move around"
+  ],
+  "en_def": "to move in a circle or spread among people",
+  "taboo": [
+   "spread",
+   "move",
+   "blood",
+   "information"
+  ],
+  "taboo_he": [
+   "להתפשט",
+   "לנוע",
+   "דם",
+   "מידע"
+  ]
+ },
+ "1333": {
+  "word": "citrus",
+  "synonyms": [
+   "orange",
+   "lemon",
+   "fruit",
+   "produce"
+  ],
+  "en_def": "fruits such as oranges, lemons, and grapefruits",
+  "taboo": [
+   "orange",
+   "lemon",
+   "fruit",
+   "vitamin"
+  ],
+  "taboo_he": [
+   "תפוז",
+   "לימון",
+   "פרי",
+   "ויטמין"
+  ]
+ },
+ "1334": {
+  "word": "clash",
+  "synonyms": [
+   "conflict",
+   "collide",
+   "disagree",
+   "fight"
+  ],
+  "en_def": "to come into conflict or collide",
+  "taboo": [
+   "fight",
+   "conflict",
+   "oppose",
+   "noise"
+  ],
+  "taboo_he": [
+   "קרב",
+   "סכסוך",
+   "להתנגד",
+   "רעש"
+  ]
+ },
+ "1335": {
+  "word": "classify",
+  "synonyms": [
+   "categorize",
+   "sort",
+   "group",
+   "arrange"
+  ],
+  "en_def": "to arrange things into categories",
+  "taboo": [
+   "group",
+   "type",
+   "sort",
+   "category"
+  ],
+  "taboo_he": [
+   "קבוצה",
+   "סוג",
+   "למיין",
+   "קטגוריה"
+  ]
+ },
+ "1336": {
+  "word": "cliff",
+  "synonyms": [
+   "precipice",
+   "bluff",
+   "escarpment",
+   "rock face"
+  ],
+  "en_def": "a steep rock face, often by the sea",
+  "taboo": [
+   "steep",
+   "rock",
+   "edge",
+   "fall"
+  ],
+  "taboo_he": [
+   "תלול",
+   "סלע",
+   "קצה",
+   "נפילה"
+  ]
+ },
+ "1337": {
+  "word": "cloak",
+  "synonyms": [
+   "cape",
+   "mantle",
+   "cover",
+   "wrap"
+  ],
+  "en_def": "a long loose outer garment or a covering that hides",
+  "taboo": [
+   "coat",
+   "hide",
+   "wear",
+   "long"
+  ],
+  "taboo_he": [
+   "מעיל",
+   "להסתיר",
+   "ללבוש",
+   "ארוך"
+  ]
+ },
+ "1338": {
+  "word": "coal",
+  "synonyms": [
+   "fuel",
+   "carbon",
+   "mineral",
+   "anthracite"
+  ],
+  "en_def": "a black mineral used as fuel",
+  "taboo": [
+   "black",
+   "burn",
+   "energy",
+   "mine"
+  ],
+  "taboo_he": [
+   "שחור",
+   "לשרוף",
+   "אנרגיה",
+   "מכרה"
+  ]
+ },
+ "1339": {
+  "word": "coastline",
+  "synonyms": [
+   "shore",
+   "seashore",
+   "coast",
+   "waterfront"
+  ],
+  "en_def": "the edge of land next to the sea",
+  "taboo": [
+   "sea",
+   "beach",
+   "land",
+   "shore"
+  ],
+  "taboo_he": [
+   "ים",
+   "גלים",
+   "יבשה",
+   "חול"
+  ]
+ },
+ "1340": {
+  "word": "cockroach",
+  "synonyms": [
+   "insect",
+   "bug",
+   "roach",
+   "pest"
+  ],
+  "en_def": "a small dark insect that infests homes",
+  "taboo": [
+   "insect",
+   "kitchen",
+   "bug",
+   "dirty"
+  ],
+  "taboo_he": [
+   "חרק",
+   "מטבח",
+   "חרק",
+   "מלוכלך"
+  ]
+ },
+ "1341": {
+  "word": "coexist",
+  "synonyms": [
+   "live together",
+   "cohabitate",
+   "exist side by side",
+   "share"
+  ],
+  "en_def": "to exist together at the same time or place",
+  "taboo": [
+   "together",
+   "peace",
+   "live",
+   "same"
+  ],
+  "taboo_he": [
+   "דו קיום",
+   "שלום",
+   "לחיות",
+   "אותו"
+  ]
+ },
+ "1342": {
+  "word": "coexistence",
+  "synonyms": [
+   "cohabitation",
+   "living together",
+   "harmony",
+   "symbiosis"
+  ],
+  "en_def": "the state of existing together peacefully",
+  "taboo": [
+   "together",
+   "peace",
+   "exist",
+   "harmony"
+  ],
+  "taboo_he": [
+   "ביחד",
+   "שלום",
+   "להתקיים",
+   "הרמוניה"
+  ]
+ },
+ "1343": {
+  "word": "coffin",
+  "synonyms": [
+   "casket",
+   "box",
+   "sarcophagus",
+   "bier"
+  ],
+  "en_def": "a box in which a dead body is buried",
+  "taboo": [
+   "dead",
+   "burial",
+   "box",
+   "funeral"
+  ],
+  "taboo_he": [
+   "מת",
+   "קבורה",
+   "תיבה",
+   "הלוויה"
+  ]
+ },
+ "1344": {
+  "word": "coincide",
+  "synonyms": [
+   "correspond",
+   "overlap",
+   "match",
+   "concur"
+  ],
+  "en_def": "to happen at the same time or agree exactly",
+  "taboo": [
+   "same",
+   "time",
+   "match",
+   "overlap"
+  ],
+  "taboo_he": [
+   "אותו",
+   "זמן",
+   "להתאים",
+   "בו זמנית"
+  ]
+ },
+ "1345": {
+  "word": "colleague",
+  "synonyms": [
+   "coworker",
+   "associate",
+   "partner",
+   "teammate"
+  ],
+  "en_def": "a person you work with",
+  "taboo": [
+   "work",
+   "office",
+   "job",
+   "friend"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "משרד",
+   "עבודה",
+   "חבר"
+  ]
+ },
+ "1346": {
+  "word": "collide",
+  "synonyms": [
+   "crash",
+   "hit",
+   "smash",
+   "bump"
+  ],
+  "en_def": "to hit something with force",
+  "taboo": [
+   "crash",
+   "car",
+   "hit",
+   "accident"
+  ],
+  "taboo_he": [
+   "תאונה",
+   "מכונית",
+   "לפגוע",
+   "תאונה"
+  ]
+ },
+ "1347": {
+  "word": "collision",
+  "synonyms": [
+   "crash",
+   "impact",
+   "smash",
+   "accident"
+  ],
+  "en_def": "an instance of two things hitting each other",
+  "taboo": [
+   "crash",
+   "hit",
+   "cars",
+   "damage"
+  ],
+  "taboo_he": [
+   "תאונה",
+   "פגיעה",
+   "מכוניות",
+   "נזק"
+  ]
+ },
+ "1348": {
+  "word": "cologne",
+  "synonyms": [
+   "perfume",
+   "scent",
+   "fragrance",
+   "aftershave"
+  ],
+  "en_def": "a light perfume, especially for men",
+  "taboo": [
+   "perfume",
+   "smell",
+   "men",
+   "spray"
+  ],
+  "taboo_he": [
+   "בושם",
+   "ריח",
+   "גברים",
+   "לרסס"
+  ]
+ },
+ "1349": {
+  "word": "colonial",
+  "synonyms": [
+   "imperial",
+   "settler",
+   "overseas",
+   "dependent"
+  ],
+  "en_def": "relating to a settlement ruled by another country",
+  "taboo": [
+   "colony",
+   "empire",
+   "history",
+   "rule"
+  ],
+  "taboo_he": [
+   "קולוניה",
+   "אימפריה",
+   "היסטוריה",
+   "שלטון"
+  ]
+ },
+ "1350": {
+  "word": "colony",
+  "synonyms": [
+   "settlement",
+   "territory",
+   "outpost",
+   "possession"
+  ],
+  "en_def": "a country or area controlled by another country",
+  "taboo": [
+   "rule",
+   "country",
+   "empire",
+   "settlement"
+  ],
+  "taboo_he": [
+   "שלטון",
+   "מדינה",
+   "אימפריה",
+   "התיישבות"
+  ]
+ },
+ "1351": {
+  "word": "color",
+  "synonyms": [
+   "hue",
+   "shade",
+   "tint",
+   "pigment"
+  ],
+  "en_def": "the property of objects that produces different visual sensations",
+  "taboo": [
+   "red",
+   "blue",
+   "paint",
+   "see"
+  ],
+  "taboo_he": [
+   "אדום",
+   "כחול",
+   "גוון",
+   "לראות"
+  ]
+ },
+ "1352": {
+  "word": "colossal",
+  "synonyms": [
+   "huge",
+   "enormous",
+   "gigantic",
+   "massive"
+  ],
+  "en_def": "extremely large",
+  "taboo": [
+   "huge",
+   "big",
+   "size",
+   "giant"
+  ],
+  "taboo_he": [
+   "ענק",
+   "גדול",
+   "גודל",
+   "ענק"
+  ]
+ },
+ "1353": {
+  "word": "coma",
+  "synonyms": [
+   "unconsciousness",
+   "stupor",
+   "deep sleep",
+   "unresponsive state"
+  ],
+  "en_def": "a prolonged state of deep unconsciousness",
+  "taboo": [
+   "unconscious",
+   "hospital",
+   "sleep",
+   "brain"
+  ],
+  "taboo_he": [
+   "חסר הכרה",
+   "בית חולים",
+   "שינה",
+   "מוח"
+  ]
+ },
+ "1354": {
+  "word": "comfort",
+  "synonyms": [
+   "ease",
+   "relief",
+   "solace",
+   "well-being"
+  ],
+  "en_def": "a state of physical or emotional ease",
+  "taboo": [
+   "cozy",
+   "soft",
+   "relax",
+   "feel"
+  ],
+  "taboo_he": [
+   "נוח",
+   "רך",
+   "להירגע",
+   "להרגיש"
+  ]
+ },
+ "1355": {
+  "word": "commence",
+  "synonyms": [
+   "begin",
+   "start",
+   "initiate",
+   "open"
+  ],
+  "en_def": "to begin something formally",
+  "taboo": [
+   "begin",
+   "start",
+   "formal",
+   "ceremony"
+  ],
+  "taboo_he": [
+   "פתיחה",
+   "התחלה",
+   "רשמי",
+   "טקס"
+  ]
+ },
+ "1356": {
+  "word": "commend",
+  "synonyms": [
+   "praise",
+   "compliment",
+   "approve",
+   "applaud"
+  ],
+  "en_def": "to praise or express approval of someone",
+  "taboo": [
+   "praise",
+   "good",
+   "approve",
+   "teacher"
+  ],
+  "taboo_he": [
+   "מחמאה",
+   "טוב",
+   "לאשר",
+   "מורה"
+  ]
+ },
+ "1357": {
+  "word": "commendably",
+  "synonyms": [
+   "admirably",
+   "praiseworthily",
+   "worthily",
+   "laudably"
+  ],
+  "en_def": "in a way that deserves praise",
+  "taboo": [
+   "praise",
+   "good",
+   "well",
+   "admirable"
+  ],
+  "taboo_he": [
+   "שבח",
+   "טוב",
+   "טוב",
+   "ראוי להערצה"
+  ]
+ },
+ "1358": {
+  "word": "communal",
+  "synonyms": [
+   "shared",
+   "collective",
+   "public",
+   "common"
+  ],
+  "en_def": "shared by a community or group",
+  "taboo": [
+   "shared",
+   "community",
+   "group",
+   "together"
+  ],
+  "taboo_he": [
+   "משותף",
+   "קהילה",
+   "קבוצה",
+   "ביחד"
+  ]
+ },
+ "1359": {
+  "word": "commute",
+  "synonyms": [
+   "travel",
+   "journey",
+   "go to work",
+   "drive"
+  ],
+  "en_def": "to travel regularly between home and work",
+  "taboo": [
+   "work",
+   "train",
+   "daily",
+   "home"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "רכבת",
+   "יומי",
+   "בית"
+  ]
+ },
+ "1360": {
+  "word": "companion",
+  "synonyms": [
+   "friend",
+   "partner",
+   "associate",
+   "escort"
+  ],
+  "en_def": "a person who accompanies or spends time with you",
+  "taboo": [
+   "friend",
+   "together",
+   "travel",
+   "company"
+  ],
+  "taboo_he": [
+   "חבר",
+   "ביחד",
+   "טיול",
+   "חברה"
+  ]
+ },
+ "1361": {
+  "word": "comparable",
+  "synonyms": [
+   "similar",
+   "equivalent",
+   "alike",
+   "analogous"
+  ],
+  "en_def": "similar enough to be compared",
+  "taboo": [
+   "similar",
+   "compare",
+   "same",
+   "equal"
+  ],
+  "taboo_he": [
+   "דומה",
+   "להשוות",
+   "אותו",
+   "שווה"
+  ]
+ },
+ "1362": {
+  "word": "comparatively",
+  "synonyms": [
+   "relatively",
+   "somewhat",
+   "fairly",
+   "in comparison"
+  ],
+  "en_def": "when compared with something else",
+  "taboo": [
+   "compare",
+   "relative",
+   "than",
+   "easy"
+  ],
+  "taboo_he": [
+   "להשוות",
+   "יחסי",
+   "מאשר",
+   "קל"
+  ]
+ },
+ "1363": {
+  "word": "compel",
+  "synonyms": [
+   "force",
+   "oblige",
+   "require",
+   "coerce"
+  ],
+  "en_def": "to force someone to do something",
+  "taboo": [
+   "force",
+   "must",
+   "pressure",
+   "law"
+  ],
+  "taboo_he": [
+   "אילוץ",
+   "חייב",
+   "לחץ",
+   "חוק"
+  ]
+ },
+ "1364": {
+  "word": "compete",
+  "synonyms": [
+   "contend",
+   "rival",
+   "vie",
+   "contest"
+  ],
+  "en_def": "to try to win against others",
+  "taboo": [
+   "win",
+   "game",
+   "against",
+   "race"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "משחק",
+   "נגד",
+   "מירוץ"
+  ]
+ },
+ "1365": {
+  "word": "compile",
+  "synonyms": [
+   "collect",
+   "assemble",
+   "gather",
+   "compose"
+  ],
+  "en_def": "to collect and put together information or materials",
+  "taboo": [
+   "list",
+   "collect",
+   "data",
+   "book"
+  ],
+  "taboo_he": [
+   "רשימה",
+   "אוסף",
+   "נתונים",
+   "ספר"
+  ]
+ },
+ "1366": {
+  "word": "complication",
+  "synonyms": [
+   "difficulty",
+   "problem",
+   "setback",
+   "obstacle"
+  ],
+  "en_def": "an additional problem that makes something harder",
+  "taboo": [
+   "problem",
+   "difficult",
+   "surgery",
+   "issue"
+  ],
+  "taboo_he": [
+   "בעיה",
+   "קשה",
+   "ניתוח",
+   "עניין"
+  ]
+ },
+ "1367": {
+  "word": "composed",
+  "synonyms": [
+   "calm",
+   "collected",
+   "serene",
+   "unruffled"
+  ],
+  "en_def": "calm and in control of one's emotions",
+  "taboo": [
+   "calm",
+   "quiet",
+   "control",
+   "stress"
+  ],
+  "taboo_he": [
+   "שלווה",
+   "שקט",
+   "שליטה",
+   "לחץ"
+  ]
+ },
+ "1368": {
+  "word": "compost",
+  "synonyms": [
+   "fertilizer",
+   "humus",
+   "organic matter",
+   "manure"
+  ],
+  "en_def": "decayed organic material used as fertilizer",
+  "taboo": [
+   "garden",
+   "soil",
+   "waste",
+   "fertilizer"
+  ],
+  "taboo_he": [
+   "גן",
+   "אדמה",
+   "פסולת",
+   "דשן"
+  ]
+ },
+ "1369": {
+  "word": "comprehend",
+  "synonyms": [
+   "understand",
+   "grasp",
+   "fathom",
+   "realize"
+  ],
+  "en_def": "to understand something fully",
+  "taboo": [
+   "understand",
+   "know",
+   "meaning",
+   "idea"
+  ],
+  "taboo_he": [
+   "תפיסה",
+   "לדעת",
+   "משמעות",
+   "רעיון"
+  ]
+ },
+ "1370": {
+  "word": "comprehension",
+  "synonyms": [
+   "understanding",
+   "grasp",
+   "insight",
+   "awareness"
+  ],
+  "en_def": "the ability to understand something",
+  "taboo": [
+   "understand",
+   "read",
+   "meaning",
+   "test"
+  ],
+  "taboo_he": [
+   "להבין",
+   "לקרוא",
+   "משמעות",
+   "מבחן"
+  ]
+ },
+ "1371": {
+  "word": "compress",
+  "synonyms": [
+   "squeeze",
+   "compact",
+   "condense",
+   "press"
+  ],
+  "en_def": "to press or squeeze something to make it smaller",
+  "taboo": [
+   "small",
+   "press",
+   "file",
+   "reduce"
+  ],
+  "taboo_he": [
+   "קטן",
+   "ללחוץ",
+   "קובץ",
+   "להקטין"
+  ]
+ },
+ "1372": {
+  "word": "comprise",
+  "synonyms": [
+   "consist of",
+   "include",
+   "contain",
+   "make up"
+  ],
+  "en_def": "to consist of or be made up of",
+  "taboo": [
+   "include",
+   "parts",
+   "consist",
+   "members"
+  ],
+  "taboo_he": [
+   "מורכב",
+   "חלקים",
+   "להיות מורכב",
+   "חברים"
+  ]
+ },
+ "1373": {
+  "word": "compromise",
+  "synonyms": [
+   "settlement",
+   "agreement",
+   "concession",
+   "middle ground"
+  ],
+  "en_def": "an agreement where each side gives up something",
+  "taboo": [
+   "agree",
+   "give up",
+   "deal",
+   "negotiate"
+  ],
+  "taboo_he": [
+   "להסכים",
+   "לוותר",
+   "עסקה",
+   "לנהל משא ומתן"
+  ]
+ },
+ "1374": {
+  "word": "compulsory",
+  "synonyms": [
+   "mandatory",
+   "obligatory",
+   "required",
+   "necessary"
+  ],
+  "en_def": "required by law or rules",
+  "taboo": [
+   "must",
+   "required",
+   "law",
+   "force"
+  ],
+  "taboo_he": [
+   "חייב",
+   "נדרש",
+   "חוק",
+   "לכפות"
+  ]
+ },
+ "1375": {
+  "word": "conceal",
+  "synonyms": [
+   "hide",
+   "cover",
+   "disguise",
+   "mask"
+  ],
+  "en_def": "to hide something from view or knowledge",
+  "taboo": [
+   "hide",
+   "secret",
+   "cover",
+   "show"
+  ],
+  "taboo_he": [
+   "הסתר",
+   "סוד",
+   "לכסות",
+   "להראות"
+  ]
+ },
+ "1376": {
+  "word": "concentrate",
+  "synonyms": [
+   "focus",
+   "center",
+   "pay attention",
+   "fix"
+  ],
+  "en_def": "to focus one's attention or effort",
+  "taboo": [
+   "focus",
+   "attention",
+   "study",
+   "mind"
+  ],
+  "taboo_he": [
+   "להתמקד",
+   "תשומת לב",
+   "לימוד",
+   "מוח"
+  ]
+ },
+ "1377": {
+  "word": "conception",
+  "synonyms": [
+   "idea",
+   "notion",
+   "concept",
+   "understanding"
+  ],
+  "en_def": "an idea or the process of forming one; also becoming pregnant",
+  "taboo": [
+   "idea",
+   "think",
+   "pregnant",
+   "plan"
+  ],
+  "taboo_he": [
+   "רעיון",
+   "לחשוב",
+   "הריון",
+   "תכנית"
+  ]
+ },
+ "1378": {
+  "word": "concise",
+  "synonyms": [
+   "brief",
+   "succinct",
+   "compact",
+   "terse"
+  ],
+  "en_def": "giving a lot of information in few words",
+  "taboo": [
+   "short",
+   "brief",
+   "clear",
+   "summary"
+  ],
+  "taboo_he": [
+   "קצר",
+   "בקצרה",
+   "ברור",
+   "סיכום"
+  ]
+ },
+ "1379": {
+  "word": "conclusively",
+  "synonyms": [
+   "definitively",
+   "finally",
+   "decisively",
+   "ultimately"
+  ],
+  "en_def": "in a way that ends all doubt",
+  "taboo": [
+   "final",
+   "prove",
+   "doubt",
+   "end"
+  ],
+  "taboo_he": [
+   "ללא ספק",
+   "להוכיח",
+   "ספק",
+   "סוף"
+  ]
+ },
+ "1380": {
+  "word": "concur",
+  "synonyms": [
+   "agree",
+   "coincide",
+   "assent",
+   "approve"
+  ],
+  "en_def": "to agree or happen at the same time",
+  "taboo": [
+   "agree",
+   "same",
+   "opinion",
+   "yes"
+  ],
+  "taboo_he": [
+   "הסכמה",
+   "אותו",
+   "דעה",
+   "כן"
+  ]
+ },
+ "1381": {
+  "word": "concurrence",
+  "synonyms": [
+   "agreement",
+   "accord",
+   "coincidence",
+   "approval"
+  ],
+  "en_def": "agreement or the fact of happening together",
+  "taboo": [
+   "agree",
+   "same",
+   "time",
+   "approval"
+  ],
+  "taboo_he": [
+   "תמימות דעים",
+   "אותו",
+   "זמן",
+   "אישור"
+  ]
+ },
+ "1382": {
+  "word": "condense",
+  "synonyms": [
+   "compress",
+   "concentrate",
+   "shorten",
+   "summarize"
+  ],
+  "en_def": "to make denser or more concentrated",
+  "taboo": [
+   "shorten",
+   "summary",
+   "steam",
+   "thick"
+  ],
+  "taboo_he": [
+   "לקצר",
+   "סיכום",
+   "אדים",
+   "עבה"
+  ]
+ },
+ "1383": {
+  "word": "conductor",
+  "synonyms": [
+   "leader",
+   "director",
+   "guide",
+   "controller"
+  ],
+  "en_def": "a person who directs an orchestra or collects fares",
+  "taboo": [
+   "orchestra",
+   "music",
+   "train",
+   "baton"
+  ],
+  "taboo_he": [
+   "תזמורת",
+   "מוזיקה",
+   "רכבת",
+   "שרביט"
+  ]
+ },
+ "1384": {
+  "word": "confer",
+  "synonyms": [
+   "grant",
+   "award",
+   "bestow",
+   "discuss"
+  ],
+  "en_def": "to give an honor or to consult",
+  "taboo": [
+   "degree",
+   "award",
+   "discuss",
+   "honor"
+  ],
+  "taboo_he": [
+   "תואר",
+   "פרס",
+   "לדון",
+   "כבוד"
+  ]
+ },
+ "1385": {
+  "word": "confess",
+  "synonyms": [
+   "admit",
+   "acknowledge",
+   "reveal",
+   "disclose"
+  ],
+  "en_def": "to admit that one has done something wrong",
+  "taboo": [
+   "admit",
+   "guilt",
+   "sin",
+   "truth"
+  ],
+  "taboo_he": [
+   "וידוי",
+   "אשמה",
+   "חטא",
+   "אמת"
+  ]
+ },
+ "1386": {
+  "word": "confession",
+  "synonyms": [
+   "admission",
+   "acknowledgment",
+   "disclosure",
+   "avowal"
+  ],
+  "en_def": "a statement admitting guilt or a secret",
+  "taboo": [
+   "admit",
+   "guilt",
+   "police",
+   "sin"
+  ],
+  "taboo_he": [
+   "להודות",
+   "אשמה",
+   "משטרה",
+   "חטא"
+  ]
+ },
+ "1387": {
+  "word": "confide",
+  "synonyms": [
+   "reveal",
+   "disclose",
+   "trust",
+   "share"
+  ],
+  "en_def": "to tell something private to someone trusted",
+  "taboo": [
+   "secret",
+   "trust",
+   "friend",
+   "private"
+  ],
+  "taboo_he": [
+   "סוד",
+   "אמון",
+   "חבר",
+   "פרטי"
+  ]
+ },
+ "1388": {
+  "word": "confinement",
+  "synonyms": [
+   "imprisonment",
+   "detention",
+   "restriction",
+   "incarceration"
+  ],
+  "en_def": "the state of being kept in a limited space",
+  "taboo": [
+   "prison",
+   "jail",
+   "lock",
+   "alone"
+  ],
+  "taboo_he": [
+   "כלא",
+   "מעצר",
+   "נעול",
+   "לבד"
+  ]
+ },
+ "1389": {
+  "word": "confiscate",
+  "synonyms": [
+   "seize",
+   "impound",
+   "take",
+   "appropriate"
+  ],
+  "en_def": "to take private property by legal authority",
+  "taboo": [
+   "seize",
+   "police",
+   "illegal",
+   "take"
+  ],
+  "taboo_he": [
+   "לתפוס",
+   "משטרה",
+   "בלתי חוקי",
+   "לקחת"
+  ]
+ },
+ "1390": {
+  "word": "confront",
+  "synonyms": [
+   "face",
+   "challenge",
+   "oppose",
+   "meet"
+  ],
+  "en_def": "to face a difficult situation or person",
+  "taboo": [
+   "face",
+   "problem",
+   "argue",
+   "fear"
+  ],
+  "taboo_he": [
+   "לפגוש",
+   "בעיה",
+   "לריב",
+   "פחד"
+  ]
+ },
+ "1391": {
+  "word": "confrontation",
+  "synonyms": [
+   "conflict",
+   "clash",
+   "showdown",
+   "encounter"
+  ],
+  "en_def": "a hostile or argumentative meeting",
+  "taboo": [
+   "fight",
+   "argue",
+   "conflict",
+   "face"
+  ],
+  "taboo_he": [
+   "מאבק",
+   "לריב",
+   "סכסוך",
+   "פנים"
+  ]
+ },
+ "1392": {
+  "word": "confusion",
+  "synonyms": [
+   "disorder",
+   "bewilderment",
+   "chaos",
+   "mix-up"
+  ],
+  "en_def": "a state of being unclear or uncertain",
+  "taboo": [
+   "mix",
+   "unclear",
+   "lost",
+   "chaos"
+  ],
+  "taboo_he": [
+   "לערבב",
+   "לא ברור",
+   "אבוד",
+   "כאוס"
+  ]
+ },
+ "1393": {
+  "word": "congenial",
+  "synonyms": [
+   "pleasant",
+   "agreeable",
+   "friendly",
+   "compatible"
+  ],
+  "en_def": "pleasant and suited to one's tastes",
+  "taboo": [
+   "nice",
+   "friendly",
+   "agree",
+   "like"
+  ],
+  "taboo_he": [
+   "נחמד",
+   "ידידותי",
+   "להסכים",
+   "לאהוב"
+  ]
+ },
+ "1394": {
+  "word": "congenital",
+  "synonyms": [
+   "inborn",
+   "innate",
+   "hereditary",
+   "inherent"
+  ],
+  "en_def": "present from birth",
+  "taboo": [
+   "birth",
+   "born",
+   "gene",
+   "defect"
+  ],
+  "taboo_he": [
+   "לידה",
+   "נולד",
+   "גנטי",
+   "מום"
+  ]
+ },
+ "1395": {
+  "word": "congregate",
+  "synonyms": [
+   "gather",
+   "assemble",
+   "meet",
+   "collect"
+  ],
+  "en_def": "to come together in a group",
+  "taboo": [
+   "gather",
+   "crowd",
+   "meet",
+   "group"
+  ],
+  "taboo_he": [
+   "לאסוף",
+   "קהל",
+   "לפגוש",
+   "קבוצה"
+  ]
+ },
+ "1396": {
+  "word": "conquer",
+  "synonyms": [
+   "defeat",
+   "overcome",
+   "vanquish",
+   "seize"
+  ],
+  "en_def": "to take control of by force",
+  "taboo": [
+   "win",
+   "defeat",
+   "war",
+   "control"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "להביס",
+   "מלחמה",
+   "שליטה"
+  ]
+ },
+ "1397": {
+  "word": "conquest",
+  "synonyms": [
+   "victory",
+   "triumph",
+   "capture",
+   "subjugation"
+  ],
+  "en_def": "the act of conquering",
+  "taboo": [
+   "win",
+   "defeat",
+   "land",
+   "army"
+  ],
+  "taboo_he": [
+   "ניצחון",
+   "הפסד",
+   "אדמה",
+   "צבא"
+  ]
+ },
+ "1398": {
+  "word": "conquistador",
+  "synonyms": [
+   "conqueror",
+   "explorer",
+   "invader",
+   "colonizer"
+  ],
+  "en_def": "a Spanish conqueror of the Americas",
+  "taboo": [
+   "Spain",
+   "America",
+   "gold",
+   "conquer"
+  ],
+  "taboo_he": [
+   "ספרד",
+   "אמריקה",
+   "זהב",
+   "לכבוש"
+  ]
+ },
+ "1399": {
+  "word": "conscious",
+  "synonyms": [
+   "aware",
+   "awake",
+   "alert",
+   "mindful"
+  ],
+  "en_def": "aware of and responding to surroundings",
+  "taboo": [
+   "aware",
+   "awake",
+   "know",
+   "mind"
+  ],
+  "taboo_he": [
+   "ערנות",
+   "ער",
+   "לדעת",
+   "מוח"
+  ]
+ },
+ "1400": {
+  "word": "consequently",
+  "synonyms": [
+   "therefore",
+   "thus",
+   "hence",
+   "as a result"
+  ],
+  "en_def": "as a result",
+  "taboo": [
+   "result",
+   "therefore",
+   "because",
+   "so"
+  ],
+  "taboo_he": [
+   "תוצאה",
+   "לכן",
+   "בגלל",
+   "כך"
+  ]
+ },
+ "1401": {
+  "word": "conserve",
+  "synonyms": [
+   "preserve",
+   "save",
+   "protect",
+   "maintain"
+  ],
+  "en_def": "to protect from loss or waste",
+  "taboo": [
+   "save",
+   "water",
+   "protect",
+   "energy"
+  ],
+  "taboo_he": [
+   "לחסוך",
+   "מים",
+   "להגן",
+   "אנרגיה"
+  ]
+ },
+ "1402": {
+  "word": "consist",
+  "synonyms": [
+   "comprise",
+   "be made of",
+   "include",
+   "contain"
+  ],
+  "en_def": "to be composed of",
+  "taboo": [
+   "made",
+   "part",
+   "include",
+   "group"
+  ],
+  "taboo_he": [
+   "עשוי",
+   "חלק",
+   "לכלול",
+   "קבוצה"
+  ]
+ },
+ "1403": {
+  "word": "consistently",
+  "synonyms": [
+   "steadily",
+   "regularly",
+   "constantly",
+   "uniformly"
+  ],
+  "en_def": "in a steady and regular way",
+  "taboo": [
+   "always",
+   "regular",
+   "same",
+   "steady"
+  ],
+  "taboo_he": [
+   "תמיד",
+   "קבוע",
+   "אותו",
+   "יציב"
+  ]
+ },
+ "1404": {
+  "word": "consolidate",
+  "synonyms": [
+   "merge",
+   "unite",
+   "strengthen",
+   "combine"
+  ],
+  "en_def": "to combine into a single stronger unit",
+  "taboo": [
+   "merge",
+   "join",
+   "strong",
+   "company"
+  ],
+  "taboo_he": [
+   "למזג",
+   "לחבר",
+   "חזק",
+   "חברה"
+  ]
+ },
+ "1405": {
+  "word": "consonant",
+  "synonyms": [
+   "letter",
+   "sound",
+   "phoneme"
+  ],
+  "en_def": "a speech sound that is not a vowel",
+  "taboo": [
+   "letter",
+   "vowel",
+   "sound",
+   "alphabet"
+  ],
+  "taboo_he": [
+   "אות",
+   "תנועה",
+   "צליל",
+   "אלפבית"
+  ]
+ },
+ "1406": {
+  "word": "conspiracy",
+  "synonyms": [
+   "plot",
+   "scheme",
+   "intrigue",
+   "collusion"
+  ],
+  "en_def": "a secret plan to do something harmful",
+  "taboo": [
+   "plot",
+   "secret",
+   "plan",
+   "crime"
+  ],
+  "taboo_he": [
+   "מזימה",
+   "סוד",
+   "תוכנית",
+   "פשע"
+  ]
+ },
+ "1407": {
+  "word": "constantly",
+  "synonyms": [
+   "always",
+   "continuously",
+   "perpetually",
+   "incessantly"
+  ],
+  "en_def": "all the time",
+  "taboo": [
+   "always",
+   "every",
+   "time",
+   "never"
+  ],
+  "taboo_he": [
+   "תמיד",
+   "תמיד",
+   "זמן",
+   "אף פעם"
+  ]
+ },
+ "1408": {
+  "word": "construct",
+  "synonyms": [
+   "build",
+   "erect",
+   "create",
+   "assemble"
+  ],
+  "en_def": "to build or put together",
+  "taboo": [
+   "build",
+   "make",
+   "house",
+   "bridge"
+  ],
+  "taboo_he": [
+   "בנייה",
+   "לעשות",
+   "בית",
+   "גשר"
+  ]
+ },
+ "1409": {
+  "word": "consult",
+  "synonyms": [
+   "ask",
+   "advise",
+   "confer",
+   "refer"
+  ],
+  "en_def": "to seek information or advice from",
+  "taboo": [
+   "doctor",
+   "advice",
+   "ask",
+   "expert"
+  ],
+  "taboo_he": [
+   "רופא",
+   "עצה",
+   "לשאול",
+   "מומחה"
+  ]
+ },
+ "1410": {
+  "word": "contagious",
+  "synonyms": [
+   "infectious",
+   "catching",
+   "transmissible",
+   "spreading"
+  ],
+  "en_def": "able to be passed from one person to another",
+  "taboo": [
+   "disease",
+   "spread",
+   "sick",
+   "virus"
+  ],
+  "taboo_he": [
+   "מחלה",
+   "להפיץ",
+   "חולה",
+   "וירוס"
+  ]
+ },
+ "1411": {
+  "word": "container",
+  "synonyms": [
+   "box",
+   "vessel",
+   "holder",
+   "receptacle"
+  ],
+  "en_def": "an object used to hold or transport things",
+  "taboo": [
+   "box",
+   "hold",
+   "store",
+   "jar"
+  ],
+  "taboo_he": [
+   "קופסה",
+   "להחזיק",
+   "לאחסן",
+   "צנצנת"
+  ]
+ },
+ "1412": {
+  "word": "contaminate",
+  "synonyms": [
+   "pollute",
+   "taint",
+   "infect",
+   "spoil"
+  ],
+  "en_def": "to make impure or unclean",
+  "taboo": [
+   "dirty",
+   "pollute",
+   "water",
+   "poison"
+  ],
+  "taboo_he": [
+   "מלוכלך",
+   "זיהום",
+   "מים",
+   "רעל"
+  ]
+ },
+ "1413": {
+  "word": "contend",
+  "synonyms": [
+   "argue",
+   "claim",
+   "compete",
+   "assert"
+  ],
+  "en_def": "to argue or to compete",
+  "taboo": [
+   "argue",
+   "claim",
+   "compete",
+   "say"
+  ],
+  "taboo_he": [
+   "להתווכח",
+   "טענה",
+   "להתחרות",
+   "לומר"
+  ]
+ },
+ "1414": {
+  "word": "continent",
+  "synonyms": [
+   "landmass",
+   "mainland",
+   "large land area"
+  ],
+  "en_def": "one of the large continuous land areas",
+  "taboo": [
+   "Africa",
+   "land",
+   "earth",
+   "country"
+  ],
+  "taboo_he": [
+   "אפריקה",
+   "אדמה",
+   "כדור הארץ",
+   "מדינה"
+  ]
+ },
+ "1415": {
+  "word": "continuation",
+  "synonyms": [
+   "extension",
+   "sequel",
+   "prolongation",
+   "resumption"
+  ],
+  "en_def": "the act of continuing",
+  "taboo": [
+   "continue",
+   "next",
+   "part",
+   "story"
+  ],
+  "taboo_he": [
+   "להמשיך",
+   "הבא",
+   "חלק",
+   "סיפור"
+  ]
+ },
+ "1416": {
+  "word": "continuity",
+  "synonyms": [
+   "continuation",
+   "persistence",
+   "coherence",
+   "flow"
+  ],
+  "en_def": "the unbroken and consistent existence of something",
+  "taboo": [
+   "continue",
+   "same",
+   "flow",
+   "break"
+  ],
+  "taboo_he": [
+   "להמשיך",
+   "אותו",
+   "זרימה",
+   "הפסקה"
+  ]
+ },
+ "1417": {
+  "word": "contradictory",
+  "synonyms": [
+   "conflicting",
+   "opposing",
+   "inconsistent",
+   "contrary"
+  ],
+  "en_def": "asserting the opposite",
+  "taboo": [
+   "opposite",
+   "conflict",
+   "different",
+   "disagree"
+  ],
+  "taboo_he": [
+   "הפוך",
+   "סכסוך",
+   "שונה",
+   "לא להסכים"
+  ]
+ },
+ "1418": {
+  "word": "contrary",
+  "synonyms": [
+   "opposite",
+   "opposing",
+   "conflicting",
+   "adverse"
+  ],
+  "en_def": "opposite in nature or direction",
+  "taboo": [
+   "opposite",
+   "against",
+   "different",
+   "belief"
+  ],
+  "taboo_he": [
+   "מנוגד",
+   "נגד",
+   "שונה",
+   "אמונה"
+  ]
+ },
+ "1419": {
+  "word": "controversial",
+  "synonyms": [
+   "disputed",
+   "debatable",
+   "contentious",
+   "polarizing"
+  ],
+  "en_def": "causing public disagreement",
+  "taboo": [
+   "argue",
+   "debate",
+   "disagree",
+   "opinion"
+  ],
+  "taboo_he": [
+   "להתווכח",
+   "דיון",
+   "לא להסכים",
+   "דעה"
+  ]
+ },
+ "1420": {
+  "word": "controversy",
+  "synonyms": [
+   "dispute",
+   "debate",
+   "argument",
+   "disagreement"
+  ],
+  "en_def": "a prolonged public disagreement",
+  "taboo": [
+   "argue",
+   "debate",
+   "public",
+   "disagree"
+  ],
+  "taboo_he": [
+   "לריב",
+   "דיון",
+   "ציבור",
+   "לא להסכים"
+  ]
+ },
+ "1421": {
+  "word": "convene",
+  "synonyms": [
+   "assemble",
+   "meet",
+   "gather",
+   "summon"
+  ],
+  "en_def": "to come together for a meeting",
+  "taboo": [
+   "meet",
+   "gather",
+   "committee",
+   "call"
+  ],
+  "taboo_he": [
+   "לפגוש",
+   "לאסוף",
+   "ועדה",
+   "לקרוא"
+  ]
+ },
+ "1422": {
+  "word": "conveniently",
+  "synonyms": [
+   "easily",
+   "suitably",
+   "handily",
+   "usefully"
+  ],
+  "en_def": "in a way that is easy and suitable",
+  "taboo": [
+   "easy",
+   "near",
+   "helpful",
+   "good"
+  ],
+  "taboo_he": [
+   "קל",
+   "קרוב",
+   "מועיל",
+   "טוב"
+  ]
+ },
+ "1423": {
+  "word": "conventional",
+  "synonyms": [
+   "traditional",
+   "standard",
+   "ordinary",
+   "usual"
+  ],
+  "en_def": "following accepted customs",
+  "taboo": [
+   "normal",
+   "usual",
+   "tradition",
+   "standard"
+  ],
+  "taboo_he": [
+   "נורמלי",
+   "רגיל",
+   "מסורת",
+   "סטנדרט"
+  ]
+ },
+ "1424": {
+  "word": "conversely",
+  "synonyms": [
+   "on the other hand",
+   "in contrast",
+   "alternatively"
+  ],
+  "en_def": "in an opposite or reversed way",
+  "taboo": [
+   "opposite",
+   "other",
+   "hand",
+   "contrast"
+  ],
+  "taboo_he": [
+   "הפוך",
+   "אחר",
+   "יד",
+   "ניגוד"
+  ]
+ },
+ "1425": {
+  "word": "convey",
+  "synonyms": [
+   "communicate",
+   "express",
+   "transmit",
+   "impart"
+  ],
+  "en_def": "to communicate or transport",
+  "taboo": [
+   "message",
+   "tell",
+   "express",
+   "send"
+  ],
+  "taboo_he": [
+   "הודעה",
+   "לספר",
+   "להביע",
+   "לשלוח"
+  ]
+ },
+ "1426": {
+  "word": "convict",
+  "synonyms": [
+   "sentence",
+   "condemn",
+   "find guilty"
+  ],
+  "en_def": "to declare guilty in a court",
+  "taboo": [
+   "guilty",
+   "court",
+   "prison",
+   "crime"
+  ],
+  "taboo_he": [
+   "אשם",
+   "בית משפט",
+   "כלא",
+   "פשע"
+  ]
+ },
+ "1427": {
+  "word": "convince",
+  "synonyms": [
+   "persuade",
+   "satisfy",
+   "assure",
+   "win over"
+  ],
+  "en_def": "to cause someone to believe or do something",
+  "taboo": [
+   "persuade",
+   "believe",
+   "talk",
+   "agree"
+  ],
+  "taboo_he": [
+   "שכנוע",
+   "להאמין",
+   "לדבר",
+   "להסכים"
+  ]
+ },
+ "1428": {
+  "word": "convoy",
+  "synonyms": [
+   "fleet",
+   "escort",
+   "caravan",
+   "procession"
+  ],
+  "en_def": "a group of vehicles traveling together",
+  "taboo": [
+   "trucks",
+   "military",
+   "group",
+   "protect"
+  ],
+  "taboo_he": [
+   "משאיות",
+   "צבאי",
+   "קבוצה",
+   "להגן"
+  ]
+ },
+ "1429": {
+  "word": "coop",
+  "synonyms": [
+   "cage",
+   "pen",
+   "enclosure",
+   "hutch"
+  ],
+  "en_def": "a cage or small enclosure for poultry",
+  "taboo": [
+   "chicken",
+   "cage",
+   "bird",
+   "house"
+  ],
+  "taboo_he": [
+   "תרנגולת",
+   "כלוב",
+   "ציפור",
+   "בית"
+  ]
+ },
+ "1430": {
+  "word": "coordination",
+  "synonyms": [
+   "organization",
+   "harmony",
+   "synchronization",
+   "management"
+  ],
+  "en_def": "the organization of different elements",
+  "taboo": [
+   "team",
+   "together",
+   "organize",
+   "work"
+  ],
+  "taboo_he": [
+   "צוות",
+   "יחד",
+   "לארגן",
+   "עבודה"
+  ]
+ },
+ "1431": {
+  "word": "cope",
+  "synonyms": [
+   "manage",
+   "handle",
+   "deal",
+   "survive"
+  ],
+  "en_def": "to deal effectively with a difficult situation",
+  "taboo": [
+   "stress",
+   "handle",
+   "difficult",
+   "manage"
+  ],
+  "taboo_he": [
+   "לחץ",
+   "לטפל",
+   "קשה",
+   "לנהל"
+  ]
+ },
+ "1432": {
+  "word": "cord",
+  "synonyms": [
+   "rope",
+   "string",
+   "cable",
+   "line"
+  ],
+  "en_def": "a thin flexible string or rope",
+  "taboo": [
+   "rope",
+   "tie",
+   "string",
+   "electric"
+  ],
+  "taboo_he": [
+   "חבל",
+   "לקשור",
+   "כבל",
+   "חשמלי"
+  ]
+ },
+ "1433": {
+  "word": "cornerstone",
+  "synonyms": [
+   "foundation",
+   "basis",
+   "pillar",
+   "keystone"
+  ],
+  "en_def": "an important quality or feature",
+  "taboo": [
+   "foundation",
+   "important",
+   "base",
+   "building"
+  ],
+  "taboo_he": [
+   "עיקר",
+   "חשוב",
+   "בסיס",
+   "בניין"
+  ]
+ },
+ "1434": {
+  "word": "correlate",
+  "synonyms": [
+   "connect",
+   "associate",
+   "relate",
+   "link"
+  ],
+  "en_def": "to have a mutual relationship",
+  "taboo": [
+   "connect",
+   "relate",
+   "link",
+   "study"
+  ],
+  "taboo_he": [
+   "לחבר",
+   "קשר",
+   "קישור",
+   "מחקר"
+  ]
+ },
+ "1435": {
+  "word": "correspond",
+  "synonyms": [
+   "match",
+   "agree",
+   "communicate",
+   "fit"
+  ],
+  "en_def": "to match or communicate by letter",
+  "taboo": [
+   "match",
+   "letter",
+   "agree",
+   "email"
+  ],
+  "taboo_he": [
+   "התאמה",
+   "מכתב",
+   "להסכים",
+   "אימייל"
+  ]
+ },
+ "1436": {
+  "word": "correspondence",
+  "synonyms": [
+   "letters",
+   "communication",
+   "mail",
+   "exchange"
+  ],
+  "en_def": "communication by exchanging letters",
+  "taboo": [
+   "letter",
+   "email",
+   "write",
+   "mail"
+  ],
+  "taboo_he": [
+   "מכתב",
+   "אימייל",
+   "לכתוב",
+   "דואר"
+  ]
+ },
+ "1437": {
+  "word": "correspondingly",
+  "synonyms": [
+   "accordingly",
+   "similarly",
+   "proportionally"
+  ],
+  "en_def": "in a corresponding manner",
+  "taboo": [
+   "same",
+   "match",
+   "according",
+   "similar"
+  ],
+  "taboo_he": [
+   "אותו",
+   "התאמה",
+   "לפי זה",
+   "דומה"
+  ]
+ },
+ "1438": {
+  "word": "corrupt",
+  "synonyms": [
+   "dishonest",
+   "fraudulent",
+   "immoral",
+   "tainted"
+  ],
+  "en_def": "having or showing a willingness to act dishonestly",
+  "taboo": [
+   "bribe",
+   "money",
+   "dishonest",
+   "bad"
+  ],
+  "taboo_he": [
+   "שוחד",
+   "כסף",
+   "לא ישר",
+   "רע"
+  ]
+ },
+ "1439": {
+  "word": "cosmopolitan",
+  "synonyms": [
+   "international",
+   "worldly",
+   "multicultural",
+   "sophisticated"
+  ],
+  "en_def": "familiar with many different cultures",
+  "taboo": [
+   "city",
+   "world",
+   "culture",
+   "diverse"
+  ],
+  "taboo_he": [
+   "עיר",
+   "עולם",
+   "תרבות",
+   "מגוון"
+  ]
+ },
+ "1440": {
+  "word": "costly",
+  "synonyms": [
+   "expensive",
+   "pricey",
+   "dear",
+   "valuable"
+  ],
+  "en_def": "costing a lot of money",
+  "taboo": [
+   "expensive",
+   "money",
+   "price",
+   "cheap"
+  ],
+  "taboo_he": [
+   "עלות",
+   "כסף",
+   "מחיר",
+   "זול"
+  ]
+ },
+ "1441": {
+  "word": "cougar",
+  "synonyms": [
+   "puma",
+   "mountain lion",
+   "panther"
+  ],
+  "en_def": "a large wild cat of the Americas",
+  "taboo": [
+   "cat",
+   "mountain",
+   "lion",
+   "wild"
+  ],
+  "taboo_he": [
+   "חתול",
+   "הר",
+   "אריה",
+   "פראי"
+  ]
+ },
+ "1442": {
+  "word": "cough",
+  "synonyms": [
+   "hack",
+   "clear throat",
+   "expel air"
+  ],
+  "en_def": "to expel air from the lungs suddenly",
+  "taboo": [
+   "sick",
+   "throat",
+   "cold",
+   "air"
+  ],
+  "taboo_he": [
+   "חולה",
+   "גרון",
+   "הצטננות",
+   "אוויר"
+  ]
+ },
+ "1443": {
+  "word": "counterpart",
+  "synonyms": [
+   "equivalent",
+   "match",
+   "colleague",
+   "opposite number"
+  ],
+  "en_def": "a person or thing that corresponds to another",
+  "taboo": [
+   "same",
+   "other",
+   "match",
+   "equal"
+  ],
+  "taboo_he": [
+   "אותו",
+   "אחר",
+   "התאמה",
+   "שווה"
+  ]
+ },
+ "1444": {
+  "word": "coupon",
+  "synonyms": [
+   "voucher",
+   "ticket",
+   "discount"
+  ],
+  "en_def": "a voucher entitling the holder to a discount",
+  "taboo": [
+   "discount",
+   "sale",
+   "cut",
+   "price"
+  ],
+  "taboo_he": [
+   "הנחה",
+   "מבצע",
+   "לחתוך",
+   "מחיר"
+  ]
+ },
+ "1445": {
+  "word": "courage",
+  "synonyms": [
+   "bravery",
+   "valor",
+   "fearlessness",
+   "boldness"
+  ],
+  "en_def": "the ability to do something frightening",
+  "taboo": [
+   "brave",
+   "fear",
+   "strong",
+   "hero"
+  ],
+  "taboo_he": [
+   "אמיץ",
+   "פחד",
+   "חזק",
+   "גיבור"
+  ]
+ },
+ "1446": {
+  "word": "courageous",
+  "synonyms": [
+   "brave",
+   "bold",
+   "fearless",
+   "valiant"
+  ],
+  "en_def": "showing courage",
+  "taboo": [
+   "brave",
+   "fear",
+   "hero",
+   "strong"
+  ],
+  "taboo_he": [
+   "אומץ",
+   "פחד",
+   "גיבור",
+   "חזק"
+  ]
+ },
+ "1447": {
+  "word": "courteous",
+  "synonyms": [
+   "polite",
+   "respectful",
+   "civil",
+   "mannerly"
+  ],
+  "en_def": "polite and considerate",
+  "taboo": [
+   "polite",
+   "nice",
+   "respect",
+   "manners"
+  ],
+  "taboo_he": [
+   "מנומס",
+   "נחמד",
+   "כבוד",
+   "נימוסים"
+  ]
+ },
+ "1448": {
+  "word": "courtesy",
+  "synonyms": [
+   "politeness",
+   "civility",
+   "manners",
+   "respect"
+  ],
+  "en_def": "polite behavior",
+  "taboo": [
+   "polite",
+   "manners",
+   "respect",
+   "nice"
+  ],
+  "taboo_he": [
+   "מנומס",
+   "נימוסים",
+   "כבוד",
+   "נחמד"
+  ]
+ },
+ "1449": {
+  "word": "craftsman",
+  "synonyms": [
+   "artisan",
+   "maker",
+   "skilled worker"
+  ],
+  "en_def": "a person skilled in a craft",
+  "taboo": [
+   "wood",
+   "make",
+   "skill",
+   "hand"
+  ],
+  "taboo_he": [
+   "עץ",
+   "לעשות",
+   "מיומנות",
+   "יד"
+  ]
+ },
+ "1450": {
+  "word": "crave",
+  "synonyms": [
+   "desire",
+   "long for",
+   "yearn",
+   "hunger"
+  ],
+  "en_def": "to feel a powerful desire for",
+  "taboo": [
+   "want",
+   "desire",
+   "food",
+   "need"
+  ],
+  "taboo_he": [
+   "לרצות",
+   "תשוקה",
+   "אוכל",
+   "צריך"
+  ]
+ },
+ "1451": {
+  "word": "creator",
+  "synonyms": [
+   "maker",
+   "inventor",
+   "designer",
+   "originator"
+  ],
+  "en_def": "a person who creates something",
+  "taboo": [
+   "make",
+   "invent",
+   "god",
+   "artist"
+  ],
+  "taboo_he": [
+   "לעשות",
+   "להמציא",
+   "אלוהים",
+   "אמן"
+  ]
+ },
+ "1452": {
+  "word": "credibility",
+  "synonyms": [
+   "trustworthiness",
+   "reliability",
+   "believability"
+  ],
+  "en_def": "the quality of being trusted and believed",
+  "taboo": [
+   "trust",
+   "believe",
+   "honest",
+   "true"
+  ],
+  "taboo_he": [
+   "אמון",
+   "להאמין",
+   "ישר",
+   "אמת"
+  ]
+ },
+ "1453": {
+  "word": "critic",
+  "synonyms": [
+   "reviewer",
+   "judge",
+   "commentator",
+   "analyst"
+  ],
+  "en_def": "a person who expresses an unfavorable opinion",
+  "taboo": [
+   "review",
+   "judge",
+   "bad",
+   "opinion"
+  ],
+  "taboo_he": [
+   "ביקורת",
+   "לשפוט",
+   "רע",
+   "דעה"
+  ]
+ },
+ "1454": {
+  "word": "criticize",
+  "synonyms": [
+   "fault",
+   "condemn",
+   "attack",
+   "judge"
+  ],
+  "en_def": "to indicate the faults of someone or something",
+  "taboo": [
+   "bad",
+   "fault",
+   "judge",
+   "negative"
+  ],
+  "taboo_he": [
+   "רע",
+   "פגם",
+   "לשפוט",
+   "שלילי"
+  ]
+ },
+ "1455": {
+  "word": "critique",
+  "synonyms": [
+   "review",
+   "analysis",
+   "evaluation",
+   "assessment"
+  ],
+  "en_def": "a detailed analysis and assessment",
+  "taboo": [
+   "review",
+   "analyze",
+   "book",
+   "opinion"
+  ],
+  "taboo_he": [
+   "ניתוח",
+   "לנתח",
+   "ספר",
+   "דעה"
+  ]
+ },
+ "1456": {
+  "word": "croak",
+  "synonyms": [
+   "ribbit",
+   "caw",
+   "frog sound"
+  ],
+  "en_def": "to make a deep hoarse sound like a frog",
+  "taboo": [
+   "frog",
+   "sound",
+   "night",
+   "pond"
+  ],
+  "taboo_he": [
+   "צפרדע",
+   "צליל",
+   "לילה",
+   "בריכה"
+  ]
+ },
+ "1457": {
+  "word": "crop",
+  "synonyms": [
+   "harvest",
+   "yield",
+   "produce"
+  ],
+  "en_def": "a cultivated plant that is grown for food",
+  "taboo": [
+   "farm",
+   "plant",
+   "wheat",
+   "grow"
+  ],
+  "taboo_he": [
+   "חווה",
+   "צמח",
+   "חיטה",
+   "לגדול"
+  ]
+ },
+ "1458": {
+  "word": "crossroad",
+  "synonyms": [
+   "intersection",
+   "junction",
+   "turning point"
+  ],
+  "en_def": "a place where two roads meet",
+  "taboo": [
+   "road",
+   "meet",
+   "decision",
+   "choice"
+  ],
+  "taboo_he": [
+   "כביש",
+   "לפגוש",
+   "החלטה",
+   "בחירה"
+  ]
+ },
+ "1459": {
+  "word": "crude",
+  "synonyms": [
+   "raw",
+   "unrefined",
+   "rough",
+   "vulgar"
+  ],
+  "en_def": "in a natural or raw state; not refined",
+  "taboo": [
+   "oil",
+   "raw",
+   "rough",
+   "simple"
+  ],
+  "taboo_he": [
+   "נפט",
+   "לא מעובד",
+   "גס",
+   "פשוט"
+  ]
+ },
+ "1460": {
+  "word": "cruel",
+  "synonyms": [
+   "brutal",
+   "harsh",
+   "mean",
+   "vicious"
+  ],
+  "en_def": "willfully causing pain or suffering",
+  "taboo": [
+   "mean",
+   "hurt",
+   "pain",
+   "bad"
+  ],
+  "taboo_he": [
+   "מרושע",
+   "לפגוע",
+   "כאב",
+   "רע"
+  ]
+ },
+ "1461": {
+  "word": "cucumber",
+  "synonyms": [
+   "vegetable",
+   "gourd",
+   "salad vegetable"
+  ],
+  "en_def": "a long green vegetable",
+  "taboo": [
+   "green",
+   "salad",
+   "vegetable",
+   "cool"
+  ],
+  "taboo_he": [
+   "ירוק",
+   "סלט",
+   "ירק",
+   "קריר"
+  ]
+ },
+ "1462": {
+  "word": "cuisine",
+  "synonyms": [
+   "cooking",
+   "food",
+   "gastronomy"
+  ],
+  "en_def": "a style of cooking",
+  "taboo": [
+   "food",
+   "cook",
+   "Italian",
+   "style"
+  ],
+  "taboo_he": [
+   "אוכל",
+   "לבשל",
+   "איטלקי",
+   "סגנון"
+  ]
+ },
+ "1463": {
+  "word": "culminate",
+  "synonyms": [
+   "climax",
+   "peak",
+   "end",
+   "conclude"
+  ],
+  "en_def": "to reach the highest point",
+  "taboo": [
+   "end",
+   "peak",
+   "climax",
+   "finish"
+  ],
+  "taboo_he": [
+   "סוף",
+   "שיא",
+   "שיא",
+   "לסיים"
+  ]
+ },
+ "1464": {
+  "word": "cultivate",
+  "synonyms": [
+   "grow",
+   "farm",
+   "develop",
+   "nurture"
+  ],
+  "en_def": "to prepare and use land for crops",
+  "taboo": [
+   "grow",
+   "plant",
+   "farm",
+   "field"
+  ],
+  "taboo_he": [
+   "לגדול",
+   "צמח",
+   "חווה",
+   "שדה"
+  ]
+ },
+ "1465": {
+  "word": "cure",
+  "synonyms": [
+   "heal",
+   "remedy",
+   "treat",
+   "restore"
+  ],
+  "en_def": "to make someone healthy again",
+  "taboo": [
+   "heal",
+   "medicine",
+   "sick",
+   "doctor"
+  ],
+  "taboo_he": [
+   "ריפוי",
+   "תרופה",
+   "חולה",
+   "רופא"
+  ]
+ },
+ "1466": {
+  "word": "curiosity",
+  "synonyms": [
+   "inquisitiveness",
+   "interest",
+   "wonder"
+  ],
+  "en_def": "a strong desire to know or learn",
+  "taboo": [
+   "know",
+   "learn",
+   "question",
+   "interest"
+  ],
+  "taboo_he": [
+   "לדעת",
+   "ללמוד",
+   "שאלה",
+   "עניין"
+  ]
+ },
+ "1467": {
+  "word": "curse",
+  "synonyms": [
+   "malediction",
+   "hex",
+   "swear",
+   "bane"
+  ],
+  "en_def": "a solemn utterance intended to invoke a supernatural power",
+  "taboo": [
+   "bad",
+   "magic",
+   "word",
+   "luck"
+  ],
+  "taboo_he": [
+   "רע",
+   "קסם",
+   "מילה",
+   "מזל"
+  ]
+ },
+ "1468": {
+  "word": "curtain",
+  "synonyms": [
+   "drape",
+   "blind",
+   "screen"
+  ],
+  "en_def": "a piece of fabric hung to cover a window",
+  "taboo": [
+   "window",
+   "cover",
+   "cloth",
+   "stage"
+  ],
+  "taboo_he": [
+   "חלון",
+   "לכסות",
+   "בד",
+   "במה"
+  ]
+ },
+ "1469": {
+  "word": "curve",
+  "synonyms": [
+   "bend",
+   "arc",
+   "turn",
+   "bow"
+  ],
+  "en_def": "a line that is not straight",
+  "taboo": [
+   "bend",
+   "road",
+   "line",
+   "straight"
+  ],
+  "taboo_he": [
+   "כיפוף",
+   "כביש",
+   "קו",
+   "ישר"
+  ]
+ },
+ "1470": {
+  "word": "czar",
+  "synonyms": [
+   "emperor",
+   "ruler",
+   "tsar",
+   "monarch"
+  ],
+  "en_def": "a Russian emperor",
+  "taboo": [
+   "Russia",
+   "king",
+   "ruler",
+   "emperor"
+  ],
+  "taboo_he": [
+   "רוסיה",
+   "מלך",
+   "שליט",
+   "קיסר"
+  ]
+ },
+ "1471": {
+  "word": "dagger",
+  "synonyms": [
+   "knife",
+   "blade",
+   "dirk",
+   "stiletto"
+  ],
+  "en_def": "a short pointed knife",
+  "taboo": [
+   "knife",
+   "weapon",
+   "sharp",
+   "stab"
+  ],
+  "taboo_he": [
+   "סכין",
+   "נשק",
+   "חד",
+   "לדקור"
+  ]
+ },
+ "1472": {
+  "word": "dairy",
+  "synonyms": [
+   "milk products",
+   "lactose",
+   "cream products"
+  ],
+  "en_def": "food made from milk",
+  "taboo": [
+   "milk",
+   "cheese",
+   "cow",
+   "product"
+  ],
+  "taboo_he": [
+   "יוגורט",
+   "גבינה",
+   "פרה",
+   "מוצר"
+  ]
+ },
+ "1473": {
+  "word": "damp",
+  "synonyms": [
+   "moist",
+   "wet",
+   "humid",
+   "dank"
+  ],
+  "en_def": "slightly wet",
+  "taboo": [
+   "wet",
+   "water",
+   "moist",
+   "dry"
+  ],
+  "taboo_he": [
+   "רטוב",
+   "מים",
+   "לחות",
+   "יבש"
+  ]
+ },
+ "1474": {
+  "word": "dampen",
+  "synonyms": [
+   "moisten",
+   "wet",
+   "reduce",
+   "suppress"
+  ],
+  "en_def": "to make slightly wet or to reduce",
+  "taboo": [
+   "wet",
+   "water",
+   "reduce",
+   "spirit"
+  ],
+  "taboo_he": [
+   "רטוב",
+   "מים",
+   "להפחית",
+   "רוח"
+  ]
+ },
+ "1475": {
+  "word": "dandy",
+  "synonyms": [
+   "fop",
+   "beau",
+   "fashionable man"
+  ],
+  "en_def": "a man unduly devoted to style and fashion",
+  "taboo": [
+   "fashion",
+   "clothes",
+   "style",
+   "man"
+  ],
+  "taboo_he": [
+   "אופנה",
+   "בגדים",
+   "סגנון",
+   "גבר"
+  ]
+ },
+ "1476": {
+  "word": "dare",
+  "synonyms": [
+   "challenge",
+   "risk",
+   "venture",
+   "defy"
+  ],
+  "en_def": "to have the courage to do something",
+  "taboo": [
+   "challenge",
+   "brave",
+   "risk",
+   "you"
+  ],
+  "taboo_he": [
+   "אתגר",
+   "אמיץ",
+   "סיכון",
+   "אתה"
+  ]
+ },
+ "1477": {
+  "word": "darkness",
+  "synonyms": [
+   "gloom",
+   "blackness",
+   "night",
+   "shadow"
+  ],
+  "en_def": "the absence of light",
+  "taboo": [
+   "dark",
+   "light",
+   "night",
+   "black"
+  ],
+  "taboo_he": [
+   "כהה",
+   "אור",
+   "לילה",
+   "שחור"
+  ]
+ },
+ "1478": {
+  "word": "dart",
+  "synonyms": [
+   "dash",
+   "sprint",
+   "rush",
+   "bolt"
+  ],
+  "en_def": "to move suddenly and quickly",
+  "taboo": [
+   "run",
+   "fast",
+   "quick",
+   "animal"
+  ],
+  "taboo_he": [
+   "לרוץ",
+   "מהיר",
+   "מהיר",
+   "חיה"
+  ]
+ },
+ "1479": {
+  "word": "dawn",
+  "synonyms": [
+   "sunrise",
+   "daybreak",
+   "morning"
+  ],
+  "en_def": "the first appearance of light in the morning",
+  "taboo": [
+   "morning",
+   "sun",
+   "early",
+   "light"
+  ],
+  "taboo_he": [
+   "בוקר",
+   "שמש",
+   "מוקדם",
+   "אור"
+  ]
+ },
+ "1480": {
+  "word": "daydream",
+  "synonyms": [
+   "fantasize",
+   "imagine",
+   "muse"
+  ],
+  "en_def": "to indulge in pleasant thoughts while awake",
+  "taboo": [
+   "dream",
+   "think",
+   "class",
+   "imagine"
+  ],
+  "taboo_he": [
+   "חלום",
+   "לחשוב",
+   "כיתה",
+   "לדמיין"
+  ]
+ },
+ "1481": {
+  "word": "deaf",
+  "synonyms": [
+   "hearing-impaired",
+   "hard of hearing",
+   "unable to hear"
+  ],
+  "en_def": "unable to hear",
+  "taboo": [
+   "hear",
+   "ear",
+   "sound",
+   "listen"
+  ],
+  "taboo_he": [
+   "לשמוע",
+   "אוזן",
+   "צליל",
+   "להקשיב"
+  ]
  }
 }

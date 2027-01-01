@@ -16433,5 +16433,2805 @@
       "🦸",
       "👶"
     ]
+  },
+  {
+    "id": 1282,
+    "word": "bore",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לשעמם",
+    "hebrew_definition": "פועל: לגרום למישהו להרגיש שעמום או חוסר עניין",
+    "sample_sentence": "The long lecture began to bore the students after an hour.",
+    "context": "general",
+    "emoji": [
+      "😴",
+      "📚"
+    ]
+  },
+  {
+    "id": 1283,
+    "word": "botanist",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "בוטנאי",
+    "hebrew_definition": "שם עצם: מדען המתמחה בחקר צמחים",
+    "sample_sentence": "The botanist discovered a rare species of orchid in the rainforest.",
+    "context": "academic",
+    "emoji": [
+      "🌿",
+      "🔬"
+    ]
+  },
+  {
+    "id": 1284,
+    "word": "bounce",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לקפוץ",
+    "hebrew_definition": "פועל: לנתר או לחזור לאחר פגיעה במשטח",
+    "sample_sentence": "The ball will bounce if you throw it on the hard floor.",
+    "context": "general",
+    "emoji": [
+      "🏀",
+      "🐰"
+    ]
+  },
+  {
+    "id": 1285,
+    "word": "brainwash",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לשטוף מוח",
+    "hebrew_definition": "פועל: להשפיע על מישהו לשנות את דעותיו בכוח או במניפולציה",
+    "sample_sentence": "The cult tried to brainwash its new members into accepting extreme beliefs.",
+    "context": "general",
+    "emoji": [
+      "🧠",
+      "📺"
+    ]
+  },
+  {
+    "id": 1286,
+    "word": "breed",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לגדל",
+    "hebrew_definition": "פועל: לייצר או לטפח בעלי חיים או צמחים לפי תכונות מסוימות",
+    "sample_sentence": "Farmers breed cattle to improve milk production.",
+    "context": "general",
+    "emoji": [
+      "🐕",
+      "🌱"
+    ]
+  },
+  {
+    "id": 1287,
+    "word": "brick",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "לבנה",
+    "hebrew_definition": "שם עצם: גוש חומר קשיח המשמש לבניית קירות",
+    "sample_sentence": "They used red brick to build the old house.",
+    "context": "general",
+    "emoji": [
+      "🧱",
+      "🏠"
+    ]
+  },
+  {
+    "id": 1288,
+    "word": "briefly",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "בקצרה",
+    "hebrew_definition": "תואר הפועל: בזמן קצר או במילים מעטות",
+    "sample_sentence": "She explained the plan briefly before the meeting started.",
+    "context": "academic",
+    "emoji": [
+      "⏱️",
+      "💬"
+    ]
+  },
+  {
+    "id": 1289,
+    "word": "brilliant",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מבריק",
+    "hebrew_definition": "שם תואר: בעל אינטליגנציה או כישרון יוצאי דופן; גם זוהר מאוד",
+    "sample_sentence": "She had a brilliant idea that solved the problem instantly.",
+    "context": "general",
+    "emoji": [
+      "💡",
+      "🌟"
+    ]
+  },
+  {
+    "id": 1290,
+    "word": "broaden",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להרחיב",
+    "hebrew_definition": "פועל: להפוך משהו לרחב יותר או להגדיל את היקפו",
+    "sample_sentence": "Traveling can broaden your understanding of different cultures.",
+    "context": "general",
+    "emoji": [
+      "↔️",
+      "🛣️"
+    ]
+  },
+  {
+    "id": 1291,
+    "word": "budget",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "תקציב",
+    "hebrew_definition": "שם עצם: תכנית של הכנסות והוצאות כספיות",
+    "sample_sentence": "We need to stick to the budget this month.",
+    "context": "money",
+    "emoji": [
+      "💰",
+      "📊"
+    ]
+  },
+  {
+    "id": 1292,
+    "word": "bully",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "בריון",
+    "hebrew_definition": "שם עצם: אדם שמרבה להפחיד או לפגוע באחרים חלשים ממנו",
+    "sample_sentence": "The bully picked on younger kids at school.",
+    "context": "general",
+    "emoji": [
+      "👊",
+      "😢"
+    ]
+  },
+  {
+    "id": 1293,
+    "word": "burden",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "נטל",
+    "hebrew_definition": "שם עצם: משא כבד או אחריות קשה שמוטלת על מישהו",
+    "sample_sentence": "Caring for the elderly can be a heavy burden.",
+    "context": "general",
+    "emoji": [
+      "🎒",
+      "😓"
+    ]
+  },
+  {
+    "id": 1294,
+    "word": "burglar",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פורץ",
+    "hebrew_definition": "שם עצם: אדם הנכנס בכוח לבית כדי לגנוב",
+    "sample_sentence": "The burglar broke into the house while the family was away.",
+    "context": "general",
+    "emoji": [
+      "🥷",
+      "🏠"
+    ]
+  },
+  {
+    "id": 1295,
+    "word": "butcher",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "קצב",
+    "hebrew_definition": "שם עצם: אדם המוכר או חותך בשר",
+    "sample_sentence": "We bought fresh meat from the local butcher.",
+    "context": "restaurant",
+    "emoji": [
+      "🔪",
+      "🥩"
+    ]
+  },
+  {
+    "id": 1296,
+    "word": "cabin",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "בקתה",
+    "hebrew_definition": "שם עצם: בית קטן ופשוט מעץ, לרוב באזור כפרי",
+    "sample_sentence": "They spent the weekend in a wooden cabin by the lake.",
+    "context": "travel",
+    "emoji": [
+      "🏕️",
+      "🌲"
+    ]
+  },
+  {
+    "id": 1297,
+    "word": "cadaver",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "גופה",
+    "hebrew_definition": "שם עצם: גוף של אדם מת, במיוחד בהקשר רפואי",
+    "sample_sentence": "Medical students studied the cadaver in the anatomy lab.",
+    "context": "doctor",
+    "emoji": [
+      "⚰️",
+      "🔬"
+    ]
+  },
+  {
+    "id": 1298,
+    "word": "cage",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "כלוב",
+    "hebrew_definition": "שם עצם: מבנה סגור עם סורגים להחזקת בעלי חיים",
+    "sample_sentence": "The bird escaped from its cage.",
+    "context": "general",
+    "emoji": [
+      "🦁",
+      "🔒"
+    ]
+  },
+  {
+    "id": 1299,
+    "word": "camel",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "גמל",
+    "hebrew_definition": "שם עצם: חיה מדברית גדולה עם דבשות על הגב",
+    "sample_sentence": "Camels can survive for days without water in the desert.",
+    "context": "travel",
+    "emoji": [
+      "🐪",
+      "🏜️"
+    ]
+  },
+  {
+    "id": 1300,
+    "word": "canal",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תעלה",
+    "hebrew_definition": "שם עצם: מעבר מים מלאכותי למעבר ספינות או השקיה",
+    "sample_sentence": "The Panama Canal connects the Atlantic and Pacific oceans.",
+    "context": "general",
+    "emoji": [
+      "🚢",
+      "💧"
+    ]
+  },
+  {
+    "id": 1301,
+    "word": "candid",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "כנה",
+    "hebrew_definition": "שם תואר: דובר בכנות וללא הסתרה",
+    "sample_sentence": "She gave a candid opinion about the new policy.",
+    "context": "general",
+    "emoji": [
+      "🗣️",
+      "✅"
+    ]
+  },
+  {
+    "id": 1302,
+    "word": "canvass",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לסקר",
+    "hebrew_definition": "פועל: לבקר אנשים כדי לאסוף דעות או תמיכה",
+    "sample_sentence": "Volunteers canvass the neighborhood before the election.",
+    "context": "general",
+    "emoji": [
+      "📋",
+      "🚪"
+    ]
+  },
+  {
+    "id": 1303,
+    "word": "capitalize",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לנצל",
+    "hebrew_definition": "פועל: להפיק תועלת ממשהו או לכתוב באות גדולה",
+    "sample_sentence": "The company plans to capitalize on the growing demand.",
+    "context": "money",
+    "emoji": [
+      "📈",
+      "💡"
+    ]
+  },
+  {
+    "id": 1304,
+    "word": "careless",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "רשלני",
+    "hebrew_definition": "שם תואר: לא זהיר ולא מקפיד על פרטים",
+    "sample_sentence": "His careless driving caused the accident.",
+    "context": "daily",
+    "emoji": [
+      "⚠️",
+      "🚗"
+    ]
+  },
+  {
+    "id": 1305,
+    "word": "cargo",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מטען",
+    "hebrew_definition": "שם עצם: סחורות המועברות בספינה, מטוס או משאית",
+    "sample_sentence": "The ship carried a large cargo of electronics.",
+    "context": "travel",
+    "emoji": [
+      "🚢",
+      "📦"
+    ]
+  },
+  {
+    "id": 1306,
+    "word": "carpet",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "שטיח",
+    "hebrew_definition": "שם עצם: כיסוי רצפה עשוי בד או סיבים",
+    "sample_sentence": "We vacuumed the carpet before the guests arrived.",
+    "context": "general",
+    "emoji": [
+      "🧶",
+      "🏠"
+    ]
+  },
+  {
+    "id": 1307,
+    "word": "cashier",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "קופאי",
+    "hebrew_definition": "שם עצם: אדם המקבל תשלומים בקופה",
+    "sample_sentence": "The cashier scanned the items and took the payment.",
+    "context": "shopping",
+    "emoji": [
+      "🧾",
+      "💰"
+    ]
+  },
+  {
+    "id": 1308,
+    "word": "caste",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "קאסטה",
+    "hebrew_definition": "שם עצם: מעמד חברתי קבוע המבוסס על לידה",
+    "sample_sentence": "In some societies, caste determines a person's social status.",
+    "context": "academic",
+    "emoji": [
+      "🏛️",
+      "👥"
+    ]
+  },
+  {
+    "id": 1309,
+    "word": "categorize",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לסווג",
+    "hebrew_definition": "פועל: למיין פריטים לקבוצות לפי מאפיינים",
+    "sample_sentence": "We need to categorize the books by subject.",
+    "context": "academic",
+    "emoji": [
+      "🗂️",
+      "🏷️"
+    ]
+  },
+  {
+    "id": 1310,
+    "word": "cater",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לספק",
+    "hebrew_definition": "פועל: לספק אוכל או שירותים לאירוע",
+    "sample_sentence": "The restaurant will cater the wedding reception.",
+    "context": "restaurant",
+    "emoji": [
+      "🍽️",
+      "🎉"
+    ]
+  },
+  {
+    "id": 1311,
+    "word": "caterpillar",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "זחל",
+    "hebrew_definition": "שם עצם: שלב הזחל של פרפר או עש",
+    "sample_sentence": "The caterpillar turned into a beautiful butterfly.",
+    "context": "general",
+    "emoji": [
+      "🐛",
+      "🦋"
+    ]
+  },
+  {
+    "id": 1312,
+    "word": "cathedral",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קתדרלה",
+    "hebrew_definition": "שם עצם: כנסייה גדולה וחשובה",
+    "sample_sentence": "We visited the famous cathedral in the city center.",
+    "context": "general",
+    "emoji": [
+      "⛪",
+      "🔔"
+    ]
+  },
+  {
+    "id": 1313,
+    "word": "cattle",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "בקר",
+    "hebrew_definition": "שם עצם: פרות ושוורים שמגודלים בחוות",
+    "sample_sentence": "The cattle grazed in the green pasture.",
+    "context": "general",
+    "emoji": [
+      "🐄",
+      "🌾"
+    ]
+  },
+  {
+    "id": 1314,
+    "word": "cautious",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "זהיר",
+    "hebrew_definition": "שם תואר: נוהג בזהירות ומתחשב בסיכונים",
+    "sample_sentence": "Be cautious when walking on the icy road.",
+    "context": "general",
+    "emoji": [
+      "⚠️",
+      "🐢"
+    ]
+  },
+  {
+    "id": 1315,
+    "word": "cave",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מערה",
+    "hebrew_definition": "שם עצם: חלל טבעי גדול בסלע או בהר",
+    "sample_sentence": "They explored the dark cave with flashlights.",
+    "context": "general",
+    "emoji": [
+      "🦇",
+      "⛰️"
+    ]
+  },
+  {
+    "id": 1316,
+    "word": "caviar",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "קוויאר",
+    "hebrew_definition": "שם עצם: ביצי דג מלוחות הנחשבות למעדן",
+    "sample_sentence": "They served caviar as an expensive appetizer.",
+    "context": "restaurant",
+    "emoji": [
+      "🐟",
+      "🍽️"
+    ]
+  },
+  {
+    "id": 1317,
+    "word": "cavity",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "חלל",
+    "hebrew_definition": "שם עצם: חלל ריק בגוף או בחפץ, במיוחד בשן",
+    "sample_sentence": "The dentist filled the cavity in her tooth.",
+    "context": "doctor",
+    "emoji": [
+      "🦷",
+      "🕳️"
+    ]
+  },
+  {
+    "id": 1318,
+    "word": "cemetery",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "בית קברות",
+    "hebrew_definition": "שם עצם: מקום שבו קוברים מתים",
+    "sample_sentence": "They visited the cemetery on the anniversary of his death.",
+    "context": "general",
+    "emoji": [
+      "⚰️",
+      "🌹"
+    ]
+  },
+  {
+    "id": 1319,
+    "word": "cereal",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "דגנים",
+    "hebrew_definition": "שם עצם: דגנים לארוחת בוקר או צמחי תבואה",
+    "sample_sentence": "She eats cereal with milk every morning.",
+    "context": "restaurant",
+    "emoji": [
+      "🥣",
+      "🥛"
+    ]
+  },
+  {
+    "id": 1320,
+    "word": "ceremony",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "טקס",
+    "hebrew_definition": "שם עצם: אירוע רשמי עם מנהגים מסורתיים",
+    "sample_sentence": "The wedding ceremony was beautiful and traditional.",
+    "context": "general",
+    "emoji": [
+      "🎓",
+      "💍"
+    ]
+  },
+  {
+    "id": 1321,
+    "word": "certainty",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "ודאות",
+    "hebrew_definition": "שם עצם: מצב של ביטחון מלא שדבר הוא נכון",
+    "sample_sentence": "There is no certainty about the weather tomorrow.",
+    "context": "general",
+    "emoji": [
+      "✅",
+      "💯"
+    ]
+  },
+  {
+    "id": 1322,
+    "word": "certify",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לאשר",
+    "hebrew_definition": "פועל: לאשר רשמית שמשהו נכון או עומד בדרישות",
+    "sample_sentence": "The doctor will certify that he is fit to travel.",
+    "context": "work",
+    "emoji": [
+      "📜",
+      "✅"
+    ]
+  },
+  {
+    "id": 1323,
+    "word": "characteristic",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מאפיין",
+    "hebrew_definition": "שם עצם: תכונה או סימן מזהה של מישהו או משהו",
+    "sample_sentence": "Honesty is one of her best characteristics.",
+    "context": "academic",
+    "emoji": [
+      "🏷️",
+      "🔍"
+    ]
+  },
+  {
+    "id": 1324,
+    "word": "characterize",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לאפיין",
+    "hebrew_definition": "פועל: לתאר את התכונות העיקריות של מישהו או משהו",
+    "sample_sentence": "Critics characterize the novel as a masterpiece.",
+    "context": "academic",
+    "emoji": [
+      "✍️",
+      "🔍"
+    ]
+  },
+  {
+    "id": 1325,
+    "word": "chariot",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "מרכבה",
+    "hebrew_definition": "שם עצם: עגלה עתיקה עם שני גלגלים הנמשכת על ידי סוסים",
+    "sample_sentence": "In ancient times, warriors rode chariots into battle.",
+    "context": "general",
+    "emoji": [
+      "🐎",
+      "🏛️"
+    ]
+  },
+  {
+    "id": 1326,
+    "word": "charm",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קסם",
+    "hebrew_definition": "שם עצם: תכונה מושכת או קמע קטן",
+    "sample_sentence": "Her charm made everyone like her immediately.",
+    "context": "general",
+    "emoji": [
+      "✨",
+      "🍀"
+    ]
+  },
+  {
+    "id": 1327,
+    "word": "chase",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לרדוף",
+    "hebrew_definition": "פועל: לרוץ אחרי מישהו או משהו כדי לתפוס אותו",
+    "sample_sentence": "The dog chased the cat around the yard.",
+    "context": "general",
+    "emoji": [
+      "🏃",
+      "🐕"
+    ]
+  },
+  {
+    "id": 1328,
+    "word": "cheat",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לרמות",
+    "hebrew_definition": "פועל: לפעול באופן לא הוגן כדי להשיג יתרון",
+    "sample_sentence": "He tried to cheat on the exam but was caught.",
+    "context": "general",
+    "emoji": [
+      "🃏",
+      "🚫"
+    ]
+  },
+  {
+    "id": 1329,
+    "word": "cheer",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לעודד",
+    "hebrew_definition": "פועל: לעודד או לשמוח בקול רם",
+    "sample_sentence": "The crowd cheered when the team scored a goal.",
+    "context": "general",
+    "emoji": [
+      "📣",
+      "🎉"
+    ]
+  },
+  {
+    "id": 1330,
+    "word": "cheerful",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "עליז",
+    "hebrew_definition": "שם תואר: מלא שמחה ואופטימיות",
+    "sample_sentence": "She is always cheerful in the morning.",
+    "context": "general",
+    "emoji": [
+      "😄",
+      "☀️"
+    ]
+  },
+  {
+    "id": 1331,
+    "word": "chiefly",
+    "part_of_speech": "adverb",
+    "level": "C_advanced",
+    "hebrew_translation": "בעיקר",
+    "hebrew_definition": "תואר הפועל: בעיקר או ברוב המקרים",
+    "sample_sentence": "The problem is chiefly caused by poor planning.",
+    "context": "academic",
+    "emoji": [
+      "📌",
+      "💬"
+    ]
+  },
+  {
+    "id": 1332,
+    "word": "circulate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להסתובב",
+    "hebrew_definition": "פועל: לנוע במעגל או להתפשט בין אנשים",
+    "sample_sentence": "Rumors began to circulate about the company merger.",
+    "context": "general",
+    "emoji": [
+      "🔄",
+      "🩸"
+    ]
+  },
+  {
+    "id": 1333,
+    "word": "citrus",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "הדרים",
+    "hebrew_definition": "שם עצם: פירות כמו תפוז, לימון ואשכולית",
+    "sample_sentence": "Citrus fruits are rich in vitamin C.",
+    "context": "restaurant",
+    "emoji": [
+      "🍊",
+      "🍋"
+    ]
+  },
+  {
+    "id": 1334,
+    "word": "clash",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתנגש",
+    "hebrew_definition": "פועל: להתנגש או להתנגד בצורה חזקה",
+    "sample_sentence": "The two teams clashed in a fierce match.",
+    "context": "general",
+    "emoji": [
+      "💥",
+      "⚔️"
+    ]
+  },
+  {
+    "id": 1335,
+    "word": "classify",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לסווג",
+    "hebrew_definition": "פועל: למיין לקטגוריות לפי סוג",
+    "sample_sentence": "Scientists classify animals into different groups.",
+    "context": "academic",
+    "emoji": [
+      "🗂️",
+      "🔬"
+    ]
+  },
+  {
+    "id": 1336,
+    "word": "cliff",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "צוק",
+    "hebrew_definition": "שם עצם: מדרון תלול של סלע ליד הים או הר",
+    "sample_sentence": "They stood carefully near the edge of the cliff.",
+    "context": "travel",
+    "emoji": [
+      "⛰️",
+      "🌊"
+    ]
+  },
+  {
+    "id": 1337,
+    "word": "cloak",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "גלימה",
+    "hebrew_definition": "שם עצם: מעיל ארוך ללא שרוולים או כיסוי מסתיר",
+    "sample_sentence": "She wore a dark cloak over her dress.",
+    "context": "general",
+    "emoji": [
+      "🧥",
+      "🌙"
+    ]
+  },
+  {
+    "id": 1338,
+    "word": "coal",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "פחם",
+    "hebrew_definition": "שם עצם: חומר שחור מוצק המשמש כדלק",
+    "sample_sentence": "Coal was once the main source of energy for factories.",
+    "context": "general",
+    "emoji": [
+      "⛏️",
+      "🔥"
+    ]
+  },
+  {
+    "id": 1339,
+    "word": "coastline",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קו חוף",
+    "hebrew_definition": "שם עצם: הגבול בין היבשה לים",
+    "sample_sentence": "The coastline is famous for its beautiful beaches.",
+    "context": "travel",
+    "emoji": [
+      "🏖️",
+      "🗺️"
+    ]
+  },
+  {
+    "id": 1340,
+    "word": "cockroach",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "ג'וק",
+    "hebrew_definition": "שם עצם: חרק שחור קטן החי במטבחים",
+    "sample_sentence": "We found a cockroach in the kitchen at night.",
+    "context": "general",
+    "emoji": [
+      "🪳",
+      "😖"
+    ]
+  },
+  {
+    "id": 1341,
+    "word": "coexist",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להתקיים ביחד",
+    "hebrew_definition": "פועל: לחיות או להתקיים יחד בשלום",
+    "sample_sentence": "Different species can coexist in the same habitat.",
+    "context": "general",
+    "emoji": [
+      "🕊️",
+      "🤝"
+    ]
+  },
+  {
+    "id": 1342,
+    "word": "coexistence",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "דו-קיום",
+    "hebrew_definition": "שם עצם: מצב של חיים משותפים בשלום",
+    "sample_sentence": "Peaceful coexistence is important between nations.",
+    "context": "general",
+    "emoji": [
+      "🕊️",
+      "🏳️"
+    ]
+  },
+  {
+    "id": 1343,
+    "word": "coffin",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "ארון מתים",
+    "hebrew_definition": "שם עצם: תיבה שבה מונח גופת המת לפני קבורה",
+    "sample_sentence": "The coffin was carried to the cemetery.",
+    "context": "general",
+    "emoji": [
+      "⚰️",
+      "🌹"
+    ]
+  },
+  {
+    "id": 1344,
+    "word": "coincide",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לחפוף",
+    "hebrew_definition": "פועל: לקרות באותו זמן או להיות זהים",
+    "sample_sentence": "Our holidays coincide this year.",
+    "context": "academic",
+    "emoji": [
+      "⏰",
+      "🎯"
+    ]
+  },
+  {
+    "id": 1345,
+    "word": "colleague",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "עמית",
+    "hebrew_definition": "שם עצם: אדם שעובד איתך באותו מקום עבודה",
+    "sample_sentence": "I discussed the project with my colleague.",
+    "context": "work",
+    "emoji": [
+      "👔",
+      "🤝"
+    ]
+  },
+  {
+    "id": 1346,
+    "word": "collide",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתנגש",
+    "hebrew_definition": "פועל: לפגוע זה בזה בכוח",
+    "sample_sentence": "Two cars collided at the intersection.",
+    "context": "general",
+    "emoji": [
+      "🚗",
+      "💥"
+    ]
+  },
+  {
+    "id": 1347,
+    "word": "collision",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "התנגשות",
+    "hebrew_definition": "שם עצם: מפגש חזק בין שני גופים",
+    "sample_sentence": "The collision caused serious damage to both vehicles.",
+    "context": "general",
+    "emoji": [
+      "🚗",
+      "🚙"
+    ]
+  },
+  {
+    "id": 1348,
+    "word": "cologne",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קולון",
+    "hebrew_definition": "שם עצם: בושם קל לגברים",
+    "sample_sentence": "He sprayed cologne before leaving the house.",
+    "context": "shopping",
+    "emoji": [
+      "🌸",
+      "👃"
+    ]
+  },
+  {
+    "id": 1349,
+    "word": "colonial",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "קולוניאלי",
+    "hebrew_definition": "שם תואר: הקשור לקולוניות או לתקופת הקולוניאליזם",
+    "sample_sentence": "The colonial buildings are still standing in the old city.",
+    "context": "academic",
+    "emoji": [
+      "🏛️",
+      "🚢"
+    ]
+  },
+  {
+    "id": 1350,
+    "word": "colony",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קולוניה",
+    "hebrew_definition": "שם עצם: שטח הנשלט על ידי מדינה אחרת או קבוצת אנשים",
+    "sample_sentence": "The country was once a British colony.",
+    "context": "academic",
+    "emoji": [
+      "🚢",
+      "🏝️"
+    ]
+  },
+  {
+    "id": 1351,
+    "word": "color",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "צבע",
+    "hebrew_definition": "שם עצם: תכונת האור הנראית כמו אדום, כחול או ירוק",
+    "sample_sentence": "Her favorite color is blue.",
+    "context": "general",
+    "emoji": [
+      "🎨",
+      "🌈"
+    ]
+  },
+  {
+    "id": 1352,
+    "word": "colossal",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "עצום",
+    "hebrew_definition": "שם תואר: גדול מאוד בגודל או בהיקף",
+    "sample_sentence": "The statue is colossal and can be seen from far away.",
+    "context": "general",
+    "emoji": [
+      "🗽",
+      "🐘"
+    ]
+  },
+  {
+    "id": 1353,
+    "word": "coma",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "תרדמת",
+    "hebrew_definition": "שם עצם: מצב של חוסר הכרה עמוק וממושך",
+    "sample_sentence": "The patient has been in a coma for three days.",
+    "context": "doctor",
+    "emoji": [
+      "🏥",
+      "😴"
+    ]
+  },
+  {
+    "id": 1354,
+    "word": "comfort",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "נוחות",
+    "hebrew_definition": "שם עצם: תחושה של רווחה פיזית או רגשית",
+    "sample_sentence": "The soft chair provided great comfort.",
+    "context": "general",
+    "emoji": [
+      "🛋️",
+      "☕"
+    ]
+  },
+  {
+    "id": 1355,
+    "word": "commence",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להתחיל",
+    "hebrew_definition": "פועל: להתחיל משהו באופן רשמי",
+    "sample_sentence": "The ceremony will commence at noon.",
+    "context": "academic",
+    "emoji": [
+      "🎬",
+      "📜"
+    ]
+  },
+  {
+    "id": 1356,
+    "word": "commend",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לשבח",
+    "hebrew_definition": "פועל: לשבח או להמליץ על מישהו",
+    "sample_sentence": "The teacher commended the student for her hard work.",
+    "context": "work",
+    "emoji": [
+      "👏",
+      "🏆"
+    ]
+  },
+  {
+    "id": 1357,
+    "word": "commendably",
+    "part_of_speech": "adverb",
+    "level": "C_advanced",
+    "hebrew_translation": "באופן ראוי לשבח",
+    "hebrew_definition": "תואר הפועל: באופן הראוי לשבח או הערכה",
+    "sample_sentence": "He handled the difficult situation commendably.",
+    "context": "academic",
+    "emoji": [
+      "👏",
+      "📜"
+    ]
+  },
+  {
+    "id": 1358,
+    "word": "communal",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "קהילתי",
+    "hebrew_definition": "שם תואר: משותף לכל הקהילה או הציבור",
+    "sample_sentence": "They share a communal kitchen in the building.",
+    "context": "general",
+    "emoji": [
+      "🏘️",
+      "🤝"
+    ]
+  },
+  {
+    "id": 1359,
+    "word": "commute",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לנסוע לעבודה",
+    "hebrew_definition": "פועל: לנסוע מדי יום מהבית לעבודה ובחזרה",
+    "sample_sentence": "She commutes by train every morning.",
+    "context": "travel",
+    "emoji": [
+      "🚆",
+      "💼"
+    ]
+  },
+  {
+    "id": 1360,
+    "word": "companion",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "בן לוויה",
+    "hebrew_definition": "שם עצם: אדם שמלווה אותך או חבר קרוב",
+    "sample_sentence": "He was a loyal companion during the long trip.",
+    "context": "general",
+    "emoji": [
+      "👯",
+      "🐕"
+    ]
+  },
+  {
+    "id": 1361,
+    "word": "comparable",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "בר השוואה",
+    "hebrew_definition": "שם תואר: דומה מספיק כדי להשוות",
+    "sample_sentence": "The two products are comparable in quality.",
+    "context": "academic",
+    "emoji": [
+      "⚖️",
+      "🔍"
+    ]
+  },
+  {
+    "id": 1362,
+    "word": "comparatively",
+    "part_of_speech": "adverb",
+    "level": "C_advanced",
+    "hebrew_translation": "יחסית",
+    "hebrew_definition": "תואר הפועל: בהשוואה למשהו אחר",
+    "sample_sentence": "The test was comparatively easy this year.",
+    "context": "academic",
+    "emoji": [
+      "📊",
+      "🔍"
+    ]
+  },
+  {
+    "id": 1363,
+    "word": "compel",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לכפות",
+    "hebrew_definition": "פועל: לכפות על מישהו לעשות משהו",
+    "sample_sentence": "The law compels companies to pay minimum wage.",
+    "context": "general",
+    "emoji": [
+      "⚖️",
+      "✋"
+    ]
+  },
+  {
+    "id": 1364,
+    "word": "compete",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "להתחרות",
+    "hebrew_definition": "פועל: להשתתף בתחרות או להתמודד נגד אחרים",
+    "sample_sentence": "Several companies compete for the same customers.",
+    "context": "general",
+    "emoji": [
+      "🏆",
+      "🏃"
+    ]
+  },
+  {
+    "id": 1365,
+    "word": "compile",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לאסוף",
+    "hebrew_definition": "פועל: לאסוף מידע או חומרים יחד לרשימה או ספר",
+    "sample_sentence": "She compiled a list of all the sources.",
+    "context": "academic",
+    "emoji": [
+      "📚",
+      "🗂️"
+    ]
+  },
+  {
+    "id": 1366,
+    "word": "complication",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "סיבוך",
+    "hebrew_definition": "שם עצם: בעיה או קושי נוסף שמופיע",
+    "sample_sentence": "There was a complication during the surgery.",
+    "context": "doctor",
+    "emoji": [
+      "🏥",
+      "⚠️"
+    ]
+  },
+  {
+    "id": 1367,
+    "word": "composed",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "רגוע",
+    "hebrew_definition": "שם תואר: שקט ורגוע, במיוחד במצב קשה",
+    "sample_sentence": "She remained composed during the crisis.",
+    "context": "general",
+    "emoji": [
+      "🧘",
+      "😌"
+    ]
+  },
+  {
+    "id": 1368,
+    "word": "compost",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קומפוסט",
+    "hebrew_definition": "שם עצם: חומר אורגני מפורק המשמש כדשן",
+    "sample_sentence": "We add compost to the garden soil.",
+    "context": "general",
+    "emoji": [
+      "🌱",
+      "♻️"
+    ]
+  },
+  {
+    "id": 1369,
+    "word": "comprehend",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להבין",
+    "hebrew_definition": "פועל: להבין את המשמעות של משהו במלואו",
+    "sample_sentence": "It took me a while to comprehend the complex theory.",
+    "context": "academic",
+    "emoji": [
+      "💡",
+      "📖"
+    ]
+  },
+  {
+    "id": 1370,
+    "word": "comprehension",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "הבנה",
+    "hebrew_definition": "שם עצם: היכולת להבין משהו",
+    "sample_sentence": "Reading comprehension is important for students.",
+    "context": "academic",
+    "emoji": [
+      "📖",
+      "✅"
+    ]
+  },
+  {
+    "id": 1371,
+    "word": "compress",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לדחוס",
+    "hebrew_definition": "פועל: לדחוס או להקטין נפח של משהו",
+    "sample_sentence": "You can compress the file to save space.",
+    "context": "tech",
+    "emoji": [
+      "🗜️",
+      "📦"
+    ]
+  },
+  {
+    "id": 1372,
+    "word": "comprise",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לכלול",
+    "hebrew_definition": "פועל: להיות מורכב מחלקים או לכלול אותם",
+    "sample_sentence": "The team comprises five experienced members.",
+    "context": "academic",
+    "emoji": [
+      "🧩",
+      "📋"
+    ]
+  },
+  {
+    "id": 1373,
+    "word": "compromise",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פשרה",
+    "hebrew_definition": "שם עצם: הסכם שבו כל צד מוותר על חלק מדרישותיו",
+    "sample_sentence": "They reached a compromise after long negotiations.",
+    "context": "general",
+    "emoji": [
+      "🤝",
+      "⚖️"
+    ]
+  },
+  {
+    "id": 1374,
+    "word": "compulsory",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "חובה",
+    "hebrew_definition": "שם תואר: חייב על פי חוק או כלל",
+    "sample_sentence": "Attendance is compulsory for all students.",
+    "context": "academic",
+    "emoji": [
+      "📋",
+      "✋"
+    ]
+  },
+  {
+    "id": 1375,
+    "word": "conceal",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להסתיר",
+    "hebrew_definition": "פועל: להסתיר משהו מאחרים",
+    "sample_sentence": "He tried to conceal his true feelings.",
+    "context": "general",
+    "emoji": [
+      "🙈",
+      "🎩"
+    ]
+  },
+  {
+    "id": 1376,
+    "word": "concentrate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתרכז",
+    "hebrew_definition": "פועל: למקד את תשומת הלב במשהו אחד",
+    "sample_sentence": "Please concentrate on the task at hand.",
+    "context": "academic",
+    "emoji": [
+      "🎯",
+      "📚"
+    ]
+  },
+  {
+    "id": 1377,
+    "word": "conception",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "תפיסה",
+    "hebrew_definition": "שם עצם: רעיון או הבנה של משהו; גם התחלת הריון",
+    "sample_sentence": "His conception of justice is very strict.",
+    "context": "academic",
+    "emoji": [
+      "💡",
+      "🧠"
+    ]
+  },
+  {
+    "id": 1378,
+    "word": "concise",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "תמציתי",
+    "hebrew_definition": "שם תואר: קצר וברור, ללא מילים מיותרות",
+    "sample_sentence": "Please give a concise summary of the report.",
+    "context": "academic",
+    "emoji": [
+      "✂️",
+      "💬"
+    ]
+  },
+  {
+    "id": 1379,
+    "word": "conclusively",
+    "part_of_speech": "adverb",
+    "level": "C_advanced",
+    "hebrew_translation": "באופן סופי",
+    "hebrew_definition": "תואר הפועל: באופן שמסיים את הספק או הדיון",
+    "sample_sentence": "The evidence conclusively proves his innocence.",
+    "context": "academic",
+    "emoji": [
+      "🔒",
+      "✅"
+    ]
+  },
+  {
+    "id": 1380,
+    "word": "concur",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להסכים",
+    "hebrew_definition": "פועל: להסכים עם דעה או להתרחש באותו זמן",
+    "sample_sentence": "I concur with your assessment of the situation.",
+    "context": "academic",
+    "emoji": [
+      "🤝",
+      "✅"
+    ]
+  },
+  {
+    "id": 1381,
+    "word": "concurrence",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "הסכמה",
+    "hebrew_definition": "שם עצם: הסכמה או התרחשות בו-זמנית",
+    "sample_sentence": "We need the concurrence of all parties before proceeding.",
+    "context": "academic",
+    "emoji": [
+      "🤝",
+      "📜"
+    ]
+  },
+  {
+    "id": 1382,
+    "word": "condense",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לעבות",
+    "hebrew_definition": "פועל: להפוך לנוזל או לקצר ולרכז מידע",
+    "sample_sentence": "The steam will condense on the cold window.",
+    "context": "tech",
+    "emoji": [
+      "💧",
+      "🔬"
+    ]
+  },
+  {
+    "id": 1383,
+    "word": "conductor",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מנצח",
+    "hebrew_definition": "שם עצם: מי שמנהל תזמורת או רכב ציבורי",
+    "sample_sentence": "The conductor raised his baton to start the symphony.",
+    "context": "general",
+    "emoji": [
+      "🎼",
+      "🚆"
+    ]
+  },
+  {
+    "id": 1384,
+    "word": "confer",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להעניק",
+    "hebrew_definition": "פועל: לתת תואר או זכות או לדון יחד",
+    "sample_sentence": "The university will confer degrees at the ceremony.",
+    "context": "academic",
+    "emoji": [
+      "🎖️",
+      "🎓"
+    ]
+  },
+  {
+    "id": 1385,
+    "word": "confess",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להודות",
+    "hebrew_definition": "פועל: להודות באשמה או בטעות",
+    "sample_sentence": "He decided to confess his mistake to the teacher.",
+    "context": "general",
+    "emoji": [
+      "🙏",
+      "⛪"
+    ]
+  },
+  {
+    "id": 1386,
+    "word": "confession",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "הודאה",
+    "hebrew_definition": "שם עצם: הודאה באשמה או בטעות",
+    "sample_sentence": "His confession helped solve the case.",
+    "context": "general",
+    "emoji": [
+      "⛪",
+      "🗣️"
+    ]
+  },
+  {
+    "id": 1387,
+    "word": "confide",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לספר בסוד",
+    "hebrew_definition": "פועל: לספר סוד למישהו שסומכים עליו",
+    "sample_sentence": "She confided her worries to her best friend.",
+    "context": "general",
+    "emoji": [
+      "🤫",
+      "👂"
+    ]
+  },
+  {
+    "id": 1388,
+    "word": "confinement",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "כליאה",
+    "hebrew_definition": "שם עצם: מצב של סגירה או הגבלה בתנועה",
+    "sample_sentence": "The prisoner endured years of solitary confinement.",
+    "context": "general",
+    "emoji": [
+      "🔒",
+      "🏠"
+    ]
+  },
+  {
+    "id": 1389,
+    "word": "confiscate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להחרים",
+    "hebrew_definition": "פועל: לקחת רכוש בכוח החוק",
+    "sample_sentence": "The police will confiscate the illegal goods.",
+    "context": "general",
+    "emoji": [
+      "🚓",
+      "📦"
+    ]
+  },
+  {
+    "id": 1390,
+    "word": "confront",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתעמת",
+    "hebrew_definition": "פועל: להתמודד עם בעיה או אדם ישירות",
+    "sample_sentence": "She had to confront her fears.",
+    "context": "general",
+    "emoji": [
+      "😠",
+      "🗣️"
+    ]
+  },
+  {
+    "id": 1391,
+    "word": "confrontation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "עימות",
+    "hebrew_definition": "שם עצם: מפגש ישיר ועוין בין צדדים",
+    "sample_sentence": "The confrontation between the two groups escalated quickly.",
+    "context": "general",
+    "emoji": [
+      "⚡",
+      "😠"
+    ]
+  },
+  {
+    "id": 1392,
+    "word": "confusion",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "בלבול",
+    "hebrew_definition": "שם עצם: מצב של חוסר בהירות או הבנה",
+    "sample_sentence": "There was confusion about the meeting time.",
+    "context": "general",
+    "emoji": [
+      "😵",
+      "❓"
+    ]
+  },
+  {
+    "id": 1393,
+    "word": "congenial",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "נעים",
+    "hebrew_definition": "שם תואר: נעים ומתאים באופי או בסביבה",
+    "sample_sentence": "The team had a congenial working atmosphere.",
+    "context": "general",
+    "emoji": [
+      "😊",
+      "☕"
+    ]
+  },
+  {
+    "id": 1394,
+    "word": "congenital",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "מולד",
+    "hebrew_definition": "שם תואר: קיים מלידה",
+    "sample_sentence": "The baby was born with a congenital heart defect.",
+    "context": "doctor",
+    "emoji": [
+      "👶",
+      "🏥"
+    ]
+  },
+  {
+    "id": 1395,
+    "word": "congregate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתאסף",
+    "hebrew_definition": "פועל: להתכנס יחד במקום אחד",
+    "sample_sentence": "People congregate in the square every evening.",
+    "context": "general",
+    "emoji": [
+      "👥",
+      "⛪"
+    ]
+  },
+  {
+    "id": 1396,
+    "word": "conquer",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לכבוש",
+    "hebrew_definition": "פועל: להביס ולשלוט על שטח או פחד",
+    "sample_sentence": "The army managed to conquer the city.",
+    "context": "general",
+    "emoji": [
+      "⚔️",
+      "🏰"
+    ]
+  },
+  {
+    "id": 1397,
+    "word": "conquest",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "כיבוש",
+    "hebrew_definition": "שם עצם: ניצחון או השתלטות על שטח",
+    "sample_sentence": "The conquest of the territory took months.",
+    "context": "general",
+    "emoji": [
+      "🏰",
+      "🚩"
+    ]
+  },
+  {
+    "id": 1398,
+    "word": "conquistador",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "קונקיסטאדור",
+    "hebrew_definition": "שם עצם: כובש ספרדי מאמריקה",
+    "sample_sentence": "The conquistador claimed the land for Spain.",
+    "context": "academic",
+    "emoji": [
+      "⚔️",
+      "🚢"
+    ]
+  },
+  {
+    "id": 1399,
+    "word": "conscious",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מודע",
+    "hebrew_definition": "שם תואר: ער ומודע לסביבה או למעשים",
+    "sample_sentence": "He remained conscious after the accident.",
+    "context": "doctor",
+    "emoji": [
+      "🧠",
+      "👀"
+    ]
+  },
+  {
+    "id": 1400,
+    "word": "consequently",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "כתוצאה מכך",
+    "hebrew_definition": "תואר הפועל: כתוצאה מכך",
+    "sample_sentence": "It rained heavily; consequently, the game was canceled.",
+    "context": "academic",
+    "emoji": [
+      "➡️",
+      "💬"
+    ]
+  },
+  {
+    "id": 1401,
+    "word": "conserve",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לשמר",
+    "hebrew_definition": "פועל: לשמור ולהגן על משאבים",
+    "sample_sentence": "We should conserve water during the drought.",
+    "context": "general",
+    "emoji": [
+      "🌍",
+      "💧"
+    ]
+  },
+  {
+    "id": 1402,
+    "word": "consist",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "להורכב",
+    "hebrew_definition": "פועל: להיות מורכב מחלקים",
+    "sample_sentence": "The team consists of five players.",
+    "context": "academic",
+    "emoji": [
+      "🧩",
+      "📋"
+    ]
+  },
+  {
+    "id": 1403,
+    "word": "consistently",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "בעקביות",
+    "hebrew_definition": "תואר הפועל: באופן קבוע ועקבי",
+    "sample_sentence": "She performs consistently well in exams.",
+    "context": "general",
+    "emoji": [
+      "🔁",
+      "✅"
+    ]
+  },
+  {
+    "id": 1404,
+    "word": "consolidate",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לאחד",
+    "hebrew_definition": "פועל: לאחד ולחזק",
+    "sample_sentence": "The company plans to consolidate its branches.",
+    "context": "money",
+    "emoji": [
+      "🏢",
+      "🔗"
+    ]
+  },
+  {
+    "id": 1405,
+    "word": "consonant",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "עיצור",
+    "hebrew_definition": "שם עצם: אות שאינה תנועה",
+    "sample_sentence": "The letter B is a consonant.",
+    "context": "academic",
+    "emoji": [
+      "🔤",
+      "👅"
+    ]
+  },
+  {
+    "id": 1406,
+    "word": "conspiracy",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קונספירציה",
+    "hebrew_definition": "שם עצם: מזימה סודית",
+    "sample_sentence": "They were accused of conspiracy against the government.",
+    "context": "general",
+    "emoji": [
+      "🕵️",
+      "🤫"
+    ]
+  },
+  {
+    "id": 1407,
+    "word": "constantly",
+    "part_of_speech": "adverb",
+    "level": "A_foundational",
+    "hebrew_translation": "כל הזמן",
+    "hebrew_definition": "תואר הפועל: באופן מתמיד",
+    "sample_sentence": "The baby cries constantly.",
+    "context": "daily",
+    "emoji": [
+      "🔁",
+      "⏰"
+    ]
+  },
+  {
+    "id": 1408,
+    "word": "construct",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לבנות",
+    "hebrew_definition": "פועל: לבנות או להרכיב",
+    "sample_sentence": "They will construct a new bridge.",
+    "context": "general",
+    "emoji": [
+      "🏗️",
+      "🧱"
+    ]
+  },
+  {
+    "id": 1409,
+    "word": "consult",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתייעץ",
+    "hebrew_definition": "פועל: לבקש עצה ממומחה",
+    "sample_sentence": "You should consult a doctor about the pain.",
+    "context": "work",
+    "emoji": [
+      "💬",
+      "👨‍⚕️"
+    ]
+  },
+  {
+    "id": 1410,
+    "word": "contagious",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מדבק",
+    "hebrew_definition": "שם תואר: שניתן להעביר מאדם לאדם",
+    "sample_sentence": "The flu is highly contagious.",
+    "context": "doctor",
+    "emoji": [
+      "🦠",
+      "😷"
+    ]
+  },
+  {
+    "id": 1411,
+    "word": "container",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מיכל",
+    "hebrew_definition": "שם עצם: כלי לאחסון או הובלה",
+    "sample_sentence": "Put the leftovers in a container.",
+    "context": "general",
+    "emoji": [
+      "📦",
+      "🚢"
+    ]
+  },
+  {
+    "id": 1412,
+    "word": "contaminate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לזהם",
+    "hebrew_definition": "פועל: לזהם או להכתים",
+    "sample_sentence": "Chemicals can contaminate the water supply.",
+    "context": "general",
+    "emoji": [
+      "☣️",
+      "💧"
+    ]
+  },
+  {
+    "id": 1413,
+    "word": "contend",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לטעון",
+    "hebrew_definition": "פועל: לטעון או להתחרות",
+    "sample_sentence": "He contends that the theory is wrong.",
+    "context": "academic",
+    "emoji": [
+      "🗣️",
+      "⚖️"
+    ]
+  },
+  {
+    "id": 1414,
+    "word": "continent",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "יבשת",
+    "hebrew_definition": "שם עצם: שטח יבשתי גדול",
+    "sample_sentence": "Africa is the second-largest continent.",
+    "context": "travel",
+    "emoji": [
+      "🌍",
+      "🗺️"
+    ]
+  },
+  {
+    "id": 1415,
+    "word": "continuation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "המשך",
+    "hebrew_definition": "שם עצם: המשך של משהו שהחל",
+    "sample_sentence": "The continuation of the story will be published next month.",
+    "context": "general",
+    "emoji": [
+      "➡️",
+      "📖"
+    ]
+  },
+  {
+    "id": 1416,
+    "word": "continuity",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "רציפות",
+    "hebrew_definition": "שם עצם: מצב של המשכיות ללא הפסקה",
+    "sample_sentence": "There was continuity in the company's leadership.",
+    "context": "general",
+    "emoji": [
+      "🔗",
+      "📈"
+    ]
+  },
+  {
+    "id": 1417,
+    "word": "contradictory",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "סותר",
+    "hebrew_definition": "שם תואר: סותר את עצמו או אחר",
+    "sample_sentence": "The two reports contain contradictory information.",
+    "context": "academic",
+    "emoji": [
+      "⚡",
+      "❓"
+    ]
+  },
+  {
+    "id": 1418,
+    "word": "contrary",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "הפוך",
+    "hebrew_definition": "שם תואר: מנוגד או הפוך",
+    "sample_sentence": "Contrary to popular belief, the earth is not flat.",
+    "context": "general",
+    "emoji": [
+      "↔️",
+      "🗣️"
+    ]
+  },
+  {
+    "id": 1419,
+    "word": "controversial",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "שנוי במחלוקת",
+    "hebrew_definition": "שם תואר: מעורר ויכוח או מחלוקת",
+    "sample_sentence": "The decision was highly controversial.",
+    "context": "general",
+    "emoji": [
+      "🔥",
+      "🗣️"
+    ]
+  },
+  {
+    "id": 1420,
+    "word": "controversy",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מחלוקת",
+    "hebrew_definition": "שם עצם: ויכוח ציבורי או מחלוקת",
+    "sample_sentence": "The new law sparked a major controversy.",
+    "context": "general",
+    "emoji": [
+      "🔥",
+      "📰"
+    ]
+  },
+  {
+    "id": 1421,
+    "word": "convene",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לכנס",
+    "hebrew_definition": "פועל: לאסוף אנשים לפגישה רשמית",
+    "sample_sentence": "The committee will convene next week.",
+    "context": "academic",
+    "emoji": [
+      "👥",
+      "🏛️"
+    ]
+  },
+  {
+    "id": 1422,
+    "word": "conveniently",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "בנוחות",
+    "hebrew_definition": "תואר הפועל: באופן נוח ומתאים",
+    "sample_sentence": "The store is conveniently located near my house.",
+    "context": "general",
+    "emoji": [
+      "👍",
+      "📍"
+    ]
+  },
+  {
+    "id": 1423,
+    "word": "conventional",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מקובל",
+    "hebrew_definition": "שם תואר: מקובל ומסורתי",
+    "sample_sentence": "They prefer conventional methods of teaching.",
+    "context": "general",
+    "emoji": [
+      "🏛️",
+      "📏"
+    ]
+  },
+  {
+    "id": 1424,
+    "word": "conversely",
+    "part_of_speech": "adverb",
+    "level": "C_advanced",
+    "hebrew_translation": "לעומת זאת",
+    "hebrew_definition": "תואר הפועל: בהיפוך או מצד שני",
+    "sample_sentence": "The first method is cheap; conversely, the second is expensive.",
+    "context": "academic",
+    "emoji": [
+      "↔️",
+      "💬"
+    ]
+  },
+  {
+    "id": 1425,
+    "word": "convey",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להעביר",
+    "hebrew_definition": "פועל: להעביר מסר או רגש",
+    "sample_sentence": "His smile conveyed happiness.",
+    "context": "general",
+    "emoji": [
+      "📦",
+      "💬"
+    ]
+  },
+  {
+    "id": 1426,
+    "word": "convict",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להרשיע",
+    "hebrew_definition": "פועל: למצוא אשם בבית משפט",
+    "sample_sentence": "The jury will convict the defendant.",
+    "context": "general",
+    "emoji": [
+      "⚖️",
+      "🔒"
+    ]
+  },
+  {
+    "id": 1427,
+    "word": "convince",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לשכנע",
+    "hebrew_definition": "פועל: לגרום למישהו להאמין",
+    "sample_sentence": "She tried to convince him to stay.",
+    "context": "general",
+    "emoji": [
+      "🗣️",
+      "💡"
+    ]
+  },
+  {
+    "id": 1428,
+    "word": "convoy",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "שיירה",
+    "hebrew_definition": "שם עצם: קבוצת כלי רכב הנוסעים יחד להגנה",
+    "sample_sentence": "The military convoy moved through the desert.",
+    "context": "travel",
+    "emoji": [
+      "🚛",
+      "🚛"
+    ]
+  },
+  {
+    "id": 1429,
+    "word": "coop",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "לול",
+    "hebrew_definition": "שם עצם: כלוב או מבנה לתרנגולות",
+    "sample_sentence": "The chickens sleep in the coop at night.",
+    "context": "general",
+    "emoji": [
+      "🐔",
+      "🏠"
+    ]
+  },
+  {
+    "id": 1430,
+    "word": "coordination",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תיאום",
+    "hebrew_definition": "שם עצם: תיאום בין חלקים או אנשים",
+    "sample_sentence": "Good coordination is essential for the team.",
+    "context": "work",
+    "emoji": [
+      "🧩",
+      "🤝"
+    ]
+  },
+  {
+    "id": 1431,
+    "word": "cope",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתמודד",
+    "hebrew_definition": "פועל: להתמודד עם קושי",
+    "sample_sentence": "She learned to cope with stress.",
+    "context": "general",
+    "emoji": [
+      "💪",
+      "😮‍💨"
+    ]
+  },
+  {
+    "id": 1432,
+    "word": "cord",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "חוט",
+    "hebrew_definition": "שם עצם: חבל או כבל דק",
+    "sample_sentence": "Tie the package with a cord.",
+    "context": "tech",
+    "emoji": [
+      "🔌",
+      "🧵"
+    ]
+  },
+  {
+    "id": 1433,
+    "word": "cornerstone",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "אבן יסוד",
+    "hebrew_definition": "שם עצם: יסוד חשוב או אבן פינה",
+    "sample_sentence": "Trust is the cornerstone of any relationship.",
+    "context": "academic",
+    "emoji": [
+      "🏛️",
+      "🧱"
+    ]
+  },
+  {
+    "id": 1434,
+    "word": "correlate",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "לקשר",
+    "hebrew_definition": "פועל: לקשר בין שני דברים",
+    "sample_sentence": "Studies correlate diet with health.",
+    "context": "academic",
+    "emoji": [
+      "🔗",
+      "📊"
+    ]
+  },
+  {
+    "id": 1435,
+    "word": "correspond",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להתאים",
+    "hebrew_definition": "פועל: להתאים או להתכתב",
+    "sample_sentence": "The results correspond to our expectations.",
+    "context": "general",
+    "emoji": [
+      "✉️",
+      "🎯"
+    ]
+  },
+  {
+    "id": 1436,
+    "word": "correspondence",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "התכתבות",
+    "hebrew_definition": "שם עצם: חילופי מכתבים או התאמה",
+    "sample_sentence": "They maintained correspondence for years.",
+    "context": "general",
+    "emoji": [
+      "✉️",
+      "📬"
+    ]
+  },
+  {
+    "id": 1437,
+    "word": "correspondingly",
+    "part_of_speech": "adverb",
+    "level": "C_advanced",
+    "hebrew_translation": "בהתאם",
+    "hebrew_definition": "תואר הפועל: באופן תואם",
+    "sample_sentence": "Prices rose, and correspondingly wages increased.",
+    "context": "academic",
+    "emoji": [
+      "↔️",
+      "📊"
+    ]
+  },
+  {
+    "id": 1438,
+    "word": "corrupt",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מושחת",
+    "hebrew_definition": "שם תואר: מושחת או מקולקל",
+    "sample_sentence": "The corrupt official accepted bribes.",
+    "context": "general",
+    "emoji": [
+      "💰",
+      "🚓"
+    ]
+  },
+  {
+    "id": 1439,
+    "word": "cosmopolitan",
+    "part_of_speech": "adjective",
+    "level": "C_advanced",
+    "hebrew_translation": "קוסמופוליטי",
+    "hebrew_definition": "שם תואר: בינלאומי ומגוון",
+    "sample_sentence": "New York is a cosmopolitan city.",
+    "context": "travel",
+    "emoji": [
+      "🌍",
+      "🍸"
+    ]
+  },
+  {
+    "id": 1440,
+    "word": "costly",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "יקר",
+    "hebrew_definition": "שם תואר: עולה הרבה כסף",
+    "sample_sentence": "The mistake was costly for the company.",
+    "context": "shopping",
+    "emoji": [
+      "💎",
+      "💰"
+    ]
+  },
+  {
+    "id": 1441,
+    "word": "cougar",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פומה",
+    "hebrew_definition": "שם עצם: חתול בר גדול מצפון אמריקה",
+    "sample_sentence": "A cougar was spotted in the mountains.",
+    "context": "general",
+    "emoji": [
+      "🐆",
+      "⛰️"
+    ]
+  },
+  {
+    "id": 1442,
+    "word": "cough",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "להשתעל",
+    "hebrew_definition": "פועל: להוציא אוויר מהריאות בכוח",
+    "sample_sentence": "He started to cough during the meeting.",
+    "context": "doctor",
+    "emoji": [
+      "🤧",
+      "💊"
+    ]
+  },
+  {
+    "id": 1443,
+    "word": "counterpart",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "מקביל",
+    "hebrew_definition": "שם עצם: אדם או דבר מקביל",
+    "sample_sentence": "She met her counterpart from the other company.",
+    "context": "work",
+    "emoji": [
+      "👥",
+      "🔗"
+    ]
+  },
+  {
+    "id": 1444,
+    "word": "coupon",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "קופון",
+    "hebrew_definition": "שם עצם: פתק להנחה",
+    "sample_sentence": "Use this coupon to get 20% off.",
+    "context": "shopping",
+    "emoji": [
+      "🎟️",
+      "✂️"
+    ]
+  },
+  {
+    "id": 1445,
+    "word": "courage",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "אומץ",
+    "hebrew_definition": "שם עצם: יכולת להתמודד עם פחד",
+    "sample_sentence": "It takes courage to speak in public.",
+    "context": "general",
+    "emoji": [
+      "🦁",
+      "💪"
+    ]
+  },
+  {
+    "id": 1446,
+    "word": "courageous",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "אמיץ",
+    "hebrew_definition": "שם תואר: בעל אומץ",
+    "sample_sentence": "The courageous firefighter saved the child.",
+    "context": "general",
+    "emoji": [
+      "🦸",
+      "🔥"
+    ]
+  },
+  {
+    "id": 1447,
+    "word": "courteous",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "אדיב",
+    "hebrew_definition": "שם תואר: מנומס ואדיב",
+    "sample_sentence": "The staff was very courteous to the guests.",
+    "context": "general",
+    "emoji": [
+      "🎩",
+      "🤝"
+    ]
+  },
+  {
+    "id": 1448,
+    "word": "courtesy",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "נימוס",
+    "hebrew_definition": "שם עצם: התנהגות מנומסת",
+    "sample_sentence": "He showed great courtesy to the elderly woman.",
+    "context": "general",
+    "emoji": [
+      "🙏",
+      "🎩"
+    ]
+  },
+  {
+    "id": 1449,
+    "word": "craftsman",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "אומן",
+    "hebrew_definition": "שם עצם: אדם מיומן בעבודת יד",
+    "sample_sentence": "The craftsman made beautiful wooden furniture.",
+    "context": "work",
+    "emoji": [
+      "🔨",
+      "🎨"
+    ]
+  },
+  {
+    "id": 1450,
+    "word": "crave",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להשתוקק",
+    "hebrew_definition": "פועל: להשתוקק מאוד למשהו",
+    "sample_sentence": "She craves chocolate when stressed.",
+    "context": "general",
+    "emoji": [
+      "🍫",
+      "😋"
+    ]
+  },
+  {
+    "id": 1451,
+    "word": "creator",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "יוצר",
+    "hebrew_definition": "שם עצם: מי שיוצר משהו",
+    "sample_sentence": "She is the creator of the popular app.",
+    "context": "general",
+    "emoji": [
+      "🎨",
+      "💡"
+    ]
+  },
+  {
+    "id": 1452,
+    "word": "credibility",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "אמינות",
+    "hebrew_definition": "שם עצם: אמינות ואמון",
+    "sample_sentence": "The scandal damaged his credibility.",
+    "context": "academic",
+    "emoji": [
+      "✅",
+      "📰"
+    ]
+  },
+  {
+    "id": 1453,
+    "word": "critic",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מבקר",
+    "hebrew_definition": "שם עצם: מי שמבקר או שופט",
+    "sample_sentence": "The film critic wrote a negative review.",
+    "context": "general",
+    "emoji": [
+      "🎬",
+      "✍️"
+    ]
+  },
+  {
+    "id": 1454,
+    "word": "criticize",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לבקר",
+    "hebrew_definition": "פועל: להביע ביקורת שלילית",
+    "sample_sentence": "Don't criticize her without knowing the facts.",
+    "context": "general",
+    "emoji": [
+      "👎",
+      "💬"
+    ]
+  },
+  {
+    "id": 1455,
+    "word": "critique",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "ביקורת",
+    "hebrew_definition": "שם עצם: ניתוח ביקורתי",
+    "sample_sentence": "She wrote a detailed critique of the book.",
+    "context": "academic",
+    "emoji": [
+      "📝",
+      "🔍"
+    ]
+  },
+  {
+    "id": 1456,
+    "word": "croak",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לקרקר",
+    "hebrew_definition": "פועל: להשמיע קול של צפרדע",
+    "sample_sentence": "Frogs croak loudly at night.",
+    "context": "general",
+    "emoji": [
+      "🐸",
+      "🌙"
+    ]
+  },
+  {
+    "id": 1457,
+    "word": "crop",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "יבול",
+    "hebrew_definition": "שם עצם: תוצרת חקלאית",
+    "sample_sentence": "The farmers harvested a good crop of wheat.",
+    "context": "general",
+    "emoji": [
+      "🌾",
+      "🚜"
+    ]
+  },
+  {
+    "id": 1458,
+    "word": "crossroad",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "צומת",
+    "hebrew_definition": "שם עצם: צומת דרכים או נקודת החלטה",
+    "sample_sentence": "He stood at a crossroad in his career.",
+    "context": "travel",
+    "emoji": [
+      "🛣️",
+      "🚦"
+    ]
+  },
+  {
+    "id": 1459,
+    "word": "crude",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "גולמי",
+    "hebrew_definition": "שם תואר: גולמי או גס",
+    "sample_sentence": "The oil is refined from crude petroleum.",
+    "context": "general",
+    "emoji": [
+      "🛢️",
+      "🪨"
+    ]
+  },
+  {
+    "id": 1460,
+    "word": "cruel",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "אכזרי",
+    "hebrew_definition": "שם תואר: גורם סבל בכוונה",
+    "sample_sentence": "It is cruel to tease animals.",
+    "context": "general",
+    "emoji": [
+      "😈",
+      "💔"
+    ]
+  },
+  {
+    "id": 1461,
+    "word": "cucumber",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מלפפון",
+    "hebrew_definition": "שם עצם: ירק ירוק ארוך",
+    "sample_sentence": "Add cucumber to the salad.",
+    "context": "restaurant",
+    "emoji": [
+      "🥒",
+      "🥗"
+    ]
+  },
+  {
+    "id": 1462,
+    "word": "cuisine",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מטבח",
+    "hebrew_definition": "שם עצם: סגנון בישול של מקום",
+    "sample_sentence": "Italian cuisine is famous worldwide.",
+    "context": "restaurant",
+    "emoji": [
+      "🍝",
+      "🌍"
+    ]
+  },
+  {
+    "id": 1463,
+    "word": "culminate",
+    "part_of_speech": "verb",
+    "level": "C_advanced",
+    "hebrew_translation": "להגיע לשיא",
+    "hebrew_definition": "פועל: להגיע לשיא או לסיום",
+    "sample_sentence": "The festival will culminate in a fireworks display.",
+    "context": "academic",
+    "emoji": [
+      "🏔️",
+      "🎉"
+    ]
+  },
+  {
+    "id": 1464,
+    "word": "cultivate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לגדל",
+    "hebrew_definition": "פועל: לגדל צמחים או לפתח מיומנות",
+    "sample_sentence": "Farmers cultivate crops in the fields.",
+    "context": "general",
+    "emoji": [
+      "🌱",
+      "🚜"
+    ]
+  },
+  {
+    "id": 1465,
+    "word": "cure",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לרפא",
+    "hebrew_definition": "פועל: לרפא מחלה",
+    "sample_sentence": "Scientists hope to cure the disease.",
+    "context": "doctor",
+    "emoji": [
+      "💊",
+      "✅"
+    ]
+  },
+  {
+    "id": 1466,
+    "word": "curiosity",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "סקרנות",
+    "hebrew_definition": "שם עצם: רצון לדעת",
+    "sample_sentence": "Children have a natural curiosity about the world.",
+    "context": "general",
+    "emoji": [
+      "🐱",
+      "❓"
+    ]
+  },
+  {
+    "id": 1467,
+    "word": "curse",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קללה",
+    "hebrew_definition": "שם עצם: קללה או דבר רע",
+    "sample_sentence": "The ancient tomb carried a curse.",
+    "context": "general",
+    "emoji": [
+      "🧙",
+      "⚡"
+    ]
+  },
+  {
+    "id": 1468,
+    "word": "curtain",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "וילון",
+    "hebrew_definition": "שם עצם: בד המכסה חלון או במה",
+    "sample_sentence": "Please close the curtain.",
+    "context": "general",
+    "emoji": [
+      "🎭",
+      "🪟"
+    ]
+  },
+  {
+    "id": 1469,
+    "word": "curve",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "עקומה",
+    "hebrew_definition": "שם עצם: קו מעוקל",
+    "sample_sentence": "The road has a sharp curve ahead.",
+    "context": "general",
+    "emoji": [
+      "📈",
+      "〰️"
+    ]
+  },
+  {
+    "id": 1470,
+    "word": "czar",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "צאר",
+    "hebrew_definition": "שם עצם: קיסר רוסי",
+    "sample_sentence": "The czar ruled Russia for many years.",
+    "context": "academic",
+    "emoji": [
+      "👑",
+      "🏛️"
+    ]
+  },
+  {
+    "id": 1471,
+    "word": "dagger",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פגיון",
+    "hebrew_definition": "שם עצם: סכין קצרה וחדה",
+    "sample_sentence": "He carried a dagger for protection.",
+    "context": "general",
+    "emoji": [
+      "🗡️",
+      "🏛️"
+    ]
+  },
+  {
+    "id": 1472,
+    "word": "dairy",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מוצרי חלב",
+    "hebrew_definition": "שם עצם: מוצרים מחלב",
+    "sample_sentence": "She avoids dairy products.",
+    "context": "restaurant",
+    "emoji": [
+      "🥛",
+      "🧀"
+    ]
+  },
+  {
+    "id": 1473,
+    "word": "damp",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "לח",
+    "hebrew_definition": "שם תואר: לח מעט",
+    "sample_sentence": "The clothes are still damp.",
+    "context": "general",
+    "emoji": [
+      "💧",
+      "🧦"
+    ]
+  },
+  {
+    "id": 1474,
+    "word": "dampen",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להרטיב",
+    "hebrew_definition": "פועל: להרטיב מעט או להחליש",
+    "sample_sentence": "The rain will dampen the ground.",
+    "context": "general",
+    "emoji": [
+      "💧",
+      "🔥"
+    ]
+  },
+  {
+    "id": 1475,
+    "word": "dandy",
+    "part_of_speech": "noun",
+    "level": "C_advanced",
+    "hebrew_translation": "שחצן",
+    "hebrew_definition": "שם עצם: אדם שמקפיד על הופעה",
+    "sample_sentence": "He dressed like a dandy from the 19th century.",
+    "context": "general",
+    "emoji": [
+      "🎩",
+      "😏"
+    ]
+  },
+  {
+    "id": 1476,
+    "word": "dare",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "להעז",
+    "hebrew_definition": "פועל: להעז לעשות משהו מסוכן",
+    "sample_sentence": "I dare you to jump.",
+    "context": "general",
+    "emoji": [
+      "😤",
+      "🎲"
+    ]
+  },
+  {
+    "id": 1477,
+    "word": "darkness",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "חושך",
+    "hebrew_definition": "שם עצם: חוסר אור",
+    "sample_sentence": "The room was filled with darkness.",
+    "context": "general",
+    "emoji": [
+      "🌑",
+      "🔦"
+    ]
+  },
+  {
+    "id": 1478,
+    "word": "dart",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לזנק",
+    "hebrew_definition": "פועל: לנוע במהירות פתאומית",
+    "sample_sentence": "The rabbit darted across the road.",
+    "context": "general",
+    "emoji": [
+      "🎯",
+      "🏃"
+    ]
+  },
+  {
+    "id": 1479,
+    "word": "dawn",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "שחר",
+    "hebrew_definition": "שם עצם: תחילת היום",
+    "sample_sentence": "We woke up at dawn.",
+    "context": "general",
+    "emoji": [
+      "🌅",
+      "🐓"
+    ]
+  },
+  {
+    "id": 1480,
+    "word": "daydream",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לחלום בהקיץ",
+    "hebrew_definition": "פועל: לחלום בהקיץ",
+    "sample_sentence": "He tends to daydream during class.",
+    "context": "general",
+    "emoji": [
+      "💭",
+      "☁️"
+    ]
+  },
+  {
+    "id": 1481,
+    "word": "deaf",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "חירש",
+    "hebrew_definition": "שם תואר: לא יכול לשמוע",
+    "sample_sentence": "The dog is deaf in one ear.",
+    "context": "general",
+    "emoji": [
+      "🦻",
+      "🤟"
+    ]
   }
 ]
