@@ -57,10 +57,10 @@ test('a missed duel card stays learning in the shared deck state', () => {
 
 test('the duel page is standalone, strengthened like the family, and not wired into the app', () => {
   const page = fs.readFileSync(path.join(root, 'game-duel.html'), 'utf8');
-  for (const marker of ['src/duel.js', 'src/fill_line.js', 'src/deck.js', 'אב־טיפוס', 'markLearning', 'g-cover-img', 'i.ytimg.com/vi/', 'pulse-ok', 'shake', 'pass-go', 'g-segments', '#78B685',
+  for (const marker of ['src/duel.js', 'src/fill_line.js', 'src/deck.js', 'אב־טיפוס', 'markLearning', 'src/cover_art.js', 'pulse-ok', 'shake', 'pass-go', 'g-segments', '#78B685',
     // quality pass: keyboard focus visibility and management, atomic
     // announcements, bidi-isolated player names, measured caption colour
-    ':focus-visible', 'aria-atomic="true"', "b.lang = 'en'", 'decoding="async"', '#e8eef6', "createElement('bdi')", "$('pass-go').focus()", "$('g-next').focus()"]) {
+    ':focus-visible', 'aria-atomic="true"', "b.lang = 'en'", '#e8eef6', "createElement('bdi')", "$('pass-go').focus()", "$('g-next').focus()"]) {
     assert.ok(page.includes(marker), 'missing marker: ' + marker);
   }
   assert.ok(!page.includes("innerHTML = '<bdi>'"), 'player names must not be concatenated into innerHTML');
