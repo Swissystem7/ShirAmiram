@@ -1,0 +1,26 @@
+name: coverage
+
+# Amiram dictionary coverage gate — intentionally NOT a required check.
+# It fails while any word from the reference dictionary
+# (data/amiram-source-words.json, see docs/AMIRAM-SOURCE.md) is missing
+# from the app's pools, and its log prints the exact missing words.
+# The required `ci` workflow stays green and trustworthy; this one
+# keeps the gap visible in red until content rounds close it.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  coverage:
+    name: coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install
+      - run: node --test coverage/amiram_coverage.test.js
