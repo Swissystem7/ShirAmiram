@@ -36947,5 +36947,1105 @@
    "להוסיף",
    "לשמור"
   ]
+ },
+ "1682": {
+  "word": "recipient",
+  "synonyms": [
+   "receiver",
+   "addressee",
+   "beneficiary",
+   "one who gets"
+  ],
+  "en_def": "the person who receives a letter or a gift",
+  "taboo": [
+   "prize",
+   "thanked",
+   "judges",
+   "the"
+  ],
+  "taboo_he": [
+   "של",
+   "פרס",
+   "הודה",
+   "לשופטים"
+  ]
+ },
+ "1683": {
+  "word": "illness",
+  "synonyms": [
+   "sickness",
+   "disease",
+   "ailment",
+   "poor health"
+  ],
+  "en_def": "a state of an unhealthy body",
+  "taboo": [
+   "kept",
+   "home",
+   "week",
+   "for"
+  ],
+  "taboo_he": [
+   "שלו",
+   "החזיקה",
+   "אותו",
+   "בבית שבוע"
+  ]
+ },
+ "1684": {
+  "word": "triple",
+  "synonyms": [
+   "threefold",
+   "thrice",
+   "three times",
+   "treble"
+  ],
+  "en_def": "having three parts or three times as much",
+  "taboo": [
+   "room",
+   "window",
+   "has",
+   "a"
+  ],
+  "taboo_he": [
+   "חדר",
+   "יש",
+   "חלון",
+   "חלקים"
+  ]
+ },
+ "1685": {
+  "word": "unusual",
+  "synonyms": [
+   "rare",
+   "strange",
+   "uncommon",
+   "atypical"
+  ],
+  "en_def": "not regular, rare",
+  "taboo": [
+   "snow",
+   "may",
+   "here",
+   "in"
+  ],
+  "taboo_he": [
+   "שלג",
+   "במאי",
+   "כאן",
+   "נדיר"
+  ]
+ },
+ "1686": {
+  "word": "hero",
+  "synonyms": [
+   "champion",
+   "brave person",
+   "lead role",
+   "star"
+  ],
+  "en_def": "a brave person who saves others",
+  "taboo": [
+   "firefighter",
+   "real",
+   "is",
+   "a"
+  ],
+  "taboo_he": [
+   "כבאי",
+   "הוא",
+   "אמיתי",
+   "מציל"
+  ]
+ },
+ "1687": {
+  "word": "pace",
+  "synonyms": [
+   "speed",
+   "rate",
+   "step",
+   "tempo"
+  ],
+  "en_def": "the speed of walking or of an action",
+  "taboo": [
+   "walk",
+   "slow",
+   "at",
+   "a"
+  ],
+  "taboo_he": [
+   "לך",
+   "ב",
+   "איטי",
+   "הליכה"
+  ]
+ },
+ "1688": {
+  "word": "wage",
+  "synonyms": [
+   "pay",
+   "salary",
+   "earnings",
+   "income"
+  ],
+  "en_def": "money paid to a worker by the hour or the week",
+  "taboo": [
+   "job",
+   "fair",
+   "for",
+   "is"
+  ],
+  "taboo_he": [
+   "עבור",
+   "עבודה",
+   "זו",
+   "הוגן"
+  ]
+ },
+ "1689": {
+  "word": "observation",
+  "synonyms": [
+   "watching",
+   "remark",
+   "notice",
+   "study"
+  ],
+  "en_def": "careful watching, or a thing said about what was seen",
+  "taboo": [
+   "birds",
+   "took",
+   "two years",
+   "of"
+  ],
+  "taboo_he": [
+   "שלה",
+   "על",
+   "ציפורים",
+   "שנתיים"
+  ]
+ },
+ "1690": {
+  "word": "opposition",
+  "synonyms": [
+   "resistance",
+   "rivals",
+   "hostility",
+   "objection"
+  ],
+  "en_def": "a group or a force standing against",
+  "taboo": [
+   "plan",
+   "strong",
+   "city",
+   "in"
+  ],
+  "taboo_he": [
+   "תוכנית",
+   "פגשה",
+   "חזקה",
+   "בעיר"
+  ]
+ },
+ "1691": {
+  "word": "liver",
+  "synonyms": [
+   "organ",
+   "body part",
+   "gland",
+   "filter"
+  ],
+  "en_def": "a large organ that cleans the blood",
+  "taboo": [
+   "cleans",
+   "blood",
+   "the",
+   "an"
+  ],
+  "taboo_he": [
+   "מנקה",
+   "את",
+   "דם",
+   "איבר"
+  ]
+ },
+ "1692": {
+  "word": "petition",
+  "synonyms": [
+   "appeal",
+   "request",
+   "plea",
+   "signed letter"
+  ],
+  "en_def": "a signed letter asking for a change",
+  "taboo": [
+   "thousand people",
+   "signed",
+   "a",
+   "do"
+  ],
+  "taboo_he": [
+   "אלף",
+   "אנשים",
+   "חתמו",
+   "על"
+  ]
+ },
+ "1693": {
+  "word": "recall",
+  "synonyms": [
+   "remember",
+   "withdraw",
+   "call back",
+   "memory"
+  ],
+  "en_def": "to remember a thing from the past, or to call back",
+  "taboo": [
+   "face",
+   "name",
+   "not",
+   "his"
+  ],
+  "taboo_he": [
+   "זוכר",
+   "פנים",
+   "שלו",
+   "לא שם"
+  ]
+ },
+ "1694": {
+  "word": "intervention",
+  "synonyms": [
+   "involvement",
+   "mediation",
+   "stepping in",
+   "action"
+  ],
+  "en_def": "a third side entering to stop a problem",
+  "taboo": [
+   "teacher",
+   "stopped",
+   "fight",
+   "the"
+  ],
+  "taboo_he": [
+   "של",
+   "מורה",
+   "עצרה",
+   "ריב"
+  ]
+ },
+ "1695": {
+  "word": "involve",
+  "synonyms": [
+   "include",
+   "entail",
+   "engage",
+   "require"
+  ],
+  "en_def": "to bring a person into a matter, or to contain",
+  "taboo": [
+   "job",
+   "travel abroad",
+   "will",
+   "the"
+  ],
+  "taboo_he": [
+   "עבודה",
+   "תכלול",
+   "נסיעות",
+   "לחוץ לארץ"
+  ]
+ },
+ "1696": {
+  "word": "moderate",
+  "synonyms": [
+   "average",
+   "mild",
+   "reasonable",
+   "temperate"
+  ],
+  "en_def": "not extreme, in the middle",
+  "taboo": [
+   "weather",
+   "all week",
+   "was",
+   "the"
+  ],
+  "taboo_he": [
+   "מזג אוויר",
+   "היה",
+   "כל",
+   "שבוע"
+  ]
+ },
+ "1697": {
+  "word": "opposite",
+  "synonyms": [
+   "contrary",
+   "facing",
+   "reverse",
+   "other side"
+  ],
+  "en_def": "on the other side, or fully reversed",
+  "taboo": [
+   "live",
+   "side",
+   "street",
+   "of"
+  ],
+  "taboo_he": [
+   "גרים",
+   "בצד",
+   "שני",
+   "של רחוב"
+  ]
+ },
+ "1698": {
+  "word": "rapidly",
+  "synonyms": [
+   "quickly",
+   "fast",
+   "swiftly",
+   "speedily"
+  ],
+  "en_def": "very fast",
+  "taboo": [
+   "city",
+   "grew",
+   "ten years",
+   "in"
+  ],
+  "taboo_he": [
+   "עיר",
+   "גדלה",
+   "בעשר",
+   "שנים"
+  ]
+ },
+ "1699": {
+  "word": "vast",
+  "synonyms": [
+   "huge",
+   "immense",
+   "enormous",
+   "wide"
+  ],
+  "en_def": "very large in area or amount",
+  "taboo": [
+   "desert",
+   "lies",
+   "south",
+   "to"
+  ],
+  "taboo_he": [
+   "מדבר",
+   "נמצא",
+   "ל",
+   "דרום"
+  ]
+ },
+ "1700": {
+  "word": "outline",
+  "synonyms": [
+   "sketch",
+   "summary",
+   "silhouette",
+   "draft"
+  ],
+  "en_def": "a drawing of the outer lines, or a summary",
+  "taboo": [
+   "draw",
+   "map",
+   "first",
+   "the"
+  ],
+  "taboo_he": [
+   "צייר",
+   "את",
+   "של מפה",
+   "קודם"
+  ]
+ },
+ "1701": {
+  "word": "odd",
+  "synonyms": [
+   "strange",
+   "uneven",
+   "occasional",
+   "extra"
+  ],
+  "en_def": "not regular, or a number not divided by two",
+  "taboo": [
+   "seven",
+   "number",
+   "is",
+   "an"
+  ],
+  "taboo_he": [
+   "שבע",
+   "הוא",
+   "מספר",
+   "שלא"
+  ]
+ },
+ "1702": {
+  "word": "wrap",
+  "synonyms": [
+   "cover",
+   "pack",
+   "fold",
+   "enclose"
+  ],
+  "en_def": "to cover a gift with paper",
+  "taboo": [
+   "gift",
+   "red paper",
+   "in",
+   "the"
+  ],
+  "taboo_he": [
+   "את",
+   "מתנה",
+   "בנייר",
+   "אדום"
+  ]
+ },
+ "1703": {
+  "word": "mood",
+  "synonyms": [
+   "feeling",
+   "spirit",
+   "temper",
+   "atmosphere"
+  ],
+  "en_def": "the feeling of a person at a certain time",
+  "taboo": [
+   "music",
+   "good",
+   "in",
+   "a"
+  ],
+  "taboo_he": [
+   "מוזיקה",
+   "שמה",
+   "אותי",
+   "טוב"
+  ]
+ },
+ "1704": {
+  "word": "favor",
+  "synonyms": [
+   "kindness",
+   "support",
+   "preference",
+   "help"
+  ],
+  "en_def": "a good act done for someone",
+  "taboo": [
+   "do",
+   "close the door",
+   "and",
+   "me"
+  ],
+  "taboo_he": [
+   "עשה לי",
+   "וסגור",
+   "דלת",
+   "מעשה"
+  ]
+ },
+ "1705": {
+  "word": "occasion",
+  "synonyms": [
+   "event",
+   "moment",
+   "celebration",
+   "opportunity"
+  ],
+  "en_def": "a special time or a celebration",
+  "taboo": [
+   "wedding",
+   "happy",
+   "was",
+   "a"
+  ],
+  "taboo_he": [
+   "חתונה",
+   "הייתה",
+   "שמח",
+   "חגיגה"
+  ]
+ },
+ "1706": {
+  "word": "victim",
+  "synonyms": [
+   "sufferer",
+   "target",
+   "casualty",
+   "prey"
+  ],
+  "en_def": "a person hurt by a crime or an accident",
+  "taboo": [
+   "theft",
+   "called",
+   "police",
+   "the"
+  ],
+  "taboo_he": [
+   "של",
+   "גניבה",
+   "התקשר",
+   "למשטרה"
+  ]
+ },
+ "1707": {
+  "word": "orchestra",
+  "synonyms": [
+   "band",
+   "ensemble",
+   "philharmonic",
+   "musicians"
+  ],
+  "en_def": "a large group of musicians",
+  "taboo": [
+   "played",
+   "symphony",
+   "last night",
+   "a"
+  ],
+  "taboo_he": [
+   "ניגנה",
+   "סימפוניה",
+   "אתמול",
+   "בלילה"
+  ]
+ },
+ "1708": {
+  "word": "moreover",
+  "synonyms": [
+   "besides",
+   "furthermore",
+   "in addition",
+   "also"
+  ],
+  "en_def": "and in addition to that",
+  "taboo": [
+   "hotel",
+   "cheap",
+   "near the sea",
+   "is"
+  ],
+  "taboo_he": [
+   "מלון",
+   "זול",
+   "קרוב",
+   "לים"
+  ]
+ },
+ "1709": {
+  "word": "trace",
+  "synonyms": [
+   "sign",
+   "hint",
+   "mark",
+   "follow"
+  ],
+  "en_def": "a small sign that something was here",
+  "taboo": [
+   "no",
+   "animal",
+   "found",
+   "of"
+  ],
+  "taboo_he": [
+   "לא",
+   "נמצא",
+   "של",
+   "חיה"
+  ]
+ },
+ "1710": {
+  "word": "inform",
+  "synonyms": [
+   "tell",
+   "notify",
+   "advise",
+   "report"
+  ],
+  "en_def": "to tell someone a fact",
+  "taboo": [
+   "office",
+   "trip",
+   "about",
+   "the"
+  ],
+  "taboo_he": [
+   "את",
+   "משרד",
+   "על",
+   "נסיעה שלך"
+  ]
+ },
+ "1711": {
+  "word": "zoo",
+  "synonyms": [
+   "animal park",
+   "menagerie",
+   "wildlife park",
+   "garden"
+  ],
+  "en_def": "a place that keeps animals for viewing",
+  "taboo": [
+   "children",
+   "love",
+   "city",
+   "in"
+  ],
+  "taboo_he": [
+   "ילדים",
+   "אוהבים",
+   "את",
+   "בעיר"
+  ]
+ },
+ "1712": {
+  "word": "rough",
+  "synonyms": [
+   "uneven",
+   "harsh",
+   "approximate",
+   "tough"
+  ],
+  "en_def": "not smooth, or hard and unpleasant",
+  "taboo": [
+   "road",
+   "full of holes",
+   "was",
+   "the"
+  ],
+  "taboo_he": [
+   "דרך",
+   "הייתה",
+   "מלאה",
+   "חורים"
+  ]
+ },
+ "1713": {
+  "word": "suddenly",
+  "synonyms": [
+   "abruptly",
+   "at once",
+   "unexpectedly",
+   "all at once"
+  ],
+  "en_def": "without warning, in one moment",
+  "taboo": [
+   "lights",
+   "went out",
+   "the",
+   "do"
+  ],
+  "taboo_he": [
+   "ה",
+   "אורות",
+   "כבו",
+   "בבת אחת"
+  ]
+ },
+ "1714": {
+  "word": "oxygen",
+  "synonyms": [
+   "gas",
+   "air element",
+   "breathing gas",
+   "O2"
+  ],
+  "en_def": "a gas in the air needed for breathing",
+  "taboo": [
+   "plants",
+   "give",
+   "us",
+   "do"
+  ],
+  "taboo_he": [
+   "צמחים",
+   "נותנים",
+   "לנו",
+   "גז"
+  ]
+ },
+ "1715": {
+  "word": "merely",
+  "synonyms": [
+   "only",
+   "just",
+   "simply",
+   "solely"
+  ],
+  "en_def": "not more than",
+  "taboo": [
+   "child",
+   "is",
+   "a",
+   "so"
+  ],
+  "taboo_he": [
+   "הוא",
+   "ילד",
+   "לא יותר",
+   "כך"
+  ]
+ },
+ "1716": {
+  "word": "furthermore",
+  "synonyms": [
+   "moreover",
+   "besides",
+   "in addition",
+   "also"
+  ],
+  "en_def": "and also, in addition",
+  "taboo": [
+   "car",
+   "fast",
+   "cheap",
+   "is"
+  ],
+  "taboo_he": [
+   "מכונית",
+   "מהירה",
+   "זולה",
+   "גם"
+  ]
+ },
+ "1717": {
+  "word": "stroke",
+  "synonyms": [
+   "hit",
+   "brain attack",
+   "brush mark",
+   "caress"
+  ],
+  "en_def": "a blockage in a brain blood vessel, or a light hit",
+  "taboo": [
+   "can damage",
+   "speech",
+   "a",
+   "so"
+  ],
+  "taboo_he": [
+   "יכול",
+   "לפגוע",
+   "בדיבור",
+   "מוח"
+  ]
+ },
+ "1718": {
+  "word": "personality",
+  "synonyms": [
+   "character",
+   "nature",
+   "temperament",
+   "celebrity"
+  ],
+  "en_def": "the character of a person",
+  "taboo": [
+   "warm",
+   "has",
+   "a",
+   "she"
+  ],
+  "taboo_he": [
+   "יש לה",
+   "חמה",
+   "אופי",
+   "אדם"
+  ]
+ },
+ "1719": {
+  "word": "rainbow",
+  "synonyms": [
+   "arc",
+   "color bow",
+   "spectrum",
+   "sky arc"
+  ],
+  "en_def": "a bow of colors in the sky after rain",
+  "taboo": [
+   "appeared",
+   "after the rain",
+   "a",
+   "so"
+  ],
+  "taboo_he": [
+   "הופיעה",
+   "אחרי",
+   "גשם",
+   "שמיים"
+  ]
+ },
+ "1720": {
+  "word": "valve",
+  "synonyms": [
+   "gate",
+   "tap",
+   "control",
+   "flap"
+  ],
+  "en_def": "a part controlling the flow of liquid or gas",
+  "taboo": [
+   "close",
+   "stop the water",
+   "to",
+   "the"
+  ],
+  "taboo_he": [
+   "סגור",
+   "את",
+   "לעצור",
+   "מים"
+  ]
+ },
+ "1721": {
+  "word": "incredible",
+  "synonyms": [
+   "unbelievable",
+   "amazing",
+   "fantastic",
+   "extraordinary"
+  ],
+  "en_def": "hard to believe, wonderful",
+  "taboo": [
+   "view",
+   "top",
+   "from",
+   "is"
+  ],
+  "taboo_he": [
+   "נוף",
+   "מ",
+   "פסגה",
+   "הוא"
+  ]
+ },
+ "1722": {
+  "word": "outer",
+  "synonyms": [
+   "external",
+   "outside",
+   "surface",
+   "exterior"
+  ],
+  "en_def": "located outside or on the surface",
+  "taboo": [
+   "wall",
+   "made of stone",
+   "is",
+   "the"
+  ],
+  "taboo_he": [
+   "ה",
+   "קיר",
+   "עשוי",
+   "אבן"
+  ]
+ },
+ "1723": {
+  "word": "hazardous",
+  "synonyms": [
+   "dangerous",
+   "risky",
+   "unsafe",
+   "perilous"
+  ],
+  "en_def": "with danger to health or life",
+  "taboo": [
+   "chemicals",
+   "health",
+   "to",
+   "are"
+  ],
+  "taboo_he": [
+   "כימיקלים",
+   "הם",
+   "לבריאות",
+   "סכנה"
+  ]
+ },
+ "1724": {
+  "word": "restore",
+  "synonyms": [
+   "repair",
+   "bring back",
+   "renew",
+   "rebuild"
+  ],
+  "en_def": "to return a thing to its former state",
+  "taboo": [
+   "old building",
+   "will",
+   "the",
+   "do"
+  ],
+  "taboo_he": [
+   "ישחזרו",
+   "את",
+   "בניין",
+   "ישן"
+  ]
+ },
+ "1725": {
+  "word": "stack",
+  "synonyms": [
+   "pile",
+   "heap",
+   "load",
+   "arrange"
+  ],
+  "en_def": "things placed one on another",
+  "taboo": [
+   "books",
+   "stood",
+   "desk",
+   "on"
+  ],
+  "taboo_he": [
+   "של",
+   "ספרים",
+   "עמדה",
+   "על שולחן"
+  ]
+ },
+ "1726": {
+  "word": "reputation",
+  "synonyms": [
+   "name",
+   "standing",
+   "fame",
+   "image"
+  ],
+  "en_def": "what people think about a person or a company",
+  "taboo": [
+   "hotel",
+   "good",
+   "has",
+   "a"
+  ],
+  "taboo_he": [
+   "למלון",
+   "יש",
+   "טוב",
+   "אנשים"
+  ]
+ },
+ "1727": {
+  "word": "extract",
+  "synonyms": [
+   "remove",
+   "essence",
+   "pull out",
+   "quote"
+  ],
+  "en_def": "to take a thing out of another thing",
+  "taboo": [
+   "workers",
+   "oil",
+   "ground",
+   "from"
+  ],
+  "taboo_he": [
+   "עובדים",
+   "נפט",
+   "מ",
+   "אדמה"
+  ]
+ },
+ "1728": {
+  "word": "initially",
+  "synonyms": [
+   "at first",
+   "originally",
+   "to begin",
+   "at the start"
+  ],
+  "en_def": "at the beginning, not later",
+  "taboo": [
+   "plan",
+   "seemed hard",
+   "the",
+   "so"
+  ],
+  "taboo_he": [
+   "ה",
+   "תוכנית",
+   "נראתה",
+   "קשה"
+  ]
+ },
+ "1729": {
+  "word": "stadium",
+  "synonyms": [
+   "arena",
+   "sports ground",
+   "bowl",
+   "field"
+  ],
+  "en_def": "a large sports ground with seats",
+  "taboo": [
+   "holds",
+   "forty thousand fans",
+   "a",
+   "so"
+  ],
+  "taboo_he": [
+   "מכיל",
+   "ארבעים אלף",
+   "אוהדים",
+   "מגרש"
+  ]
+ },
+ "1730": {
+  "word": "stem",
+  "synonyms": [
+   "stalk",
+   "originate",
+   "trunk",
+   "base"
+  ],
+  "en_def": "the green part holding the flower",
+  "taboo": [
+   "rose",
+   "has thorns",
+   "of",
+   "the"
+  ],
+  "taboo_he": [
+   "של",
+   "ורד",
+   "יש",
+   "קוצים"
+  ]
+ },
+ "1731": {
+  "word": "translate",
+  "synonyms": [
+   "render",
+   "convert",
+   "interpret",
+   "reword"
+  ],
+  "en_def": "to move words from one language to another",
+  "taboo": [
+   "letter",
+   "into Hebrew",
+   "this",
+   "do"
+  ],
+  "taboo_he": [
+   "מכתב זה",
+   "ל",
+   "עברית",
+   "שפה"
+  ]
  }
 }
