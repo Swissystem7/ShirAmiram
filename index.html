@@ -214,12 +214,14 @@
           <fieldset id="vocab-filters" class="ui-group flex flex-wrap gap-2" aria-label="סינון לפי סוג מילה"></fieldset>
         </div>
       </div>
+      <nav class="vocab-pages hidden" aria-label="עמודי אוצר מילים"></nav>
       <table class="w-full text-sm border-collapse">
         <thead class="bg-stage-800">
           <tr><th class="p-2">מילה</th><th class="p-2">תרגום</th><th class="p-2">קטגוריה</th><th class="p-2">קושי</th></tr>
         </thead>
         <tbody id="vocab-table"></tbody>
       </table>
+      <nav class="vocab-pages hidden" aria-label="עמודי אוצר מילים"></nav>
       <p id="vocab-empty" class="mt-2 text-sm opacity-75 hidden">לא נמצאו מילים.</p>
     </section>
 
@@ -927,12 +929,28 @@
       }
       line.textContent = text;
     }
-    function renderVocab() {
-      fillVocabHero();
+    const vocabPageSize = 30;
+    const vocabPagers = document.querySelectorAll('.vocab-pages');
+    let vocabPage = 0;
+    vocabPagers.forEach((pager) => {
+      const buttonClass = 'px-3 py-1 rounded bg-stage-800 border border-slate-700 text-xs font-bold';
+      pager.innerHTML = '<div class="flex items-center justify-between gap-2 my-2">'
+        + '<button type="button" class="' + buttonClass + '" style="min-height:44px">הקודם</button>'
+        + '<span class="text-sm" aria-live="polite"></span>'
+        + '<button type="button" class="' + buttonClass + '" style="min-height:44px">הבא</button></div>';
+      pager.querySelectorAll('button').forEach((button, i) => {
+        button.onclick = () => {
+          renderVocab(vocabPage + (i === 0 ? -1 : 1));
+          vocabPagers[0].scrollIntoView({ block: 'center' });
+        };
+      });
+    });
+
+    function renderVocab(page = 0) {
       const pool = (Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) ? AMIRAM_VOCAB : A.VOCAB;
       const q = ($('vocab-search') ? $('vocab-search').value : '').trim().toLowerCase();
 
-      let rows = pool.filter(v => {
+      const rows = pool.filter(v => {
         // Level filter
         if (currentLevel !== 'all') {
           const itemLvl = v.level || (v.difficulty ? (v.difficulty.toLowerCase() === 'medium' ? 'B_intermediate' : (v.difficulty.toLowerCase() === 'hard' ? 'C_advanced' : 'A_foundational')) : '');
@@ -973,7 +991,18 @@
         'conjunction': 'מילת קישור'
       };
 
-      $('vocab-table').innerHTML = rows.map((v) => {
+      const pages = Math.ceil(rows.length / vocabPageSize);
+      vocabPage = Math.max(0, Math.min(page, pages - 1));
+      vocabPagers.forEach((pager) => {
+        pager.classList.toggle('hidden', pages <= 1);
+        const [prev, next] = pager.querySelectorAll('button');
+        prev.disabled = vocabPage === 0;
+        next.disabled = vocabPage >= pages - 1;
+        pager.querySelector('span').textContent = 'עמוד ' + (vocabPage + 1) + ' מתוך ' + pages;
+      });
+
+      const start = vocabPage * vocabPageSize;
+      $('vocab-table').innerHTML = rows.slice(start, start + vocabPageSize).map((v) => {
         const wordText = esc(v.word);
         const trText = esc(v.hebrew_translation || v.translation || '');
         const defText = v.hebrew_definition ? '<div class="text-xs text-slate-400 mt-0.5">' + esc(v.hebrew_definition) + '</div>' : '';
@@ -1018,7 +1047,7 @@
     fillVocabHero();
     var practiceHeroLine = $('practice-hero-line');
     if (practiceHeroLine) practiceHeroLine.textContent = document.querySelectorAll('#practice .hub-card').length + ' דרכי תרגול — בחרו לפי הזמן שיש לכם';
-    $('vocab-search').addEventListener('input', renderVocab);
+    $('vocab-search').addEventListener('input', () => renderVocab());
     if (!$('vocab').classList.contains('hidden')) { vocabBuilt = true; renderVocab(); }
 
     // A highlighted word in the song shows its translation and example
@@ -1109,7 +1138,8 @@
         .then(data => {
           if (Array.isArray(data)) {
             AMIRAM_VOCAB = data;
-            if (vocabBuilt) renderVocab();
+            fillVocabHero();
+            if (vocabBuilt) renderVocab(vocabPage);
           }
         })
         .catch(() => {});
