@@ -932,7 +932,10 @@
 		const lines = [];
 		let ending = "";
 		phrases.forEach((phrase, i) => {
-			const pool = rhyme[phrase ? phrase.kind : "plain"];
+			const kind = phrase ? phrase.kind : "plain";
+			// "the [X]" and "something [X]" also fit the lines for good things. Most
+			// of the vocabulary gets these, so two lines per rhyme are too few.
+			const pool = kind === "any" ? [...rhyme.any, ...rhyme.good] : rhyme[kind];
 			let line = "";
 			for (let k = 0; k < pool.length; k++) {
 				line = pool[(turn + i + k) % pool.length];
