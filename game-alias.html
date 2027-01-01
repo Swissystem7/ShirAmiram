@@ -199,12 +199,16 @@
 
 <script src="src/deck.js"></script>
 <script src="src/cover_art.js"></script>
+<script src="src/amiram_vocab_data.js"></script>
+<script src="src/alias_clues_data.js"></script>
+<script src="src/word_pool.js"></script>
 <script src="src/alias.js"></script>
 <script>
 (function () {
   'use strict';
   var D = window.ShirAmiramDeck, A = window.ShirAmiramAlias;
   var CA = window.ShirAmiramCover;
+  var WP = window.ShirAmiramWordPool;
   var $ = function (id) { return document.getElementById(id); };
   var ROUNDS = 10;
 
@@ -216,7 +220,7 @@
   var dKnown = 0, dMissed = 0;
 
   function coverOf(r) {
-    return CA.backgroundFor(r.songId);
+    return CA.backgroundFor(r.songId != null ? r.songId : r.word);
   }
   function saveDeck() { D.saveState(localStorage, state); }
 
@@ -224,7 +228,10 @@
     (content.songs || []).forEach(function (s) {
       songsById[s.id] = { id: s.id, title: s.title, artist: s.artist, youtubeId: s.youtube_id || '' };
     });
-    rows = aliasRows || [];
+    rows = WP.mergeEntries(
+      WP.songEntries(content, aliasRows || []),
+      WP.bankEntries(window.AMIRAM_VOCAB_DATA || [], window.ALIAS_CLUES_DATA || {})
+    );
     peers = A.glossPeers(rows);
     families = new Map();
     rows.forEach(function (r) {
@@ -232,8 +239,10 @@
       var key = A.normalize(n.word);
       if (!families.has(key)) families.set(key, A.familyFor(n.word, n.forms, peers));
     });
-    $('pool-note').textContent = 'במאגר ' + A.uniqueWordCount(rows) + ' מילים מתוך ' +
-      Object.keys(songsById).length + ' שירים.';
+    var songRows = rows.filter(function (r) { return r.songId != null; });
+    $('pool-note').textContent = 'במאגר ' + A.uniqueWordCount(rows) + ' מילים · ' +
+      (A.uniqueWordCount(rows) - A.uniqueWordCount(songRows)) + ' ממילון אמיר״ם · ' +
+      A.uniqueWordCount(songRows) + ' מתוך ' + Object.keys(songsById).length + ' שירים.';
     refreshStart();
     if (!rows.length) {
       var n = $('data-note');
@@ -260,7 +269,7 @@
     stage = s; score = 0; streak = 0; best = 0; idx = 0; finished = false; dKnown = 0; dMissed = 0;
     if (s > 0) readPlayers();
     state = D.loadState(localStorage);
-    rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, s === 1 ? 'easy' : 'any');
+    rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, s === 0 ? 'deck' : s === 1 ? 'easy' : 'any');
     if (!rounds.length) { alert('אין מילים זמינות כרגע.'); return; }
     lastAction = null;
     $('scr-start').classList.add('hidden');
@@ -291,7 +300,7 @@
   function renderCard(r) {
     $('g-cover').style.background = coverOf(r);
     $('g-song').textContent = r.title;
-    $('g-from').textContent = 'מהשיר · ' + r.artist;
+    $('g-from').textContent = r.songId != null ? 'מהשיר · ' + r.artist : '';
   }
   function renderSegs() {
     var box = $('g-segs');
@@ -456,7 +465,7 @@
     if (finished) return;
     finished = true; stopListening();
     var r = rounds[idx];
-    A.stageMiss(D, state, r.songId, Date.now()); saveDeck();
+    if (r.songId != null) { A.stageMiss(D, state, r.songId, Date.now()); saveDeck(); }
     streak = 0; r.result = 'miss';
     var fb = $('feedback');
     fb.innerHTML = '';

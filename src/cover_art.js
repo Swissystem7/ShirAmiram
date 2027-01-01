@@ -11,6 +11,11 @@
 	"use strict";
 
 	function hueFor(id) {
+		if (typeof id === "string") {
+			var h = 5381;
+			for (var i = 0; i < id.length; i++) h = ((h << 5) + h + id.charCodeAt(i)) >>> 0;
+			return h % 360;
+		}
 		return ((Number(id) || 0) * 47) % 360;
 	}
 

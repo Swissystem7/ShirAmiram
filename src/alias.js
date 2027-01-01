@@ -128,6 +128,45 @@
       }
       if (!progressed) break;
     }
+    if (level !== 'deck') {
+      // A game is a mix, not songs first and bank never: the deck queue
+      // leads the first half, bank words fill the second half, and any
+      // song rounds beyond the half backfill if the bank runs short.
+      const half = Math.ceil(count / 2);
+      const backfill = rounds.splice(half);
+      const songless = [];
+      for (const r of rows || []) {
+        const row = normalizeRow(r);
+        if (row.songId != null) continue;
+        if (level === 'easy' && !row.pictograms.length) continue;
+        songless.push(row);
+      }
+      const shuffledSongless = songless.slice();
+      const randFn = typeof rng === 'function' ? rng : Math.random;
+      for (let i = shuffledSongless.length - 1; i > 0; i--) {
+        const j = Math.floor(randFn() * (i + 1));
+        const tmp = shuffledSongless[i]; shuffledSongless[i] = shuffledSongless[j]; shuffledSongless[j] = tmp;
+      }
+      for (const row of shuffledSongless) {
+        if (rounds.length >= count) break;
+        rounds.push({
+          songId: null,
+          word: row.word,
+          he: row.he,
+          example: row.example || '',
+          title: 'מילון אמיר״ם',
+          artist: '',
+          youtubeId: '',
+          pictograms: row.pictograms,
+          parts: row.parts,
+          forms: row.forms,
+        });
+      }
+      for (const r of backfill) {
+        if (rounds.length >= count) break;
+        rounds.push(r);
+      }
+    }
     return rounds;
   }
 
@@ -306,7 +345,7 @@
   //  - words are marked learning -> stage 1 (the gentle picture round)
   //  - everything is known -> stage 2 (the real challenge)
   function recommendStage(rows, state) {
-    const p = poolProgress(rows, state);
+    const p = poolProgress((rows || []).filter((r) => r.songId != null), state);
     if (p.total === 0) return { stage: 0, reason: 'empty' };
     if (p.fresh > 0) return { stage: 0, reason: 'fresh', count: p.fresh };
     if (p.learning > 0) return { stage: 1, reason: 'learning', count: p.learning };

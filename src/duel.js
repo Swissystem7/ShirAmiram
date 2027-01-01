@@ -109,5 +109,67 @@
     return out;
   }
 
-  return { pickCards, spreadQueue };
+  // Cards from normalized entries (songs and/or bank words — see
+  // src/word_pool.js). Song entries keep the deck's queue order
+  // (learning songs first); bank entries have no deck, so they follow
+  // as fresh cards. Same card shape and rules as pickCards.
+  function pickEntryCards(entries, songs, state, count, now, rng) {
+    const rand = typeof rng === 'function' ? rng : Math.random;
+    const queue = D.buildQueue(songs || [], state || {}, now || Date.now());
+    const rank = new Map(queue.map((id, i) => [id, i]));
+    const groupOf = (e) => (e.songId != null ? 's' + e.songId : 'w' + String(e.word || '').toLowerCase());
+    const allWords = Array.from(new Set((entries || []).map((e) => e.word)));
+    const songEntries = (entries || []).filter((e) => e.songId != null);
+    const bankEntries = shuffled((entries || []).filter((e) => e.songId == null), rand);
+    const ordered = [];
+    const bySong = new Map();
+    songEntries.forEach((e) => { if (!bySong.has(e.songId)) bySong.set(e.songId, []); bySong.get(e.songId).push(e); });
+    bySong.forEach((list) => { shuffled(list, rand).forEach((e) => ordered.push(e)); });
+    ordered.sort((x, y) => (rank.has(x.songId) ? rank.get(x.songId) : 1e9) - (rank.has(y.songId) ? rank.get(y.songId) : 1e9));
+    // Learning-song cards lead (they are the head of `ordered`); the
+    // fresh tail interleaves bank cards with song cards (1 : up to 3),
+    // so a ten-card duel actually plays the bank too.
+    const lead = ordered.filter((e) => state && state[e.songId] && state[e.songId].s === 'learning');
+    const restSongs = ordered.filter((e) => !(state && state[e.songId] && state[e.songId].s === 'learning'));
+    const fresh = [];
+    let bi = 0;
+    for (const e of restSongs) {
+      fresh.push(e);
+      for (let k = 0; k < 3 && bi < bankEntries.length; k++) fresh.push(bankEntries[bi++]);
+    }
+    while (bi < bankEntries.length) fresh.push(bankEntries[bi++]);
+    const deal = lead.concat(fresh);
+    const cards = [];
+    let fromLearning = 0;
+    for (const e of deal) {
+      if (cards.length >= (count || 10)) break;
+      const line = e.bankId != null ? F.blankOutForm(e.example, e.word) : F.blankOut(e.example, e.word);
+      if (!line) continue;
+      const g = groupOf(e);
+      const ownWords = new Set((entries || []).filter((x) => groupOf(x) === g).map((x) => String(x.word).toLowerCase()));
+      const others = shuffled(allWords.filter((w) => !ownWords.has(w.toLowerCase())), rand);
+      if (others.length < 2) continue;
+      const options = shuffled([e.word, others[0], others[1]], rand);
+      const source = e.songId != null && state && state[e.songId] && state[e.songId].s === 'learning' ? 'learning' : 'fresh';
+      if (source === 'learning') fromLearning++;
+      cards.push({
+        songId: e.songId != null ? e.songId : null,
+        bankId: e.bankId != null ? e.bankId : null,
+        title: e.title,
+        artist: e.artist,
+        youtubeId: e.youtubeId || null,
+        word: e.word,
+        he: e.he || '',
+        explanation: e.explanation || '',
+        example: e.example || '',
+        line,
+        options,
+        answerIndex: options.indexOf(e.word),
+        source
+      });
+    }
+    return { cards: F.spreadByArtist ? F.spreadByArtist(cards) : cards, fromLearning };
+  }
+
+  return { pickCards, pickEntryCards, spreadQueue };
 });
