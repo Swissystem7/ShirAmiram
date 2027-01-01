@@ -7,7 +7,7 @@ const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
 const HTML = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
-const start = HTML.indexOf('    function setEmbedTab(');
+const start = HTML.indexOf('    function safeUrl(');
 const BLOCK = HTML.slice(start, HTML.indexOf('\n    })();', start) + '\n    })();'.length);
 
 function element() {
@@ -28,7 +28,7 @@ function paste(link) {
   const ids = {};
   const $ = (id) => (ids[id] = ids[id] || element());
   const window = { ShirAmiramMediaLinks: require(path.join(ROOT, 'src/media_links.js')) };
-  new Function('window', 'document', 'navigator', '$', BLOCK)(window, { createElement: element }, { onLine: true }, $);
+  new Function('window', 'document', 'navigator', '$', 'location', BLOCK)(window, { createElement: element }, { onLine: true }, $);
   $('media-link-input').value = link;
   $('media-link-form').on.submit({ preventDefault() {} });
   return $;

@@ -11,11 +11,20 @@ const T = require('../src/turntable.js');
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 
+const stripTags = (s) => {
+  let prev;
+  do {
+    prev = s;
+    s = s.replace(/<[^>]*>/g, '');
+  } while (s !== prev);
+  return s;
+};
+
 /** The lyric lines of index.html the way src/turntable.js reads them from the page. */
 function lyricsFromPage() {
   return [...html.matchAll(/<p class="lyric-line[^"]*"[^>]*>([\s\S]*?)<\/p>/g)].map((m) => m[1]
     .split(/(<button[^>]*class="vocab-badge"[^>]*>[^<]*<\/button>|<br>)/)
-    .map((part) => ({ t: part.replace(/<[^>]*>/g, ''), w: /vocab-badge/.test(part) })));
+    .map((part) => ({ t: stripTags(part), w: /vocab-badge/.test(part) })));
 }
 
 test('the record holds every word of the song once, in order, and no lyric is lost', () => {
