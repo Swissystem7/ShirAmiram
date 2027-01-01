@@ -114,6 +114,9 @@ test('games are wired to the unified pool — scripts, bank data and entry build
     assert.ok(!html.includes('buildRounds(content.songs'), page + ' no longer builds rounds from songs alone');
   }
   const alias = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
-  assert.ok(alias.includes('ממילון אמיר״ם'), 'the pool caption names the dictionary share');
+  assert.ok(alias.includes('מהן ממילון אמיר״ם'), 'the pool caption names the dictionary share');
+  assert.ok(alias.includes('מילים חדשות במאגר'), 'the smart-start button counts pool-fresh words');
+  assert.ok(!alias.includes('rec.count'), 'no caption reads the deck-only recommendation count');
+  assert.ok(!alias.includes('למיין בחפיסה'), 'the old deck wording is gone');
   assert.ok(!/במאגר 113|113 מילים/.test(alias), 'no caption stays frozen at 113');
 });
