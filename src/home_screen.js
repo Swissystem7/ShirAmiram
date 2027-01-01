@@ -178,7 +178,7 @@
 
 	function totalWords() {
 		var v = root.AMIRAM_VOCAB_DATA;
-		return Array.isArray(v) && v.length ? v.length : 300;
+		return Array.isArray(v) && v.length ? v.length : 0;
 	}
 
 	function songWords() {
@@ -301,7 +301,7 @@
 				.join(""),
 		);
 		$("home-learned").textContent = String(counts.learned);
-		$("home-goal").textContent = "מתוך " + total + " מילות אמיר״ם";
+		$("home-goal").textContent = total > 0 ? "מתוך " + total + " מילות אמיר״ם" : "מתוך מילות אמיר״ם";
 		$("home-ring").style.setProperty(
 			"--pct",
 			Math.round((counts.learned / total) * 100) + "%",

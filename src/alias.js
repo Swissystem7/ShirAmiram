@@ -219,17 +219,36 @@
 
   // ---------- start screen: progress + recommendation ----------
 
-  // Word-level progress from the song-level deck state: a song marked
-  // known counts all its pool words as known, and likewise for learning.
+  // The pool's size in UNIQUE words: the same word in two songs is one
+  // word (its duplicate rows are legitimate — one per song it appears in).
+  function uniqueWordCount(rows) {
+    const seen = new Set();
+    for (const r of rows || []) seen.add(normalize(r.word));
+    return seen.size;
+  }
+
+  // Progress in unique words, from the song-level deck state. A word is
+  // learning while ANY of its songs is learning, known only when EVERY
+  // song carrying it is known, and fresh otherwise.
   function poolProgress(rows, state) {
-    let known = 0, learning = 0, total = 0;
+    const byWord = new Map();
     for (const r of rows || []) {
-      total++;
-      const e = state && state[r.songId];
-      if (!e) continue;
-      if (e.s === 'known') known++;
-      else if (e.s === 'learning') learning++;
+      const k = normalize(r.word);
+      if (!byWord.has(k)) byWord.set(k, []);
+      byWord.get(k).push(r);
     }
+    let known = 0, learning = 0;
+    for (const list of byWord.values()) {
+      let anyLearning = false, allKnown = true;
+      for (const r of list) {
+        const e = state && state[r.songId];
+        if (e && e.s === 'learning') anyLearning = true;
+        if (!e || e.s !== 'known') allKnown = false;
+      }
+      if (anyLearning) learning++;
+      else if (allKnown) known++;
+    }
+    const total = byWord.size;
     return { known, learning, fresh: total - known - learning, total };
   }
 
@@ -280,5 +299,5 @@
 
   return { normalizeRow, stage0Swipe, buildRounds, normalize, formsFor,
     glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS,
-    poolProgress, lastTouchedWord, recommendStage, encodeResult, decodeResult };
+    poolProgress, lastTouchedWord, recommendStage, encodeResult, decodeResult, uniqueWordCount };
 });

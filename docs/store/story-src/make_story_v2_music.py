@@ -20,7 +20,7 @@ chips=[("peace",160,900,1.8),("comfort",470,900,2.05),("brave",790,900,2.3)]
 for txt,x,y,t0 in chips:
     add(f"drawbox=x={x}:y={y}:w=0:h=0:color={GREEN}@0:t=fill:enable='between(t,{t0},{t0})'")
     add(f"drawtext=fontfile={F}:text='{txt}':fontcolor={GREEN}:fontsize=46:x={x}:y={y}:alpha='min(1,max(0,(t-{t0})/0.5))'")
-add(f"drawtext=fontfile={F}:text='300 מילות אמיר״ם':fontcolor={WHITE}:fontsize=88:x=(w-text_w)/2:y=990:alpha='min(1,max(0,(t-2.9)/0.7))'")
+add(f"drawtext=fontfile={F}:text='113 מילים מאמיר״ם':fontcolor={WHITE}:fontsize=88:x=(w-text_w)/2:y=990:alpha='min(1,max(0,(t-2.9)/0.7))'")
 add(f"drawtext=fontfile={F}:text='בדרך שקל לזכור':fontcolor={DIM}:fontsize=60:x=(w-text_w)/2:y=1110:alpha='min(1,max(0,(t-3.4)/0.7))'")
 # numbered cards
 cards=[("01","השלם את השורה",5.4),("02","מרוץ זיהוי",6.4),("03","דו־קרב חפיסות",7.4)]
