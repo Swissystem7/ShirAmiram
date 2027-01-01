@@ -74,6 +74,15 @@
       <span>רואים את המילה ומתארים אותה באנגלית, בקול או במקלדת. הסוכן מקשיב ומנחש.</span>
     </button>
     <p class="sub" id="pool-note"></p>
+    <div class="card"><div class="body">
+      <p style="margin:0 0 8px"><b>ההתקדמות שלכם בחפיסה</b></p>
+      <div style="height:12px;border-radius:99px;background:#223022;overflow:hidden">
+        <div id="prog-bar" style="height:100%;width:0%;background:var(--accent)"></div>
+      </div>
+      <p class="heard" id="prog-line" style="text-align:start;margin:10px 0 2px"></p>
+      <p class="heard" id="last-line" style="text-align:start;margin:0 0 12px"></p>
+      <button class="primary" id="go-smart">התחילו מהשלב שמתאים לכם</button>
+    </div></div>
   </section>
 
   <!-- ===== stage 0 ===== -->
@@ -161,6 +170,7 @@
     });
     $('pool-note').textContent = 'במאגר ' + rows.length + ' מילים מתוך ' +
       Object.keys(songsById).length + ' שירים.';
+    refreshStart();
     if (!rows.length) {
       var n = $('data-note');
       n.textContent = 'קובץ מילות העליאס (data/alias-words.json) לא נטען — אי אפשר לשחק כרגע.';
@@ -242,6 +252,7 @@
       $('scr-play').classList.add('hidden');
       $('scr-start').classList.remove('hidden');
       state = D.loadState(localStorage);
+      refreshStart();
       return;
     }
     render();
@@ -416,7 +427,27 @@
   $('btn-again').addEventListener('click', function () {
     $('scr-end').classList.add('hidden');
     $('scr-start').classList.remove('hidden');
+    state = D.loadState(localStorage);
+    refreshStart();
   });
+  function refreshStart() {
+    var p = A.poolProgress(rows, state);
+    $('prog-bar').style.width = p.total ? Math.round(p.known / p.total * 100) + '%' : '0%';
+    $('prog-line').textContent = p.total
+      ? 'ידועות ' + p.known + ' · בלמידה ' + p.learning + ' · חדשות ' + p.fresh + ' — מתוך ' + p.total + ' מילים'
+      : 'ההתקדמות תופיע כאן אחרי הסיבוב הראשון.';
+    var last = A.lastTouchedWord(rows, state);
+    $('last-line').textContent = last
+      ? 'המילה האחרונה שנגעתם בה: ' + last.word + ' — ' + last.he + ' · ' + (last.s === 'known' ? 'סומנה כידועה' : 'סומנה כ"עוד לא"')
+      : '';
+    var rec = A.recommendStage(rows, state);
+    var label = 'התחילו מהשלב שמתאים לכם: שלב ' + rec.stage;
+    if (rec.reason === 'fresh') label += ' — עוד ' + rec.count + ' מילים למיין בחפיסה';
+    else if (rec.reason === 'learning') label += ' — ' + rec.count + ' מילים לחזק';
+    else if (rec.reason === 'known') label += ' — הכול ידוע, לאתגר האמיתי';
+    $('go-smart').textContent = label;
+    $('go-smart').onclick = function () { startStage(rec.stage); };
+  }
   $('go-stage0').addEventListener('click', function () { startStage(0); });
   $('go-stage2').addEventListener('click', function () { startStage(2); });
 

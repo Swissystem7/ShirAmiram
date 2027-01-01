@@ -129,3 +129,23 @@ test('alias: the page carries stage 2 with the voice fallback (slice 2)', () => 
   assert.ok(page.includes('לא תומך בזיהוי קול'), 'the no-speech fallback explains itself');
   assert.ok(page.includes('לא נקלט שום קול'), 'the silent-service watchdog explains itself');
 });
+
+test('alias: start-screen progress, last word and stage recommendation', () => {
+  const rows = [
+    { word: 'peace', he: 'שלום', songId: 1 }, { word: 'dream', he: 'חלום', songId: 1 },
+    { word: 'support', he: 'תמיכה', songId: 2 }, { word: 'hope', he: 'תקווה', songId: 3 },
+  ];
+  const st = { 1: { s: 'known', at: 10 }, 2: { s: 'learning', at: 20 } };
+  assert.deepEqual(A.poolProgress(rows, st), { known: 2, learning: 1, fresh: 1, total: 4 });
+  const last = A.lastTouchedWord(rows, st);
+  assert.equal(last.word, 'support', 'the newest state entry names the last touched word');
+  assert.equal(A.recommendStage(rows, st).stage, 0, 'fresh words remain — sort the deck first');
+  const st2 = { 1: { s: 'known', at: 10 }, 2: { s: 'learning', at: 20 }, 3: { s: 'known', at: 30 } };
+  assert.equal(A.recommendStage(rows, st2).stage, 2, 'nothing fresh — strengthen the learning words');
+  const st3 = { 1: { s: 'known', at: 10 }, 2: { s: 'known', at: 20 }, 3: { s: 'known', at: 30 } };
+  assert.equal(A.recommendStage(rows, st3).reason, 'known');
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  for (const id of ['prog-bar', 'prog-line', 'last-line', 'go-smart']) {
+    assert.ok(page.includes('id="' + id + '"'), id + ' fills the start screen bottom half');
+  }
+});

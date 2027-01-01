@@ -216,6 +216,48 @@
     return D.markLearning(state, songId, now);
   }
 
+
+  // ---------- start screen: progress + recommendation ----------
+
+  // Word-level progress from the song-level deck state: a song marked
+  // known counts all its pool words as known, and likewise for learning.
+  function poolProgress(rows, state) {
+    let known = 0, learning = 0, total = 0;
+    for (const r of rows || []) {
+      total++;
+      const e = state && state[r.songId];
+      if (!e) continue;
+      if (e.s === 'known') known++;
+      else if (e.s === 'learning') learning++;
+    }
+    return { known, learning, fresh: total - known - learning, total };
+  }
+
+  // The most recently touched word: the deck state is per song, so this
+  // is the first pool word of the song with the newest timestamp.
+  function lastTouchedWord(rows, state) {
+    let best = null;
+    for (const r of rows || []) {
+      const e = state && state[r.songId];
+      if (e && (!best || e.at > best.at)) best = { word: r.word, he: r.he, at: e.at, s: e.s, songId: r.songId };
+    }
+    return best;
+  }
+
+  // Which stage fits this player right now:
+  //  - unrated words remain -> stage 0 (sort the deck first)
+  //  - words are marked learning -> stage 2 (strengthen them by describing)
+  //  - everything is known -> stage 2 (the real challenge)
+  // When stage 1 (pictures) lands it takes over the learning case.
+  function recommendStage(rows, state) {
+    const p = poolProgress(rows, state);
+    if (p.total === 0) return { stage: 0, reason: 'empty' };
+    if (p.fresh > 0) return { stage: 0, reason: 'fresh', count: p.fresh };
+    if (p.learning > 0) return { stage: 2, reason: 'learning', count: p.learning };
+    return { stage: 2, reason: 'known', count: p.known };
+  }
+
   return { normalizeRow, stage0Swipe, buildRounds, normalize, formsFor,
-    glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS };
+    glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS,
+    poolProgress, lastTouchedWord, recommendStage };
 });
