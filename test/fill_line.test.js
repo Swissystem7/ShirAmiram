@@ -74,3 +74,12 @@ test('the prototype page exists, is standalone and is not in the service worker'
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-fill-line'), 'prototype must not be linked from the app');
 });
+
+test('fill-line: speaks the Alias language — volt tokens, album cover, disc', () => {
+  const page = fs.readFileSync(path.join(root, 'game-fill-line.html'), 'utf8');
+  assert.ok(page.includes('--bg:#0B110C'), 'the volt dark background');
+  assert.ok(!page.includes('#a78bfa'), 'the old prototype purple is gone');
+  assert.ok(page.includes('height:308px'), 'the cover band is the tall album band');
+  assert.ok(page.includes('class="disc"'), 'the vinyl disc rides on the artwork');
+  assert.ok(page.includes('prefers-reduced-motion'), 'motion still respects reduced motion');
+});
