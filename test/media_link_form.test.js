@@ -7,7 +7,7 @@ const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
 const HTML = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
-const start = HTML.indexOf('    function setEmbedTab(');
+const start = HTML.indexOf('    function safeUrl(');
 const BLOCK = HTML.slice(start, HTML.indexOf('\n    })();', start) + '\n    })();'.length);
 
 function element() {
@@ -18,7 +18,7 @@ function element() {
     setAttribute(k, v) { this.attrs[k] = v; },
     addEventListener(type, fn) { this.on[type] = fn; },
     replaceChildren(...c) { this.children = c; },
-    append(...c) { this.text += c.map((x) => (typeof x === 'string' ? x : x.textContent)).join(''); },
+    append(...c) { this.children.push(...c.filter(x => typeof x !== 'string')); this.text += c.map((x) => (typeof x === 'string' ? x : x.textContent)).join(''); },
     set textContent(v) { this.text = String(v); },
     get textContent() { return this.text; }
   };
@@ -28,7 +28,9 @@ function paste(link) {
   const ids = {};
   const $ = (id) => (ids[id] = ids[id] || element());
   const window = { ShirAmiramMediaLinks: require(path.join(ROOT, 'src/media_links.js')) };
-  new Function('window', 'document', 'navigator', '$', BLOCK)(window, { createElement: element }, { onLine: true }, $);
+  new Function('window', 'document', 'navigator', '$', 'location', BLOCK)(
+    window, { createElement: element }, { onLine: true }, $, { href: 'https://example.org/' }
+  );
   $('media-link-input').value = link;
   $('media-link-form').on.submit({ preventDefault() {} });
   return $;
@@ -48,6 +50,8 @@ for (const [provider, link] of Object.entries(LINKS)) {
       assert.equal($('embed-tab-' + n).attrs['aria-pressed'], String(n === provider), n + ' button');
     }
     assert.equal($(provider + '-box').children.length, 1);
+    assert.equal(new URL($(provider + '-box').children[0].src).protocol, 'https:');
+    assert.equal(new URL($('media-link-status').children[0].href).protocol, 'https:');
     assert.match($('media-link-status').textContent, /^מנגן למטה/);
   });
 }
