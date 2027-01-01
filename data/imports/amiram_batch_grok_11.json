@@ -1,0 +1,2702 @@
+[
+ {
+  "word": "moist",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "לח",
+  "hebrew_definition": "שם תואר: מעט רטוב או לח, לא יבש לגמרי",
+  "sample_sentence": "The cake remained moist even after three days.",
+  "synonyms": [
+   "damp",
+   "humid",
+   "wet",
+   "soggy"
+  ],
+  "en_def": "slightly wet or damp",
+  "taboo": [
+   "water",
+   "rain",
+   "dew",
+   "humidity"
+  ],
+  "taboo_he": [
+   "מים",
+   "גשם",
+   "טל",
+   "לחות"
+  ]
+ },
+ {
+  "word": "mold",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "עובש",
+  "hebrew_definition": "שם עצם: פטרייה מיקרוסקופית שגדלה על מזון או חומרים לחים",
+  "sample_sentence": "There was mold growing on the old bread.",
+  "synonyms": [
+   "fungus",
+   "mildew",
+   "mould",
+   "decay"
+  ],
+  "en_def": "a type of fungus that grows on damp surfaces",
+  "taboo": [
+   "fungus",
+   "damp",
+   "bread",
+   "growth"
+  ],
+  "taboo_he": [
+   "פטרייה",
+   "לח",
+   "לחם",
+   "גידול"
+  ]
+ },
+ {
+  "word": "mole",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "שומה",
+  "hebrew_definition": "שם עצם: כתם כהה קטן על העור",
+  "sample_sentence": "She had a small mole on her cheek.",
+  "synonyms": [
+   "spot",
+   "mark",
+   "blemish",
+   "nevus"
+  ],
+  "en_def": "a small dark spot on the skin",
+  "taboo": [
+   "skin",
+   "face",
+   "dark",
+   "spot"
+  ],
+  "taboo_he": [
+   "עור",
+   "פנים",
+   "כהה",
+   "כתם"
+  ]
+ },
+ {
+  "word": "monarch",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מונרך",
+  "hebrew_definition": "שם עצם: שליט כמו מלך או מלכה",
+  "sample_sentence": "The monarch addressed the nation from the palace.",
+  "synonyms": [
+   "king",
+   "queen",
+   "ruler",
+   "sovereign"
+  ],
+  "en_def": "a king or queen who rules a country",
+  "taboo": [
+   "throne",
+   "crown",
+   "royal",
+   "palace"
+  ],
+  "taboo_he": [
+   "כס",
+   "כתר",
+   "מלכותי",
+   "ארמון"
+  ]
+ },
+ {
+  "word": "monk",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "נזיר",
+  "hebrew_definition": "שם עצם: איש דת החי בקהילה דתית ומקדיש את חייו לתפילה",
+  "sample_sentence": "The monk spent hours praying in the monastery.",
+  "synonyms": [
+   "friar",
+   "brother",
+   "cleric",
+   "ascetic"
+  ],
+  "en_def": "a member of a religious community of men living under vows",
+  "taboo": [
+   "prayer",
+   "monastery",
+   "religion",
+   "vow"
+  ],
+  "taboo_he": [
+   "תפילה",
+   "מנזר",
+   "דת",
+   "נדר"
+  ]
+ },
+ {
+  "word": "monument",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "אנדרטה",
+  "hebrew_definition": "שם עצם: מבנה או פסל שהוקם לזכר אירוע או אדם חשוב",
+  "sample_sentence": "They visited the war monument in the city center.",
+  "synonyms": [
+   "memorial",
+   "statue",
+   "obelisk",
+   "shrine"
+  ],
+  "en_def": "a structure built to remember an important event or person",
+  "taboo": [
+   "statue",
+   "memory",
+   "war",
+   "stone"
+  ],
+  "taboo_he": [
+   "פסל",
+   "זיכרון",
+   "מלחמה",
+   "אבן"
+  ]
+ },
+ {
+  "word": "monumental",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מונומנטלי",
+  "hebrew_definition": "שם תואר: גדול מאוד בחשיבותו או בגודלו",
+  "sample_sentence": "Building the pyramid was a monumental achievement.",
+  "synonyms": [
+   "huge",
+   "massive",
+   "epic",
+   "immense"
+  ],
+  "en_def": "extremely large or important",
+  "taboo": [
+   "size",
+   "importance",
+   "scale",
+   "great"
+  ],
+  "taboo_he": [
+   "גודל",
+   "חשיבות",
+   "היקף",
+   "גדול"
+  ]
+ },
+ {
+  "word": "morale",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מורל",
+  "hebrew_definition": "שם עצם: רמת הביטחון והמוטיבציה של קבוצה",
+  "sample_sentence": "The team's morale improved after the victory.",
+  "synonyms": [
+   "spirit",
+   "confidence",
+   "mood",
+   "enthusiasm"
+  ],
+  "en_def": "the confidence and enthusiasm of a group",
+  "taboo": [
+   "team",
+   "spirit",
+   "confidence",
+   "mood"
+  ],
+  "taboo_he": [
+   "קבוצה",
+   "רוח",
+   "ביטחון",
+   "מצב רוח"
+  ]
+ },
+ {
+  "word": "morose",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "קודר",
+  "hebrew_definition": "שם תואר: עצוב, שקט ומדוכא",
+  "sample_sentence": "He became morose after hearing the bad news.",
+  "synonyms": [
+   "gloomy",
+   "sullen",
+   "depressed",
+   "melancholy"
+  ],
+  "en_def": "sullen and ill-tempered",
+  "taboo": [
+   "sad",
+   "quiet",
+   "mood",
+   "unhappy"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "שקט",
+   "מצב רוח",
+   "אומלל"
+  ]
+ },
+ {
+  "word": "mortality",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "תמותה",
+  "hebrew_definition": "שם עצם: מצב של היות בן תמותה או שיעור מקרי המוות",
+  "sample_sentence": "Infant mortality rates have declined worldwide.",
+  "synonyms": [
+   "death",
+   "fatality",
+   "demise",
+   "decease"
+  ],
+  "en_def": "the state of being subject to death",
+  "taboo": [
+   "death",
+   "rate",
+   "life",
+   "human"
+  ],
+  "taboo_he": [
+   "מוות",
+   "שיעור",
+   "חיים",
+   "אדם"
+  ]
+ },
+ {
+  "word": "mosquito",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "יתוש",
+  "hebrew_definition": "שם עצם: חרק קטן שעקיצתו גורמת לגירוד",
+  "sample_sentence": "A mosquito bit me during the night.",
+  "synonyms": [
+   "insect",
+   "bug",
+   "gnat",
+   "pest"
+  ],
+  "en_def": "a small flying insect that bites people",
+  "taboo": [
+   "bite",
+   "insect",
+   "blood",
+   "buzz"
+  ],
+  "taboo_he": [
+   "עקיצה",
+   "חרק",
+   "דם",
+   "זמזום"
+  ]
+ },
+ {
+  "word": "moth",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "עש",
+  "hebrew_definition": "שם עצם: חרק דומה לפרפר שפעיל בעיקר בלילה",
+  "sample_sentence": "A moth flew toward the light.",
+  "synonyms": [
+   "insect",
+   "butterfly",
+   "pest",
+   "winged"
+  ],
+  "en_def": "a nocturnal insect similar to a butterfly",
+  "taboo": [
+   "light",
+   "night",
+   "wing",
+   "fly"
+  ],
+  "taboo_he": [
+   "אור",
+   "לילה",
+   "כנף",
+   "לעוף"
+  ]
+ },
+ {
+  "word": "motif",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מוטיב",
+  "hebrew_definition": "שם עצם: רעיון או דפוס חוזר ביצירה ספרותית או אמנותית",
+  "sample_sentence": "The recurring motif of water symbolizes purity.",
+  "synonyms": [
+   "theme",
+   "pattern",
+   "idea",
+   "element"
+  ],
+  "en_def": "a recurring idea or image in a work of art",
+  "taboo": [
+   "theme",
+   "repeat",
+   "art",
+   "symbol"
+  ],
+  "taboo_he": [
+   "נושא",
+   "חזרה",
+   "אמנות",
+   "סמל"
+  ]
+ },
+ {
+  "word": "motivate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להניע",
+  "hebrew_definition": "פועל: לגרום למישהו לרצות לפעול או להצליח",
+  "sample_sentence": "The coach tried to motivate the players before the game.",
+  "synonyms": [
+   "inspire",
+   "encourage",
+   "drive",
+   "stimulate"
+  ],
+  "en_def": "to give someone a reason to do something",
+  "taboo": [
+   "inspire",
+   "reason",
+   "action",
+   "encourage"
+  ],
+  "taboo_he": [
+   "להשרות",
+   "סיבה",
+   "פעולה",
+   "לעודד"
+  ]
+ },
+ {
+  "word": "mountainside",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מדרון הר",
+  "hebrew_definition": "שם עצם: הצד המשופע של הר",
+  "sample_sentence": "They hiked up the steep mountainside.",
+  "synonyms": [
+   "slope",
+   "hillside",
+   "ridge",
+   "flank"
+  ],
+  "en_def": "the sloping side of a mountain",
+  "taboo": [
+   "mountain",
+   "slope",
+   "climb",
+   "steep"
+  ],
+  "taboo_he": [
+   "הר",
+   "מדרון",
+   "טיפוס",
+   "תלול"
+  ]
+ },
+ {
+  "word": "mountaintop",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "פסגת הר",
+  "hebrew_definition": "שם עצם: החלק הגבוה ביותר של הר",
+  "sample_sentence": "The view from the mountaintop was breathtaking.",
+  "synonyms": [
+   "peak",
+   "summit",
+   "apex",
+   "crest"
+  ],
+  "en_def": "the highest point of a mountain",
+  "taboo": [
+   "peak",
+   "high",
+   "view",
+   "top"
+  ],
+  "taboo_he": [
+   "פסגה",
+   "גבוה",
+   "נוף",
+   "ראש"
+  ]
+ },
+ {
+  "word": "mutation",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מוטציה",
+  "hebrew_definition": "שם עצם: שינוי גנטי בחומר התורשתי",
+  "sample_sentence": "A genetic mutation caused the unusual color.",
+  "synonyms": [
+   "change",
+   "alteration",
+   "variation",
+   "modification"
+  ],
+  "en_def": "a change in the DNA of a living thing",
+  "taboo": [
+   "gene",
+   "DNA",
+   "change",
+   "biology"
+  ],
+  "taboo_he": [
+   "גן",
+   "DNA",
+   "שינוי",
+   "ביולוגיה"
+  ]
+ },
+ {
+  "word": "mutually",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "הדדית",
+  "hebrew_definition": "תואר הפועל: באופן הדדי, שני הצדדים יחד",
+  "sample_sentence": "They agreed to help each other mutually.",
+  "synonyms": [
+   "reciprocally",
+   "together",
+   "jointly",
+   "equally"
+  ],
+  "en_def": "in a way that involves both sides equally",
+  "taboo": [
+   "both",
+   "together",
+   "each",
+   "agree"
+  ],
+  "taboo_he": [
+   "שניהם",
+   "יחד",
+   "כל אחד",
+   "להסכים"
+  ]
+ },
+ {
+  "word": "myriad",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "שפע",
+  "hebrew_definition": "שם עצם: מספר עצום של דברים",
+  "sample_sentence": "There are a myriad of stars in the night sky.",
+  "synonyms": [
+   "multitude",
+   "host",
+   "abundance",
+   "countless"
+  ],
+  "en_def": "a very large number of things",
+  "taboo": [
+   "many",
+   "number",
+   "stars",
+   "count"
+  ],
+  "taboo_he": [
+   "הרבה",
+   "מספר",
+   "כוכבים",
+   "ספירה"
+  ]
+ },
+ {
+  "word": "namely",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "כלומר",
+  "hebrew_definition": "תואר הפועל: כלומר, במילים אחרות",
+  "sample_sentence": "Only one person was late, namely John.",
+  "synonyms": [
+   "specifically",
+   "that is",
+   "to wit",
+   "i.e."
+  ],
+  "en_def": "that is to say; specifically",
+  "taboo": [
+   "specific",
+   "example",
+   "mean",
+   "exactly"
+  ],
+  "taboo_he": [
+   "ספציפי",
+   "דוגמה",
+   "משמעות",
+   "בדיוק"
+  ]
+ },
+ {
+  "word": "narration",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "קריינות",
+  "hebrew_definition": "שם עצם: סיפור או תיאור של אירועים בעל פה או בכתב",
+  "sample_sentence": "The narration of the documentary was clear and engaging.",
+  "synonyms": [
+   "storytelling",
+   "account",
+   "recital",
+   "commentary"
+  ],
+  "en_def": "the act of telling a story",
+  "taboo": [
+   "story",
+   "tell",
+   "voice",
+   "film"
+  ],
+  "taboo_he": [
+   "סיפור",
+   "לספר",
+   "קול",
+   "סרט"
+  ]
+ },
+ {
+  "word": "nationality",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "לאום",
+  "hebrew_definition": "שם עצם: השתייכות של אדם למדינה מסוימת",
+  "sample_sentence": "What is your nationality?",
+  "synonyms": [
+   "citizenship",
+   "origin",
+   "nation",
+   "heritage"
+  ],
+  "en_def": "the status of belonging to a particular nation",
+  "taboo": [
+   "country",
+   "citizen",
+   "passport",
+   "born"
+  ],
+  "taboo_he": [
+   "מדינה",
+   "אזרח",
+   "דרכון",
+   "נולד"
+  ]
+ },
+ {
+  "word": "nationalize",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להלאים",
+  "hebrew_definition": "פועל: להעביר בעלות של חברה או נכס למדינה",
+  "sample_sentence": "The government decided to nationalize the railway system.",
+  "synonyms": [
+   "state-own",
+   "socialize",
+   "take over",
+   "seize"
+  ],
+  "en_def": "to transfer ownership of something to the state",
+  "taboo": [
+   "government",
+   "own",
+   "company",
+   "state"
+  ],
+  "taboo_he": [
+   "ממשלה",
+   "בעלות",
+   "חברה",
+   "מדינה"
+  ]
+ },
+ {
+  "word": "nausea",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "בחילה",
+  "hebrew_definition": "שם עצם: תחושת בחילה או רצון להקיא",
+  "sample_sentence": "The motion of the boat caused her nausea.",
+  "synonyms": [
+   "sickness",
+   "queasiness",
+   "vomit",
+   "upset"
+  ],
+  "en_def": "a feeling of sickness with an inclination to vomit",
+  "taboo": [
+   "sick",
+   "stomach",
+   "boat",
+   "feel"
+  ],
+  "taboo_he": [
+   "חולה",
+   "בטן",
+   "סירה",
+   "תחושה"
+  ]
+ },
+ {
+  "word": "naval",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "ימי",
+  "hebrew_definition": "שם תואר: קשור לצי או לכוחות הים",
+  "sample_sentence": "He joined the naval academy after high school.",
+  "synonyms": [
+   "maritime",
+   "nautical",
+   "seafaring",
+   "marine"
+  ],
+  "en_def": "relating to a navy or ships",
+  "taboo": [
+   "ship",
+   "sea",
+   "navy",
+   "military"
+  ],
+  "taboo_he": [
+   "ספינה",
+   "ים",
+   "צי",
+   "צבאי"
+  ]
+ },
+ {
+  "word": "negate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לשלול",
+  "hebrew_definition": "פועל: לבטל או להפריך משהו",
+  "sample_sentence": "The new evidence negated his previous statement.",
+  "synonyms": [
+   "cancel",
+   "nullify",
+   "invalidate",
+   "contradict"
+  ],
+  "en_def": "to make something ineffective or invalid",
+  "taboo": [
+   "cancel",
+   "false",
+   "opposite",
+   "deny"
+  ],
+  "taboo_he": [
+   "לבטל",
+   "שקר",
+   "הפוך",
+   "להכחיש"
+  ]
+ },
+ {
+  "word": "negligence",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "רשלנות",
+  "hebrew_definition": "שם עצם: חוסר זהירות או אי מילוי חובה",
+  "sample_sentence": "The accident was caused by negligence.",
+  "synonyms": [
+   "carelessness",
+   "neglect",
+   "oversight",
+   "inattention"
+  ],
+  "en_def": "failure to take proper care",
+  "taboo": [
+   "care",
+   "accident",
+   "duty",
+   "ignore"
+  ],
+  "taboo_he": [
+   "זהירות",
+   "תאונה",
+   "חובה",
+   "להתעלם"
+  ]
+ },
+ {
+  "word": "negotiate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לנהל משא ומתן",
+  "hebrew_definition": "פועל: לדון ולהגיע להסכם בין צדדים",
+  "sample_sentence": "They negotiated a better price for the house.",
+  "synonyms": [
+   "bargain",
+   "discuss",
+   "deal",
+   "confer"
+  ],
+  "en_def": "to discuss something in order to reach an agreement",
+  "taboo": [
+   "price",
+   "agree",
+   "talk",
+   "deal"
+  ],
+  "taboo_he": [
+   "מחיר",
+   "להסכים",
+   "לדבר",
+   "עסקה"
+  ]
+ },
+ {
+  "word": "negotiation",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "משא ומתן",
+  "hebrew_definition": "שם עצם: תהליך של דיון להשגת הסכם",
+  "sample_sentence": "The negotiation between the companies lasted weeks.",
+  "synonyms": [
+   "bargaining",
+   "discussion",
+   "talks",
+   "deal-making"
+  ],
+  "en_def": "discussion aimed at reaching an agreement",
+  "taboo": [
+   "talk",
+   "agree",
+   "company",
+   "price"
+  ],
+  "taboo_he": [
+   "שיחה",
+   "הסכמה",
+   "חברה",
+   "מחיר"
+  ]
+ },
+ {
+  "word": "neighbor",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "שכן",
+  "hebrew_definition": "שם עצם: אדם שגר בסמוך",
+  "sample_sentence": "My neighbor helped me carry the heavy boxes.",
+  "synonyms": [
+   "resident",
+   "dweller",
+   "local",
+   "adjacent"
+  ],
+  "en_def": "a person who lives near you",
+  "taboo": [
+   "house",
+   "live",
+   "next",
+   "door"
+  ],
+  "taboo_he": [
+   "בית",
+   "לגור",
+   "ליד",
+   "דלת"
+  ]
+ },
+ {
+  "word": "nervous",
+  "part_of_speech": "adjective",
+  "level": "A_foundational",
+  "hebrew_translation": "עצבני",
+  "hebrew_definition": "שם תואר: חרד או מתוח לפני משהו",
+  "sample_sentence": "She felt nervous before the exam.",
+  "synonyms": [
+   "anxious",
+   "worried",
+   "tense",
+   "uneasy"
+  ],
+  "en_def": "feeling worried or anxious",
+  "taboo": [
+   "exam",
+   "worry",
+   "feel",
+   "test"
+  ],
+  "taboo_he": [
+   "מבחן",
+   "דאגה",
+   "להרגיש",
+   "מבחן"
+  ]
+ },
+ {
+  "word": "nest",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "קן",
+  "hebrew_definition": "שם עצם: מבנה שציפורים בונות להטלת ביצים",
+  "sample_sentence": "The birds built a nest in the tree.",
+  "synonyms": [
+   "home",
+   "shelter",
+   "den",
+   "roost"
+  ],
+  "en_def": "a structure built by birds for eggs",
+  "taboo": [
+   "bird",
+   "egg",
+   "tree",
+   "home"
+  ],
+  "taboo_he": [
+   "ציפור",
+   "ביצה",
+   "עץ",
+   "בית"
+  ]
+ },
+ {
+  "word": "neutral",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "ניטרלי",
+  "hebrew_definition": "שם תואר: לא תומך באף צד",
+  "sample_sentence": "Switzerland remained neutral during the war.",
+  "synonyms": [
+   "impartial",
+   "unbiased",
+   "objective",
+   "indifferent"
+  ],
+  "en_def": "not supporting either side in a conflict",
+  "taboo": [
+   "side",
+   "war",
+   "support",
+   "fair"
+  ],
+  "taboo_he": [
+   "צד",
+   "מלחמה",
+   "תמיכה",
+   "הוגן"
+  ]
+ },
+ {
+  "word": "nevertheless",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "למרות זאת",
+  "hebrew_definition": "תואר הפועל: למרות זאת, בכל זאת",
+  "sample_sentence": "It was raining; nevertheless, they went for a walk.",
+  "synonyms": [
+   "nonetheless",
+   "however",
+   "yet",
+   "still"
+  ],
+  "en_def": "in spite of that; however",
+  "taboo": [
+   "rain",
+   "still",
+   "despite",
+   "but"
+  ],
+  "taboo_he": [
+   "גשם",
+   "עדיין",
+   "למרות",
+   "אבל"
+  ]
+ },
+ {
+  "word": "newscaster",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "קריין חדשות",
+  "hebrew_definition": "שם עצם: אדם שמציג חדשות בטלוויזיה או ברדיו",
+  "sample_sentence": "The newscaster reported the breaking story.",
+  "synonyms": [
+   "anchor",
+   "presenter",
+   "broadcaster",
+   "journalist"
+  ],
+  "en_def": "a person who presents the news on television or radio",
+  "taboo": [
+   "news",
+   "TV",
+   "report",
+   "camera"
+  ],
+  "taboo_he": [
+   "חדשות",
+   "טלוויזיה",
+   "דיווח",
+   "מצלמה"
+  ]
+ },
+ {
+  "word": "nickname",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "כינוי",
+  "hebrew_definition": "שם עצם: שם חיבה או שם לא רשמי שניתן לאדם",
+  "sample_sentence": "His nickname at school was Speedy.",
+  "synonyms": [
+   "alias",
+   "moniker",
+   "handle",
+   "pet name"
+  ],
+  "en_def": "an informal name given to someone",
+  "taboo": [
+   "name",
+   "call",
+   "school",
+   "friend"
+  ],
+  "taboo_he": [
+   "שם",
+   "לקרוא",
+   "בית ספר",
+   "חבר"
+  ]
+ },
+ {
+  "word": "nobility",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "אצולה",
+  "hebrew_definition": "שם עצם: מעמד חברתי גבוה של אצילים",
+  "sample_sentence": "The nobility attended the royal ball.",
+  "synonyms": [
+   "aristocracy",
+   "gentry",
+   "elite",
+   "peerage"
+  ],
+  "en_def": "the class of people of high social rank",
+  "taboo": [
+   "king",
+   "title",
+   "rich",
+   "class"
+  ],
+  "taboo_he": [
+   "מלך",
+   "תואר",
+   "עשיר",
+   "מעמד"
+  ]
+ },
+ {
+  "word": "nocturnal",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "לילי",
+  "hebrew_definition": "שם תואר: פעיל בעיקר בלילה",
+  "sample_sentence": "Owls are nocturnal birds.",
+  "synonyms": [
+   "nighttime",
+   "nightly",
+   "night-active",
+   "after-dark"
+  ],
+  "en_def": "active or occurring at night",
+  "taboo": [
+   "night",
+   "owl",
+   "dark",
+   "sleep"
+  ],
+  "taboo_he": [
+   "לילה",
+   "ינשוף",
+   "חושך",
+   "שינה"
+  ]
+ },
+ {
+  "word": "nominate",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "למנות",
+  "hebrew_definition": "פועל: להציע מישהו לתפקיד או לפרס",
+  "sample_sentence": "They nominated her for the award.",
+  "synonyms": [
+   "propose",
+   "recommend",
+   "suggest",
+   "name"
+  ],
+  "en_def": "to formally propose someone for a position or award",
+  "taboo": [
+   "award",
+   "choose",
+   "candidate",
+   "propose"
+  ],
+  "taboo_he": [
+   "פרס",
+   "לבחור",
+   "מועמד",
+   "להציע"
+  ]
+ },
+ {
+  "word": "nonetheless",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "למרות זאת",
+  "hebrew_definition": "תואר הפועל: למרות זאת, בכל זאת",
+  "sample_sentence": "The task was difficult; nonetheless, he finished it.",
+  "synonyms": [
+   "nevertheless",
+   "however",
+   "yet",
+   "still"
+  ],
+  "en_def": "in spite of that; however",
+  "taboo": [
+   "difficult",
+   "still",
+   "despite",
+   "finish"
+  ],
+  "taboo_he": [
+   "קשה",
+   "עדיין",
+   "למרות",
+   "לסיים"
+  ]
+ },
+ {
+  "word": "norm",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "נורמה",
+  "hebrew_definition": "שם עצם: סטנדרט או התנהגות מקובלת",
+  "sample_sentence": "Working from home became the new norm.",
+  "synonyms": [
+   "standard",
+   "convention",
+   "rule",
+   "average"
+  ],
+  "en_def": "a standard or pattern of behavior that is typical",
+  "taboo": [
+   "normal",
+   "usual",
+   "standard",
+   "behavior"
+  ],
+  "taboo_he": [
+   "רגיל",
+   "מקובל",
+   "סטנדרט",
+   "התנהגות"
+  ]
+ },
+ {
+  "word": "notable",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "ראוי לציון",
+  "hebrew_definition": "שם תואר: חשוב או בולט",
+  "sample_sentence": "She made a notable contribution to the project.",
+  "synonyms": [
+   "remarkable",
+   "significant",
+   "important",
+   "noteworthy"
+  ],
+  "en_def": "worthy of attention or notice",
+  "taboo": [
+   "important",
+   "famous",
+   "attention",
+   "special"
+  ],
+  "taboo_he": [
+   "חשוב",
+   "מפורסם",
+   "תשומת לב",
+   "מיוחד"
+  ]
+ },
+ {
+  "word": "notably",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "במיוחד",
+  "hebrew_definition": "תואר הפועל: באופן בולט או במיוחד",
+  "sample_sentence": "The weather was notably warmer this year.",
+  "synonyms": [
+   "especially",
+   "particularly",
+   "remarkably",
+   "significantly"
+  ],
+  "en_def": "in a way that is worthy of notice",
+  "taboo": [
+   "especially",
+   "warmer",
+   "year",
+   "notice"
+  ],
+  "taboo_he": [
+   "במיוחד",
+   "חם יותר",
+   "שנה",
+   "לשים לב"
+  ]
+ },
+ {
+  "word": "nuisance",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מטרד",
+  "hebrew_definition": "שם עצם: דבר או אדם שמפריע או מציק",
+  "sample_sentence": "The noise from the construction was a real nuisance.",
+  "synonyms": [
+   "annoyance",
+   "bother",
+   "pest",
+   "irritation"
+  ],
+  "en_def": "something or someone that causes annoyance",
+  "taboo": [
+   "noise",
+   "annoy",
+   "problem",
+   "disturb"
+  ],
+  "taboo_he": [
+   "רעש",
+   "להציק",
+   "בעיה",
+   "להפריע"
+  ]
+ },
+ {
+  "word": "numb",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "קהה",
+  "hebrew_definition": "שם תואר: חסר תחושה, קפוא",
+  "sample_sentence": "My fingers were numb from the cold.",
+  "synonyms": [
+   "insensitive",
+   "deadened",
+   "frozen",
+   "unfeeling"
+  ],
+  "en_def": "unable to feel anything",
+  "taboo": [
+   "cold",
+   "feel",
+   "fingers",
+   "sense"
+  ],
+  "taboo_he": [
+   "קר",
+   "להרגיש",
+   "אצבעות",
+   "תחושה"
+  ]
+ },
+ {
+  "word": "numerator",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מונה",
+  "hebrew_definition": "שם עצם: המספר העליון בשבר",
+  "sample_sentence": "In the fraction 3/4, 3 is the numerator.",
+  "synonyms": [
+   "top number",
+   "dividend",
+   "upper",
+   "fraction part"
+  ],
+  "en_def": "the number above the line in a fraction",
+  "taboo": [
+   "fraction",
+   "number",
+   "top",
+   "math"
+  ],
+  "taboo_he": [
+   "שבר",
+   "מספר",
+   "עליון",
+   "מתמטיקה"
+  ]
+ },
+ {
+  "word": "numeric",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מספרי",
+  "hebrew_definition": "שם תואר: הקשור למספרים או ביטוי מספרי",
+  "sample_sentence": "Enter a numeric value in the field.",
+  "synonyms": [
+   "numerical",
+   "digital",
+   "number-based",
+   "quantitative"
+  ],
+  "en_def": "relating to or expressed in numbers",
+  "taboo": [
+   "number",
+   "digit",
+   "value",
+   "math"
+  ],
+  "taboo_he": [
+   "מספר",
+   "ספרה",
+   "ערך",
+   "מתמטיקה"
+  ]
+ },
+ {
+  "word": "nursery",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "גן ילדים",
+  "hebrew_definition": "שם עצם: מקום לטיפול בילדים קטנים או גידול צמחים",
+  "sample_sentence": "She took her baby to the nursery.",
+  "synonyms": [
+   "daycare",
+   "kindergarten",
+   "creche",
+   "greenhouse"
+  ],
+  "en_def": "a place where young children are cared for",
+  "taboo": [
+   "baby",
+   "child",
+   "plant",
+   "care"
+  ],
+  "taboo_he": [
+   "תינוק",
+   "ילד",
+   "צמח",
+   "טיפול"
+  ]
+ },
+ {
+  "word": "nurture",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לטפח",
+  "hebrew_definition": "פועל: לגדל ולטפל במשהו או במישהו באהבה",
+  "sample_sentence": "Parents nurture their children with love and care.",
+  "synonyms": [
+   "raise",
+   "foster",
+   "cultivate",
+   "rear"
+  ],
+  "en_def": "to care for and encourage the development of someone or something",
+  "taboo": [
+   "child",
+   "care",
+   "grow",
+   "love"
+  ],
+  "taboo_he": [
+   "ילד",
+   "טיפול",
+   "לגדול",
+   "אהבה"
+  ]
+ },
+ {
+  "word": "nut",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "אגוז",
+  "hebrew_definition": "שם עצם: פרי קשה עם קליפה",
+  "sample_sentence": "She cracked the nut with a tool.",
+  "synonyms": [
+   "kernel",
+   "seed",
+   "fruit",
+   "hard"
+  ],
+  "en_def": "a hard-shelled fruit of certain trees",
+  "taboo": [
+   "shell",
+   "eat",
+   "tree",
+   "hard"
+  ],
+  "taboo_he": [
+   "קליפה",
+   "לאכול",
+   "עץ",
+   "קשה"
+  ]
+ },
+ {
+  "word": "obedience",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "ציות",
+  "hebrew_definition": "שם עצם: פעולה לפי הוראות או חוקים",
+  "sample_sentence": "The dog showed perfect obedience during training.",
+  "synonyms": [
+   "compliance",
+   "submission",
+   "deference",
+   "conformity"
+  ],
+  "en_def": "the act of following orders or rules",
+  "taboo": [
+   "order",
+   "follow",
+   "rule",
+   "dog"
+  ],
+  "taboo_he": [
+   "פקודה",
+   "לעקוב",
+   "חוק",
+   "כלב"
+  ]
+ },
+ {
+  "word": "obey",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לציית",
+  "hebrew_definition": "פועל: לפעול לפי הוראה או חוק",
+  "sample_sentence": "Children should obey their parents.",
+  "synonyms": [
+   "follow",
+   "comply",
+   "heed",
+   "submit"
+  ],
+  "en_def": "to do what you are told to do",
+  "taboo": [
+   "order",
+   "parent",
+   "follow",
+   "rule"
+  ],
+  "taboo_he": [
+   "פקודה",
+   "הורה",
+   "לעקוב",
+   "חוק"
+  ]
+ },
+ {
+  "word": "oblige",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לחייב",
+  "hebrew_definition": "פועל: לחייב מישהו לעשות משהו או להסכים לבקשה",
+  "sample_sentence": "The contract obliges both parties to pay on time.",
+  "synonyms": [
+   "compel",
+   "require",
+   "force",
+   "bind"
+  ],
+  "en_def": "to require or force someone to do something",
+  "taboo": [
+   "must",
+   "contract",
+   "force",
+   "require"
+  ],
+  "taboo_he": [
+   "חייב",
+   "חוזה",
+   "לכפות",
+   "לדרוש"
+  ]
+ },
+ {
+  "word": "observer",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "צופה",
+  "hebrew_definition": "שם עצם: אדם שצופה ומבחין בדברים",
+  "sample_sentence": "The observer recorded the birds' behavior.",
+  "synonyms": [
+   "watcher",
+   "spectator",
+   "witness",
+   "onlooker"
+  ],
+  "en_def": "a person who watches or notices something",
+  "taboo": [
+   "watch",
+   "see",
+   "notice",
+   "bird"
+  ],
+  "taboo_he": [
+   "לצפות",
+   "לראות",
+   "להבחין",
+   "ציפור"
+  ]
+ },
+ {
+  "word": "obsession",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "אובססיה",
+  "hebrew_definition": "שם עצם: מחשבה או עיסוק מתמיד במשהו",
+  "sample_sentence": "His obsession with cleanliness became unhealthy.",
+  "synonyms": [
+   "fixation",
+   "preoccupation",
+   "mania",
+   "compulsion"
+  ],
+  "en_def": "an idea or thought that continually preoccupies the mind",
+  "taboo": [
+   "think",
+   "constant",
+   "mind",
+   "fix"
+  ],
+  "taboo_he": [
+   "לחשוב",
+   "קבוע",
+   "מוח",
+   "לתקן"
+  ]
+ },
+ {
+  "word": "obsolete",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מיושן",
+  "hebrew_definition": "שם תואר: לא בשימוש יותר, מיושן",
+  "sample_sentence": "The old software is now obsolete.",
+  "synonyms": [
+   "outdated",
+   "old-fashioned",
+   "antiquated",
+   "defunct"
+  ],
+  "en_def": "no longer in use or no longer useful",
+  "taboo": [
+   "old",
+   "use",
+   "new",
+   "replace"
+  ],
+  "taboo_he": [
+   "ישן",
+   "שימוש",
+   "חדש",
+   "להחליף"
+  ]
+ },
+ {
+  "word": "obstacle",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מכשול",
+  "hebrew_definition": "שם עצם: דבר שמונע התקדמות",
+  "sample_sentence": "The fallen tree was an obstacle on the road.",
+  "synonyms": [
+   "barrier",
+   "hindrance",
+   "block",
+   "impediment"
+  ],
+  "en_def": "something that blocks progress",
+  "taboo": [
+   "block",
+   "stop",
+   "road",
+   "problem"
+  ],
+  "taboo_he": [
+   "לחסום",
+   "לעצור",
+   "כביש",
+   "בעיה"
+  ]
+ },
+ {
+  "word": "obstinate",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "עקשן",
+  "hebrew_definition": "שם תואר: מסרב לשנות את דעתו",
+  "sample_sentence": "He was obstinate and refused to listen.",
+  "synonyms": [
+   "stubborn",
+   "headstrong",
+   "inflexible",
+   "unyielding"
+  ],
+  "en_def": "refusing to change one's opinion",
+  "taboo": [
+   "stubborn",
+   "refuse",
+   "change",
+   "mind"
+  ],
+  "taboo_he": [
+   "עקשן",
+   "לסרב",
+   "לשנות",
+   "דעה"
+  ]
+ },
+ {
+  "word": "occasional",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מדי פעם",
+  "hebrew_definition": "שם תואר: שקורה מדי פעם ולא באופן קבוע",
+  "sample_sentence": "He makes occasional visits to his hometown.",
+  "synonyms": [
+   "infrequent",
+   "sporadic",
+   "intermittent",
+   "rare"
+  ],
+  "en_def": "happening from time to time",
+  "taboo": [
+   "sometimes",
+   "rare",
+   "visit",
+   "often"
+  ],
+  "taboo_he": [
+   "לפעמים",
+   "נדיר",
+   "ביקור",
+   "לעיתים קרובות"
+  ]
+ },
+ {
+  "word": "occasionally",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "מדי פעם",
+  "hebrew_definition": "תואר הפועל: מדי פעם, לא לעיתים קרובות",
+  "sample_sentence": "I occasionally go to the cinema.",
+  "synonyms": [
+   "sometimes",
+   "now and then",
+   "infrequently",
+   "sporadically"
+  ],
+  "en_def": "from time to time",
+  "taboo": [
+   "sometimes",
+   "cinema",
+   "go",
+   "rare"
+  ],
+  "taboo_he": [
+   "לפעמים",
+   "קולנוע",
+   "ללכת",
+   "נדיר"
+  ]
+ },
+ {
+  "word": "occupy",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לכבוש",
+  "hebrew_definition": "פועל: לתפוס מקום או זמן, או להשתלט על שטח",
+  "sample_sentence": "The army occupied the city for months.",
+  "synonyms": [
+   "seize",
+   "take over",
+   "inhabit",
+   "fill"
+  ],
+  "en_def": "to take possession of or fill a space",
+  "taboo": [
+   "army",
+   "city",
+   "space",
+   "control"
+  ],
+  "taboo_he": [
+   "צבא",
+   "עיר",
+   "מקום",
+   "שליטה"
+  ]
+ },
+ {
+  "word": "occurrence",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "התרחשות",
+  "hebrew_definition": "שם עצם: אירוע או מקרה שקורה",
+  "sample_sentence": "Such an occurrence is very rare.",
+  "synonyms": [
+   "event",
+   "incident",
+   "happening",
+   "instance"
+  ],
+  "en_def": "something that happens",
+  "taboo": [
+   "happen",
+   "event",
+   "rare",
+   "time"
+  ],
+  "taboo_he": [
+   "לקרות",
+   "אירוע",
+   "נדיר",
+   "זמן"
+  ]
+ },
+ {
+  "word": "ode",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "אודה",
+  "hebrew_definition": "שם עצם: שיר לירי ארוך המשבח משהו",
+  "sample_sentence": "He wrote an ode to nature.",
+  "synonyms": [
+   "poem",
+   "lyric",
+   "verse",
+   "song"
+  ],
+  "en_def": "a lyric poem that praises something",
+  "taboo": [
+   "poem",
+   "praise",
+   "write",
+   "nature"
+  ],
+  "taboo_he": [
+   "שיר",
+   "לשבח",
+   "לכתוב",
+   "טבע"
+  ]
+ },
+ {
+  "word": "odor",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "ריח",
+  "hebrew_definition": "שם עצם: ריח, בדרך כלל לא נעים",
+  "sample_sentence": "There was a strange odor in the room.",
+  "synonyms": [
+   "smell",
+   "scent",
+   "aroma",
+   "stench"
+  ],
+  "en_def": "a smell, often an unpleasant one",
+  "taboo": [
+   "smell",
+   "nose",
+   "bad",
+   "room"
+  ],
+  "taboo_he": [
+   "ריח",
+   "אף",
+   "רע",
+   "חדר"
+  ]
+ },
+ {
+  "word": "offend",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לפגוע",
+  "hebrew_definition": "פועל: לגרום למישהו להיעלב או להרגיש פגוע",
+  "sample_sentence": "His rude comment offended her.",
+  "synonyms": [
+   "insult",
+   "hurt",
+   "upset",
+   "annoy"
+  ],
+  "en_def": "to cause someone to feel upset or hurt",
+  "taboo": [
+   "insult",
+   "rude",
+   "feel",
+   "comment"
+  ],
+  "taboo_he": [
+   "להעליב",
+   "גס",
+   "להרגיש",
+   "הערה"
+  ]
+ },
+ {
+  "word": "offender",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "עבריין",
+  "hebrew_definition": "שם עצם: אדם שעבר על החוק",
+  "sample_sentence": "The police caught the offender quickly.",
+  "synonyms": [
+   "criminal",
+   "culprit",
+   "lawbreaker",
+   "violator"
+  ],
+  "en_def": "a person who commits a crime",
+  "taboo": [
+   "crime",
+   "police",
+   "law",
+   "arrest"
+  ],
+  "taboo_he": [
+   "פשע",
+   "משטרה",
+   "חוק",
+   "מעצר"
+  ]
+ },
+ {
+  "word": "offensive",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "פוגעני",
+  "hebrew_definition": "שם תואר: גורם לעלבון או לפגיעה",
+  "sample_sentence": "His jokes were offensive to many people.",
+  "synonyms": [
+   "insulting",
+   "rude",
+   "disrespectful",
+   "objectionable"
+  ],
+  "en_def": "causing someone to feel upset or insulted",
+  "taboo": [
+   "insult",
+   "rude",
+   "joke",
+   "hurt"
+  ],
+  "taboo_he": [
+   "עלבון",
+   "גס",
+   "בדיחה",
+   "פגיעה"
+  ]
+ },
+ {
+  "word": "officiate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_definition": "פועל: לשמש כשופט או כמנהל טקס",
+  "hebrew_translation": "לשפוט",
+  "sample_sentence": "The referee officiated the final match.",
+  "synonyms": [
+   "referee",
+   "umpire",
+   "preside",
+   "conduct"
+  ],
+  "en_def": "to act as an official in a ceremony or sports event",
+  "taboo": [
+   "referee",
+   "match",
+   "ceremony",
+   "judge"
+  ],
+  "taboo_he": [
+   "שופט",
+   "משחק",
+   "טקס",
+   "לשפוט"
+  ]
+ },
+ {
+  "word": "offshore",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מחוץ לחוף",
+  "hebrew_definition": "שם תואר: ממוקם בים, הרחק מהחוף",
+  "sample_sentence": "They built an offshore wind farm.",
+  "synonyms": [
+   "seaborne",
+   "marine",
+   "coastal",
+   "out at sea"
+  ],
+  "en_def": "situated at sea some distance from the shore",
+  "taboo": [
+   "sea",
+   "coast",
+   "wind",
+   "far"
+  ],
+  "taboo_he": [
+   "ים",
+   "חוף",
+   "רוח",
+   "רחוק"
+  ]
+ },
+ {
+  "word": "olive",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "זית",
+  "hebrew_definition": "שם עצם: פרי קטן מעוגל שגדל על עץ הזית",
+  "sample_sentence": "She added olives to the salad.",
+  "synonyms": [
+   "fruit",
+   "drupe",
+   "oil source",
+   "Mediterranean"
+  ],
+  "en_def": "a small oval fruit used for food and oil",
+  "taboo": [
+   "oil",
+   "tree",
+   "green",
+   "eat"
+  ],
+  "taboo_he": [
+   "שמן",
+   "עץ",
+   "ירוק",
+   "לאכול"
+  ]
+ },
+ {
+  "word": "omission",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "השמטה",
+  "hebrew_definition": "שם עצם: השמטה של משהו או כישלון לכלול אותו",
+  "sample_sentence": "The omission of his name from the list was a mistake.",
+  "synonyms": [
+   "exclusion",
+   "oversight",
+   "neglect",
+   "deletion"
+  ],
+  "en_def": "the act of leaving something out",
+  "taboo": [
+   "leave out",
+   "name",
+   "list",
+   "forget"
+  ],
+  "taboo_he": [
+   "להשאיר בחוץ",
+   "שם",
+   "רשימה",
+   "לשכוח"
+  ]
+ },
+ {
+  "word": "omit",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להשמיט",
+  "hebrew_definition": "פועל: לא לכלול או להשאיר בחוץ",
+  "sample_sentence": "Please omit the last paragraph.",
+  "synonyms": [
+   "exclude",
+   "leave out",
+   "skip",
+   "delete"
+  ],
+  "en_def": "to leave something out",
+  "taboo": [
+   "leave",
+   "paragraph",
+   "include",
+   "skip"
+  ],
+  "taboo_he": [
+   "להשאיר",
+   "פסקה",
+   "לכלול",
+   "לדלג"
+  ]
+ },
+ {
+  "word": "opponent",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "יריב",
+  "hebrew_definition": "שם עצם: אדם או קבוצה שמתחרים נגדך",
+  "sample_sentence": "He shook hands with his opponent after the match.",
+  "synonyms": [
+   "rival",
+   "adversary",
+   "competitor",
+   "enemy"
+  ],
+  "en_def": "a person or group that you compete against",
+  "taboo": [
+   "against",
+   "match",
+   "rival",
+   "compete"
+  ],
+  "taboo_he": [
+   "נגד",
+   "משחק",
+   "יריב",
+   "להתחרות"
+  ]
+ },
+ {
+  "word": "oppressive",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "מדכא",
+  "hebrew_definition": "שם תואר: מדכא או כבד על הנפש או הגוף",
+  "sample_sentence": "The oppressive heat made it hard to breathe.",
+  "synonyms": [
+   "harsh",
+   "tyrannical",
+   "stifling",
+   "burdensome"
+  ],
+  "en_def": "harsh and authoritarian or causing discomfort",
+  "taboo": [
+   "heat",
+   "heavy",
+   "control",
+   "hard"
+  ],
+  "taboo_he": [
+   "חום",
+   "כבד",
+   "שליטה",
+   "קשה"
+  ]
+ },
+ {
+  "word": "orbit",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "מסלול",
+  "hebrew_definition": "שם עצם: המסלול העגול שגוף שמימי עובר סביב גוף אחר",
+  "sample_sentence": "The satellite is in orbit around Earth.",
+  "synonyms": [
+   "path",
+   "trajectory",
+   "circuit",
+   "revolution"
+  ],
+  "en_def": "the curved path of an object around a planet or star",
+  "taboo": [
+   "Earth",
+   "space",
+   "circle",
+   "satellite"
+  ],
+  "taboo_he": [
+   "כדור הארץ",
+   "חלל",
+   "מעגל",
+   "לווין"
+  ]
+ },
+ {
+  "word": "orchestrate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לתזמר",
+  "hebrew_definition": "פועל: לתכנן ולנהל אירוע מורכב בצורה מיומנת",
+  "sample_sentence": "She orchestrated the entire ceremony perfectly.",
+  "synonyms": [
+   "arrange",
+   "coordinate",
+   "organize",
+   "plan"
+  ],
+  "en_def": "to plan and coordinate the elements of a complex event",
+  "taboo": [
+   "plan",
+   "event",
+   "manage",
+   "music"
+  ],
+  "taboo_he": [
+   "לתכנן",
+   "אירוע",
+   "לנהל",
+   "מוזיקה"
+  ]
+ },
+ {
+  "word": "orderly",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מסודר",
+  "hebrew_definition": "שם תואר: מאורגן ומסודר",
+  "sample_sentence": "The room was neat and orderly.",
+  "synonyms": [
+   "neat",
+   "organized",
+   "tidy",
+   "systematic"
+  ],
+  "en_def": "neatly arranged or organized",
+  "taboo": [
+   "neat",
+   "room",
+   "arrange",
+   "clean"
+  ],
+  "taboo_he": [
+   "נקי",
+   "חדר",
+   "לסדר",
+   "נקי"
+  ]
+ },
+ {
+  "word": "ordinarily",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "בדרך כלל",
+  "hebrew_definition": "תואר הפועל: בדרך כלל, באופן רגיל",
+  "sample_sentence": "Ordinarily, I wake up at seven.",
+  "synonyms": [
+   "usually",
+   "normally",
+   "typically",
+   "generally"
+  ],
+  "en_def": "under normal circumstances; usually",
+  "taboo": [
+   "usually",
+   "wake",
+   "seven",
+   "normal"
+  ],
+  "taboo_he": [
+   "בדרך כלל",
+   "לקום",
+   "שבע",
+   "רגיל"
+  ]
+ },
+ {
+  "word": "organ",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "איבר",
+  "hebrew_definition": "שם עצם: חלק בגוף שמבצע תפקיד ספציפי",
+  "sample_sentence": "The heart is a vital organ.",
+  "synonyms": [
+   "body part",
+   "tissue",
+   "structure",
+   "instrument"
+  ],
+  "en_def": "a part of the body with a specific function",
+  "taboo": [
+   "heart",
+   "body",
+   "function",
+   "music"
+  ],
+  "taboo_he": [
+   "לב",
+   "גוף",
+   "תפקיד",
+   "מוזיקה"
+  ]
+ },
+ {
+  "word": "organize",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לארגן",
+  "hebrew_definition": "פועל: לסדר דברים בצורה מסודרת או לתכנן אירוע",
+  "sample_sentence": "She organized the files in the cabinet.",
+  "synonyms": [
+   "arrange",
+   "sort",
+   "plan",
+   "structure"
+  ],
+  "en_def": "to arrange things in a systematic way",
+  "taboo": [
+   "arrange",
+   "files",
+   "plan",
+   "order"
+  ],
+  "taboo_he": [
+   "לסדר",
+   "קבצים",
+   "לתכנן",
+   "סדר"
+  ]
+ },
+ {
+  "word": "originality",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "מקוריות",
+  "hebrew_definition": "שם עצם: היכולת ליצור רעיונות חדשים וייחודיים",
+  "sample_sentence": "The artist is known for her originality.",
+  "synonyms": [
+   "creativity",
+   "novelty",
+   "inventiveness",
+   "uniqueness"
+  ],
+  "en_def": "the quality of being new and different",
+  "taboo": [
+   "new",
+   "idea",
+   "creative",
+   "unique"
+  ],
+  "taboo_he": [
+   "חדש",
+   "רעיון",
+   "יצירתי",
+   "ייחודי"
+  ]
+ },
+ {
+  "word": "originate",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לנבוע",
+  "hebrew_definition": "פועל: להתחיל או להגיע ממקור מסוים",
+  "sample_sentence": "The idea originated from a simple observation.",
+  "synonyms": [
+   "begin",
+   "start",
+   "arise",
+   "stem"
+  ],
+  "en_def": "to come from a particular place or source",
+  "taboo": [
+   "start",
+   "idea",
+   "source",
+   "begin"
+  ],
+  "taboo_he": [
+   "להתחיל",
+   "רעיון",
+   "מקור",
+   "להתחיל"
+  ]
+ },
+ {
+  "word": "ornament",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "קישוט",
+  "hebrew_definition": "שם עצם: חפץ דקורטיבי להוספת יופי",
+  "sample_sentence": "They hung an ornament on the Christmas tree.",
+  "synonyms": [
+   "decoration",
+   "adornment",
+   "trinket",
+   "embellishment"
+  ],
+  "en_def": "an object used to decorate something",
+  "taboo": [
+   "decorate",
+   "tree",
+   "pretty",
+   "hang"
+  ],
+  "taboo_he": [
+   "לקשט",
+   "עץ",
+   "יפה",
+   "לתלות"
+  ]
+ },
+ {
+  "word": "outbreak",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "התפרצות",
+  "hebrew_definition": "שם עצם: הופעה פתאומית של מחלה או אלימות",
+  "sample_sentence": "There was an outbreak of flu in the city.",
+  "synonyms": [
+   "epidemic",
+   "eruption",
+   "surge",
+   "flare-up"
+  ],
+  "en_def": "a sudden start of something unpleasant",
+  "taboo": [
+   "disease",
+   "sudden",
+   "flu",
+   "spread"
+  ],
+  "taboo_he": [
+   "מחלה",
+   "פתאומי",
+   "שפעת",
+   "התפשטות"
+  ]
+ },
+ {
+  "word": "outdated",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "מיושן",
+  "hebrew_definition": "שם תואר: לא עדכני, מיושן",
+  "sample_sentence": "This information is outdated.",
+  "synonyms": [
+   "obsolete",
+   "old-fashioned",
+   "dated",
+   "antiquated"
+  ],
+  "en_def": "no longer current or modern",
+  "taboo": [
+   "old",
+   "new",
+   "modern",
+   "replace"
+  ],
+  "taboo_he": [
+   "ישן",
+   "חדש",
+   "מודרני",
+   "להחליף"
+  ]
+ },
+ {
+  "word": "outspoken",
+  "part_of_speech": "adjective",
+  "level": "C_advanced",
+  "hebrew_translation": "ישיר",
+  "hebrew_definition": "שם תואר: אומר את דעתו בבירור ובכנות",
+  "sample_sentence": "She is outspoken about environmental issues.",
+  "synonyms": [
+   "frank",
+   "blunt",
+   "candid",
+   "forthright"
+  ],
+  "en_def": "expressing opinions openly and honestly",
+  "taboo": [
+   "opinion",
+   "speak",
+   "honest",
+   "direct"
+  ],
+  "taboo_he": [
+   "דעה",
+   "לדבר",
+   "כן",
+   "ישיר"
+  ]
+ },
+ {
+  "word": "outweigh",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לעלות במשקל",
+  "hebrew_definition": "פועל: להיות חשוב או כבד יותר ממשהו אחר",
+  "sample_sentence": "The benefits outweigh the risks.",
+  "synonyms": [
+   "exceed",
+   "surpass",
+   "override",
+   "predominate"
+  ],
+  "en_def": "to be more important or greater than something else",
+  "taboo": [
+   "more",
+   "important",
+   "risk",
+   "benefit"
+  ],
+  "taboo_he": [
+   "יותר",
+   "חשוב",
+   "סיכון",
+   "תועלת"
+  ]
+ },
+ {
+  "word": "overcome",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להתגבר",
+  "hebrew_definition": "פועל: לנצח או להתמודד בהצלחה עם קושי",
+  "sample_sentence": "She overcame her fear of heights.",
+  "synonyms": [
+   "conquer",
+   "defeat",
+   "surmount",
+   "master"
+  ],
+  "en_def": "to succeed in dealing with a problem",
+  "taboo": [
+   "fear",
+   "problem",
+   "succeed",
+   "win"
+  ],
+  "taboo_he": [
+   "פחד",
+   "בעיה",
+   "להצליח",
+   "לנצח"
+  ]
+ },
+ {
+  "word": "overdo",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להגזים",
+  "hebrew_definition": "פועל: לעשות יותר מדי ממשהו",
+  "sample_sentence": "Don't overdo the exercise on your first day.",
+  "synonyms": [
+   "exaggerate",
+   "overwork",
+   "exceed",
+   "overindulge"
+  ],
+  "en_def": "to do something to excess",
+  "taboo": [
+   "too much",
+   "exercise",
+   "excess",
+   "stop"
+  ],
+  "taboo_he": [
+   "יותר מדי",
+   "פעילות גופנית",
+   "הגזמה",
+   "לעצור"
+  ]
+ },
+ {
+  "word": "overdue",
+  "part_of_speech": "adjective",
+  "level": "B_intermediate",
+  "hebrew_translation": "באיחור",
+  "hebrew_definition": "שם תואר: שלא הוחזר או שולם בזמן",
+  "sample_sentence": "The library book is overdue.",
+  "synonyms": [
+   "late",
+   "delayed",
+   "past due",
+   "tardy"
+  ],
+  "en_def": "not done or returned by the expected time",
+  "taboo": [
+   "late",
+   "book",
+   "library",
+   "time"
+  ],
+  "taboo_he": [
+   "מאוחר",
+   "ספר",
+   "ספרייה",
+   "זמן"
+  ]
+ },
+ {
+  "word": "overhaul",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "לשפץ",
+  "hebrew_definition": "פועל: לבדוק ולתקן דבר בצורה יסודית",
+  "sample_sentence": "They decided to overhaul the entire system.",
+  "synonyms": [
+   "renovate",
+   "rebuild",
+   "revise",
+   "repair"
+  ],
+  "en_def": "to examine and repair something thoroughly",
+  "taboo": [
+   "repair",
+   "system",
+   "complete",
+   "fix"
+  ],
+  "taboo_he": [
+   "לתקן",
+   "מערכת",
+   "שלם",
+   "לתקן"
+  ]
+ },
+ {
+  "word": "overlook",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "להתעלם",
+  "hebrew_definition": "פועל: לא לשים לב למשהו או להשקיף על מקום",
+  "sample_sentence": "Don't overlook the small details.",
+  "synonyms": [
+   "miss",
+   "ignore",
+   "neglect",
+   "disregard"
+  ],
+  "en_def": "to fail to notice something",
+  "taboo": [
+   "notice",
+   "detail",
+   "miss",
+   "see"
+  ],
+  "taboo_he": [
+   "לשים לב",
+   "פרט",
+   "לפספס",
+   "לראות"
+  ]
+ },
+ {
+  "word": "overly",
+  "part_of_speech": "adverb",
+  "level": "B_intermediate",
+  "hebrew_translation": "יותר מדי",
+  "hebrew_definition": "תואר הפועל: במידה מוגזמת",
+  "sample_sentence": "He was overly confident about the result.",
+  "synonyms": [
+   "excessively",
+   "too",
+   "extremely",
+   "unduly"
+  ],
+  "en_def": "to an excessive degree",
+  "taboo": [
+   "too",
+   "much",
+   "confident",
+   "extreme"
+  ],
+  "taboo_he": [
+   "יותר",
+   "הרבה",
+   "בטוח",
+   "קיצוני"
+  ]
+ },
+ {
+  "word": "oversee",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לפקח",
+  "hebrew_definition": "פועל: לפקח ולנהל עבודה או פרויקט",
+  "sample_sentence": "She was hired to oversee the construction.",
+  "synonyms": [
+   "supervise",
+   "manage",
+   "direct",
+   "monitor"
+  ],
+  "en_def": "to watch and direct a project or work",
+  "taboo": [
+   "manage",
+   "project",
+   "watch",
+   "boss"
+  ],
+  "taboo_he": [
+   "לנהל",
+   "פרויקט",
+   "לצפות",
+   "בוס"
+  ]
+ },
+ {
+  "word": "overtake",
+  "part_of_speech": "verb",
+  "level": "B_intermediate",
+  "hebrew_translation": "לעקוף",
+  "hebrew_definition": "פועל: לעבור מישהו או משהו במהירות או בהתקדמות",
+  "sample_sentence": "The car overtook the truck on the highway.",
+  "synonyms": [
+   "pass",
+   "surpass",
+   "outstrip",
+   "overhaul"
+  ],
+  "en_def": "to go past someone or something",
+  "taboo": [
+   "car",
+   "pass",
+   "fast",
+   "highway"
+  ],
+  "taboo_he": [
+   "מכונית",
+   "לעבור",
+   "מהיר",
+   "כביש"
+  ]
+ },
+ {
+  "word": "overwhelm",
+  "part_of_speech": "verb",
+  "level": "C_advanced",
+  "hebrew_translation": "להציף",
+  "hebrew_definition": "פועל: להציף או להכריע מישהו בכמות או ברגש",
+  "sample_sentence": "The amount of work overwhelmed him.",
+  "synonyms": [
+   "overpower",
+   "swamp",
+   "crush",
+   "inundate"
+  ],
+  "en_def": "to have a strong emotional effect or to overcome completely",
+  "taboo": [
+   "too much",
+   "emotion",
+   "work",
+   "strong"
+  ],
+  "taboo_he": [
+   "יותר מדי",
+   "רגש",
+   "עבודה",
+   "חזק"
+  ]
+ },
+ {
+  "word": "owe",
+  "part_of_speech": "verb",
+  "level": "A_foundational",
+  "hebrew_translation": "לחוב",
+  "hebrew_definition": "פועל: להיות חייב כסף או טובה למישהו",
+  "sample_sentence": "I owe you ten dollars.",
+  "synonyms": [
+   "be indebted",
+   "be obligated",
+   "have to pay",
+   "be obliged"
+  ],
+  "en_def": "to be under obligation to pay or repay",
+  "taboo": [
+   "money",
+   "debt",
+   "pay",
+   "borrow"
+  ],
+  "taboo_he": [
+   "כסף",
+   "חוב",
+   "לשלם",
+   "ללוות"
+  ]
+ },
+ {
+  "word": "paddle",
+  "part_of_speech": "noun",
+  "level": "B_intermediate",
+  "hebrew_translation": "משוט",
+  "hebrew_definition": "שם עצם: כלי שטוח להנעת סירה",
+  "sample_sentence": "He used a paddle to steer the canoe.",
+  "synonyms": [
+   "oar",
+   "blade",
+   "scull",
+   "propeller"
+  ],
+  "en_def": "a short oar used to propel a small boat",
+  "taboo": [
+   "boat",
+   "row",
+   "water",
+   "canoe"
+  ],
+  "taboo_he": [
+   "סירה",
+   "לחתור",
+   "מים",
+   "קאנו"
+  ]
+ },
+ {
+  "word": "painter",
+  "part_of_speech": "noun",
+  "level": "A_foundational",
+  "hebrew_translation": "צייר",
+  "hebrew_definition": "שם עצם: אדם שיוצר ציורים או צובע קירות",
+  "sample_sentence": "The painter finished the mural yesterday.",
+  "synonyms": [
+   "artist",
+   "decorator",
+   "illustrator",
+   "dauber"
+  ],
+  "en_def": "a person who paints pictures or surfaces",
+  "taboo": [
+   "paint",
+   "brush",
+   "picture",
+   "wall"
+  ],
+  "taboo_he": [
+   "צבע",
+   "מברשת",
+   "תמונה",
+   "קיר"
+  ]
+ },
+ {
+  "word": "paradox",
+  "part_of_speech": "noun",
+  "level": "C_advanced",
+  "hebrew_translation": "פרדוקס",
+  "hebrew_definition": "שם עצם: אמירה או מצב שנראים סותרים אך עשויים להיות נכונים",
+  "sample_sentence": "It is a paradox that the more you learn, the more you realize you don't know.",
+  "synonyms": [
+   "contradiction",
+   "inconsistency",
+   "anomaly",
+   "puzzle"
+  ],
+  "en_def": "a statement that seems contradictory but may be true",
+  "taboo": [
+   "contradict",
+   "true",
+   "statement",
+   "logic"
+  ],
+  "taboo_he": [
+   "לסתור",
+   "נכון",
+   "אמירה",
+   "היגיון"
+  ]
+ }
+]
