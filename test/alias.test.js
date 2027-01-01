@@ -1,0 +1,80 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.join(__dirname, '..');
+const A = require(path.join(root, 'src', 'alias.js'));
+const D = require(path.join(root, 'src', 'deck.js'));
+
+test('alias: normalizeRow maps the data-file fields to the game fields', () => {
+  const row = A.normalizeRow({
+    word: 'friendship', he: 'חברות', songId: 10,
+    emoji: ['👯', '🤝'], variants: ['friendships', 'bond'], parts: ['friend', 'ship'],
+  });
+  assert.deepEqual(row.pictograms, ['👯', '🤝']);
+  assert.deepEqual(row.forms, ['friendships', 'bond']);
+  assert.deepEqual(row.parts, ['friend', 'ship']);
+  const plain = A.normalizeRow({ word: 'peace', he: 'שלום', songId: 1, emoji: [], variants: [], parts: [] });
+  assert.equal(plain.parts, null, 'an empty parts list means the word does not split');
+});
+
+test('alias: stage 0 writes like the deck — markKnown AND markLearning', () => {
+  const now = 1_000_000;
+  const st = {};
+  A.stage0Swipe(D, st, '7', 'know', now);
+  assert.equal(st['7'].s, 'known', 'a right swipe is markKnown — stage 0 is the deck itself');
+  A.stage0Swipe(D, st, '8', 'miss', now);
+  assert.equal(st['8'].s, 'learning', 'a left swipe is markLearning');
+  // The distinction is structural: exactly one markKnown call site exists,
+  // inside stage0Swipe; the later game stages write markLearning only.
+  const src = fs.readFileSync(path.join(root, 'src', 'alias.js'), 'utf8');
+  assert.equal((src.match(/\.markKnown\(/g) || []).length, 1, 'exactly one markKnown call site');
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  assert.ok(!page.includes('markKnown'), 'the page never calls markKnown directly');
+  assert.ok(page.includes('stage0Swipe'), 'stage 0 goes through the deck path');
+});
+
+test('alias: buildRounds deals in deck order (learning first), one word per song per pass', () => {
+  const songsById = {
+    1: { id: 1, title: 'One', artist: 'A', youtubeId: 'y1' },
+    2: { id: 2, title: 'Two', artist: 'B', youtubeId: 'y2' },
+  };
+  const rows = [
+    { word: 'peace', he: 'שלום', songId: 1, emoji: ['🕊️'], variants: [], parts: [] },
+    { word: 'support', he: 'תמיכה', songId: 2, emoji: [], variants: [], parts: [] },
+    { word: 'dream', he: 'חלום', songId: 2, emoji: ['💭'], variants: [], parts: [] },
+  ];
+  const now = Date.now();
+  const state = { 2: { s: 'learning', left: 1, at: now } };
+  const rounds = A.buildRounds(rows, songsById, state, 10, now, Math.random, 'any');
+  assert.equal(rounds.length, 3);
+  assert.equal(rounds[0].songId, 2, 'the learning song is dealt first');
+  assert.equal(rounds[0].title, 'Two', 'song meta rides along for the cover band');
+  const easy = A.buildRounds(rows, songsById, state, 10, now, Math.random, 'easy');
+  assert.deepEqual(easy.map((r) => r.word).sort(), ['dream', 'peace'], 'easy keeps pictogram rows only');
+});
+
+test('alias: the real data file loads through normalizeRow end to end', () => {
+  const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'alias-words.json'), 'utf8'));
+  assert.equal(data.length, 150, 'one row per highlight-word occurrence');
+  const songsById = {};
+  const content = JSON.parse(fs.readFileSync(path.join(root, 'data', 'imports', 'content_v2.json'), 'utf8'));
+  for (const s of content.songs) songsById[s.id] = { id: s.id, title: s.title, artist: s.artist, youtubeId: s.youtube_id || '' };
+  const rounds = A.buildRounds(data, songsById, {}, 10, Date.now(), Math.random, 'any');
+  assert.equal(rounds.length, 10);
+  assert.ok(rounds.every((r) => r.word && r.he && r.title), 'every round carries word, gloss and song');
+});
+
+test('alias: the page is wired and isolated (stage 0 slice)', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  assert.ok(page.includes('src/deck.js') && page.includes('src/alias.js'));
+  assert.ok(page.includes('data/alias-words.json'), 'the pool comes from the merged data file');
+  for (const id of ['go-stage0', 's0-yes', 's0-no', 's0-undo', 's0-left']) {
+    assert.ok(page.includes('id="' + id + '"'), id);
+  }
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  assert.ok(!sw.includes('game-alias'), 'prototype must not be precached');
+  const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.ok(!index.includes('game-alias'), 'prototype must not be linked from the app');
+});
