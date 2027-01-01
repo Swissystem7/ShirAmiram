@@ -16,6 +16,20 @@
   .card { position:relative; overflow:hidden; background:var(--card);
           border:1px solid var(--line); border-radius:18px; margin-bottom:14px; }
   .cover { position:relative; height:184px; background:#1c2a1e center/cover no-repeat; }
+  /* stage 1: the same band becomes the album cover — taller, the pictograms
+     ride on the art, and a vinyl disc peeks from behind the sleeve */
+  .cover.album { height:308px; }
+  .cover .disc { display:none; position:absolute; top:50%; right:-34px; width:150px; height:150px;
+                 border-radius:50%; transform:translateY(-50%); z-index:2;
+                 background:repeating-radial-gradient(circle at 50% 50%, #101410 0 3px, #1b211b 3px 6px);
+                 box-shadow:0 6px 22px rgba(0,0,0,.55); animation:spin 16s linear infinite; }
+  .cover .disc::after { content:''; position:absolute; inset:57px; border-radius:50%; background:var(--accent); }
+  .cover.album .disc { display:block; }
+  @keyframes spin { to { transform:translateY(-50%) rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .cover .disc { animation:none; } }
+  .cover .pics { display:none; position:absolute; left:0; right:0; bottom:52px; margin:0; z-index:1;
+                 font-size:3.4rem; letter-spacing:.06em; text-shadow:0 3px 14px rgba(0,0,0,.7); }
+  .cover.album .pics { display:block; }
   .cover .shade { position:absolute; inset-inline:0; bottom:0; padding:26px 16px 10px;
           background:linear-gradient(transparent, rgba(5,10,6,.62) 55%, rgba(5,10,6,.85)); }
   .cover .song { font-weight:800; font-size:1.15rem; color:#fff; }
@@ -39,6 +53,7 @@
           padding:10px 12px; color:var(--mut); font-size:.92rem; margin-bottom:12px; }
   #g-card { touch-action:none; cursor:grab; }
   .pics { font-size:4.6rem; text-align:center; line-height:1.25; margin:10px 0 2px; letter-spacing:.1em; }
+
   .parts { text-align:center; margin:8px 0; }
   .parts span { display:inline-block; border:1px solid var(--line); border-radius:99px;
                  padding:4px 14px; margin:0 4px; font-size:1.05rem; background:#1a241b; }
@@ -98,6 +113,8 @@
     <p class="sub" id="turn-line">שלב 0 — החפיסה עצמה</p>
     <div class="card" id="g-card">
       <div class="cover" id="g-cover">
+        <div class="disc" aria-hidden="true"></div>
+        <p class="pics" id="g-pics" aria-label="תמונות שמתארות את המילה"></p>
         <div class="shade"><div class="song" id="g-song"></div><div class="from" id="g-from"></div></div>
       </div>
       <div class="body">
@@ -114,7 +131,6 @@
         </div>
         <!-- stage 1 -->
         <div id="st1" class="hidden">
-          <p class="pics" id="g-pics" aria-label="תמונות שמתארות את המילה"></p>
           <p class="he" id="h1"></p>
           <button id="btn-parts" class="hidden" style="width:100%;margin-bottom:8px">פרקו את המילה לחלקים</button>
           <p class="parts hidden" id="g-parts"></p>
@@ -247,6 +263,7 @@
     var r = rounds[idx]; finished = false;
     window.__round = r;
     renderCard(r);
+    $('g-cover').classList.toggle('album', stage === 1);
     attempts = 0;
     $('st0').classList.toggle('hidden', stage !== 0);
     $('st1').classList.toggle('hidden', stage !== 1);
