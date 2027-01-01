@@ -136,6 +136,7 @@
 		topSongs: topSongs,
 		sinceLabel: sinceLabel,
 		setHTML: setHTML,
+		dictionaryCoverage: dictionaryCoverage,
 	};
 	if (typeof module !== "undefined" && module.exports) module.exports = api;
 	root.ShirAmiramHome = api;
@@ -179,6 +180,66 @@
 	function totalWords() {
 		var v = root.AMIRAM_VOCAB_DATA;
 		return Array.isArray(v) && v.length ? v.length : 0;
+	}
+
+	// The home goal counts the bank against the Amiram dictionary
+	// (data/amiram-source-words.json): how many of the bank's words are
+	// dictionary words, out of the whole dictionary. Both numbers are
+	// derived from the data at runtime — never typed — so the line
+	// cannot go stale the way a hard-coded bank size did.
+	function dictionaryCoverage(bank, sourceWords) {
+		var dict = {};
+		(Array.isArray(sourceWords) ? sourceWords : []).forEach(function (w) {
+			dict[String(w).toLowerCase().trim()] = 1;
+		});
+		var inDict = 0;
+		(Array.isArray(bank) ? bank : []).forEach(function (e) {
+			var w = e && e.word ? String(e.word).toLowerCase().trim() : "";
+			if (w && dict[w]) inDict++;
+		});
+		return {
+			inDict: inDict,
+			total: Array.isArray(sourceWords) ? sourceWords.length : 0,
+		};
+	}
+
+	var sourceWordsCache = null;
+	var sourceWordsLoading = false;
+
+	function loadSourceWords() {
+		if (sourceWordsLoading || typeof fetch !== "function") return;
+		sourceWordsLoading = true;
+		fetch("data/amiram-source-words.json")
+			.then(function (r) {
+				return r.json();
+			})
+			.then(function (j) {
+				if (j && Array.isArray(j.words)) {
+					sourceWordsCache = j.words;
+					renderGoal();
+				}
+			})
+			.catch(function () {
+				/* offline or missing snapshot: the number-free line stays */
+			});
+	}
+
+	function renderGoal() {
+		var el = $("home-goal");
+		if (!el) return;
+		if (!sourceWordsCache) {
+			el.textContent = "מתוך מילות אמיר״ם";
+			loadSourceWords();
+			return;
+		}
+		var cov = dictionaryCoverage(root.AMIRAM_VOCAB_DATA, sourceWordsCache);
+		el.textContent =
+			cov.total > 0
+				? cov.inDict +
+					" מתוך " +
+					cov.total.toLocaleString("en-US") +
+					" מילות אמיר״ם"
+				: "מתוך מילות אמיר״ם";
 	}
 
 	function songWords() {
@@ -301,7 +362,7 @@
 				.join(""),
 		);
 		$("home-learned").textContent = String(counts.learned);
-		$("home-goal").textContent = total > 0 ? "מתוך " + total + " מילות אמיר״ם" : "מתוך מילות אמיר״ם";
+		renderGoal();
 		$("home-ring").style.setProperty(
 			"--pct",
 			Math.round((counts.learned / total) * 100) + "%",
