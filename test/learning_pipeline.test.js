@@ -205,7 +205,7 @@ test('11. deep-frozen inputs are not mutated', () => {
 });
 
 test('12. actual vocab read-only flow; wordless question yields no word evidence', () => {
-  assert.equal(REAL_VOCAB.length, 300);
+  assert.ok(REAL_VOCAB.length >= 300, 'the real vocabulary, not a fixture');
   assert.ok(REAL_VOCAB.every((e) => typeof e.word === 'string' && typeof e.part_of_speech === 'string'));
   const before = JSON.stringify(REAL_VOCAB[0]);
   // Limitation (producer contract): a question with no explicit `word`
