@@ -76,7 +76,7 @@
 <main>
   <span class="badge">אב־טיפוס — לא חלק מהאפליקציה</span>
   <h1>מרוץ זיהוי</h1>
-  <p class="sub">מילה בעברית, ארבע מילים באנגלית מארבעה שירים שונים, ושעון של 10 שניות. כמה שיותר מהר — יותר נקודות. טעות או זמן שנגמר מחזירים את השיר לחפיסה כ"עוד לא".</p>
+  <p class="sub">מילה בעברית, ארבע מילים באנגלית מארבעה כרטיסים שונים, ושעון של 10 שניות. כמה שיותר מהר — יותר נקודות.</p>
 
   <section class="card" id="game" hidden>
     <div class="cover" id="g-cover">
@@ -132,12 +132,16 @@
 </main>
 <script src="src/deck.js"></script>
 <script src="src/cover_art.js"></script>
+<script src="src/amiram_vocab_data.js"></script>
+<script src="src/alias_clues_data.js"></script>
+<script src="src/word_pool.js"></script>
 <script src="src/race.js"></script>
 <script>
 (function () {
   var R = window.ShirAmiramRace;
   var D = window.ShirAmiramDeck;
   var CA = window.ShirAmiramCover;
+  var WP = window.ShirAmiramWordPool;
   var rounds = [], idx = 0, score = 0, streak = 0, best = 0, sentBack = 0, locked = false;
   var results = [];
   var startedAt = 0, timerId = null;
@@ -145,7 +149,7 @@
   function $(id) { return document.getElementById(id); }
 
   function sendBackToDeck(songId) {
-    if (!D) return;
+    if (!D || songId == null) return;
     try {
       var state = D.loadState(localStorage);
       D.markLearning(state, songId, Date.now());
@@ -154,8 +158,10 @@
   }
 
   function paintCover(r) {
-    $('g-cover').style.background = CA.backgroundFor(r.songId);
-    $('g-song').textContent = r.title + ' — ' + r.artist;
+    $('g-cover').style.background = CA.backgroundFor(r.songId != null ? r.songId : r.word);
+    $('g-song').textContent = r.artist ? r.title + ' — ' + r.artist : r.title;
+    var from = document.querySelector('#g-cover .from');
+    if (from) from.textContent = r.songId != null ? 'מהשיר' : 'מהמילון';
   }
 
   function paintMeta() {
@@ -284,7 +290,8 @@
     if (!res.ok) throw new Error('content');
     return res.json();
   }).then(function (content) {
-    rounds = R.buildRounds(content.songs, 10);
+    var entries = WP.mergeEntries(WP.songEntries(content, null), WP.bankEntries(window.AMIRAM_VOCAB_DATA || [], window.ALIAS_CLUES_DATA || {}));
+    rounds = R.buildEntryRounds(entries, 10);
     $('loading').hidden = true;
     if (!rounds.length) { $('loading').hidden = false; $('loading').textContent = 'לא נמצאו סבבים תקינים בתוכן.'; return; }
     $('game').hidden = false;

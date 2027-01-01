@@ -78,21 +78,79 @@
   // still waiting — three Beatles albums back to back reads as a broken
   // shuffle even when the shuffle itself is fair. Greedy and stable.
   function spreadByArtist(rounds) {
+    const songKey = (r) => (r.songId != null ? 's' + r.songId : 'w' + String(r.word || '').toLowerCase());
+    const artistKey = (r) => (r.songId != null ? r.artist : songKey(r));
     const out = [];
     const rest = rounds.slice();
     let lastSong = null;
     let lastArtist = null;
     while (rest.length) {
-      let i = rest.findIndex((r) => r.songId !== lastSong && r.artist !== lastArtist);
-      if (i < 0) i = rest.findIndex((r) => r.songId !== lastSong);
+      let i = rest.findIndex((r) => songKey(r) !== lastSong && artistKey(r) !== lastArtist);
+      if (i < 0) i = rest.findIndex((r) => songKey(r) !== lastSong);
       if (i < 0) i = 0;
       const r = rest.splice(i, 1)[0];
       out.push(r);
-      lastSong = r.songId;
-      lastArtist = r.artist;
+      lastSong = songKey(r);
+      lastArtist = artistKey(r);
     }
     return out;
   }
 
-  return { LIMIT_MS, scoreFor, buildRounds, spreadByArtist };
+  function entriesFromSongs(songs) {
+    const out = [];
+    (songs || []).forEach((song) => {
+      (song.highlight_words || []).forEach((w) => {
+        out.push({
+          songId: song.id, bankId: null,
+          title: song.title, artist: song.artist, youtubeId: song.youtube_id || null,
+          word: w.word, he: w.he || '', example: w.example || '', explanation: w.explanation || ''
+        });
+      });
+    });
+    return out;
+  }
+
+  // Rounds from normalized entries (songs and/or bank words — see
+  // src/word_pool.js): the target is an entry, the three distractors
+  // are words from three OTHER groups (another song, or another bank
+  // word), so the card never gives its own answer away.
+  function buildEntryRounds(entries, count, rng) {
+    const rand = typeof rng === 'function' ? rng : Math.random;
+    const groupOf = (e) => (e.songId != null ? 's' + e.songId : 'w' + String(e.word || '').toLowerCase());
+    const byGroup = new Map();
+    (entries || []).forEach((e) => {
+      const g = groupOf(e);
+      if (!byGroup.has(g)) byGroup.set(g, []);
+      byGroup.get(g).push(e.word);
+    });
+    const rounds = [];
+    for (const item of shuffled((entries || []).slice(), rand)) {
+      const own = groupOf(item);
+      const groupKeys = shuffled(Array.from(byGroup.keys()).filter((g) => g !== own), rand);
+      const distractors = [];
+      for (const g of groupKeys) {
+        if (distractors.length >= 3) break;
+        const words = byGroup.get(g).filter((w) => !distractors.some((d) => d.toLowerCase() === w.toLowerCase()));
+        if (words.length) distractors.push(words[Math.floor(rand() * words.length)]);
+      }
+      if (distractors.length < 3) continue;
+      const options = shuffled([item.word].concat(distractors), rand);
+      rounds.push({
+        songId: item.songId != null ? item.songId : null,
+        bankId: item.bankId != null ? item.bankId : null,
+        title: item.title,
+        artist: item.artist,
+        youtubeId: item.youtubeId || null,
+        word: item.word,
+        he: item.he || '',
+        explanation: item.explanation || '',
+        example: item.example || '',
+        options,
+        answerIndex: options.indexOf(item.word)
+      });
+    }
+    return spreadByArtist(rounds).slice(0, count || 10);
+  }
+
+  return { LIMIT_MS, scoreFor, buildRounds, buildEntryRounds, spreadByArtist };
 });

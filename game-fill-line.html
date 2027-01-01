@@ -73,7 +73,7 @@
 <main>
   <span class="badge">אב־טיפוס — לא חלק מהאפליקציה</span>
   <h1>השלם את השורה</h1>
-  <p class="sub">משפט דוגמה מהשיר, מילה אחת חסרה, שלוש אפשרויות. טעות מחזירה את השיר לחפיסה כ"עוד לא".</p>
+  <p class="sub">משפט דוגמה, מילה אחת חסרה, שלוש אפשרויות. טעות מחזירה את השיר לחפיסה כ"עוד לא".</p>
 
   <section class="card" id="game" hidden>
     <div class="cover" id="g-cover">
@@ -127,19 +127,23 @@
 </main>
 <script src="src/deck.js"></script>
 <script src="src/cover_art.js"></script>
+<script src="src/amiram_vocab_data.js"></script>
+<script src="src/alias_clues_data.js"></script>
+<script src="src/word_pool.js"></script>
 <script src="src/fill_line.js"></script>
 <script>
 (function () {
   var F = window.ShirAmiramFillLine;
   var D = window.ShirAmiramDeck;
   var CA = window.ShirAmiramCover;
+  var WP = window.ShirAmiramWordPool;
   var rounds = [], idx = 0, score = 0, streak = 0, best = 0, sentBack = 0, locked = false;
   var results = [];
 
   function $(id) { return document.getElementById(id); }
 
   function sendBackToDeck(songId) {
-    if (!D) return;
+    if (!D || songId == null) return;
     try {
       var state = D.loadState(localStorage);
       D.markLearning(state, songId, Date.now());
@@ -148,8 +152,10 @@
   }
 
   function paintCover(r) {
-    $('g-cover').style.background = CA.backgroundFor(r.songId);
-    $('g-song').textContent = r.title + ' — ' + r.artist;
+    $('g-cover').style.background = CA.backgroundFor(r.songId != null ? r.songId : r.word);
+    $('g-song').textContent = r.artist ? r.title + ' — ' + r.artist : r.title;
+    var from = document.querySelector('#g-cover .from');
+    if (from) from.textContent = r.songId != null ? 'מהשיר' : 'מהמילון';
   }
 
   function paintMeta() {
@@ -269,7 +275,8 @@
     if (!res.ok) throw new Error('content');
     return res.json();
   }).then(function (content) {
-    rounds = F.buildRounds(content.songs, 10);
+    var entries = WP.mergeEntries(WP.songEntries(content, null), WP.bankEntries(window.AMIRAM_VOCAB_DATA || [], window.ALIAS_CLUES_DATA || {}));
+    rounds = F.buildEntryRounds(entries, 10);
     $('loading').hidden = true;
     if (!rounds.length) { $('loading').hidden = false; $('loading').textContent = 'לא נמצאו סבבים תקינים בתוכן.'; return; }
     $('game').hidden = false;
