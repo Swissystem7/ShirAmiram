@@ -151,6 +151,13 @@
       <h2 id="end-title" style="margin-top:0"></h2>
       <p id="end-text"></p>
       <button class="primary" id="btn-again">שחקו שוב</button>
+      <p class="heard" style="margin-top:16px">הזמינו חברים למשחק:</p>
+      <div class="row">
+        <a id="share-fb" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none"><button style="width:100%">פייסבוק</button></a>
+        <a id="share-wa" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none"><button style="width:100%">וואטסאפ</button></a>
+        <button id="share-ig" style="flex:1">אינסטגרם (מעתיק קישור)</button>
+      </div>
+      <p class="heard" id="share-note" aria-live="polite"></p>
     </div></div>
   </section>
 </main>
@@ -500,6 +507,20 @@
     $('go-smart').textContent = label;
     $('go-smart').onclick = function () { startStage(rec.stage); };
   }
+  // ---------- share / invite (plain links, no login, no permissions) ----------
+  var GAME_URL = 'https://swissystem7.github.io/ShirAmiram/game-alias.html';
+  var SHARE_TEXT = 'בואו לשחק עליאס ב־ShirAmiram — מתארים מילים באנגלית, הסוכן מנחש:';
+  $('share-fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(GAME_URL);
+  $('share-wa').href = 'https://wa.me/?text=' + encodeURIComponent(SHARE_TEXT + ' ' + GAME_URL);
+  $('share-ig').addEventListener('click', function () {
+    // Instagram has no web share intent: copy the link, then open Instagram.
+    function done() { $('share-note').textContent = 'הקישור הועתק — הדביקו אותו באינסטגרם.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(GAME_URL).then(done, done);
+    } else { done(); }
+    window.open('https://www.instagram.com', '_blank', 'noopener');
+  });
+
   $('go-stage0').addEventListener('click', function () { startStage(0); });
   $('go-stage2').addEventListener('click', function () { startStage(2); });
   $('go-stage1').addEventListener('click', function () { startStage(1); });

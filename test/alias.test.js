@@ -164,3 +164,14 @@ test('alias: stage 1 page wiring — pictures, parts, attempts (slice 3)', () =>
   const st = { 1: { s: 'known', at: 10 }, 2: { s: 'learning', at: 20 }, 3: { s: 'known', at: 30 } };
   assert.equal(A.recommendStage(rows, st).stage, 1, 'with stage 1 live, learning words route to pictures');
 });
+
+test('alias: share row is plain links — facebook, whatsapp, instagram copy (slice 4)', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  for (const id of ['share-fb', 'share-wa', 'share-ig', 'share-note']) {
+    assert.ok(page.includes('id="' + id + '"'), id);
+  }
+  assert.ok(page.includes('facebook.com/sharer/sharer.php?u='));
+  assert.ok(page.includes('wa.me/?text='));
+  assert.ok(page.includes('מעתיק קישור'), 'the Instagram button says honestly that it copies the link');
+  assert.ok(!page.includes('FB.login') && !page.includes('facebook-jssdk'), 'no login SDK, no permissions');
+});
