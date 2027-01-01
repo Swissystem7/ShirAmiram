@@ -189,10 +189,13 @@ test('10. matchWord bridges lyrical words via semantic families to academic targ
   assert.ok(resPeace.vocabEntry != null);
   assert.ok(['family', 'root', 'stem', 'fuzzy'].includes(resPeace.matchType));
 
-  // 'journey' -> 'process' / 'approach' / 'conduct'
+  // 'journey' entered the vocab pool itself in Grok batch 10, so it now
+  // resolves directly to its own entry instead of bridging to a family
+  // target ('process' / 'approach' / 'conduct'); the bridge behavior itself
+  // stays covered by the 'peace' case above.
   const resJourney = matcher.matchWord('journey', index);
   assert.equal(resJourney.matched, true);
-  assert.ok(['approach', 'conduct', 'process', 'passage'].some(w => resJourney.matchedWord.includes(w) || resJourney.vocabEntry.word === w));
+  assert.equal(resJourney.vocabEntry.word, 'journey');
 });
 
 // --- Question & Song Bridging Tests ---
