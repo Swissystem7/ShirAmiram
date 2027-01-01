@@ -239,11 +239,12 @@ test("17. Suno generator handles edge cases, merged 8-9 word clusters, and froze
 	assert.ok(stringSong.lyrics.includes("[ADAPT]"));
 });
 
-test("18. index.html wires ShirAmiramSuno.generateFullSuite and ShirAmiramAudio.checkAudioAvailability", () => {
-	const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
-	assert.match(html, /ShirAmiramSuno\.generateFullSuite\(AMIRAM_VOCAB\)/);
-	assert.match(
-		html,
-		/ShirAmiramAudio\.checkAudioAvailability\(song\.audio_path\)/,
-	);
+test("18. the internal suno-studio.html wires ShirAmiramSuno.generateFullSuite — index.html is suno-free", () => {
+	const html = fs.readFileSync("index.html", "utf8");
+	assert.ok(!/suno/i.test(html), "the store app carries no Suno surface at all");
+	const studio = fs.readFileSync("suno-studio.html", "utf8");
+	assert.match(studio, /ShirAmiramSuno\.generateFullSuite\(AMIRAM_VOCAB\)/);
+	assert.match(studio, /ShirAmiramAudio\.checkAudioAvailability\(song\.audio_path\)/);
+	assert.match(studio, /כלי פנימי/, "the page declares itself an internal tool");
+	assert.ok(!html.includes("suno-studio"), "the app never links to the internal page");
 });

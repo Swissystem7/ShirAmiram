@@ -28,7 +28,7 @@ test('the page script starts on DOMContentLoaded, and opens on the home screen t
   assert.deepEqual(shown, ['home']);
   assert.match(HTML, /<nav [^>]*aria-label="מסכים" data-single="true">/);
   const tabs = [...HTML.matchAll(/<button type="button" class="tab-btn [^"]*" data-tab="([\w-]+)" aria-pressed="(true|false)"( hidden)?/g)];
-  assert.equal(tabs.length, 11);
+  assert.equal(tabs.length, 10);
   for (const [, id, pressed, hidden] of tabs) {
     assert.equal(pressed, String(id === 'home'), `${id} pressed`);
     assert.equal(Boolean(hidden), id !== 'home', `${id} hidden`);
