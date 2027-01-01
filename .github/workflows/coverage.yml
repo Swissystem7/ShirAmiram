@@ -1,0 +1,24 @@
+name: coverage
+
+# Permanent measure: the Amiram dictionary gap must stay visible until it is closed.
+# This workflow is intentionally NOT a required check - it shows red on main while
+# words are missing, without blocking merges of unrelated work.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  coverage:
+    name: amiram coverage gap
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install
+      - name: Amiram dictionary coverage gate
+        run: node --test coverage/*.test.js
