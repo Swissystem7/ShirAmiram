@@ -16,7 +16,7 @@
    * @returns {Array<string>} 3 distinct wrong options
    */
   // Wrong options that are not in the word list.
-  const EXTRA_MEANINGS = { whereas: 'בעוד ש', unless: 'אלא אם כן', hence: 'מכאן ש', already: 'כבר', almost: 'כמעט', never: 'אף פעם', spoke: 'דיבר', arrived: 'הגיע', became: 'נעשה' };
+  const EXTRA_MEANINGS = { whereas: 'בעוד ש', unless: 'אלא אם כן', hence: 'מכאן ש', already: 'כבר', almost: 'כמעט', never: 'אף פעם', spoke: 'דיבר', arrived: 'הגיע', became: 'נעשה', ago: 'לפני', yesterday: 'אתמול' };
 
   function normalizePos(pos) {
     if (typeof pos !== 'string') return '';

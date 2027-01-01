@@ -8,19 +8,34 @@
   :root { --bg:#0B110C; --card:#131a14; --line:#263326; --ink:#eef4ee; --mut:#9db29d;
           --accent:#78B685; --accent-ink:#0B110C; --bad:#e0655f; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
+  body { margin:0; background-color:var(--bg); background-image:radial-gradient(1000px 520px at 50% -8%, rgba(120,182,133,.13), rgba(120,182,133,0) 60%); background-attachment:fixed; color:var(--ink);
          font-family:"Heebo","Rubik",system-ui,sans-serif; }
-  main { max-width:480px; margin:0 auto; padding:16px 14px 40px; }
-  h1 { font-size:1.5rem; margin:6px 0 2px; }
-  .sub { color:var(--mut); margin:0 0 14px; }
+  main { max-width:480px; margin:0 auto; padding:12px 14px 14px; height:100dvh; display:flex; flex-direction:column; }
+  h1 { font-size:1.35rem; margin:0 0 2px; }
+  .sub { color:var(--mut); margin:0 0 10px; }
   .card { position:relative; overflow:hidden; background:var(--card);
           border:1px solid var(--line); border-radius:18px; margin-bottom:14px; }
-  .cover { position:relative; height:184px; background:#1c2a1e center/cover no-repeat; }
+  .cover { position:relative; height:min(184px, 26dvh); flex:1 1 auto; min-height:120px; max-height:184px; background:#1c2a1e center/cover no-repeat; }
+  #scr-play:not(.hidden) { display:flex; flex-direction:column; flex:1 1 auto; min-height:0; }
+  #g-card { display:flex; flex-direction:column; flex:1 1 auto; min-height:0; margin-bottom:0; }
+  #g-card .body { flex:1 1 auto; }
+  /* stage 1: the same band becomes the album cover — taller, the pictograms
+     ride on the art, and a vinyl disc peeks from behind the sleeve */
+  .cover.album { height:min(308px, 33dvh); min-height:140px; max-height:308px; }
+  .cover .disc { display:none; position:absolute; top:50%; right:-34px; width:150px; height:150px;
+                 border-radius:50%; transform:translateY(-50%); z-index:2;
+                 background:repeating-radial-gradient(circle at 50% 50%, #101410 0 3px, #1b211b 3px 6px);
+                 box-shadow:0 6px 22px rgba(0,0,0,.55); animation:spin 16s linear infinite; }
+  .cover .disc::after { content:''; position:absolute; inset:57px; border-radius:50%; background:var(--accent); }
+  .cover.album .disc { display:block; }
+  @keyframes spin { to { transform:translateY(-50%) rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .cover .disc { animation:none; } }
+  @media (max-height:760px) { .cover .disc { width:104px; height:104px; right:-24px; } .cover .disc::after { inset:39px; } .cover.album .shade { padding-inline-start:112px; } }
   .cover .shade { position:absolute; inset-inline:0; bottom:0; padding:26px 16px 10px;
           background:linear-gradient(transparent, rgba(5,10,6,.62) 55%, rgba(5,10,6,.85)); }
   .cover .song { font-weight:800; font-size:1.15rem; color:#fff; }
   .cover .from { color:#e8eef6; font-size:.85rem; }
-  .body { padding:16px; }
+  .body { padding:12px 14px; }
   .word { font-size:2.1rem; font-weight:800; text-align:center; margin:4px 0 0; }
   .he { text-align:center; color:var(--mut); font-size:1.15rem; margin:2px 0 10px; }
   button { font:inherit; cursor:pointer; border-radius:12px; border:1px solid var(--line);
@@ -30,15 +45,16 @@
   .primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent);
              font-weight:800; width:100%; font-size:1.05rem; }
   .row { display:flex; gap:10px; } .row > * { flex:1; }
-  .stage-btn { text-align:start; width:100%; margin-bottom:10px; padding:14px 16px; }
-  .stage-btn b { font-size:1.1rem; display:block; }
-  .stage-btn span { color:var(--mut); font-size:.92rem; }
+  .stage-btn { text-align:start; width:100%; margin-bottom:8px; padding:10px 14px; }
+  .stage-btn b { font-size:1.05rem; display:block; }
+  .stage-btn span { color:var(--mut); font-size:.88rem; }
   .heard { color:var(--mut); font-size:.9rem; min-height:1.3em; text-align:center; }
   .hidden { display:none !important; }
   .note { background:#1a241b; border:1px solid var(--line); border-radius:12px;
           padding:10px 12px; color:var(--mut); font-size:.92rem; margin-bottom:12px; }
   #g-card { touch-action:none; cursor:grab; }
-  .pics { font-size:4.6rem; text-align:center; line-height:1.25; margin:10px 0 2px; letter-spacing:.1em; }
+  .pics { font-size:4.2rem; text-align:center; line-height:1.2; margin:4px 0 6px; letter-spacing:.1em; }
+
   .parts { text-align:center; margin:8px 0; }
   .parts span { display:inline-block; border:1px solid var(--line); border-radius:99px;
                  padding:4px 14px; margin:0 4px; font-size:1.05rem; background:#1a241b; }
@@ -46,7 +62,7 @@
              font-weight:800; width:100%; font-size:1.05rem; }
   input[type="text"] { font:inherit; width:100%; padding:12px; border-radius:12px;
            border:1px solid var(--line); background:#0e150e; color:var(--ink); margin-bottom:10px; }
-  textarea { font:inherit; width:100%; padding:12px; border-radius:12px; min-height:64px;
+  textarea { font:inherit; width:100%; padding:12px; border-radius:12px; min-height:52px;
            border:1px solid var(--line); background:#0e150e; color:var(--ink); margin-bottom:10px; }
   #feedback { min-height:1.6em; text-align:center; font-weight:700; margin:10px 0; }
   #feedback .ok { color:var(--accent); } #feedback .bad { color:var(--bad); }
@@ -105,6 +121,7 @@
     <p class="sub" id="turn-line">שלב 0 — החפיסה עצמה</p>
     <div class="card" id="g-card">
       <div class="cover" id="g-cover">
+        <div class="disc" aria-hidden="true"></div>
         <div class="shade"><div class="song" id="g-song"></div><div class="from" id="g-from"></div></div>
       </div>
       <div class="body">
@@ -140,7 +157,7 @@
             <button id="btn-mic">🎤 התחילו לתאר בקול</button>
             <button id="btn-giveup">לא יודעים — גלו לי</button>
           </div>
-          <textarea id="typed" lang="en" placeholder="…or type your description here" aria-label="כתבו את התיאור באנגלית"></textarea>
+          <textarea id="typed" lang="en" placeholder="כתבו כאן את התיאור באנגלית…" aria-label="כתבו את התיאור באנגלית"></textarea>
           <button id="btn-typed" style="width:100%">שלחו את התיאור</button>
         </div><!-- /st12 -->
         <div id="feedback" aria-live="polite" aria-atomic="true"></div>
@@ -148,7 +165,7 @@
       </div>
     </div>
     <div class="segs" id="g-segs" aria-hidden="true"></div>
-    <div class="meta"><span>ניקוד: <b id="g-score">0</b></span><span>רצף: <b id="g-streak">0</b></span><span id="g-count"></span></div>
+    <div class="meta"><span id="m-score">ניקוד: <b id="g-score">0</b></span><span id="m-streak">רצף: <b id="g-streak">0</b></span><span id="m-deck" class="hidden">יודע <b id="d-known">0</b> · לא יודע <b id="d-missed">0</b></span><span id="g-count"></span></div>
     <p class="heard" id="g-last"></p>
   </section>
 
@@ -193,6 +210,7 @@
   var stage = 0, rounds = [], idx = 0, score = 0, streak = 0, best = 0;
   var players = [], cur = 0;
   var lastAction = null, recognition = null, listening = false, finished = false, attempts = 0;
+  var dKnown = 0, dMissed = 0;
 
   function coverOf(r) {
     return r.youtubeId ? 'https://i.ytimg.com/vi/' + r.youtubeId + '/hqdefault.jpg' : '';
@@ -236,7 +254,7 @@
     cur = 0;
   }
   function startStage(s) {
-    stage = s; score = 0; streak = 0; best = 0; idx = 0; finished = false;
+    stage = s; score = 0; streak = 0; best = 0; idx = 0; finished = false; dKnown = 0; dMissed = 0;
     if (s > 0) readPlayers();
     state = D.loadState(localStorage);
     rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, s === 1 ? 'easy' : 'any');
@@ -291,12 +309,21 @@
     }
     $('g-score').textContent = String(score);
     $('g-streak').textContent = String(streak);
-    $('g-count').textContent = stage === 0 ? '' : 'כרטיס ' + (idx + 1) + ' מתוך ' + rounds.length;
+    var s0 = stage === 0;
+    $('m-score').classList.toggle('hidden', s0);
+    $('m-streak').classList.toggle('hidden', s0);
+    $('m-deck').classList.toggle('hidden', !s0);
+    if (s0) {
+      $('d-known').textContent = String(dKnown);
+      $('d-missed').textContent = String(dMissed);
+    }
+    $('g-count').textContent = 'כרטיס ' + (idx + 1) + ' מתוך ' + rounds.length;
   }
   function render() {
     var r = rounds[idx]; finished = false;
     window.__round = r;
     renderCard(r);
+    $('g-cover').classList.toggle('album', stage === 1);
     attempts = 0;
     $('st0').classList.toggle('hidden', stage !== 0);
     $('st1').classList.toggle('hidden', stage !== 1);
@@ -311,7 +338,8 @@
       $('s0-undo').disabled = !lastAction;
     } else if (stage === 1) {
       $('g-pics').textContent = (r.pictograms || []).join(' ');
-      $('h1').textContent = r.he;
+      $('h1').textContent = '';
+      $('h1').classList.add('hidden');
       $('btn-parts').classList.toggle('hidden', !r.parts);
       $('g-parts').classList.add('hidden');
       $('g-parts').innerHTML = '';
@@ -334,7 +362,8 @@
     var r = rounds[idx];
     var prev = A.stage0Swipe(D, state, r.songId, dir, Date.now());
     saveDeck();
-    lastAction = { songId: r.songId, prev: prev };
+    lastAction = { songId: r.songId, prev: prev, dir: dir };
+    if (dir === 'know') dKnown++; else dMissed++;
     idx++;
     if (idx >= rounds.length) {
       $('scr-play').classList.add('hidden');
@@ -350,6 +379,7 @@
   $('s0-undo').addEventListener('click', function () {
     if (!lastAction || idx === 0) return;
     D.restore(state, lastAction.songId, lastAction.prev);
+    if (lastAction.dir === 'know') dKnown--; else dMissed--;
     saveDeck(); lastAction = null; idx--;
     render();
   });

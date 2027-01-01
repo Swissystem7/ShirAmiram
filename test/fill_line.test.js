@@ -74,3 +74,26 @@ test('the prototype page exists, is standalone and is not in the service worker'
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.ok(!index.includes('game-fill-line'), 'prototype must not be linked from the app');
 });
+
+test('fill-line: speaks the Alias language — volt tokens, album cover, disc', () => {
+  const page = fs.readFileSync(path.join(root, 'game-fill-line.html'), 'utf8');
+  assert.ok(page.includes('--bg:#0B110C'), 'the volt dark background');
+  assert.ok(!page.includes('#a78bfa'), 'the old prototype purple is gone');
+  assert.ok(page.includes('max-height:308px'), 'the cover band is the album band, flexing to fit the screen');
+  assert.ok(page.includes('class="disc"'), 'the vinyl disc rides on the artwork');
+  assert.ok(page.includes('prefers-reduced-motion'), 'motion still respects reduced motion');
+});
+
+test('fill-line: the deal is spread — never the same song or artist twice in a row', () => {
+  let seed = 42;
+  const rng = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+  const rounds = F.buildRounds(content.songs, 10, rng);
+  assert.strictEqual(rounds.length, 10);
+  for (let i = 1; i < rounds.length; i++) {
+    assert.notStrictEqual(rounds[i].songId, rounds[i - 1].songId, 'same song back to back at ' + i);
+    assert.notStrictEqual(rounds[i].artist, rounds[i - 1].artist, 'same artist back to back at ' + i);
+  }
+  const page = fs.readFileSync(path.join(root, 'game-fill-line.html'), 'utf8');
+  assert.ok(page.includes('height:100dvh'), 'the page is a viewport-height column');
+  assert.ok(page.includes('#game:not([hidden]){ display:flex'), 'the game card flexes to fill the screen');
+});

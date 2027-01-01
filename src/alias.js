@@ -43,10 +43,48 @@
   // first, then fresh, then expired-known). level 'easy' keeps only rows
   // that carry pictograms. One word per song per pass, cycling the queue
   // until count is reached or the pool runs out.
+  // The deck queue is in content order, so a naive deal opens with
+  // three Beatles songs in a row. Spread the queue itself: never the
+  // same artist twice in a row while another artist is still waiting
+  // (and never the same song), keeping the deck's own priority groups
+  // in their relative order inside each pick — greedy and stable.
+  function spreadQueue(queue, songsById) {
+    const items = (queue || []).map((entry) => {
+      const id = entry && typeof entry === 'object' ? entry.id : entry;
+      const meta = (songsById || {})[id] || (songsById || {})[String(id)] || {};
+      return { entry, id, artist: meta.artist || '' };
+    });
+    const out = [];
+    const rest = items.slice();
+    let lastId = null;
+    let lastArtist = null;
+    while (rest.length) {
+      // frequency-first: among the entries that break neither rule, take
+      // one from the artist with the most entries still waiting — a plain
+      // first-fit strands same-artist pairs at the tail (Adele x2 did).
+      let best = -1;
+      let bestCount = -1;
+      for (let i = 0; i < rest.length; i++) {
+        const r = rest[i];
+        if (r.id === lastId || r.artist === lastArtist) continue;
+        let c = 0;
+        for (const x of rest) if (x.artist === r.artist) c++;
+        if (c > bestCount) { bestCount = c; best = i; }
+      }
+      if (best < 0) best = rest.findIndex((r) => r.id !== lastId);
+      if (best < 0) best = 0;
+      const r = rest.splice(best, 1)[0];
+      out.push(r.entry);
+      lastId = r.id;
+      lastArtist = r.artist;
+    }
+    return out;
+  }
+
   function buildRounds(rows, songsById, state, count, now, rng, level) {
     if (!Deck) throw new Error('deck module required');
     const songs = Object.values(songsById || {});
-    const queue = Deck.buildQueue(songs, state, now);
+    const queue = spreadQueue(Deck.buildQueue(songs, state, now), songsById);
     const bySong = new Map();
     for (const r of rows || []) {
       const row = normalizeRow(r);
@@ -297,7 +335,7 @@
     } catch (e) { return null; }
   }
 
-  return { normalizeRow, stage0Swipe, buildRounds, normalize, formsFor,
+  return { normalizeRow, stage0Swipe, buildRounds, spreadQueue, normalize, formsFor,
     glossPeers, familyFor, matchInText, candidatesIn, checkSpelling, stageMiss, IRREGULARS,
     poolProgress, lastTouchedWord, recommendStage, encodeResult, decodeResult, uniqueWordCount };
 });

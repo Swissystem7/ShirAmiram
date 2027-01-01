@@ -10,7 +10,9 @@ const EX = require('../src/exam_simulator.js');
 
 const read = (...p) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', ...p), 'utf8'));
 const K = read('data', 'exam', 'practice_bank.json');
-const VOCAB = read('data', 'imports', 'amiram_vocab_full.json');
+const WP = require('../src/word_practice.js');
+const LIST = WP.apply(read('data', 'imports', 'amiram_vocab_full.json'));
+const VOCAB = WP.ready(LIST);
 const REST = read('data', 'imports', 'amiram_restatements.json');
 const PASSAGES = read('data', 'imports', 'amiram_reading_passages.json');
 const fakeStore = () => { const m = {}; return { getItem: (k) => (k in m ? m[k] : null), setItem: (k, v) => { m[k] = String(v); } }; };
@@ -39,12 +41,14 @@ test('bank: every question has four different options, one answer and an explana
   for (const l of B.LEVELS) assert.equal(B.ofLevel(K.cloze, l).length, 24);
 });
 
-test('every word of the list builds a question from its own checked wrong options', () => {
-  assert.ok(VOCAB.length >= 350);
+test('every word with a practice line builds a question from its own checked wrong options', () => {
+  assert.equal(VOCAB.length, Object.keys(WP.WORDS).length, 'every practice line belongs to a word of the list');
+  assert.ok(VOCAB.length >= 400);
   for (const w of VOCAB) {
-    assert.equal(new Set(w.distractors).size, 3, w.word + ': add three wrong options, checked so that only one answer fits its sentence');
+    assert.equal(new Set(w.distractors).size, 3, w.word);
     assert.match(w.sample_sentence, new RegExp('\\b' + w.word + '\\b', 'i'), w.word + ': the sentence must hold the word as it stands in the list');
-    const q = EX.buildQuestion(w, VOCAB);
+    const q = EX.buildQuestion(w, LIST);
+    assert.ok(q.options_he.every(Boolean), w.word + ': every option has a Hebrew meaning');
     assert.equal(new Set(q.options).size, 4, w.word);
     assert.ok(q.options.includes(q.answer), w.word);
     assert.equal(q.level, w.level);

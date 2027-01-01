@@ -1,5 +1,5 @@
 // ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
-const CACHE_NAME = 'shiramiram-cache-v38';
+const CACHE_NAME = 'shiramiram-cache-v39';
 
 const STATIC_ASSETS = [
   './',
@@ -52,6 +52,7 @@ const STATIC_ASSETS = [
   './css/volt.css',
   './css/shir.css',
   './src/amiram_vocab_data.js',
+  './src/word_practice.js',
   './src/amiram_restatements_data.js',
   './src/amiram_reading_data.js',
   './src/vocab.js',

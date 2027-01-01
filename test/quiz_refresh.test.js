@@ -13,7 +13,8 @@ const CONTENT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/content
 const A = require(path.join(ROOT, 'app.js'));
 const EXAM = require(path.join(ROOT, 'src/exam_generator.js'));
 const BANK = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/exam/practice_bank.json'), 'utf8'));
-const VOCAB = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/amiram_vocab_full.json'), 'utf8'));
+const WORD_PRACTICE = require('../src/word_practice.js');
+const VOCAB = WORD_PRACTICE.apply(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/amiram_vocab_full.json'), 'utf8')));
 const RESTATEMENTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/amiram_restatements.json'), 'utf8'));
 const KEY = 'shiramiram:rounds:v1';
 
@@ -90,6 +91,7 @@ function load(localStorage) {
   const window = {
     ShirAmiramExamBank: bank,
     ShirAmiramExam: EXAM,
+    ShirAmiramWordPractice: WORD_PRACTICE,
     ShirAmiramExamUI: {
       stop() {}, pause() {}, handles: () => false, longOptions: () => false, glossary: () => null,
       summary: (_ctx, r) => summaries.push(r.results)

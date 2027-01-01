@@ -857,6 +857,7 @@
 
   <script defer src="app.js"></script>
   <script defer src="src/amiram_vocab_data.js"></script>
+  <script defer src="src/word_practice.js"></script>
   <script defer src="src/amiram_restatements_data.js"></script>
   <script defer src="src/amiram_reading_data.js"></script>
   <script defer src="src/vocab.js"></script>
@@ -1177,7 +1178,7 @@
         .then(res => res.json())
         .then(data => {
           if (Array.isArray(data)) {
-            AMIRAM_VOCAB = data;
+            AMIRAM_VOCAB = window.ShirAmiramWordPractice.apply(data);
             if (vocabBuilt) renderVocab();
           }
         })
@@ -1347,16 +1348,15 @@
     if ($('quiz-mode-amiram-b')) $('quiz-mode-amiram-b').addEventListener('click', () => setQuizMode('amiram-b'));
     if ($('quiz-mode-amiram-c')) $('quiz-mode-amiram-c').addEventListener('click', () => setQuizMode('amiram-c'));
 
-    // Sentence completion: the app's own exam-level sentences plus a sentence for each word of the list.
+    // Sentence completion: the app's own exam-level sentences plus a sentence for each word with checked options.
     function clozeSources() {
-      const words = (Array.isArray(AMIRAM_VOCAB) ? AMIRAM_VOCAB : []).filter(w => w && w.word && w.sample_sentence);
-      return { bank: BANK ? BANK.cloze : [], words: words };
+      return { bank: BANK ? BANK.cloze : [], words: window.ShirAmiramWordPractice.ready(AMIRAM_VOCAB) };
     }
     function clozeRound(level, n) {
       const src = clozeSources();
       const own = EB.pickFresh('cloze', EB.ofLevel(src.bank, level), Math.ceil(n * 0.4));
       const words = EB.pickFresh('word', EB.ofLevel(src.words, level), n - own.length);
-      return own.map(q => EB.prepare(q)).concat(words.map(w => window.ShirAmiramExam.buildQuestion(w, src.words)));
+      return own.map(q => EB.prepare(q)).concat(words.map(w => window.ShirAmiramExam.buildQuestion(w, AMIRAM_VOCAB)));
     }
     // Which list an answered question came from, so the next round brings what was not met yet.
     function seenKind(item) {
@@ -1385,7 +1385,7 @@
       if (quizMode !== 'full' && window.ShirAmiramExam && Array.isArray(AMIRAM_VOCAB) && AMIRAM_VOCAB.length > 0) {
         if (quizMode === 'quick') {
           const src = clozeSources();
-          const cloze = src.bank.length ? src.bank : EB.shuffle(src.words).map(w => window.ShirAmiramExam.buildQuestion(w, src.words));
+          const cloze = src.bank.length ? src.bank : EB.shuffle(src.words).map(w => window.ShirAmiramExam.buildQuestion(w, AMIRAM_VOCAB));
           return EB.buildPlacement({ cloze: cloze, restatements: AMIRAM_RESTATEMENTS });
         }
         if (quizMode === 'amiram-a') return EB.shuffle(clozeRound('A_foundational', 20));

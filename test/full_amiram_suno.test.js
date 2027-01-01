@@ -181,7 +181,9 @@ test("16. generateFullSuite partitions all vocabulary words into study songs wit
 	const coveredWords = new Set();
 	suite.forEach((song, idx) => {
 		assert.equal(song.id, idx + 1);
-		assert.ok(song.target_words.length >= 5 && song.target_words.length <= 9, `song ${song.id} cluster size`);
+		// clusterWords: groups of 6; a remainder of 1-3 merges into the previous
+		// cluster (7-9 words), a remainder of 4-5 stands alone (4-5 words).
+		assert.ok(song.target_words.length >= 4 && song.target_words.length <= 9, `song ${song.id} cluster size`);
 		assert.equal(song.word_details.length, song.target_words.length);
 		assert.ok(song.lyrics.includes("[Verse 1]"));
 		assert.ok(song.lyrics.includes("[Chorus]"));
