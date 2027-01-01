@@ -1,0 +1,2601 @@
+[
+ {
+  "word": "peace",
+  "he": "שלום",
+  "songId": 1,
+  "emoji": [
+   "🕊️",
+   "☮️",
+   "🌿"
+  ],
+  "variants": [
+   "peaces",
+   "peaceful",
+   "calm",
+   "quiet"
+  ],
+  "parts": []
+ },
+ {
+  "word": "comfort",
+  "he": "נוחות",
+  "songId": 1,
+  "emoji": [
+   "🛋️",
+   "🤗",
+   "☕"
+  ],
+  "variants": [
+   "comforts",
+   "comforted",
+   "comforting",
+   "ease",
+   "cozy"
+  ],
+  "parts": []
+ },
+ {
+  "word": "acceptance",
+  "he": "קבלה",
+  "songId": 1,
+  "emoji": [
+   "🤝",
+   "✅",
+   "🫂"
+  ],
+  "variants": [
+   "acceptances",
+   "accepting",
+   "approval"
+  ],
+  "parts": []
+ },
+ {
+  "word": "wisdom",
+  "he": "חוכמה",
+  "songId": 1,
+  "emoji": [
+   "🦉",
+   "📚",
+   "🧠"
+  ],
+  "variants": [
+   "wise",
+   "knowledge",
+   "insight"
+  ],
+  "parts": []
+ },
+ {
+  "word": "calm",
+  "he": "רוגע",
+  "songId": 1,
+  "emoji": [
+   "🌊",
+   "🧘",
+   "🍃"
+  ],
+  "variants": [
+   "calms",
+   "calmed",
+   "calming",
+   "relaxed",
+   "peaceful"
+  ],
+  "parts": []
+ },
+ {
+  "word": "memory",
+  "he": "זיכרון",
+  "songId": 2,
+  "emoji": [
+   "🧠",
+   "📸",
+   "💭"
+  ],
+  "variants": [
+   "memories",
+   "remembrance",
+   "recollection"
+  ],
+  "parts": []
+ },
+ {
+  "word": "regret",
+  "he": "חרטה",
+  "songId": 2,
+  "emoji": [
+   "😔",
+   "↩️",
+   "💔"
+  ],
+  "variants": [
+   "regrets",
+   "regretted",
+   "remorse",
+   "sorry"
+  ],
+  "parts": []
+ },
+ {
+  "word": "time",
+  "he": "זמן",
+  "songId": 2,
+  "emoji": [
+   "⏰",
+   "⌛",
+   "🕐"
+  ],
+  "variants": [
+   "times",
+   "timing",
+   "moment",
+   "clock"
+  ],
+  "parts": []
+ },
+ {
+  "word": "change",
+  "he": "שינוי",
+  "songId": 2,
+  "emoji": [
+   "🔄",
+   "🦋",
+   "♻️"
+  ],
+  "variants": [
+   "changes",
+   "changed",
+   "changing",
+   "shift",
+   "transform"
+  ],
+  "parts": []
+ },
+ {
+  "word": "reflection",
+  "he": "השתקפות",
+  "songId": 2,
+  "emoji": [
+   "🪞",
+   "💭",
+   "🌊"
+  ],
+  "variants": [
+   "reflections",
+   "reflected",
+   "mirror image",
+   "thinking"
+  ],
+  "parts": []
+ },
+ {
+  "word": "support",
+  "he": "תמיכה",
+  "songId": 3,
+  "emoji": [
+   "🤝",
+   "🫂",
+   "🏋️"
+  ],
+  "variants": [
+   "supports",
+   "supported",
+   "supporting",
+   "help",
+   "backing"
+  ],
+  "parts": []
+ },
+ {
+  "word": "encourage",
+  "he": "לעודד",
+  "songId": 3,
+  "emoji": [
+   "📣",
+   "👏",
+   "💪"
+  ],
+  "variants": [
+   "encourages",
+   "encouraged",
+   "encouraging",
+   "cheer",
+   "motivate"
+  ],
+  "parts": []
+ },
+ {
+  "word": "comfort",
+  "he": "נוחות",
+  "songId": 3,
+  "emoji": [
+   "🛋️",
+   "🤗",
+   "☕"
+  ],
+  "variants": [
+   "comforts",
+   "comforted",
+   "comforting",
+   "ease",
+   "cozy"
+  ],
+  "parts": []
+ },
+ {
+  "word": "journey",
+  "he": "מסע",
+  "songId": 3,
+  "emoji": [
+   "🧳",
+   "🗺️",
+   "🚶"
+  ],
+  "variants": [
+   "journeys",
+   "trip",
+   "voyage",
+   "travel"
+  ],
+  "parts": []
+ },
+ {
+  "word": "hope",
+  "he": "תקווה",
+  "songId": 3,
+  "emoji": [
+   "🌈",
+   "🙏",
+   "⭐"
+  ],
+  "variants": [
+   "hopes",
+   "hoped",
+   "hoping",
+   "wish",
+   "optimism"
+  ],
+  "parts": []
+ },
+ {
+  "word": "peace",
+  "he": "שלום",
+  "songId": 4,
+  "emoji": [
+   "🕊️",
+   "☮️",
+   "🌿"
+  ],
+  "variants": [
+   "peaces",
+   "peaceful",
+   "calm",
+   "quiet"
+  ],
+  "parts": []
+ },
+ {
+  "word": "dream",
+  "he": "חלום",
+  "songId": 4,
+  "emoji": [
+   "💭",
+   "🌙",
+   "😴"
+  ],
+  "variants": [
+   "dreams",
+   "dreamed",
+   "dreaming",
+   "vision",
+   "wish"
+  ],
+  "parts": []
+ },
+ {
+  "word": "future",
+  "he": "עתיד",
+  "songId": 4,
+  "emoji": [
+   "🔮",
+   "🚀",
+   "📅"
+  ],
+  "variants": [
+   "futures",
+   "tomorrow",
+   "ahead"
+  ],
+  "parts": []
+ },
+ {
+  "word": "unity",
+  "he": "אחדות",
+  "songId": 4,
+  "emoji": [
+   "🤝",
+   "🧩",
+   "⭕"
+  ],
+  "variants": [
+   "united",
+   "union",
+   "togetherness",
+   "oneness"
+  ],
+  "parts": []
+ },
+ {
+  "word": "possibility",
+  "he": "אפשרות",
+  "songId": 4,
+  "emoji": [
+   "🚪",
+   "🎲",
+   "✨"
+  ],
+  "variants": [
+   "possibilities",
+   "possible",
+   "chance",
+   "opportunity"
+  ],
+  "parts": []
+ },
+ {
+  "word": "question",
+  "he": "שאלה",
+  "songId": 5,
+  "emoji": [
+   "❓",
+   "🤔",
+   "🙋"
+  ],
+  "variants": [
+   "questions",
+   "questioned",
+   "ask",
+   "query"
+  ],
+  "parts": []
+ },
+ {
+  "word": "answer",
+  "he": "תשובה",
+  "songId": 5,
+  "emoji": [
+   "💬",
+   "✅",
+   "🔑"
+  ],
+  "variants": [
+   "answers",
+   "answered",
+   "answering",
+   "reply",
+   "solution"
+  ],
+  "parts": []
+ },
+ {
+  "word": "freedom",
+  "he": "חירות",
+  "songId": 5,
+  "emoji": [
+   "🕊️",
+   "🔓",
+   "🦅"
+  ],
+  "variants": [
+   "free",
+   "liberty",
+   "independence"
+  ],
+  "parts": []
+ },
+ {
+  "word": "justice",
+  "he": "צדק",
+  "songId": 5,
+  "emoji": [
+   "⚖️",
+   "🏛️",
+   "👨‍⚖️"
+  ],
+  "variants": [
+   "just",
+   "fairness",
+   "court",
+   "law"
+  ],
+  "parts": []
+ },
+ {
+  "word": "change",
+  "he": "שינוי",
+  "songId": 5,
+  "emoji": [
+   "🔄",
+   "🦋",
+   "♻️"
+  ],
+  "variants": [
+   "changes",
+   "changed",
+   "changing",
+   "shift",
+   "transform"
+  ],
+  "parts": []
+ },
+ {
+  "word": "beauty",
+  "he": "יופי",
+  "songId": 6,
+  "emoji": [
+   "🌸",
+   "🦋",
+   "✨"
+  ],
+  "variants": [
+   "beautiful",
+   "lovely",
+   "pretty"
+  ],
+  "parts": []
+ },
+ {
+  "word": "nature",
+  "he": "טבע",
+  "songId": 6,
+  "emoji": [
+   "🌳",
+   "🏞️",
+   "🦌"
+  ],
+  "variants": [
+   "natural",
+   "outdoors",
+   "wildlife"
+  ],
+  "parts": []
+ },
+ {
+  "word": "joy",
+  "he": "שמחה",
+  "songId": 6,
+  "emoji": [
+   "😄",
+   "🎉",
+   "☀️"
+  ],
+  "variants": [
+   "joys",
+   "joyful",
+   "happiness",
+   "delight"
+  ],
+  "parts": []
+ },
+ {
+  "word": "hope",
+  "he": "תקווה",
+  "songId": 6,
+  "emoji": [
+   "🌈",
+   "🙏",
+   "⭐"
+  ],
+  "variants": [
+   "hopes",
+   "hoped",
+   "hoping",
+   "wish",
+   "optimism"
+  ],
+  "parts": []
+ },
+ {
+  "word": "peace",
+  "he": "שלום",
+  "songId": 6,
+  "emoji": [
+   "🕊️",
+   "☮️",
+   "🌿"
+  ],
+  "variants": [
+   "peaces",
+   "peaceful",
+   "calm",
+   "quiet"
+  ],
+  "parts": []
+ },
+ {
+  "word": "dream",
+  "he": "חלום",
+  "songId": 7,
+  "emoji": [
+   "💭",
+   "🌙",
+   "😴"
+  ],
+  "variants": [
+   "dreams",
+   "dreamed",
+   "dreaming",
+   "vision",
+   "wish"
+  ],
+  "parts": []
+ },
+ {
+  "word": "sky",
+  "he": "שמיים",
+  "songId": 7,
+  "emoji": [
+   "☁️",
+   "🌤️",
+   "🌌"
+  ],
+  "variants": [
+   "skies",
+   "heaven",
+   "above"
+  ],
+  "parts": []
+ },
+ {
+  "word": "hope",
+  "he": "תקווה",
+  "songId": 7,
+  "emoji": [
+   "🌈",
+   "🙏",
+   "⭐"
+  ],
+  "variants": [
+   "hopes",
+   "hoped",
+   "hoping",
+   "wish",
+   "optimism"
+  ],
+  "parts": []
+ },
+ {
+  "word": "beauty",
+  "he": "יופי",
+  "songId": 7,
+  "emoji": [
+   "🌸",
+   "🦋",
+   "✨"
+  ],
+  "variants": [
+   "beautiful",
+   "lovely",
+   "pretty"
+  ],
+  "parts": []
+ },
+ {
+  "word": "peace",
+  "he": "שלום",
+  "songId": 7,
+  "emoji": [
+   "🕊️",
+   "☮️",
+   "🌿"
+  ],
+  "variants": [
+   "peaces",
+   "peaceful",
+   "calm",
+   "quiet"
+  ],
+  "parts": []
+ },
+ {
+  "word": "praise",
+  "he": "שבח",
+  "songId": 8,
+  "emoji": [
+   "👏",
+   "🙌",
+   "🏆"
+  ],
+  "variants": [
+   "praises",
+   "praised",
+   "praising",
+   "applause",
+   "compliment"
+  ],
+  "parts": []
+ },
+ {
+  "word": "faith",
+  "he": "אמונה",
+  "songId": 8,
+  "emoji": [
+   "🙏",
+   "⛪",
+   "✨"
+  ],
+  "variants": [
+   "faiths",
+   "belief",
+   "trust",
+   "religion"
+  ],
+  "parts": []
+ },
+ {
+  "word": "song",
+  "he": "שיר",
+  "songId": 8,
+  "emoji": [
+   "🎵",
+   "🎤",
+   "🎶"
+  ],
+  "variants": [
+   "songs",
+   "singing",
+   "melody",
+   "tune"
+  ],
+  "parts": []
+ },
+ {
+  "word": "emotion",
+  "he": "רגש",
+  "songId": 8,
+  "emoji": [
+   "😊",
+   "😢",
+   "❤️"
+  ],
+  "variants": [
+   "emotions",
+   "emotional",
+   "feeling",
+   "feelings"
+  ],
+  "parts": []
+ },
+ {
+  "word": "silence",
+  "he": "שתיקה",
+  "songId": 8,
+  "emoji": [
+   "🤫",
+   "🔇",
+   "🌙"
+  ],
+  "variants": [
+   "silences",
+   "silenced",
+   "quiet",
+   "stillness"
+  ],
+  "parts": []
+ },
+ {
+  "word": "journey",
+  "he": "מסע",
+  "songId": 9,
+  "emoji": [
+   "🧳",
+   "🗺️",
+   "🚶"
+  ],
+  "variants": [
+   "journeys",
+   "trip",
+   "voyage",
+   "travel"
+  ],
+  "parts": []
+ },
+ {
+  "word": "dream",
+  "he": "חלום",
+  "songId": 9,
+  "emoji": [
+   "💭",
+   "🌙",
+   "😴"
+  ],
+  "variants": [
+   "dreams",
+   "dreamed",
+   "dreaming",
+   "vision",
+   "wish"
+  ],
+  "parts": []
+ },
+ {
+  "word": "escape",
+  "he": "בריחה",
+  "songId": 9,
+  "emoji": [
+   "🏃",
+   "🚪",
+   "🔓"
+  ],
+  "variants": [
+   "escapes",
+   "escaped",
+   "escaping",
+   "flee",
+   "break free"
+  ],
+  "parts": []
+ },
+ {
+  "word": "hope",
+  "he": "תקווה",
+  "songId": 9,
+  "emoji": [
+   "🌈",
+   "🙏",
+   "⭐"
+  ],
+  "variants": [
+   "hopes",
+   "hoped",
+   "hoping",
+   "wish",
+   "optimism"
+  ],
+  "parts": []
+ },
+ {
+  "word": "future",
+  "he": "עתיד",
+  "songId": 9,
+  "emoji": [
+   "🔮",
+   "🚀",
+   "📅"
+  ],
+  "variants": [
+   "futures",
+   "tomorrow",
+   "ahead"
+  ],
+  "parts": []
+ },
+ {
+  "word": "support",
+  "he": "תמיכה",
+  "songId": 10,
+  "emoji": [
+   "🤝",
+   "🫂",
+   "🏋️"
+  ],
+  "variants": [
+   "supports",
+   "supported",
+   "supporting",
+   "help",
+   "backing"
+  ],
+  "parts": []
+ },
+ {
+  "word": "friendship",
+  "he": "חברות",
+  "songId": 10,
+  "emoji": [
+   "👯",
+   "🤝",
+   "💛"
+  ],
+  "variants": [
+   "friendships",
+   "companionship",
+   "bond"
+  ],
+  "parts": [
+   "friend",
+   "ship"
+  ]
+ },
+ {
+  "word": "loyalty",
+  "he": "נאמנות",
+  "songId": 10,
+  "emoji": [
+   "🐕",
+   "🤝",
+   "🛡️"
+  ],
+  "variants": [
+   "loyal",
+   "faithfulness",
+   "devotion"
+  ],
+  "parts": []
+ },
+ {
+  "word": "trust",
+  "he": "אמון",
+  "songId": 10,
+  "emoji": [
+   "🤝",
+   "🔐",
+   "🫶"
+  ],
+  "variants": [
+   "trusts",
+   "trusted",
+   "trusting",
+   "confidence",
+   "believe in"
+  ],
+  "parts": []
+ },
+ {
+  "word": "comfort",
+  "he": "נוחות",
+  "songId": 10,
+  "emoji": [
+   "🛋️",
+   "🤗",
+   "☕"
+  ],
+  "variants": [
+   "comforts",
+   "comforted",
+   "comforting",
+   "ease",
+   "cozy"
+  ],
+  "parts": []
+ },
+ {
+  "word": "lean",
+  "he": "להישען",
+  "songId": 11,
+  "emoji": [
+   "↗️",
+   "🧍",
+   "🪜"
+  ],
+  "variants": [
+   "leans",
+   "leaned",
+   "leaning",
+   "tilt"
+  ],
+  "parts": []
+ },
+ {
+  "word": "help",
+  "he": "עזרה",
+  "songId": 11,
+  "emoji": [
+   "🆘",
+   "🤲",
+   "🩹"
+  ],
+  "variants": [
+   "helps",
+   "helped",
+   "helping",
+   "aid",
+   "assist"
+  ],
+  "parts": []
+ },
+ {
+  "word": "shoulder",
+  "he": "כתף",
+  "songId": 11,
+  "emoji": [
+   "🤷",
+   "👕",
+   "💪"
+  ],
+  "variants": [
+   "shoulders",
+   "upper arm"
+  ],
+  "parts": []
+ },
+ {
+  "word": "burden",
+  "he": "נטל",
+  "songId": 11,
+  "emoji": [
+   "🎒",
+   "🏋️",
+   "🪨"
+  ],
+  "variants": [
+   "burdens",
+   "burdened",
+   "load",
+   "weight"
+  ],
+  "parts": []
+ },
+ {
+  "word": "strong",
+  "he": "חזק",
+  "songId": 11,
+  "emoji": [
+   "💪",
+   "🦁",
+   "🏋️"
+  ],
+  "variants": [
+   "stronger",
+   "strongest",
+   "strength",
+   "powerful"
+  ],
+  "parts": []
+ },
+ {
+  "word": "mountain",
+  "he": "הר",
+  "songId": 12,
+  "emoji": [
+   "⛰️",
+   "🏔️",
+   "🧗"
+  ],
+  "variants": [
+   "mountains",
+   "peak",
+   "summit"
+  ],
+  "parts": []
+ },
+ {
+  "word": "enough",
+  "he": "מספיק",
+  "songId": 12,
+  "emoji": [
+   "👌",
+   "✅",
+   "⚖️"
+  ],
+  "variants": [
+   "sufficient",
+   "plenty",
+   "adequate"
+  ],
+  "parts": []
+ },
+ {
+  "word": "valley",
+  "he": "עמק",
+  "songId": 12,
+  "emoji": [
+   "🏞️",
+   "🌄",
+   "⛰️"
+  ],
+  "variants": [
+   "valleys",
+   "dale",
+   "glen"
+  ],
+  "parts": []
+ },
+ {
+  "word": "reach",
+  "he": "להגיע",
+  "songId": 12,
+  "emoji": [
+   "🤲",
+   "🎯",
+   "🙋"
+  ],
+  "variants": [
+   "reaches",
+   "reached",
+   "reaching",
+   "arrive",
+   "attain"
+  ],
+  "parts": []
+ },
+ {
+  "word": "distance",
+  "he": "מרחק",
+  "songId": 12,
+  "emoji": [
+   "📏",
+   "🔭",
+   "↔️"
+  ],
+  "variants": [
+   "distances",
+   "distant",
+   "far",
+   "remoteness"
+  ],
+  "parts": []
+ },
+ {
+  "word": "birds",
+  "he": "ציפורים",
+  "songId": 13,
+  "emoji": [
+   "🐦",
+   "🕊️",
+   "🦅"
+  ],
+  "variants": [
+   "bird",
+   "songbirds",
+   "flock"
+  ],
+  "parts": []
+ },
+ {
+  "word": "doorstep",
+  "he": "מפתן",
+  "songId": 13,
+  "emoji": [
+   "🚪",
+   "👣",
+   "🏠"
+  ],
+  "variants": [
+   "doorsteps",
+   "threshold",
+   "entrance"
+  ],
+  "parts": [
+   "door",
+   "step"
+  ]
+ },
+ {
+  "word": "worry",
+  "he": "דאגה",
+  "songId": 13,
+  "emoji": [
+   "😟",
+   "🤯",
+   "💭"
+  ],
+  "variants": [
+   "worries",
+   "worried",
+   "worrying",
+   "anxiety",
+   "concern"
+  ],
+  "parts": []
+ },
+ {
+  "word": "morning",
+  "he": "בוקר",
+  "songId": 13,
+  "emoji": [
+   "🌅",
+   "☀️",
+   "🐓"
+  ],
+  "variants": [
+   "mornings",
+   "dawn",
+   "sunrise",
+   "am"
+  ],
+  "parts": []
+ },
+ {
+  "word": "little",
+  "he": "קטן",
+  "songId": 13,
+  "emoji": [
+   "🤏",
+   "🐜",
+   "🔍"
+  ],
+  "variants": [
+   "small",
+   "tiny",
+   "mini"
+  ],
+  "parts": []
+ },
+ {
+  "word": "count",
+  "he": "לספור",
+  "songId": 14,
+  "emoji": [
+   "🔢",
+   "☝️",
+   "🧮"
+  ],
+  "variants": [
+   "counts",
+   "counted",
+   "counting",
+   "number",
+   "enumerate"
+  ],
+  "parts": []
+ },
+ {
+  "word": "friend",
+  "he": "חבר",
+  "songId": 14,
+  "emoji": [
+   "🧑‍🤝‍🧑",
+   "👋",
+   "💛"
+  ],
+  "variants": [
+   "friends",
+   "buddy",
+   "pal",
+   "mate"
+  ],
+  "parts": []
+ },
+ {
+  "word": "find",
+  "he": "למצוא",
+  "songId": 14,
+  "emoji": [
+   "🔍",
+   "🗺️",
+   "💡"
+  ],
+  "variants": [
+   "finds",
+   "found",
+   "finding",
+   "discover",
+   "locate"
+  ],
+  "parts": []
+ },
+ {
+  "word": "light",
+  "he": "אור",
+  "songId": 14,
+  "emoji": [
+   "💡",
+   "🔦",
+   "☀️"
+  ],
+  "variants": [
+   "lights",
+   "lighting",
+   "bright",
+   "lamp",
+   "shine"
+  ],
+  "parts": []
+ },
+ {
+  "word": "guide",
+  "he": "להדריך",
+  "songId": 14,
+  "emoji": [
+   "🧭",
+   "🗺️",
+   "👨‍🏫"
+  ],
+  "variants": [
+   "guides",
+   "guided",
+   "guiding",
+   "lead",
+   "mentor"
+  ],
+  "parts": []
+ },
+ {
+  "word": "fight",
+  "he": "להילחם",
+  "songId": 15,
+  "emoji": [
+   "🥊",
+   "⚔️",
+   "💥"
+  ],
+  "variants": [
+   "fights",
+   "fought",
+   "fighting",
+   "battle",
+   "struggle"
+  ],
+  "parts": []
+ },
+ {
+  "word": "song",
+  "he": "שיר",
+  "songId": 15,
+  "emoji": [
+   "🎵",
+   "🎤",
+   "🎶"
+  ],
+  "variants": [
+   "songs",
+   "singing",
+   "melody",
+   "tune"
+  ],
+  "parts": []
+ },
+ {
+  "word": "believe",
+  "he": "להאמין",
+  "songId": 15,
+  "emoji": [
+   "🙏",
+   "💭",
+   "✨"
+  ],
+  "variants": [
+   "believes",
+   "believed",
+   "believing",
+   "faith",
+   "trust"
+  ],
+  "parts": []
+ },
+ {
+  "word": "small",
+  "he": "קטן",
+  "songId": 15,
+  "emoji": [
+   "🤏",
+   "🐭",
+   "🔬"
+  ],
+  "variants": [
+   "smaller",
+   "smallest",
+   "tiny",
+   "little"
+  ],
+  "parts": []
+ },
+ {
+  "word": "power",
+  "he": "כוח",
+  "songId": 15,
+  "emoji": [
+   "⚡",
+   "💪",
+   "🔋"
+  ],
+  "variants": [
+   "powers",
+   "powered",
+   "strength",
+   "energy",
+   "force"
+  ],
+  "parts": []
+ },
+ {
+  "word": "brave",
+  "he": "אמיץ",
+  "songId": 16,
+  "emoji": [
+   "🦁",
+   "🛡️",
+   "❤️‍🔥"
+  ],
+  "variants": [
+   "braver",
+   "bravest",
+   "bravery",
+   "courage",
+   "bold"
+  ],
+  "parts": []
+ },
+ {
+  "word": "speak",
+  "he": "לדבר",
+  "songId": 16,
+  "emoji": [
+   "🗣️",
+   "💬",
+   "🎤"
+  ],
+  "variants": [
+   "speaks",
+   "spoke",
+   "spoken",
+   "speaking",
+   "talk",
+   "say"
+  ],
+  "parts": []
+ },
+ {
+  "word": "truth",
+  "he": "אמת",
+  "songId": 16,
+  "emoji": [
+   "✅",
+   "🎯",
+   "📖"
+  ],
+  "variants": [
+   "truths",
+   "true",
+   "honesty",
+   "fact"
+  ],
+  "parts": []
+ },
+ {
+  "word": "word",
+  "he": "מילה",
+  "songId": 16,
+  "emoji": [
+   "🔤",
+   "💬",
+   "📝"
+  ],
+  "variants": [
+   "words",
+   "term",
+   "expression"
+  ],
+  "parts": []
+ },
+ {
+  "word": "loud",
+  "he": "רועש",
+  "songId": 16,
+  "emoji": [
+   "🔊",
+   "📢",
+   "🥁"
+  ],
+  "variants": [
+   "louder",
+   "loudest",
+   "loudly",
+   "noisy"
+  ],
+  "parts": []
+ },
+ {
+  "word": "firework",
+  "he": "זיקוק",
+  "songId": 17,
+  "emoji": [
+   "🎆",
+   "🎇",
+   "✨"
+  ],
+  "variants": [
+   "fireworks",
+   "pyrotechnics",
+   "display"
+  ],
+  "parts": [
+   "fire",
+   "work"
+  ]
+ },
+ {
+  "word": "spark",
+  "he": "ניצוץ",
+  "songId": 17,
+  "emoji": [
+   "✨",
+   "⚡",
+   "🔥"
+  ],
+  "variants": [
+   "sparks",
+   "sparked",
+   "sparking",
+   "flash",
+   "glint"
+  ],
+  "parts": []
+ },
+ {
+  "word": "bright",
+  "he": "בהיר",
+  "songId": 17,
+  "emoji": [
+   "☀️",
+   "💡",
+   "🌟"
+  ],
+  "variants": [
+   "brighter",
+   "brightest",
+   "brightness",
+   "shining",
+   "vivid"
+  ],
+  "parts": []
+ },
+ {
+  "word": "burst",
+  "he": "להתפוצץ",
+  "songId": 17,
+  "emoji": [
+   "💥",
+   "🎈",
+   "🌋"
+  ],
+  "variants": [
+   "bursts",
+   "bursting",
+   "explode",
+   "pop"
+  ],
+  "parts": []
+ },
+ {
+  "word": "light",
+  "he": "להאיר",
+  "songId": 17,
+  "emoji": [
+   "💡",
+   "🔦",
+   "☀️"
+  ],
+  "variants": [
+   "lights",
+   "lighting",
+   "bright",
+   "lamp",
+   "shine"
+  ],
+  "parts": []
+ },
+ {
+  "word": "roar",
+  "he": "שאגה",
+  "songId": 18,
+  "emoji": [
+   "🦁",
+   "🔊",
+   "🐯"
+  ],
+  "variants": [
+   "roars",
+   "roared",
+   "roaring",
+   "growl",
+   "bellow"
+  ],
+  "parts": []
+ },
+ {
+  "word": "strong",
+  "he": "חזק",
+  "songId": 18,
+  "emoji": [
+   "💪",
+   "🦁",
+   "🏋️"
+  ],
+  "variants": [
+   "stronger",
+   "strongest",
+   "strength",
+   "powerful"
+  ],
+  "parts": []
+ },
+ {
+  "word": "eye",
+  "he": "עין",
+  "songId": 18,
+  "emoji": [
+   "👁️",
+   "👀",
+   "🔍"
+  ],
+  "variants": [
+   "eyes",
+   "eyeball",
+   "vision",
+   "sight"
+  ],
+  "parts": []
+ },
+ {
+  "word": "storm",
+  "he": "סערה",
+  "songId": 18,
+  "emoji": [
+   "⛈️",
+   "🌩️",
+   "🌪️"
+  ],
+  "variants": [
+   "storms",
+   "stormy",
+   "tempest",
+   "thunderstorm"
+  ],
+  "parts": []
+ },
+ {
+  "word": "champion",
+  "he": "אלוף",
+  "songId": 18,
+  "emoji": [
+   "🏆",
+   "🥇",
+   "👑"
+  ],
+  "variants": [
+   "champions",
+   "winner",
+   "champ",
+   "victor"
+  ],
+  "parts": []
+ },
+ {
+  "word": "shake",
+  "he": "לנער",
+  "songId": 19,
+  "emoji": [
+   "🫨",
+   "🤝",
+   "🥤"
+  ],
+  "variants": [
+   "shakes",
+   "shook",
+   "shaken",
+   "shaking",
+   "tremble",
+   "vibrate"
+  ],
+  "parts": []
+ },
+ {
+  "word": "off",
+  "he": "מכובה / הרחק",
+  "songId": 19,
+  "emoji": [
+   "🔌",
+   "🚫",
+   "📴"
+  ],
+  "variants": [
+   "offline",
+   "away",
+   "switched off"
+  ],
+  "parts": []
+ },
+ {
+  "word": "heart",
+  "he": "לב",
+  "songId": 19,
+  "emoji": [
+   "❤️",
+   "🫀",
+   "💓"
+  ],
+  "variants": [
+   "hearts",
+   "cardiac",
+   "love",
+   "core"
+  ],
+  "parts": []
+ },
+ {
+  "word": "dance",
+  "he": "לרקוד",
+  "songId": 19,
+  "emoji": [
+   "💃",
+   "🕺",
+   "🎶"
+  ],
+  "variants": [
+   "dances",
+   "danced",
+   "dancing",
+   "dancer",
+   "ballet"
+  ],
+  "parts": []
+ },
+ {
+  "word": "player",
+  "he": "שחקן",
+  "songId": 19,
+  "emoji": [
+   "🎮",
+   "⚽",
+   "🏅"
+  ],
+  "variants": [
+   "players",
+   "gamer",
+   "athlete",
+   "competitor"
+  ],
+  "parts": []
+ },
+ {
+  "word": "story",
+  "he": "סיפור",
+  "songId": 20,
+  "emoji": [
+   "📖",
+   "📚",
+   "🗣️"
+  ],
+  "variants": [
+   "stories",
+   "tale",
+   "narrative",
+   "plot"
+  ],
+  "parts": []
+ },
+ {
+  "word": "love",
+  "he": "אהבה",
+  "songId": 20,
+  "emoji": [
+   "❤️",
+   "😍",
+   "💌"
+  ],
+  "variants": [
+   "loves",
+   "loved",
+   "loving",
+   "adore",
+   "affection"
+  ],
+  "parts": []
+ },
+ {
+  "word": "garden",
+  "he": "גינה",
+  "songId": 20,
+  "emoji": [
+   "🌻",
+   "🌷",
+   "🪴"
+  ],
+  "variants": [
+   "gardens",
+   "gardening",
+   "yard",
+   "flowerbed"
+  ],
+  "parts": []
+ },
+ {
+  "word": "secret",
+  "he": "סוד",
+  "songId": 20,
+  "emoji": [
+   "🤫",
+   "🔐",
+   "🕵️"
+  ],
+  "variants": [
+   "secrets",
+   "secretly",
+   "hidden",
+   "mystery"
+  ],
+  "parts": []
+ },
+ {
+  "word": "balcony",
+  "he": "מרפסת",
+  "songId": 20,
+  "emoji": [
+   "🏠",
+   "🌇",
+   "🪟"
+  ],
+  "variants": [
+   "balconies",
+   "terrace",
+   "veranda"
+  ],
+  "parts": []
+ },
+ {
+  "word": "king",
+  "he": "מלך",
+  "songId": 21,
+  "emoji": [
+   "👑",
+   "🤴",
+   "🏰"
+  ],
+  "variants": [
+   "kings",
+   "monarch",
+   "ruler",
+   "royal"
+  ],
+  "parts": []
+ },
+ {
+  "word": "empire",
+  "he": "אימפריה",
+  "songId": 21,
+  "emoji": [
+   "🏛️",
+   "👑",
+   "🗺️"
+  ],
+  "variants": [
+   "empires",
+   "imperial",
+   "kingdom",
+   "realm"
+  ],
+  "parts": []
+ },
+ {
+  "word": "reign",
+  "he": "שלטון",
+  "songId": 21,
+  "emoji": [
+   "👑",
+   "🏰",
+   "📜"
+  ],
+  "variants": [
+   "reigns",
+   "reigned",
+   "reigning",
+   "rule",
+   "monarchy"
+  ],
+  "parts": []
+ },
+ {
+  "word": "silence",
+  "he": "שתיקה",
+  "songId": 21,
+  "emoji": [
+   "🤫",
+   "🔇",
+   "🌙"
+  ],
+  "variants": [
+   "silences",
+   "silenced",
+   "quiet",
+   "stillness"
+  ],
+  "parts": []
+ },
+ {
+  "word": "memory",
+  "he": "זיכרון",
+  "songId": 21,
+  "emoji": [
+   "🧠",
+   "📸",
+   "💭"
+  ],
+  "variants": [
+   "memories",
+   "remembrance",
+   "recollection"
+  ],
+  "parts": []
+ },
+ {
+  "word": "heal",
+  "he": "לרפא",
+  "songId": 22,
+  "emoji": [
+   "🩹",
+   "💊",
+   "🌱"
+  ],
+  "variants": [
+   "heals",
+   "healed",
+   "healing",
+   "cure",
+   "recover"
+  ],
+  "parts": []
+ },
+ {
+  "word": "support",
+  "he": "תמיכה",
+  "songId": 22,
+  "emoji": [
+   "🤝",
+   "🫂",
+   "🏋️"
+  ],
+  "variants": [
+   "supports",
+   "supported",
+   "supporting",
+   "help",
+   "backing"
+  ],
+  "parts": []
+ },
+ {
+  "word": "light",
+  "he": "אור",
+  "songId": 22,
+  "emoji": [
+   "💡",
+   "🔦",
+   "☀️"
+  ],
+  "variants": [
+   "lights",
+   "lighting",
+   "bright",
+   "lamp",
+   "shine"
+  ],
+  "parts": []
+ },
+ {
+  "word": "break",
+  "he": "שבירה",
+  "songId": 22,
+  "emoji": [
+   "💔",
+   "🔨",
+   "🧩"
+  ],
+  "variants": [
+   "breaks",
+   "broke",
+   "broken",
+   "breaking",
+   "crack",
+   "snap"
+  ],
+  "parts": []
+ },
+ {
+  "word": "comfort",
+  "he": "נוחות",
+  "songId": 22,
+  "emoji": [
+   "🛋️",
+   "🤗",
+   "☕"
+  ],
+  "variants": [
+   "comforts",
+   "comforted",
+   "comforting",
+   "ease",
+   "cozy"
+  ],
+  "parts": []
+ },
+ {
+  "word": "bright",
+  "he": "בהיר",
+  "songId": 23,
+  "emoji": [
+   "☀️",
+   "💡",
+   "🌟"
+  ],
+  "variants": [
+   "brighter",
+   "brightest",
+   "brightness",
+   "shining",
+   "vivid"
+  ],
+  "parts": []
+ },
+ {
+  "word": "sunshine",
+  "he": "שמש",
+  "songId": 23,
+  "emoji": [
+   "☀️",
+   "🌞",
+   "🌻"
+  ],
+  "variants": [
+   "sunny",
+   "sunlight",
+   "sunbeam"
+  ],
+  "parts": [
+   "sun",
+   "shine"
+  ]
+ },
+ {
+  "word": "color",
+  "he": "צבע",
+  "songId": 23,
+  "emoji": [
+   "🎨",
+   "🌈",
+   "🖍️"
+  ],
+  "variants": [
+   "colors",
+   "colored",
+   "colour",
+   "hue",
+   "shade"
+  ],
+  "parts": []
+ },
+ {
+  "word": "glow",
+  "he": "זוהר",
+  "songId": 23,
+  "emoji": [
+   "🌟",
+   "🕯️",
+   "✨"
+  ],
+  "variants": [
+   "glows",
+   "glowed",
+   "glowing",
+   "radiance",
+   "shine"
+  ],
+  "parts": []
+ },
+ {
+  "word": "horizon",
+  "he": "אופק",
+  "songId": 23,
+  "emoji": [
+   "🌅",
+   "🔭",
+   "🌇"
+  ],
+  "variants": [
+   "horizons",
+   "skyline",
+   "edge"
+  ],
+  "parts": []
+ },
+ {
+  "word": "relationship",
+  "he": "מערכת יחסים",
+  "songId": 24,
+  "emoji": [
+   "💑",
+   "🔗",
+   "❤️"
+  ],
+  "variants": [
+   "relationships",
+   "relation",
+   "connection",
+   "bond"
+  ],
+  "parts": [
+   "relation",
+   "ship"
+  ]
+ },
+ {
+  "word": "memory",
+  "he": "זיכרון",
+  "songId": 24,
+  "emoji": [
+   "🧠",
+   "📸",
+   "💭"
+  ],
+  "variants": [
+   "memories",
+   "remembrance",
+   "recollection"
+  ],
+  "parts": []
+ },
+ {
+  "word": "distance",
+  "he": "מרחק",
+  "songId": 24,
+  "emoji": [
+   "📏",
+   "🔭",
+   "↔️"
+  ],
+  "variants": [
+   "distances",
+   "distant",
+   "far",
+   "remoteness"
+  ],
+  "parts": []
+ },
+ {
+  "word": "apology",
+  "he": "התנצלות",
+  "songId": 24,
+  "emoji": [
+   "🙏",
+   "😔",
+   "💬"
+  ],
+  "variants": [
+   "apologies",
+   "apologize",
+   "apologised",
+   "sorry"
+  ],
+  "parts": []
+ },
+ {
+  "word": "trust",
+  "he": "אמון",
+  "songId": 24,
+  "emoji": [
+   "🤝",
+   "🔐",
+   "🫶"
+  ],
+  "variants": [
+   "trusts",
+   "trusted",
+   "trusting",
+   "confidence",
+   "believe in"
+  ],
+  "parts": []
+ },
+ {
+  "word": "dream",
+  "he": "חלום",
+  "songId": 25,
+  "emoji": [
+   "💭",
+   "🌙",
+   "😴"
+  ],
+  "variants": [
+   "dreams",
+   "dreamed",
+   "dreaming",
+   "vision",
+   "wish"
+  ],
+  "parts": []
+ },
+ {
+  "word": "ambition",
+  "he": "שאיפה",
+  "songId": 25,
+  "emoji": [
+   "🎯",
+   "🚀",
+   "🏆"
+  ],
+  "variants": [
+   "ambitions",
+   "ambitious",
+   "aspiration",
+   "drive"
+  ],
+  "parts": []
+ },
+ {
+  "word": "budget",
+  "he": "תקציב",
+  "songId": 25,
+  "emoji": [
+   "💰",
+   "🧾",
+   "📊"
+  ],
+  "variants": [
+   "budgets",
+   "budgeted",
+   "budgeting",
+   "finances",
+   "spending plan"
+  ],
+  "parts": []
+ },
+ {
+  "word": "night",
+  "he": "לילה",
+  "songId": 25,
+  "emoji": [
+   "🌙",
+   "🌃",
+   "⭐"
+  ],
+  "variants": [
+   "nights",
+   "nighttime",
+   "midnight",
+   "evening"
+  ],
+  "parts": []
+ },
+ {
+  "word": "sky",
+  "he": "שמיים",
+  "songId": 25,
+  "emoji": [
+   "☁️",
+   "🌤️",
+   "🌌"
+  ],
+  "variants": [
+   "skies",
+   "heaven",
+   "above"
+  ],
+  "parts": []
+ },
+ {
+  "word": "inner",
+  "he": "פנימי",
+  "songId": 26,
+  "emoji": [
+   "🔍",
+   "🧘",
+   "🎯"
+  ],
+  "variants": [
+   "internal",
+   "inside",
+   "interior"
+  ],
+  "parts": []
+ },
+ {
+  "word": "struggle",
+  "he": "מאבק",
+  "songId": 26,
+  "emoji": [
+   "😤",
+   "🧗",
+   "💦"
+  ],
+  "variants": [
+   "struggles",
+   "struggled",
+   "struggling",
+   "hardship",
+   "effort"
+  ],
+  "parts": []
+ },
+ {
+  "word": "fear",
+  "he": "פחד",
+  "songId": 26,
+  "emoji": [
+   "😨",
+   "👻",
+   "😱"
+  ],
+  "variants": [
+   "fears",
+   "feared",
+   "fearful",
+   "afraid",
+   "scared"
+  ],
+  "parts": []
+ },
+ {
+  "word": "shadow",
+  "he": "צל",
+  "songId": 26,
+  "emoji": [
+   "🌑",
+   "👤",
+   "🌚"
+  ],
+  "variants": [
+   "shadows",
+   "shadowy",
+   "shade",
+   "silhouette"
+  ],
+  "parts": []
+ },
+ {
+  "word": "overcome",
+  "he": "להתגבר",
+  "songId": 26,
+  "emoji": [
+   "🏆",
+   "🧗",
+   "💪"
+  ],
+  "variants": [
+   "overcomes",
+   "overcame",
+   "overcoming",
+   "conquer",
+   "beat"
+  ],
+  "parts": [
+   "over",
+   "come"
+  ]
+ },
+ {
+  "word": "energy",
+  "he": "אנרגיה",
+  "songId": 27,
+  "emoji": [
+   "⚡",
+   "🔋",
+   "🏃"
+  ],
+  "variants": [
+   "energies",
+   "energetic",
+   "power",
+   "vigor"
+  ],
+  "parts": []
+ },
+ {
+  "word": "mutation",
+  "he": "מוטציה",
+  "songId": 27,
+  "emoji": [
+   "🧬",
+   "🦠",
+   "🔬"
+  ],
+  "variants": [
+   "mutations",
+   "mutated",
+   "mutating",
+   "genetic change"
+  ],
+  "parts": []
+ },
+ {
+  "word": "danger",
+  "he": "סכנה",
+  "songId": 27,
+  "emoji": [
+   "⚠️",
+   "☠️",
+   "🚨"
+  ],
+  "variants": [
+   "dangers",
+   "dangerous",
+   "risk",
+   "hazard"
+  ],
+  "parts": []
+ },
+ {
+  "word": "glow",
+  "he": "זוהר",
+  "songId": 27,
+  "emoji": [
+   "🌟",
+   "🕯️",
+   "✨"
+  ],
+  "variants": [
+   "glows",
+   "glowed",
+   "glowing",
+   "radiance",
+   "shine"
+  ],
+  "parts": []
+ },
+ {
+  "word": "survival",
+  "he": "הישרדות",
+  "songId": 27,
+  "emoji": [
+   "🏕️",
+   "🔥",
+   "🧭"
+  ],
+  "variants": [
+   "survive",
+   "survived",
+   "surviving",
+   "endurance"
+  ],
+  "parts": []
+ },
+ {
+  "word": "joy",
+  "he": "שמחה",
+  "songId": 28,
+  "emoji": [
+   "😄",
+   "🎉",
+   "☀️"
+  ],
+  "variants": [
+   "joys",
+   "joyful",
+   "happiness",
+   "delight"
+  ],
+  "parts": []
+ },
+ {
+  "word": "smile",
+  "he": "חיוך",
+  "songId": 28,
+  "emoji": [
+   "😊",
+   "😄",
+   "🙂"
+  ],
+  "variants": [
+   "smiles",
+   "smiled",
+   "smiling",
+   "grin"
+  ],
+  "parts": []
+ },
+ {
+  "word": "celebrate",
+  "he": "לחגוג",
+  "songId": 28,
+  "emoji": [
+   "🎉",
+   "🥳",
+   "🎊"
+  ],
+  "variants": [
+   "celebrates",
+   "celebrated",
+   "celebrating",
+   "celebration",
+   "party"
+  ],
+  "parts": []
+ },
+ {
+  "word": "positive",
+  "he": "חיובי",
+  "songId": 28,
+  "emoji": [
+   "➕",
+   "👍",
+   "☀️"
+  ],
+  "variants": [
+   "positively",
+   "optimistic",
+   "good",
+   "upbeat"
+  ],
+  "parts": []
+ },
+ {
+  "word": "moment",
+  "he": "רגע",
+  "songId": 28,
+  "emoji": [
+   "⏱️",
+   "📸",
+   "✨"
+  ],
+  "variants": [
+   "moments",
+   "instant",
+   "second",
+   "while"
+  ],
+  "parts": []
+ },
+ {
+  "word": "fall",
+  "he": "נפילה",
+  "songId": 29,
+  "emoji": [
+   "🍂",
+   "⬇️",
+   "🤸"
+  ],
+  "variants": [
+   "falls",
+   "fell",
+   "fallen",
+   "falling",
+   "drop",
+   "tumble"
+  ],
+  "parts": []
+ },
+ {
+  "word": "gravity",
+  "he": "כוח משיכה",
+  "songId": 29,
+  "emoji": [
+   "🌍",
+   "🍎",
+   "⬇️"
+  ],
+  "variants": [
+   "gravitation",
+   "pull",
+   "attraction"
+  ],
+  "parts": []
+ },
+ {
+  "word": "secret",
+  "he": "סוד",
+  "songId": 29,
+  "emoji": [
+   "🤫",
+   "🔐",
+   "🕵️"
+  ],
+  "variants": [
+   "secrets",
+   "secretly",
+   "hidden",
+   "mystery"
+  ],
+  "parts": []
+ },
+ {
+  "word": "mission",
+  "he": "משימה",
+  "songId": 29,
+  "emoji": [
+   "🎯",
+   "🚀",
+   "🗺️"
+  ],
+  "variants": [
+   "missions",
+   "task",
+   "assignment",
+   "quest"
+  ],
+  "parts": []
+ },
+ {
+  "word": "danger",
+  "he": "סכנה",
+  "songId": 29,
+  "emoji": [
+   "⚠️",
+   "☠️",
+   "🚨"
+  ],
+  "variants": [
+   "dangers",
+   "dangerous",
+   "risk",
+   "hazard"
+  ],
+  "parts": []
+ },
+ {
+  "word": "friendship",
+  "he": "חברות",
+  "songId": 30,
+  "emoji": [
+   "👯",
+   "🤝",
+   "💛"
+  ],
+  "variants": [
+   "friendships",
+   "companionship",
+   "bond"
+  ],
+  "parts": [
+   "friend",
+   "ship"
+  ]
+ },
+ {
+  "word": "memory",
+  "he": "זיכרון",
+  "songId": 30,
+  "emoji": [
+   "🧠",
+   "📸",
+   "💭"
+  ],
+  "variants": [
+   "memories",
+   "remembrance",
+   "recollection"
+  ],
+  "parts": []
+ },
+ {
+  "word": "hope",
+  "he": "תקווה",
+  "songId": 30,
+  "emoji": [
+   "🌈",
+   "🙏",
+   "⭐"
+  ],
+  "variants": [
+   "hopes",
+   "hoped",
+   "hoping",
+   "wish",
+   "optimism"
+  ],
+  "parts": []
+ },
+ {
+  "word": "future",
+  "he": "עתיד",
+  "songId": 30,
+  "emoji": [
+   "🔮",
+   "🚀",
+   "📅"
+  ],
+  "variants": [
+   "futures",
+   "tomorrow",
+   "ahead"
+  ],
+  "parts": []
+ },
+ {
+  "word": "letter",
+  "he": "מכתב",
+  "songId": 30,
+  "emoji": [
+   "✉️",
+   "📬",
+   "📝"
+  ],
+  "variants": [
+   "letters",
+   "mail",
+   "message",
+   "envelope"
+  ],
+  "parts": []
+ }
+]
