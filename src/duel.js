@@ -30,7 +30,7 @@
   function pickCards(songs, state, count, now, rng) {
     const rand = typeof rng === 'function' ? rng : Math.random;
     const byId = new Map((songs || []).map((s) => [s.id, s]));
-    const queue = D.buildQueue(songs || [], state || {}, now || Date.now());
+    const queue = spreadQueue(D.buildQueue(songs || [], state || {}, now || Date.now()), byId, state || {});
     const allWords = [];
     (songs || []).forEach((song) => (song.highlight_words || []).forEach((w) => allWords.push(w.word)));
     const cards = [];
@@ -71,5 +71,43 @@
     return { cards, fromLearning };
   }
 
-  return { pickCards };
+  // The deck queue is in content order, so an unspread deal opens with
+  // three Beatles albums in a row. Spread it by artist (frequency-first,
+  // so no same-artist pair strands at the tail), without breaking the
+  // deck's pedagogy: the "not yet" songs still lead as one block, the
+  // rest follow — the spread runs inside each block and carries the
+  // last artist across the boundary.
+  function spreadQueue(queue, byId, state) {
+    const isLearning = (id) => state && state[id] && state[id].s === 'learning';
+    const blocks = [[], []];
+    for (const id of queue || []) blocks[isLearning(id) ? 0 : 1].push(id);
+    const out = [];
+    let lastId = null;
+    let lastArtist = null;
+    for (const block of blocks) {
+      const rest = block.slice();
+      while (rest.length) {
+        let best = -1;
+        let bestCount = -1;
+        for (let i = 0; i < rest.length; i++) {
+          const song = byId.get(rest[i]);
+          const artist = song ? song.artist : '';
+          if (rest[i] === lastId || artist === lastArtist) continue;
+          let c = 0;
+          for (const x of rest) { const s2 = byId.get(x); if ((s2 ? s2.artist : '') === artist) c++; }
+          if (c > bestCount) { bestCount = c; best = i; }
+        }
+        if (best < 0) best = rest.findIndex((id) => id !== lastId);
+        if (best < 0) best = 0;
+        const id = rest.splice(best, 1)[0];
+        const song = byId.get(id);
+        out.push(id);
+        lastId = id;
+        lastArtist = song ? song.artist : '';
+      }
+    }
+    return out;
+  }
+
+  return { pickCards, spreadQueue };
 });
