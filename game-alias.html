@@ -30,9 +30,10 @@
   .cover.album .disc { display:block; }
   @keyframes spin { to { transform:translateY(-50%) rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) { .cover .disc { animation:none; } }
-  @media (max-height:760px) { .cover .disc { width:104px; height:104px; right:-24px; } .cover .disc::after { inset:39px; } .cover.album .shade { padding-inline-start:112px; } }
+  @media (max-height:760px) { .cover .disc { width:104px; height:104px; right:-24px; } .cover .disc::after { inset:39px; } }
   .cover .shade { position:absolute; inset-inline:0; bottom:0; padding:26px 16px 10px;
           background:linear-gradient(transparent, rgba(5,10,6,.62) 55%, rgba(5,10,6,.85)); }
+  .cover.album .shade { padding-inline-start:124px; }
   .cover .song { font-weight:800; font-size:1.15rem; color:#fff; }
   .cover .from { color:#e8eef6; font-size:.85rem; }
   .body { padding:12px 14px; }
@@ -197,11 +198,13 @@
 </main>
 
 <script src="src/deck.js"></script>
+<script src="src/cover_art.js"></script>
 <script src="src/alias.js"></script>
 <script>
 (function () {
   'use strict';
   var D = window.ShirAmiramDeck, A = window.ShirAmiramAlias;
+  var CA = window.ShirAmiramCover;
   var $ = function (id) { return document.getElementById(id); };
   var ROUNDS = 10;
 
@@ -213,7 +216,7 @@
   var dKnown = 0, dMissed = 0;
 
   function coverOf(r) {
-    return r.youtubeId ? 'https://i.ytimg.com/vi/' + r.youtubeId + '/hqdefault.jpg' : '';
+    return CA.backgroundFor(r.songId);
   }
   function saveDeck() { D.saveState(localStorage, state); }
 
@@ -286,8 +289,7 @@
     render();
   });
   function renderCard(r) {
-    var url = coverOf(r);
-    $('g-cover').style.backgroundImage = url ? 'url("' + url + '")' : 'none';
+    $('g-cover').style.background = coverOf(r);
     $('g-song').textContent = r.title;
     $('g-from').textContent = 'מהשיר · ' + r.artist;
   }
