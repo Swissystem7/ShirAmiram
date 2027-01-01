@@ -91,15 +91,12 @@ test('3. perfect 150 via actual submitSimulation yields LevelC enrichment, no fa
   assertTimestamp(r);
 });
 
-test('4. real content/vocab files (read-only): no usable level links, so honest variety fallback', () => {
-  // Grounded check: content_v2 song highlight words overlap the 300-word
-  // Amiram vocab in almost no linked levels, and no song reaches any
-  // classified enrichment tier. Limitation (reported, not hidden): the
-  // actual catalogue therefore resolves by greatest word variety with
-  // tierResolved 'unknown' — it does NOT imply C mastery. All 30 songs
-  // have 5 distinct words; batch 05 added 'distance' (a song-12
-  // highlight) to the vocab with a level, leaving song 12 with 4
-  // unlinked words, so song 5 now holds the greatest unlinked variety.
+test('4. real content/vocab files (read-only): song 8 resolves to an honest A fallback', () => {
+  // Grounded check, updated as the vocab pool grew: batches 11-13 added
+  // level-linked entries for song 8's highlight words (faith B, praise A,
+  // emotion A), so song 8 (Hallelujah) now holds the richest linked set and
+  // the coordinator resolves it to tierResolved 'A_foundational' with
+  // fallbackApplied — it still never claims the requested C tier.
   const raw = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/imports/content_v2.json'), 'utf8'));
   const vocabRaw = fs.readFileSync(path.join(__dirname, '..', 'src/amiram_vocab_data.js'), 'utf8');
   const vocab = JSON.parse(vocabRaw.slice(vocabRaw.indexOf('['), vocabRaw.lastIndexOf(']') + 1));
@@ -107,13 +104,12 @@ test('4. real content/vocab files (read-only): no usable level links, so honest 
   const r = C.coordinateSessionFromSimulation(simResult, raw, vocab);
   assert.equal(r.simulationScore, 150);
   assert.deepEqual(r.weakCategories, ['C']);
-  assert.equal(r.recommendedSong.songId, 5);
-  assert.equal(r.recommendedSong.title, "Blowin' in the Wind");
-  assert.deepEqual(r.targetWords.map((t) => t.word), ['question', 'answer', 'freedom']);
-  assert.ok(r.targetWords.every((t) => t.difficulty === 'unknown'));
-  assert.deepEqual(r.enrichmentInfo, { tierRequested: 'C_advanced', tierResolved: 'unknown', fallbackApplied: true });
-  // Song 5's own supplied questions, word-asc tie-break (all unknown).
-  assert.deepEqual(r.targetQuestionIds, [20, 21, 22, 19]);
+  assert.equal(r.recommendedSong.songId, 8);
+  assert.equal(r.recommendedSong.title, 'Hallelujah');
+  assert.deepEqual(r.targetWords.map((t) => t.word), ['faith', 'praise', 'emotion']);
+  assert.deepEqual(r.targetWords.map((t) => t.difficulty), ['B', 'A', 'A']);
+  assert.deepEqual(r.enrichmentInfo, { tierRequested: 'C_advanced', tierResolved: 'A_foundational', fallbackApplied: true });
+  assert.deepEqual(r.targetQuestionIds, [28, 30, 27, 31, 29]);
   assert.ok(r.targetQuestionIds.every((id) => raw.questions.some((q) => q.id === id)));
   assertTimestamp(r);
 });

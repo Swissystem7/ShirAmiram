@@ -182,12 +182,19 @@ test('9. matchWord handles fuzzy matching within distance tolerance', () => {
 test('10. matchWord bridges lyrical words via semantic families to academic targets', () => {
   const index = matcher.buildLexicalIndex(vocab300);
 
-  // 'peace' -> 'consent' / 'community' / 'consistent'
+  // 'peace' entered the vocab pool itself in Grok batch 12, so it now
+  // resolves directly to its own entry; the semantic-family bridge stays
+  // covered by 'hope' below, which is still outside the pool.
   const resPeace = matcher.matchWord('peace', index);
   assert.equal(resPeace.matched, true);
-  assert.ok(resPeace.matchedWord != null);
-  assert.ok(resPeace.vocabEntry != null);
-  assert.ok(['family', 'root', 'stem', 'fuzzy'].includes(resPeace.matchType));
+  assert.equal(resPeace.vocabEntry.word, 'peace');
+
+  // 'hope' -> family -> 'anticipate'
+  const resHope = matcher.matchWord('hope', index);
+  assert.equal(resHope.matched, true);
+  assert.ok(resHope.matchedWord != null);
+  assert.ok(resHope.vocabEntry != null);
+  assert.ok(['family', 'root', 'stem', 'fuzzy'].includes(resHope.matchType));
 
   // 'journey' entered the vocab pool itself in Grok batch 10, so it now
   // resolves directly to its own entry instead of bridging to a family
