@@ -17,7 +17,7 @@
   .cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
   .cover .shade{ position:absolute; inset:0; background:linear-gradient(to top, rgba(10,12,16,.85) 0%, rgba(10,12,16,.18) 42%, rgba(10,12,16,0) 68%); }
   .cover .who{ position:absolute; inset-inline:0; bottom:0; padding:10px 16px; }
-  .cover .who .from{ font-size:11px; letter-spacing:.08em; color:#cfd8e3; text-transform:uppercase; margin:0 0 2px; }
+  .cover .who .from{ font-size:11px; letter-spacing:.08em; color:#e8eef6; text-transform:uppercase; margin:0 0 2px; }
   .cover .who h2{ font-size:19px; margin:0; text-shadow:0 1px 8px rgba(0,0,0,.6); }
   .body{ padding:16px; }
   .line{ font-size:20px; line-height:1.55; margin:0 0 18px; min-height:62px; }
@@ -28,6 +28,7 @@
   .opt.right{ border-color:var(--ok); background:rgba(34,197,94,.15); animation:bounce .4s ease both; }
   .opt.wrong{ border-color:var(--bad); background:rgba(248,113,113,.13); }
   .opt[disabled]{ cursor:default; }
+  button:focus-visible, a:focus-visible, input:focus-visible{ outline:3px solid #78B685; outline-offset:2px; }
   .feedback{ min-height:50px; margin-top:14px; font-size:15px; line-height:1.5; }
   .feedback .ok{ color:var(--ok); font-weight:700; }
   .feedback .bad{ color:var(--bad); font-weight:700; }
@@ -70,7 +71,7 @@
 
   <section class="card" id="game" hidden>
     <div class="cover" id="g-cover">
-      <img id="g-cover-img" alt="" hidden>
+      <img id="g-cover-img" alt="" decoding="async" hidden>
       <div class="shade"></div>
       <div class="who">
         <p class="from">מהשיר</p>
@@ -80,7 +81,7 @@
     <div class="body">
       <p class="line" id="g-line" dir="ltr" lang="en"></p>
       <div class="opts" id="g-opts"></div>
-      <div class="feedback" id="g-feedback" aria-live="polite"></div>
+      <div class="feedback" id="g-feedback" aria-live="polite" aria-atomic="true"></div>
       <div class="row">
         <span></span>
         <button type="button" class="next" id="g-next" hidden>הבא</button>
@@ -198,6 +199,7 @@
       b.type = 'button';
       b.className = 'opt';
       b.dir = 'ltr';
+      b.lang = 'en';
       b.textContent = opt;
       b.addEventListener('click', function () { answer(i, b); });
       box.appendChild(b);
@@ -248,6 +250,7 @@
     paintMeta();
     $('g-next').hidden = false;
     $('g-next').textContent = idx + 1 < rounds.length ? 'הבא' : 'לסיכום';
+    $('g-next').focus();
   }
 
   function next() {

@@ -18,7 +18,7 @@
   .cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
   .cover .shade{ position:absolute; inset:0; background:linear-gradient(to top, rgba(10,12,16,.85) 0%, rgba(10,12,16,.18) 42%, rgba(10,12,16,0) 68%); }
   .cover .who{ position:absolute; inset-inline:0; bottom:0; padding:10px 16px; }
-  .cover .who .from{ font-size:11px; letter-spacing:.08em; color:#cfd8e3; text-transform:uppercase; margin:0 0 2px; }
+  .cover .who .from{ font-size:11px; letter-spacing:.08em; color:#e8eef6; text-transform:uppercase; margin:0 0 2px; }
   .cover .who h2{ font-size:19px; margin:0; text-shadow:0 1px 8px rgba(0,0,0,.6); }
   .turnbar{ display:flex; align-items:center; gap:8px; padding:10px 16px; border-bottom:1px solid var(--line); font-size:14px; }
   .dot{ width:12px; height:12px; border-radius:99px; flex:none; }
@@ -33,6 +33,7 @@
   .opt.right{ border-color:var(--ok); background:rgba(34,197,94,.15); animation:bounce .4s ease both; }
   .opt.wrong{ border-color:var(--bad); background:rgba(248,113,113,.13); }
   .opt[disabled]{ cursor:default; }
+  button:focus-visible, a:focus-visible, input:focus-visible{ outline:3px solid var(--app); outline-offset:2px; }
   .feedback{ min-height:50px; margin-top:14px; font-size:15px; line-height:1.5; }
   .feedback .ok{ color:var(--ok); font-weight:700; }
   .feedback .bad{ color:var(--bad); font-weight:700; }
@@ -102,7 +103,7 @@
       <span class="pile" id="turn-pile"></span>
     </div>
     <div class="cover" id="g-cover">
-      <img id="g-cover-img" alt="" hidden>
+      <img id="g-cover-img" alt="" decoding="async" hidden>
       <div class="shade"></div>
       <div class="who">
         <p class="from">מהשיר</p>
@@ -112,7 +113,7 @@
     <div class="body">
       <p class="line" id="g-line" dir="ltr" lang="en"></p>
       <div class="opts" id="g-opts"></div>
-      <div class="feedback" id="g-feedback" aria-live="polite"></div>
+      <div class="feedback" id="g-feedback" aria-live="polite" aria-atomic="true"></div>
       <div class="row">
         <span></span>
         <button type="button" class="next" id="g-next" hidden>הבא</button>
@@ -220,6 +221,7 @@
     $('pass-dot').className = 'dot ' + (p === 0 ? 'p1' : 'p2');
     $('pass-title').textContent = 'המכשיר עובר ל' + (players[p].name.startsWith('שחקן') ? '־' : ' ') + players[p].name;
     $('pass-go').textContent = 'אני ' + players[p].name + ' — מתחילים';
+    $('pass-go').focus();
     paintBoard();
   }
 
@@ -243,6 +245,7 @@
       b.type = 'button';
       b.className = 'opt';
       b.dir = 'ltr';
+      b.lang = 'en';
       b.textContent = opt;
       b.addEventListener('click', function () { answer(i, b); });
       box.appendChild(b);
@@ -280,7 +283,7 @@
       players[p].solved++;
       results[idx] = p;
       card.classList.add('pulse-ok');
-      $('g-feedback').innerHTML = '<span class="ok">נכון, ' + players[p].name + '.</span> לימדת את הכרטיס — נקודה. ' + r.explanation;
+      $('g-feedback').innerHTML = '<span class="ok">נכון, <bdi>' + players[p].name + '</bdi>.</span> לימדת את הכרטיס — נקודה. ' + r.explanation;
     } else {
       results[idx] = -1;
       btn.classList.add('wrong');
@@ -291,6 +294,7 @@
     paintBoard();
     $('g-next').hidden = false;
     $('g-next').textContent = idx + 1 < cards.length ? 'הבא — מחליפים צד' : 'לסיכום';
+    $('g-next').focus();
   }
 
   function next() {
@@ -300,7 +304,7 @@
       showOnly('end');
       var a = players[0], b = players[1];
       $('end-title').textContent = a.score === b.score ? 'תיקו ' + a.score + '–' + b.score : (a.score > b.score ? a.name : b.name) + ' מנצח ' + Math.max(a.score, b.score) + '–' + Math.min(a.score, b.score);
-      $('end-text').textContent = a.name + ' פתר ' + a.solved + ' כרטיסים, ' + b.name + ' פתר ' + b.solved + '. הכרטיסים שלא נפתרו נשארו ב"עוד לא" של החפיסה לסבב הבא.';
+      $('end-text').innerHTML = '<bdi>' + a.name + '</bdi> פתר ' + a.solved + ' כרטיסים, <bdi>' + b.name + '</bdi> פתר ' + b.solved + '. הכרטיסים שלא נפתרו נשארו ב"עוד לא" של החפיסה לסבב הבא.';
     }
   }
 
