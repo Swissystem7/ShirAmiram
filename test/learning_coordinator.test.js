@@ -97,7 +97,9 @@ test('4. real content/vocab files (read-only): no usable level links, so honest 
   // classified enrichment tier. Limitation (reported, not hidden): the
   // actual catalogue therefore resolves by greatest word variety with
   // tierResolved 'unknown' — it does NOT imply C mastery. All 30 songs
-  // have 5 distinct words, so title asc then id asc picks song 12.
+  // have 5 distinct words; batch 05 added 'distance' (a song-12
+  // highlight) to the vocab with a level, leaving song 12 with 4
+  // unlinked words, so song 5 now holds the greatest unlinked variety.
   const raw = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/imports/content_v2.json'), 'utf8'));
   const vocabRaw = fs.readFileSync(path.join(__dirname, '..', 'src/amiram_vocab_data.js'), 'utf8');
   const vocab = JSON.parse(vocabRaw.slice(vocabRaw.indexOf('['), vocabRaw.lastIndexOf(']') + 1));
@@ -105,13 +107,13 @@ test('4. real content/vocab files (read-only): no usable level links, so honest 
   const r = C.coordinateSessionFromSimulation(simResult, raw, vocab);
   assert.equal(r.simulationScore, 150);
   assert.deepEqual(r.weakCategories, ['C']);
-  assert.equal(r.recommendedSong.songId, 12);
-  assert.equal(r.recommendedSong.title, "Ain't No Mountain High Enough");
-  assert.deepEqual(r.targetWords.map((t) => t.word), ['mountain', 'enough', 'valley']);
+  assert.equal(r.recommendedSong.songId, 5);
+  assert.equal(r.recommendedSong.title, "Blowin' in the Wind");
+  assert.deepEqual(r.targetWords.map((t) => t.word), ['question', 'answer', 'freedom']);
   assert.ok(r.targetWords.every((t) => t.difficulty === 'unknown'));
   assert.deepEqual(r.enrichmentInfo, { tierRequested: 'C_advanced', tierResolved: 'unknown', fallbackApplied: true });
-  // Song 12's own supplied questions, word-asc tie-break (all unknown).
-  assert.deepEqual(r.targetQuestionIds, [45, 42, 41, 44, 43]);
+  // Song 5's own supplied questions, word-asc tie-break (all unknown).
+  assert.deepEqual(r.targetQuestionIds, [20, 21, 22, 19]);
   assert.ok(r.targetQuestionIds.every((id) => raw.questions.some((q) => q.id === id)));
   assertTimestamp(r);
 });
