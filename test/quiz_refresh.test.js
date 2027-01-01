@@ -11,7 +11,12 @@ const HTML = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').replace(/\r\
 const SHELL = fs.readFileSync(path.join(ROOT, 'src/ui_shell.js'), 'utf8').replace(/\r\n/g, '\n');
 const CONTENT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/content_v2.json'), 'utf8'));
 const A = require(path.join(ROOT, 'app.js'));
-const KEY = 'shiramiram-quiz-session-v1';
+const EXAM = require(path.join(ROOT, 'src/exam_generator.js'));
+const BANK = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/exam/practice_bank.json'), 'utf8'));
+const WORD_PRACTICE = require('../src/word_practice.js');
+const VOCAB = WORD_PRACTICE.apply(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/amiram_vocab_full.json'), 'utf8')));
+const RESTATEMENTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/imports/amiram_restatements.json'), 'utf8'));
+const KEY = 'shiramiram:rounds:v1';
 
 function between(text, from, to) {
   const start = text.indexOf(from);
@@ -19,8 +24,9 @@ function between(text, from, to) {
   assert.ok(start > 0 && end > start, 'block found: ' + from);
   return text.slice(start, end);
 }
-const QUIZ_BLOCK = between(HTML, "    let examType = 'cloze';", '    function renderSongs() {');
-const CONTENT_FAILED = HTML.match(/const contentFailed = .*\n/)[0];
+const QUIZ_BLOCK = between(HTML, '    const EB = window.ShirAmiramExamBank;', '    function renderSongs() {');
+const BANK_SRC = fs.readFileSync(path.join(ROOT, 'src/exam_bank.js'), 'utf8');
+const ADOPT = HTML.match(/if \(EB\.adoptOldQuiz\(c\.questions\).*?renderQuiz\(\); \}/)[0];
 const LANDING = between(SHELL, '  function initLanding() {', '  function initStartPractice() {');
 
 class El {
@@ -66,6 +72,13 @@ function storage(data = {}) {
   };
 }
 
+// The exam bank module of one page: it reads and writes that page's localStorage.
+function examBank(localStorage) {
+  const module = { exports: {} };
+  new Function('module', 'localStorage', BANK_SRC)(module, localStorage);
+  return module.exports;
+}
+
 function load(localStorage) {
   const ids = {};
   const $ = (id) => {
@@ -73,28 +86,47 @@ function load(localStorage) {
     return ids[id];
   };
   const recorded = [];
-  const window = { ShirAmiramNav: {}, recordQuizAttempt: (id, right) => recorded.push([id, right]) };
+  const summaries = [];
+  const bank = examBank(localStorage);
+  const window = {
+    ShirAmiramExamBank: bank,
+    ShirAmiramExam: EXAM,
+    ShirAmiramWordPractice: WORD_PRACTICE,
+    ShirAmiramExamUI: {
+      stop() {}, pause() {}, handles: () => false, longOptions: () => false, glossary: () => null,
+      summary: (_ctx, r) => summaries.push(r.results)
+    },
+    ShirAmiramRestatements: require(path.join(ROOT, 'src/restatement_simulator.js')),
+    ShirAmiramSRS: { loadState: () => ({}), saveState() {}, tidyKeys: (s) => s },
+    recordQuizAttempt: (id, right) => recorded.push([id, right])
+  };
   const document = { createElement: () => new El() };
-  const page = new Function('window', 'document', 'localStorage', 'A', '$', 'esc', `
+  const page = new Function('window', 'document', 'localStorage', 'A', '$', 'esc', 'DATA', `
+    const ShirAmiramRestatements = window.ShirAmiramRestatements;
     let CONTENT = null, quizShownAt = Date.now(), vocabBuilt = false;
-    let AMIRAM_VOCAB = [], AMIRAM_RESTATEMENTS = [], AMIRAM_READING_PASSAGES = [];
+    let AMIRAM_VOCAB = DATA.vocab, AMIRAM_RESTATEMENTS = DATA.restatements, AMIRAM_READING_PASSAGES = [];
     ${QUIZ_BLOCK}
-    ${CONTENT_FAILED}
-    return { content(c) { CONTENT = c; renderQuiz(); }, contentFailed };
-  `)(window, document, localStorage, A, $, String);
+    function adopt(c) { ${ADOPT} }
+    return {
+      open() { window.ShirAmiramQuizTab('quiz'); },
+      bank() { BANK = DATA.bank; refreshQuiz(examType === 'cloze' && quizMode !== 'full'); },
+      content(c) { CONTENT = c; adopt(c); refreshQuiz(examType === 'cloze' && quizMode === 'full'); },
+      pool: () => quizPool
+    };
+  `)(window, document, localStorage, A, $, String, { vocab: VOCAB, restatements: RESTATEMENTS, bank: BANK });
   const shown = () => $('quiz-container').children.find((d) => !d.names.has('hidden'));
   return {
-    ...page, $, recorded,
+    ...page, $, recorded, summaries,
     lands(hash) {
       let tab = hash.slice(1) || 'home';
-      const root = { location: { hash }, ShirAmiramNav: window.ShirAmiramNav, setTimeout: (fn) => fn() };
+      const root = { location: { hash }, ShirAmiramExamBank: bank, setTimeout: (fn) => fn() };
       new Function('root', 'goTab', LANDING + ' initLanding();')(root, (t) => { tab = t; });
       return tab;
     },
     answer(right) {
-      const text = shown().querySelectorAll('.font-bold')[0].textContent;
-      const q = CONTENT.questions.find((x) => x.question === text) || A.QUIZ.map((x) => ({ question: x.q, answer: x.a })).find((x) => x.question === text);
-      shown().querySelectorAll('.quiz-opt').find((b) => (b.textContent === q.answer) === right).click();
+      const item = page.pool()[Number(shown().dataset.qIndex)];
+      const good = item.source_sentence ? item.options.find((o) => o.is_correct).text : item.answer;
+      shown().querySelectorAll('.quiz-opt').find((b) => (b.textContent === good) === right).click();
     },
     next() { $('quiz-next').click(); },
     state() {
@@ -102,11 +134,12 @@ function load(localStorage) {
         progress: $('quiz-progress').textContent,
         score: $('quiz-score').textContent + '/' + $('quiz-total').textContent,
         explanation: $('quiz-explanation').textContent,
+        next: !$('quiz-next').names.has('hidden'),
         shown: shown() && shown().dataset.qIndex,
         questions: $('quiz-container').children.map((d) => [
           d.querySelectorAll('.font-bold')[0].textContent,
           d.querySelectorAll('.quiz-opt').map((b) => [b.textContent, b.names.has('is-right'), b.names.has('is-wrong'), b.disabled].join()),
-          d.querySelector('.quiz-fb').textContent
+          d.querySelector('.quiz-fb').text
         ])
       };
     },
@@ -114,75 +147,79 @@ function load(localStorage) {
   };
 }
 
-function open(store) { const page = load(store); page.content(CONTENT); return page; }
+function open(store) { const page = load(store); page.bank(); page.content(CONTENT); page.open(); return page; }
 function twoAnswers(page) { page.answer(true); page.next(); page.answer(false); }
 
 test('a refresh in the middle of a quiz stays on the quiz, at the same question with the same marks', () => {
   const store = storage();
   const before = open(store);
   twoAnswers(before);
+  assert.equal(before.recorded.length, 2);
   const after = open(store);
   assert.deepEqual(after.state(), before.state());
-  assert.equal(after.state().score, '1/10');
+  assert.equal(after.state().score, '1/12');
   assert.equal(after.recorded.length, 0, 'the two attempts are not recorded again');
   assert.equal(after.lands('#quiz'), 'quiz');
+  after.next();
+  after.answer(true);
+  assert.equal(after.recorded.length, 1, 'a new answer is recorded');
+  assert.equal(open(store).state().progress, 'שאלה 3 מתוך 12');
 });
 
-test('a new visit, a reset or finished quiz, and another exercise still open on the home screen', () => {
+test('a new visit, a reset or finished quiz still open on the home screen', () => {
   assert.equal(open(storage()).lands('#quiz'), 'home');
 
   const store = storage();
   const page = open(store);
   twoAnswers(page);
   assert.equal(open(store).lands(''), 'home', 'the address does not point at the quiz');
-  page.$('exam-type-restatement').click();
-  assert.equal(open(store).lands('#quiz'), 'home', 'the refresh was in another exercise');
-  page.$('exam-type-cloze').click();
-  assert.equal(open(store).lands('#quiz'), 'quiz', 'back in the quiz that was started');
   page.$('quiz-reset').click();
   assert.equal(open(store).lands('#quiz'), 'home', 'after a reset');
-  for (let i = 0; i < 10; i++) { page.answer(true); page.next(); }
-  assert.equal(page.state().score, '10/10');
-  assert.equal(open(store).lands('#quiz'), 'home', 'after the last question');
+  for (let i = 0; i < 12; i++) { page.answer(true); page.next(); }
+  assert.deepEqual(page.summaries, [Array(12).fill(true)]);
+  assert.equal(open(store).lands('#quiz'), 'home', 'after the summary');
+});
+
+test('looking at another exercise does not lose the round in progress', () => {
+  const store = storage();
+  const page = open(store);
+  twoAnswers(page);
+  const before = page.state();
+  page.$('exam-type-restatement').click();
+  assert.equal(page.marked(), 0);
+  assert.deepEqual(open(store).state(), before, 'a refresh returns to the round that was started');
+  page.$('exam-type-cloze').click();
+  assert.deepEqual(page.state(), before);
 });
 
 test('an answer to a stand-in question never lands on another question once the content loads', () => {
   const store = storage();
   const page = load(store);
+  page.open();
+  page.$('quiz-mode-full').click();
+  assert.equal(page.state().progress, 'שאלה 1 מתוך 4');
   twoAnswers(page);
-  assert.equal(page.marked(), 2);
   page.content(CONTENT);
-  assert.equal(page.marked(), 0);
-  assert.equal(page.state().progress, 'שאלה 1 מתוך 10');
+  assert.equal(page.marked(), 2, 'the content does not redraw a quiz that was answered');
   const after = open(store);
+  after.$('quiz-mode-full').click();
   assert.equal(after.marked(), 0);
-  assert.equal(after.state().score, '0/10');
+  assert.equal(after.state().score, '0/50');
 });
 
-test('on a slow network a saved quiz waits for its own questions, and comes back', () => {
+test('on a slow network a saved quiz comes back with its own questions, not the stand-in ones', () => {
   const store = storage();
   const before = open(store);
+  before.$('quiz-mode-full').click();
   twoAnswers(before);
   const after = load(store);
-  assert.equal(after.$('quiz-container').children.length, 0, 'no stand-in question to answer');
+  after.open();
+  assert.deepEqual(after.state(), before.state(), 'also when the content file never loads');
   after.content(CONTENT);
   assert.deepEqual(after.state(), before.state());
-});
-
-test('without the content file the stand-in questions show, and the saved quiz is kept', () => {
-  const store = storage();
-  const before = open(store);
-  twoAnswers(before);
-  const offline = load(store);
-  offline.contentFailed();
-  assert.equal(offline.state().progress, 'שאלה 1 מתוך 4');
-  offline.answer(true);
-  assert.deepEqual(open(store).state(), before.state());
-
-  const slow = load(storage());
-  slow.answer(true);
-  slow.contentFailed();
-  assert.equal(slow.marked(), 1, 'a late failure does not restart the quiz on screen');
+  after.next();
+  after.answer(true);
+  assert.equal(open(store).state().score, '2/50');
 });
 
 test('a full quiz comes back as a full quiz', () => {
@@ -209,32 +246,71 @@ test('a quick quiz and a full quiz do not erase each other', () => {
   page.$('quiz-mode-full').click();
   assert.deepEqual(page.state(), full);
   page.$('quiz-mode-quick').click();
-  assert.deepEqual(open(store).state(), quick);
+  assert.deepEqual(page.state(), quick);
   page.$('quiz-reset').click();
   page.$('quiz-mode-full').click();
   assert.deepEqual(page.state(), full, 'a reset clears only the quiz on screen');
 });
 
-test('an old, broken or blocked saved session starts a clean quiz without an error', () => {
-  const session = { questions: ['no such question'], index: 0, answers: { 0: { right: true } } };
+test('a broken or blocked saved round starts a clean quiz without an error', () => {
+  const at = Date.now();
   const values = [
     '{', 'null', '[]', '"x"', '7',
-    JSON.stringify({ v: 1, mode: 'quick', ids: [1, 2, 3, 4], index: 1, score: 1, answers: { 0: { opt: 1, right: true, fb: 'x' } } }),
-    JSON.stringify({ v: 2, active: 'quick' }),
-    JSON.stringify({ v: 2, active: 'full', full: { questions: 'abc', answers: 5 } }),
-    JSON.stringify({ v: 2, active: 'quick', quick: { questions: [CONTENT.questions[0].question], answers: null } }),
-    JSON.stringify({ v: 2, active: 'quick', quick: session })
+    JSON.stringify({ 'cloze:quick': 5 }),
+    JSON.stringify({ 'cloze:quick': { at, data: {} } }),
+    JSON.stringify({ 'cloze:quick': { at, data: { items: 'abc', given: [] } } }),
+    JSON.stringify({ 'cloze:quick': { at: at - 25 * 3600000, data: { items: [], given: [], at: 0 } } })
   ];
   for (const value of values) {
     const page = open(storage({ [KEY]: value }));
     assert.equal(page.marked(), 0, value);
-    assert.match(page.state().progress, /^שאלה 1 מתוך (10|50)$/, value);
+    assert.equal(page.state().progress, 'שאלה 1 מתוך 12', value);
     page.answer(true);
     assert.equal(page.$('quiz-score').textContent, '1', value);
   }
   const blocked = { getItem() { throw new Error('blocked'); }, setItem() { throw new Error('blocked'); }, removeItem() { throw new Error('blocked'); } };
   const page = open(blocked);
   twoAnswers(page);
-  assert.equal(page.state().score, '1/10');
+  assert.equal(page.state().score, '1/12');
   assert.equal(page.lands('#quiz'), 'home');
+});
+
+test('a quiz saved by the previous page goes on here, once, with its answers', () => {
+  const texts = (n) => CONTENT.questions.slice(0, n).map((q) => q.question);
+  const wrong = (q) => q.options.findIndex((o) => o !== q.answer);
+  const right = (q) => q.options.indexOf(q.answer);
+  const mark = (i, ok) => ({ opt: (ok ? right : wrong)(CONTENT.questions[i]), right: ok, fb: 'x', explanation: 'y', ms: 900 });
+  const old = (o) => storage({ 'shiramiram-quiz-session-v1': JSON.stringify({ v: 2, ...o }) });
+  const quick = { questions: texts(10), index: 2, answers: { 0: mark(0, true), 1: mark(1, false) } };
+  const full = { questions: texts(50), index: 0, answers: { 0: mark(0, true) } };
+
+  const store = old({ active: 'quick', quick, full });
+  const page = open(store);
+  assert.equal(page.state().progress, 'שאלה 3 מתוך 10');
+  assert.equal(page.state().score, '1/10');
+  assert.equal(page.marked(), 2);
+  assert.equal(page.recorded.length, 0);
+  assert.deepEqual(Object.keys(store.data), [KEY], 'one saved copy');
+  page.answer(true);
+  assert.equal(open(store).state().score, '2/10');
+
+  assert.equal(open(old({ active: 'full', quick, full })).state().score, '1/50');
+  // The quiz screen was already open when the content arrived.
+  const early = load(old({ quick }));
+  early.bank();
+  early.open();
+  early.content(CONTENT);
+  assert.equal(early.state().progress, 'שאלה 3 מתוך 10');
+
+  // A question whose text changed since then is left out; the rest goes on.
+  const reworded = open(old({ quick: { ...quick, questions: ['An older wording _____.', ...texts(10).slice(1)] } }));
+  assert.equal(reworded.state().progress, 'שאלה 2 מתוך 9');
+  assert.equal(reworded.state().score, '0/9');
+  assert.equal(reworded.marked(), 1);
+
+  for (const o of [
+    { active: 'quick' }, { quick: { questions: 'abc', answers: 5 } },
+    { quick: { questions: ['no such question'], index: 0, answers: { 0: mark(0, true) } } },
+    { quick: { questions: texts(1), index: 0, answers: { 0: mark(0, true) } } }
+  ]) assert.equal(open(old(o)).state().progress, 'שאלה 1 מתוך 12', JSON.stringify(o));
 });

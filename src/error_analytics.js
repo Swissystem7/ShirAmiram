@@ -87,7 +87,15 @@
 			try {
 				targetClass = safeClassifyWord(targetWord);
 				chosenClass = safeClassifyWord(chosenDistractor);
-				rhymeRes = safeCheckWordRhyme(targetWord, chosenDistractor);
+				// "conclusive / tentative" only share an ending; a sound trap needs stems that sound alike.
+				const ending = /(ed|ing|ive|ly|ate|al|ous|ful|ment|ness|ity|able|ible|ize|ant|ent|ance|ence|es|s)$/i;
+				const a = targetWord.trim().match(ending);
+				const b = chosenDistractor.trim().match(ending);
+				const same = a && b && a[0].toLowerCase() === b[0].toLowerCase();
+				rhymeRes = safeCheckWordRhyme(
+					same ? targetWord.trim().replace(ending, "") : targetWord,
+					same ? chosenDistractor.trim().replace(ending, "") : chosenDistractor,
+				);
 			} catch {
 				return {
 					posConfusion: false,

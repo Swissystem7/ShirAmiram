@@ -9,7 +9,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const PAGES = ['index.html'];
+// The app itself, and the pages that stand alone: the games and the Suno studio.
+const PAGES = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html')).sort();
 const MODULE_DIR = 'src';
 // Modules that existed, tested but not loaded by the page, when this check was added.
 const ALLOWLIST = [

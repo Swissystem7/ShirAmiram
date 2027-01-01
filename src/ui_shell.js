@@ -419,9 +419,9 @@
   }
 
   function initLanding() {
-    // A refresh in the middle of a quiz stays on that quiz.
-    var nav = root.ShirAmiramNav;
-    if (root.location && root.location.hash === '#quiz' && nav && nav.activeQuizMode && nav.activeQuizMode()) return;
+    // A refresh in the middle of a round stays on that round.
+    var bank = root.ShirAmiramExamBank;
+    if (root.location.hash === '#quiz' && bank && bank.latestRound()) return;
     // The approved design opens on the home screen. Run after the app's own start-up picked its tab.
     root.setTimeout(function () { goTab('home'); }, 0);
   }

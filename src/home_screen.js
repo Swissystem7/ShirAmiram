@@ -177,6 +177,13 @@
 		return (st && st.cards) || {};
 	}
 
+	/** Learned words of the list: their cards are kept by number, extra words by the word itself. */
+	function learnedOfList(cards) {
+		return Object.keys(cards).filter(function (k) {
+			return /^\d+$/.test(k) && Number(cards[k].box) >= 2;
+		}).length;
+	}
+
 	function totalWords() {
 		var v = root.AMIRAM_VOCAB_DATA;
 		return Array.isArray(v) && v.length ? v.length : 0;
@@ -330,10 +337,12 @@
 		var p = progress();
 		var cards = srs();
 		var counts = srsCounts(cards, new Date());
+		counts.learned = learnedOfList(cards);
+		var S = root.ShirAmiramSRS;
 		var total = totalWords();
 		var words = songWords();
 		var newWords = words.filter(function (w) {
-			var c = cards[w];
+			var c = cards[S ? S.cardKey(w, root.AMIRAM_VOCAB_DATA) : w];
 			return !c || Number(c.box) < 2;
 		}).length;
 
@@ -378,7 +387,15 @@
 				? "מילה מחכה לחזרה"
 				: "מילים מחכות לחזרה"
 			: "אין מילים לחזרה כרגע";
-		$("home-practice").dataset.target = counts.due ? "flashcards" : "practice";
+		var B = root.ShirAmiramExamBank;
+		var place = !counts.due && B && !B.loadPlacement();
+		if (place) $("home-due-label").textContent = "12 שאלות יראו מאיפה להתחיל";
+		// A round that was stopped in the middle comes before anything new.
+		var midway = B && B.latestRound();
+		if (midway) $("home-due-label").textContent = midway === "amirnet" ? "הסימולציה עדיין רצה" : "יש תרגול שעוד לא הסתיים";
+		if (midway) $("home-due").textContent = "";
+		$("home-practice").textContent = midway ? "להמשיך" : place ? "למבחן הרמה" : "בואו נתרגל";
+		$("home-practice").dataset.target = !midway && counts.due ? "flashcards" : midway || place ? "quiz" : "practice";
 	}
 
 	function renderProfile() {
@@ -570,6 +587,7 @@
 			if (!$("dashboard").classList.contains("hidden")) renderProfile();
 		});
 		doc.addEventListener("shiramiram:content", function () {
+			renderHome();
 			if (!$("dashboard").classList.contains("hidden")) renderProfile();
 		});
 	}

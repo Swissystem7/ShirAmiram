@@ -87,13 +87,14 @@
 		const tip = doc.createElement("p");
 		tip.className = "text-xs text-indigo-300 mt-1";
 		tip.textContent = sum.tipHe;
-		// With no mistakes the tip only repeats the line above, so leave it out.
-		if (sum.total) card.append(h, p, tip);
+		// One or two mistakes are not a pattern, so the tip waits for five.
+		if (sum.total >= 5) card.append(h, p, tip);
 		else card.append(h, p);
 	}
 
-	function onAnswer(item, chosen, answer, right, fbEl) {
-		if (isWordMistake(answer, chosen, right)) {
+	// again: an answer that is shown once more after a refresh was already counted.
+	function onAnswer(item, chosen, answer, right, fbEl, again) {
+		if (!again && isWordMistake(answer, chosen, right)) {
 			save(addMistake(load(), answer, chosen));
 			renderDashboard();
 		}

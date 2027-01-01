@@ -10,8 +10,8 @@ const P = require('../src/progress_tracker.js');
 const TODAY = '2026-12-21';
 const st = (o) => Object.assign(P.emptyState(), o);
 
-test('a new learner starts with a quick quiz', () => {
-  assert.deepEqual(NA.nextAction(P.emptyState(), TODAY), { tab: 'quiz', sub: '', title: 'מבחן מהיר ראשון', why: NA.STEPS.start[3] });
+test('a new learner starts with the placement test', () => {
+  assert.deepEqual(NA.nextAction(P.emptyState(), TODAY), { tab: 'quiz', sub: 'quiz-mode-quick', title: 'מבחן רמה', why: NA.STEPS.start[3] });
   assert.equal(NA.nextAction(null, TODAY).tab, 'quiz');
 });
 
@@ -70,7 +70,7 @@ test('after an answer the card appears at the end of the visible screen and its 
   const card = els['next-action'];
   assert.ok(card, 'card shown at start');
   assert.equal(card.attrs['aria-live'], 'polite');
-  assert.equal(card.children[0].textContent, 'הצעד הבא: מבחן מהיר ראשון');
+  assert.equal(card.children[0].textContent, 'הצעד הבא: מבחן רמה');
   sandbox.ShirAmiramProgressUI.onAnswer(true);
   assert.equal(answered, 1, 'the original handler still runs');
   assert.equal(section.children.filter((c) => c.id === 'next-action').length, 1, 'one card, not one per answer');

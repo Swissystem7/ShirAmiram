@@ -15,6 +15,9 @@
    * @param {number} count (default 3)
    * @returns {Array<string>} 3 distinct wrong options
    */
+  // Wrong options that are not in the word list.
+  const EXTRA_MEANINGS = { whereas: 'בעוד ש', unless: 'אלא אם כן', hence: 'מכאן ש', already: 'כבר', almost: 'כמעט', never: 'אף פעם', spoke: 'דיבר', arrived: 'הגיע', became: 'נעשה', ago: 'לפני', yesterday: 'אתמול' };
+
   function normalizePos(pos) {
     if (typeof pos !== 'string') return '';
     return pos.trim().toLowerCase();
@@ -57,6 +60,19 @@
     return selected;
   }
 
+  // The place of the right answer must not follow a pattern: a small hash of the word sets the order.
+  function orderOptions(word, options) {
+    const out = options.slice().sort();
+    let h = 7;
+    for (const c of word) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    for (let i = out.length - 1; i > 0; i--) {
+      h = (h * 1664525 + 1013904223) >>> 0;
+      const j = Math.floor((h / 4294967296) * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
   function escapeRegExp(value) {
     return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
@@ -82,11 +98,16 @@
       clozeSentence = sentence.replace(word, '______');
     }
 
-    const distractors = pickDistractors(wordItem, allWords, 3);
-    const options = [word, ...distractors].sort((a, b) => {
-      // Deterministic option shuffle based on word length and alphabet
-      return (a.charCodeAt(0) + a.length) - (b.charCodeAt(0) + b.length);
-    });
+    // Hand-checked wrong options come with the word, so only one answer fits the sentence.
+    const distractors = Array.isArray(wordItem.distractors) && wordItem.distractors.length === 3
+      ? wordItem.distractors : pickDistractors(wordItem, allWords, 3);
+    const atStart = clozeSentence.startsWith('______');
+    const shown = (w) => (atStart ? w.charAt(0).toUpperCase() + w.slice(1) : w);
+    const options = orderOptions(word, [word, ...distractors]);
+    const meaning = (w) => {
+      const hit = (Array.isArray(allWords) ? allWords : []).find((x) => x && x.word === w);
+      return (hit && hit.hebrew_translation) || EXTRA_MEANINGS[w] || '';
+    };
 
     return {
       id: wordItem.id,
@@ -95,8 +116,9 @@
       part_of_speech: wordItem.part_of_speech,
       question: clozeSentence,
       original_sentence: sentence,
-      answer: word,
-      options,
+      answer: shown(word),
+      options: options.map(shown),
+      options_he: options.map(meaning),
       translation: wordItem.hebrew_translation,
       definition: wordItem.hebrew_definition,
       explanation: `${wordItem.hebrew_translation} (${wordItem.hebrew_definition})`

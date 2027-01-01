@@ -97,6 +97,7 @@ test('quiz answers are keyed by word, and other question banks cannot collide wi
   assert.equal(A.quizCardKey({ id: 9, word: 'Achieve ' }, 'cloze', vocab, 0), '1');
   // Restatement and reading questions have their own numbering.
   assert.equal(A.quizCardKey({ id: 1, source_sentence: 'x', options: [] }, 'restatement', vocab, 0), 'restatement:1');
+  assert.equal(A.quizCardKey({ id: 1, source_sentence: 'x', options: [] }, 'cloze', vocab, 0), 'restatement:1');
   assert.equal(A.quizCardKey({ id: 'rc_a1_q1', correct_index: 0, word: 'x' }, 'reading', vocab, 0), 'reading:rc_a1_q1');
   assert.equal(A.quizCardKey({}, 'cloze', vocab, 4), 'cloze:4');
   assert.equal(A.quizCardKey(null, undefined, null, 3), 'quiz:3');
