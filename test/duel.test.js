@@ -76,7 +76,19 @@ test('duel: speaks the Alias language — volt tokens, album cover, disc', () =>
   assert.ok(page.includes('--bg:#0B110C'), 'the volt dark background');
   assert.ok(!page.includes('#a78bfa'), 'the old prototype purple is gone');
   assert.ok(page.includes('--p2:#F7A973'), 'player two takes the volt warm orange');
-  assert.ok(page.includes('height:308px'), 'the cover band is the tall album band');
+  assert.ok(page.includes('max-height:460px'), 'the cover band is the album band, flexing to fill the screen');
   assert.ok(page.includes('class="disc"'), 'the vinyl disc rides on the artwork');
   assert.ok(page.includes('prefers-reduced-motion'), 'motion still respects reduced motion');
+});
+
+test('duel: the deal is spread — never the same song or artist twice in a row', () => {
+  const out = Duel.pickCards(content.songs, {}, 10, 5000, seededRng(3));
+  assert.strictEqual(out.cards.length, 10);
+  for (let i = 1; i < out.cards.length; i++) {
+    assert.notStrictEqual(out.cards[i].songId, out.cards[i - 1].songId, 'same song back to back at ' + i);
+    assert.notStrictEqual(out.cards[i].artist, out.cards[i - 1].artist, 'same artist back to back at ' + i);
+  }
+  const page = fs.readFileSync(path.join(root, 'game-duel.html'), 'utf8');
+  assert.ok(page.includes('height:100dvh'), 'the page is a viewport-height column');
+  assert.ok(page.includes('#setup .primary{ margin-top:auto; }'), 'the start button pins to the bottom of the full-height setup card');
 });
