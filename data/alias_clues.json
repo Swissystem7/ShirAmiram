@@ -32547,5 +32547,2205 @@
    "צליל",
    "להקשיב"
   ]
+ },
+ "1482": {
+  "word": "decade",
+  "synonyms": [
+   "ten years",
+   "period",
+   "era",
+   "span"
+  ],
+  "en_def": "a period of ten years",
+  "taboo": [
+   "ten",
+   "years",
+   "century",
+   "time"
+  ],
+  "taboo_he": [
+   "עשר",
+   "שנים",
+   "מאה",
+   "זמן"
+  ]
+ },
+ "1483": {
+  "word": "decay",
+  "synonyms": [
+   "rot",
+   "decompose",
+   "spoil",
+   "deteriorate"
+  ],
+  "en_def": "to rot or gradually break down",
+  "taboo": [
+   "rot",
+   "spoil",
+   "break",
+   "old"
+  ],
+  "taboo_he": [
+   "ריקבון",
+   "להתקלקל",
+   "שבור",
+   "ישן"
+  ]
+ },
+ "1484": {
+  "word": "deceased",
+  "synonyms": [
+   "dead",
+   "late",
+   "departed",
+   "passed"
+  ],
+  "en_def": "no longer alive; dead",
+  "taboo": [
+   "dead",
+   "death",
+   "died",
+   "funeral"
+  ],
+  "taboo_he": [
+   "מת",
+   "מוות",
+   "הלך לעולמו",
+   "לוויה"
+  ]
+ },
+ "1485": {
+  "word": "deceive",
+  "synonyms": [
+   "trick",
+   "mislead",
+   "fool",
+   "cheat"
+  ],
+  "en_def": "to make someone believe something untrue",
+  "taboo": [
+   "lie",
+   "false",
+   "trick",
+   "honest"
+  ],
+  "taboo_he": [
+   "שקר",
+   "שקרי",
+   "להטעות",
+   "כן"
+  ]
+ },
+ "1486": {
+  "word": "declare",
+  "synonyms": [
+   "announce",
+   "proclaim",
+   "state",
+   "assert"
+  ],
+  "en_def": "to announce something officially or publicly",
+  "taboo": [
+   "say",
+   "official",
+   "public",
+   "announce"
+  ],
+  "taboo_he": [
+   "לומר",
+   "רשמי",
+   "פומבי",
+   "הכרזה"
+  ]
+ },
+ "1487": {
+  "word": "decorate",
+  "synonyms": [
+   "adorn",
+   "embellish",
+   "ornament",
+   "beautify"
+  ],
+  "en_def": "to add ornaments or make something look nicer",
+  "taboo": [
+   "pretty",
+   "party",
+   "paint",
+   "design"
+  ],
+  "taboo_he": [
+   "יפה",
+   "מסיבה",
+   "לצבוע",
+   "עיצוב"
+  ]
+ },
+ "1488": {
+  "word": "decorative",
+  "synonyms": [
+   "ornamental",
+   "aesthetic",
+   "fancy",
+   "embellishing"
+  ],
+  "en_def": "intended to look attractive rather than be useful",
+  "taboo": [
+   "pretty",
+   "beauty",
+   "useless",
+   "style"
+  ],
+  "taboo_he": [
+   "יפה",
+   "יופי",
+   "חסר תועלת",
+   "סגנון"
+  ]
+ },
+ "1489": {
+  "word": "dedicate",
+  "synonyms": [
+   "devote",
+   "commit",
+   "give",
+   "consecrate"
+  ],
+  "en_def": "to give time, effort, or oneself to a purpose",
+  "taboo": [
+   "time",
+   "effort",
+   "purpose",
+   "life"
+  ],
+  "taboo_he": [
+   "זמן",
+   "מאמץ",
+   "מטרה",
+   "חיים"
+  ]
+ },
+ "1490": {
+  "word": "deduce",
+  "synonyms": [
+   "infer",
+   "conclude",
+   "reason",
+   "derive"
+  ],
+  "en_def": "to reach a conclusion based on evidence or reasoning",
+  "taboo": [
+   "think",
+   "clue",
+   "logic",
+   "guess"
+  ],
+  "taboo_he": [
+   "לחשוב",
+   "רמז",
+   "היגיון",
+   "לנחש"
+  ]
+ },
+ "1491": {
+  "word": "deeply",
+  "synonyms": [
+   "profoundly",
+   "intensely",
+   "greatly",
+   "strongly"
+  ],
+  "en_def": "in a strong or intense way",
+  "taboo": [
+   "strong",
+   "feel",
+   "emotion",
+   "much"
+  ],
+  "taboo_he": [
+   "חזק",
+   "להרגיש",
+   "רגש",
+   "הרבה"
+  ]
+ },
+ "1492": {
+  "word": "deer",
+  "synonyms": [
+   "stag",
+   "doe",
+   "animal",
+   "wildlife"
+  ],
+  "en_def": "a wild animal with antlers that lives in forests",
+  "taboo": [
+   "animal",
+   "forest",
+   "antlers",
+   "hunt"
+  ],
+  "taboo_he": [
+   "חיה",
+   "יער",
+   "קרניים",
+   "ציד"
+  ]
+ },
+ "1493": {
+  "word": "defeat",
+  "synonyms": [
+   "beat",
+   "conquer",
+   "overcome",
+   "vanquish"
+  ],
+  "en_def": "to win against an opponent in a contest",
+  "taboo": [
+   "win",
+   "lose",
+   "game",
+   "enemy"
+  ],
+  "taboo_he": [
+   "לנצח",
+   "להפסיד",
+   "משחק",
+   "אויב"
+  ]
+ },
+ "1494": {
+  "word": "defend",
+  "synonyms": [
+   "protect",
+   "guard",
+   "shield",
+   "support"
+  ],
+  "en_def": "to protect someone or something from attack or harm",
+  "taboo": [
+   "protect",
+   "attack",
+   "safe",
+   "help"
+  ],
+  "taboo_he": [
+   "הגנה",
+   "לתקוף",
+   "בטוח",
+   "לעזור"
+  ]
+ },
+ "1495": {
+  "word": "defer",
+  "synonyms": [
+   "postpone",
+   "delay",
+   "put off",
+   "suspend"
+  ],
+  "en_def": "to put off or delay something until later",
+  "taboo": [
+   "later",
+   "wait",
+   "time",
+   "cancel"
+  ],
+  "taboo_he": [
+   "מאוחר",
+   "לחכות",
+   "זמן",
+   "לבטל"
+  ]
+ },
+ "1496": {
+  "word": "deficiency",
+  "synonyms": [
+   "lack",
+   "shortage",
+   "insufficiency",
+   "deficit"
+  ],
+  "en_def": "a lack or shortage of something needed",
+  "taboo": [
+   "lack",
+   "missing",
+   "not enough",
+   "shortage"
+  ],
+  "taboo_he": [
+   "ויטמין",
+   "חסר",
+   "לא מספיק",
+   "מחסור"
+  ]
+ },
+ "1497": {
+  "word": "definite",
+  "synonyms": [
+   "certain",
+   "clear",
+   "sure",
+   "absolute"
+  ],
+  "en_def": "clearly true or fixed without doubt",
+  "taboo": [
+   "clear",
+   "sure",
+   "maybe",
+   "doubt"
+  ],
+  "taboo_he": [
+   "ודאי",
+   "בטוח",
+   "אולי",
+   "ספק"
+  ]
+ },
+ "1498": {
+  "word": "deflate",
+  "synonyms": [
+   "flatten",
+   "empty",
+   "reduce",
+   "humble"
+  ],
+  "en_def": "to let air out or reduce size or importance",
+  "taboo": [
+   "air",
+   "balloon",
+   "flat",
+   "shrink"
+  ],
+  "taboo_he": [
+   "אוויר",
+   "בלון",
+   "שטוח",
+   "להתכווץ"
+  ]
+ },
+ "1499": {
+  "word": "deform",
+  "synonyms": [
+   "distort",
+   "misshape",
+   "warp",
+   "disfigure"
+  ],
+  "en_def": "to change the natural shape of something",
+  "taboo": [
+   "shape",
+   "ugly",
+   "change",
+   "bend"
+  ],
+  "taboo_he": [
+   "צורה",
+   "מכוער",
+   "לשנות",
+   "לכופף"
+  ]
+ },
+ "1500": {
+  "word": "deformity",
+  "synonyms": [
+   "distortion",
+   "malformation",
+   "abnormality",
+   "disfigurement"
+  ],
+  "en_def": "an abnormal or misshapen part of the body",
+  "taboo": [
+   "body",
+   "ugly",
+   "shape",
+   "birth"
+  ],
+  "taboo_he": [
+   "גוף",
+   "מכוער",
+   "צורה",
+   "לידה"
+  ]
+ },
+ "1501": {
+  "word": "degenerate",
+  "synonyms": [
+   "deteriorate",
+   "decline",
+   "worsen",
+   "decay"
+  ],
+  "en_def": "to become worse or lower in quality",
+  "taboo": [
+   "worse",
+   "bad",
+   "quality",
+   "down"
+  ],
+  "taboo_he": [
+   "גרוע",
+   "רע",
+   "איכות",
+   "למטה"
+  ]
+ },
+ "1502": {
+  "word": "delegate",
+  "synonyms": [
+   "assign",
+   "entrust",
+   "transfer",
+   "hand over"
+  ],
+  "en_def": "to give authority or a task to someone else",
+  "taboo": [
+   "give",
+   "task",
+   "work",
+   "team"
+  ],
+  "taboo_he": [
+   "לתת",
+   "משימה",
+   "עבודה",
+   "צוות"
+  ]
+ },
+ "1503": {
+  "word": "deliberation",
+  "synonyms": [
+   "consideration",
+   "discussion",
+   "thought",
+   "reflection"
+  ],
+  "en_def": "careful thought and discussion before deciding",
+  "taboo": [
+   "think",
+   "decide",
+   "careful",
+   "talk"
+  ],
+  "taboo_he": [
+   "לחשוב",
+   "להחליט",
+   "זהיר",
+   "לדבר"
+  ]
+ },
+ "1504": {
+  "word": "delicate",
+  "synonyms": [
+   "fragile",
+   "sensitive",
+   "fine",
+   "tender"
+  ],
+  "en_def": "easily damaged or requiring careful treatment",
+  "taboo": [
+   "break",
+   "soft",
+   "careful",
+   "weak"
+  ],
+  "taboo_he": [
+   "לשבור",
+   "רך",
+   "זהיר",
+   "חלש"
+  ]
+ },
+ "1505": {
+  "word": "delight",
+  "synonyms": [
+   "joy",
+   "pleasure",
+   "happiness",
+   "enjoyment"
+  ],
+  "en_def": "great pleasure or joy",
+  "taboo": [
+   "happy",
+   "fun",
+   "smile",
+   "like"
+  ],
+  "taboo_he": [
+   "שמח",
+   "כיף",
+   "חיוך",
+   "לאהוב"
+  ]
+ },
+ "1506": {
+  "word": "delinquent",
+  "synonyms": [
+   "offender",
+   "criminal",
+   "lawbreaker",
+   "miscreant"
+  ],
+  "en_def": "a person, often young, who commits crimes",
+  "taboo": [
+   "crime",
+   "young",
+   "bad",
+   "police"
+  ],
+  "taboo_he": [
+   "פשע",
+   "צעיר",
+   "רע",
+   "משטרה"
+  ]
+ },
+ "1507": {
+  "word": "delusion",
+  "synonyms": [
+   "illusion",
+   "misconception",
+   "fantasy",
+   "false belief"
+  ],
+  "en_def": "a false belief or idea that is not true",
+  "taboo": [
+   "false",
+   "believe",
+   "crazy",
+   "wrong"
+  ],
+  "taboo_he": [
+   "שקרי",
+   "להאמין",
+   "משוגע",
+   "שגוי"
+  ]
+ },
+ "1508": {
+  "word": "demean",
+  "synonyms": [
+   "belittle",
+   "humiliate",
+   "degrade",
+   "disrespect"
+  ],
+  "en_def": "to lower someone's dignity or respect",
+  "taboo": [
+   "insult",
+   "low",
+   "respect",
+   "bad"
+  ],
+  "taboo_he": [
+   "להעליב",
+   "נמוך",
+   "כבוד",
+   "רע"
+  ]
+ },
+ "1509": {
+  "word": "demented",
+  "synonyms": [
+   "insane",
+   "mad",
+   "crazy",
+   "deranged"
+  ],
+  "en_def": "mentally ill or irrational",
+  "taboo": [
+   "crazy",
+   "mind",
+   "sick",
+   "old"
+  ],
+  "taboo_he": [
+   "משוגע",
+   "מוח",
+   "חולה",
+   "זקן"
+  ]
+ },
+ "1510": {
+  "word": "demographic",
+  "synonyms": [
+   "population-related",
+   "statistical",
+   "social",
+   "census"
+  ],
+  "en_def": "relating to the characteristics of a population",
+  "taboo": [
+   "people",
+   "age",
+   "group",
+   "number"
+  ],
+  "taboo_he": [
+   "אנשים",
+   "גיל",
+   "קבוצה",
+   "מספר"
+  ]
+ },
+ "1511": {
+  "word": "denial",
+  "synonyms": [
+   "refusal",
+   "rejection",
+   "disavowal",
+   "negation"
+  ],
+  "en_def": "the act of refusing to accept something as true",
+  "taboo": [
+   "no",
+   "refuse",
+   "truth",
+   "lie"
+  ],
+  "taboo_he": [
+   "לא",
+   "לסרב",
+   "אמת",
+   "שקר"
+  ]
+ },
+ "1512": {
+  "word": "denominator",
+  "synonyms": [
+   "bottom number",
+   "divisor",
+   "base",
+   "fraction part"
+  ],
+  "en_def": "the bottom number in a fraction",
+  "taboo": [
+   "fraction",
+   "number",
+   "bottom",
+   "math"
+  ],
+  "taboo_he": [
+   "שבר",
+   "מספר",
+   "תחתון",
+   "מתמטיקה"
+  ]
+ },
+ "1513": {
+  "word": "densely",
+  "synonyms": [
+   "thickly",
+   "closely",
+   "compactly",
+   "heavily"
+  ],
+  "en_def": "in a way that is closely packed",
+  "taboo": [
+   "crowded",
+   "many",
+   "close",
+   "full"
+  ],
+  "taboo_he": [
+   "צפוף",
+   "הרבה",
+   "קרוב",
+   "מלא"
+  ]
+ },
+ "1514": {
+  "word": "dentist",
+  "synonyms": [
+   "tooth doctor",
+   "dental surgeon",
+   "orthodontist",
+   "oral specialist"
+  ],
+  "en_def": "a doctor who treats teeth and gums",
+  "taboo": [
+   "teeth",
+   "doctor",
+   "pain",
+   "clinic"
+  ],
+  "taboo_he": [
+   "פה",
+   "טיפול",
+   "כאב",
+   "מרפאה"
+  ]
+ },
+ "1515": {
+  "word": "deny",
+  "synonyms": [
+   "refuse",
+   "reject",
+   "contradict",
+   "disavow"
+  ],
+  "en_def": "to say that something is not true",
+  "taboo": [
+   "no",
+   "lie",
+   "truth",
+   "refuse"
+  ],
+  "taboo_he": [
+   "לא",
+   "שקר",
+   "אמת",
+   "לסרב"
+  ]
+ },
+ "1516": {
+  "word": "depart",
+  "synonyms": [
+   "leave",
+   "exit",
+   "go",
+   "set off"
+  ],
+  "en_def": "to leave a place",
+  "taboo": [
+   "go",
+   "leave",
+   "station",
+   "time"
+  ],
+  "taboo_he": [
+   "ללכת",
+   "עזיבה",
+   "תחנה",
+   "זמן"
+  ]
+ },
+ "1517": {
+  "word": "depreciate",
+  "synonyms": [
+   "devalue",
+   "lose value",
+   "decrease",
+   "diminish"
+  ],
+  "en_def": "to decrease in value over time",
+  "taboo": [
+   "value",
+   "money",
+   "less",
+   "old"
+  ],
+  "taboo_he": [
+   "מחיר",
+   "כסף",
+   "פחות",
+   "ישן"
+  ]
+ },
+ "1518": {
+  "word": "derision",
+  "synonyms": [
+   "mockery",
+   "ridicule",
+   "scorn",
+   "contempt"
+  ],
+  "en_def": "contemptuous ridicule or mockery",
+  "taboo": [
+   "laugh",
+   "joke",
+   "stupid",
+   "make fun"
+  ],
+  "taboo_he": [
+   "לצחוק",
+   "בדיחה",
+   "טיפש",
+   "ללעוג"
+  ]
+ },
+ "1519": {
+  "word": "descend",
+  "synonyms": [
+   "go down",
+   "drop",
+   "fall",
+   "decline"
+  ],
+  "en_def": "to move or go downward",
+  "taboo": [
+   "down",
+   "mountain",
+   "fall",
+   "low"
+  ],
+  "taboo_he": [
+   "למטה",
+   "הר",
+   "ליפול",
+   "נמוך"
+  ]
+ },
+ "1520": {
+  "word": "deserve",
+  "synonyms": [
+   "merit",
+   "earn",
+   "warrant",
+   "be worthy"
+  ],
+  "en_def": "to be worthy of something based on actions",
+  "taboo": [
+   "worth",
+   "get",
+   "work",
+   "right"
+  ],
+  "taboo_he": [
+   "ראוי",
+   "לקבל",
+   "עבודה",
+   "זכות"
+  ]
+ },
+ "1521": {
+  "word": "desirable",
+  "synonyms": [
+   "attractive",
+   "appealing",
+   "wanted",
+   "preferable"
+  ],
+  "en_def": "worth having or wanting",
+  "taboo": [
+   "want",
+   "good",
+   "like",
+   "nice"
+  ],
+  "taboo_he": [
+   "לרצות",
+   "טוב",
+   "לאהוב",
+   "נחמד"
+  ]
+ },
+ "1522": {
+  "word": "desolate",
+  "synonyms": [
+   "barren",
+   "deserted",
+   "bleak",
+   "abandoned"
+  ],
+  "en_def": "empty, abandoned, or lonely",
+  "taboo": [
+   "empty",
+   "alone",
+   "sad",
+   "desert"
+  ],
+  "taboo_he": [
+   "ריק",
+   "לבד",
+   "עצוב",
+   "מדבר"
+  ]
+ },
+ "1523": {
+  "word": "despair",
+  "synonyms": [
+   "hopelessness",
+   "despondency",
+   "misery",
+   "gloom"
+  ],
+  "en_def": "a feeling of complete hopelessness",
+  "taboo": [
+   "sad",
+   "hope",
+   "bad",
+   "cry"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "תקווה",
+   "רע",
+   "לבכות"
+  ]
+ },
+ "1524": {
+  "word": "desperate",
+  "synonyms": [
+   "hopeless",
+   "frantic",
+   "urgent",
+   "reckless"
+  ],
+  "en_def": "feeling or showing despair and readiness for extreme action",
+  "taboo": [
+   "hopeless",
+   "try",
+   "bad",
+   "need"
+  ],
+  "taboo_he": [
+   "חסר תקווה",
+   "לנסות",
+   "רע",
+   "צריך"
+  ]
+ },
+ "1525": {
+  "word": "desperation",
+  "synonyms": [
+   "hopelessness",
+   "despair",
+   "distress",
+   "anguish"
+  ],
+  "en_def": "a state of despair leading to extreme actions",
+  "taboo": [
+   "sad",
+   "help",
+   "bad",
+   "extreme"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "עזרה",
+   "רע",
+   "קיצוני"
+  ]
+ },
+ "1526": {
+  "word": "despise",
+  "synonyms": [
+   "hate",
+   "loathe",
+   "detest",
+   "scorn"
+  ],
+  "en_def": "to feel strong dislike or contempt for",
+  "taboo": [
+   "hate",
+   "dislike",
+   "bad",
+   "angry"
+  ],
+  "taboo_he": [
+   "לשנוא",
+   "לא לאהוב",
+   "רע",
+   "כועס"
+  ]
+ },
+ "1527": {
+  "word": "dessert",
+  "synonyms": [
+   "sweet",
+   "pudding",
+   "afters",
+   "treat"
+  ],
+  "en_def": "a sweet course eaten at the end of a meal",
+  "taboo": [
+   "sweet",
+   "cake",
+   "meal",
+   "end"
+  ],
+  "taboo_he": [
+   "מתוק",
+   "עוגה",
+   "ארוחה",
+   "סוף"
+  ]
+ },
+ "1528": {
+  "word": "destiny",
+  "synonyms": [
+   "fate",
+   "fortune",
+   "future",
+   "lot"
+  ],
+  "en_def": "the events that will necessarily happen to a person",
+  "taboo": [
+   "future",
+   "fate",
+   "happen",
+   "life"
+  ],
+  "taboo_he": [
+   "עתיד",
+   "מזל",
+   "לקרות",
+   "חיים"
+  ]
+ },
+ "1529": {
+  "word": "destructive",
+  "synonyms": [
+   "damaging",
+   "harmful",
+   "ruinous",
+   "devastating"
+  ],
+  "en_def": "causing great damage or destruction",
+  "taboo": [
+   "damage",
+   "break",
+   "bad",
+   "destroy"
+  ],
+  "taboo_he": [
+   "נזק",
+   "לשבור",
+   "רע",
+   "להרוס"
+  ]
+ },
+ "1530": {
+  "word": "detach",
+  "synonyms": [
+   "separate",
+   "disconnect",
+   "remove",
+   "unfasten"
+  ],
+  "en_def": "to separate or disconnect something",
+  "taboo": [
+   "separate",
+   "cut",
+   "off",
+   "remove"
+  ],
+  "taboo_he": [
+   "להפריד",
+   "לחתוך",
+   "כבוי",
+   "להסיר"
+  ]
+ },
+ "1531": {
+  "word": "detect",
+  "synonyms": [
+   "discover",
+   "find",
+   "notice",
+   "identify"
+  ],
+  "en_def": "to discover or notice something that is not obvious",
+  "taboo": [
+   "find",
+   "see",
+   "hidden",
+   "search"
+  ],
+  "taboo_he": [
+   "למצוא",
+   "לראות",
+   "מוסתר",
+   "לחפש"
+  ]
+ },
+ "1532": {
+  "word": "deteriorate",
+  "synonyms": [
+   "worsen",
+   "decline",
+   "degenerate",
+   "decay"
+  ],
+  "en_def": "to become progressively worse",
+  "taboo": [
+   "worse",
+   "bad",
+   "down",
+   "health"
+  ],
+  "taboo_he": [
+   "גרוע",
+   "רע",
+   "למטה",
+   "בריאות"
+  ]
+ },
+ "1533": {
+  "word": "detract",
+  "synonyms": [
+   "diminish",
+   "lessen",
+   "reduce",
+   "take away"
+  ],
+  "en_def": "to reduce the value or quality of something",
+  "taboo": [
+   "less",
+   "value",
+   "bad",
+   "remove"
+  ],
+  "taboo_he": [
+   "פחות",
+   "ערך",
+   "רע",
+   "להסיר"
+  ]
+ },
+ "1534": {
+  "word": "devastate",
+  "synonyms": [
+   "destroy",
+   "ruin",
+   "wreck",
+   "ravage"
+  ],
+  "en_def": "to destroy or damage severely",
+  "taboo": [
+   "destroy",
+   "damage",
+   "bad",
+   "city"
+  ],
+  "taboo_he": [
+   "הרס",
+   "נזק",
+   "רע",
+   "עיר"
+  ]
+ },
+ "1535": {
+  "word": "deviant",
+  "synonyms": [
+   "abnormal",
+   "unconventional",
+   "perverse",
+   "atypical"
+  ],
+  "en_def": "differing from the accepted norm",
+  "taboo": [
+   "normal",
+   "strange",
+   "bad",
+   "different"
+  ],
+  "taboo_he": [
+   "נורמלי",
+   "מוזר",
+   "רע",
+   "שונה"
+  ]
+ },
+ "1536": {
+  "word": "devise",
+  "synonyms": [
+   "invent",
+   "create",
+   "plan",
+   "design"
+  ],
+  "en_def": "to invent or carefully plan something",
+  "taboo": [
+   "plan",
+   "make",
+   "new",
+   "idea"
+  ],
+  "taboo_he": [
+   "תכנית",
+   "לעשות",
+   "חדש",
+   "רעיון"
+  ]
+ },
+ "1537": {
+  "word": "devoid",
+  "synonyms": [
+   "lacking",
+   "empty",
+   "without",
+   "bereft"
+  ],
+  "en_def": "completely without or lacking something",
+  "taboo": [
+   "empty",
+   "without",
+   "nothing",
+   "lack"
+  ],
+  "taboo_he": [
+   "ריק",
+   "בלי",
+   "כלום",
+   "חוסר"
+  ]
+ },
+ "1538": {
+  "word": "devote",
+  "synonyms": [
+   "dedicate",
+   "commit",
+   "give",
+   "apply"
+  ],
+  "en_def": "to give time or effort to a purpose",
+  "taboo": [
+   "time",
+   "give",
+   "family",
+   "work"
+  ],
+  "taboo_he": [
+   "זמן",
+   "לתת",
+   "משפחה",
+   "עבודה"
+  ]
+ },
+ "1539": {
+  "word": "diagnose",
+  "synonyms": [
+   "identify",
+   "determine",
+   "detect",
+   "recognize"
+  ],
+  "en_def": "to identify a disease or problem by examination",
+  "taboo": [
+   "doctor",
+   "sick",
+   "find",
+   "test"
+  ],
+  "taboo_he": [
+   "רופא",
+   "חולה",
+   "למצוא",
+   "בדיקה"
+  ]
+ },
+ "1540": {
+  "word": "diagram",
+  "synonyms": [
+   "chart",
+   "drawing",
+   "illustration",
+   "sketch"
+  ],
+  "en_def": "a drawing that explains or shows something",
+  "taboo": [
+   "draw",
+   "picture",
+   "explain",
+   "show"
+  ],
+  "taboo_he": [
+   "לצייר",
+   "תמונה",
+   "להסביר",
+   "להראות"
+  ]
+ },
+ "1541": {
+  "word": "dialect",
+  "synonyms": [
+   "accent",
+   "vernacular",
+   "patois",
+   "local language"
+  ],
+  "en_def": "a form of a language spoken in a particular area",
+  "taboo": [
+   "language",
+   "speak",
+   "area",
+   "different"
+  ],
+  "taboo_he": [
+   "שפה",
+   "לדבר",
+   "אזור",
+   "שונה"
+  ]
+ },
+ "1542": {
+  "word": "dictate",
+  "synonyms": [
+   "order",
+   "command",
+   "prescribe",
+   "impose"
+  ],
+  "en_def": "to give orders or control something completely",
+  "taboo": [
+   "order",
+   "tell",
+   "control",
+   "boss"
+  ],
+  "taboo_he": [
+   "לצוות",
+   "לומר",
+   "לשלוט",
+   "בוס"
+  ]
+ },
+ "1543": {
+  "word": "dictator",
+  "synonyms": [
+   "tyrant",
+   "autocrat",
+   "despot",
+   "ruler"
+  ],
+  "en_def": "a ruler with absolute power",
+  "taboo": [
+   "power",
+   "ruler",
+   "country",
+   "cruel"
+  ],
+  "taboo_he": [
+   "כוח",
+   "שליט",
+   "מדינה",
+   "אכזר"
+  ]
+ },
+ "1544": {
+  "word": "differentiate",
+  "synonyms": [
+   "distinguish",
+   "separate",
+   "tell apart",
+   "discriminate"
+  ],
+  "en_def": "to recognize or show the difference between things",
+  "taboo": [
+   "different",
+   "same",
+   "see",
+   "compare"
+  ],
+  "taboo_he": [
+   "שונה",
+   "אותו",
+   "לראות",
+   "להשוות"
+  ]
+ },
+ "1545": {
+  "word": "dilemma",
+  "synonyms": [
+   "problem",
+   "predicament",
+   "quandary",
+   "choice"
+  ],
+  "en_def": "a situation requiring a difficult choice",
+  "taboo": [
+   "choice",
+   "hard",
+   "problem",
+   "decide"
+  ],
+  "taboo_he": [
+   "בחירה",
+   "קשה",
+   "בעיה",
+   "להחליט"
+  ]
+ },
+ "1546": {
+  "word": "dim",
+  "synonyms": [
+   "dark",
+   "faint",
+   "gloomy",
+   "dull"
+  ],
+  "en_def": "not bright or clearly lit",
+  "taboo": [
+   "dark",
+   "light",
+   "see",
+   "night"
+  ],
+  "taboo_he": [
+   "כהה",
+   "אור",
+   "לראות",
+   "לילה"
+  ]
+ },
+ "1547": {
+  "word": "disadvantage",
+  "synonyms": [
+   "drawback",
+   "downside",
+   "weakness",
+   "liability"
+  ],
+  "en_def": "something that makes a situation less favorable",
+  "taboo": [
+   "bad",
+   "problem",
+   "minus",
+   "hard"
+  ],
+  "taboo_he": [
+   "רע",
+   "בעיה",
+   "מינוס",
+   "קשה"
+  ]
+ },
+ "1548": {
+  "word": "disagreement",
+  "synonyms": [
+   "argument",
+   "dispute",
+   "conflict",
+   "difference"
+  ],
+  "en_def": "a situation where people have different opinions",
+  "taboo": [
+   "argue",
+   "fight",
+   "no",
+   "opinion"
+  ],
+  "taboo_he": [
+   "להתווכח",
+   "להילחם",
+   "לא",
+   "דעה"
+  ]
+ },
+ "1549": {
+  "word": "disappoint",
+  "synonyms": [
+   "let down",
+   "fail",
+   "frustrate",
+   "sadden"
+  ],
+  "en_def": "to fail to meet someone's expectations",
+  "taboo": [
+   "sad",
+   "hope",
+   "fail",
+   "expect"
+  ],
+  "taboo_he": [
+   "עצוב",
+   "תקווה",
+   "להיכשל",
+   "לצפות"
+  ]
+ },
+ "1550": {
+  "word": "disapproving",
+  "synonyms": [
+   "critical",
+   "displeased",
+   "negative",
+   "unfavorable"
+  ],
+  "en_def": "showing that one does not approve",
+  "taboo": [
+   "no",
+   "bad",
+   "look",
+   "agree"
+  ],
+  "taboo_he": [
+   "שלילי",
+   "רע",
+   "מבט",
+   "להסכים"
+  ]
+ },
+ "1551": {
+  "word": "disciple",
+  "synonyms": [
+   "follower",
+   "student",
+   "adherent",
+   "pupil"
+  ],
+  "en_def": "a follower or student of a teacher or belief",
+  "taboo": [
+   "student",
+   "follow",
+   "teacher",
+   "learn"
+  ],
+  "taboo_he": [
+   "חסיד",
+   "לעקוב",
+   "מורה",
+   "ללמוד"
+  ]
+ },
+ "1552": {
+  "word": "discipline",
+  "synonyms": [
+   "control",
+   "order",
+   "training",
+   "self-control"
+  ],
+  "en_def": "the practice of training people to obey rules",
+  "taboo": [
+   "rules",
+   "obey",
+   "strict",
+   "control"
+  ],
+  "taboo_he": [
+   "כללים",
+   "לציית",
+   "קפדני",
+   "שליטה"
+  ]
+ },
+ "1553": {
+  "word": "disclose",
+  "synonyms": [
+   "reveal",
+   "divulge",
+   "expose",
+   "tell"
+  ],
+  "en_def": "to make secret information known",
+  "taboo": [
+   "secret",
+   "tell",
+   "show",
+   "hide"
+  ],
+  "taboo_he": [
+   "סוד",
+   "לומר",
+   "להראות",
+   "להסתיר"
+  ]
+ },
+ "1554": {
+  "word": "discontent",
+  "synonyms": [
+   "dissatisfaction",
+   "unhappiness",
+   "displeasure",
+   "restlessness"
+  ],
+  "en_def": "a feeling of dissatisfaction",
+  "taboo": [
+   "unhappy",
+   "bad",
+   "complaint",
+   "not happy"
+  ],
+  "taboo_he": [
+   "לא מאושר",
+   "רע",
+   "תלונה",
+   "לא שמח"
+  ]
+ },
+ "1555": {
+  "word": "discord",
+  "synonyms": [
+   "disagreement",
+   "conflict",
+   "strife",
+   "disharmony"
+  ],
+  "en_def": "disagreement or lack of harmony",
+  "taboo": [
+   "fight",
+   "argue",
+   "peace",
+   "together"
+  ],
+  "taboo_he": [
+   "להילחם",
+   "להתווכח",
+   "שלום",
+   "ביחד"
+  ]
+ },
+ "1556": {
+  "word": "discourage",
+  "synonyms": [
+   "deter",
+   "dishearten",
+   "demotivate",
+   "dissuade"
+  ],
+  "en_def": "to make someone less confident or willing",
+  "taboo": [
+   "stop",
+   "sad",
+   "no",
+   "try"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "עצוב",
+   "לא",
+   "לנסות"
+  ]
+ },
+ "1557": {
+  "word": "discriminate",
+  "synonyms": [
+   "differentiate",
+   "distinguish",
+   "prejudice",
+   "bias"
+  ],
+  "en_def": "to treat people unfairly based on differences",
+  "taboo": [
+   "unfair",
+   "race",
+   "treat",
+   "different"
+  ],
+  "taboo_he": [
+   "לא הוגן",
+   "גזע",
+   "להתייחס",
+   "שונה"
+  ]
+ },
+ "1558": {
+  "word": "disdain",
+  "synonyms": [
+   "contempt",
+   "scorn",
+   "disrespect",
+   "derision"
+  ],
+  "en_def": "a feeling of contempt or lack of respect",
+  "taboo": [
+   "hate",
+   "look",
+   "bad",
+   "respect"
+  ],
+  "taboo_he": [
+   "לשנוא",
+   "מבט",
+   "רע",
+   "כבוד"
+  ]
+ },
+ "1559": {
+  "word": "disgrace",
+  "synonyms": [
+   "shame",
+   "humiliation",
+   "dishonor",
+   "discredit"
+  ],
+  "en_def": "a state of shame or loss of respect",
+  "taboo": [
+   "shame",
+   "bad",
+   "family",
+   "scandal"
+  ],
+  "taboo_he": [
+   "בושה",
+   "רע",
+   "משפחה",
+   "שערורייה"
+  ]
+ },
+ "1560": {
+  "word": "disguise",
+  "synonyms": [
+   "conceal",
+   "hide",
+   "mask",
+   "camouflage"
+  ],
+  "en_def": "to hide the true appearance or identity",
+  "taboo": [
+   "hide",
+   "costume",
+   "look",
+   "secret"
+  ],
+  "taboo_he": [
+   "להסתיר",
+   "תחפושת",
+   "מראה",
+   "סוד"
+  ]
+ },
+ "1561": {
+  "word": "disgust",
+  "synonyms": [
+   "revulsion",
+   "repulsion",
+   "loathing",
+   "aversion"
+  ],
+  "en_def": "a strong feeling of dislike or nausea",
+  "taboo": [
+   "bad",
+   "smell",
+   "hate",
+   "sick"
+  ],
+  "taboo_he": [
+   "רע",
+   "ריח",
+   "לשנוא",
+   "חולה"
+  ]
+ },
+ "1562": {
+  "word": "disinfection",
+  "synonyms": [
+   "sterilization",
+   "cleaning",
+   "sanitization",
+   "decontamination"
+  ],
+  "en_def": "the process of cleaning to destroy germs",
+  "taboo": [
+   "clean",
+   "germs",
+   "hospital",
+   "kill"
+  ],
+  "taboo_he": [
+   "לנקות",
+   "חיידקים",
+   "בית חולים",
+   "להרוג"
+  ]
+ },
+ "1563": {
+  "word": "dislocate",
+  "synonyms": [
+   "displace",
+   "dislodge",
+   "sprain",
+   "put out"
+  ],
+  "en_def": "to force a bone out of its normal position",
+  "taboo": [
+   "bone",
+   "shoulder",
+   "pain",
+   "move"
+  ],
+  "taboo_he": [
+   "עצם",
+   "כתף",
+   "כאב",
+   "להזיז"
+  ]
+ },
+ "1564": {
+  "word": "disloyal",
+  "synonyms": [
+   "unfaithful",
+   "treacherous",
+   "untrue",
+   "betraying"
+  ],
+  "en_def": "not loyal or faithful",
+  "taboo": [
+   "loyal",
+   "friend",
+   "betray",
+   "true"
+  ],
+  "taboo_he": [
+   "בגידה",
+   "חבר",
+   "לבגוד",
+   "אמיתי"
+  ]
+ },
+ "1565": {
+  "word": "dismiss",
+  "synonyms": [
+   "reject",
+   "fire",
+   "ignore",
+   "discharge"
+  ],
+  "en_def": "to send away or treat as unimportant",
+  "taboo": [
+   "send",
+   "away",
+   "job",
+   "no"
+  ],
+  "taboo_he": [
+   "לשלוח",
+   "החוצה",
+   "עבודה",
+   "לא"
+  ]
+ },
+ "1566": {
+  "word": "disobey",
+  "synonyms": [
+   "defy",
+   "rebel",
+   "ignore",
+   "violate"
+  ],
+  "en_def": "to refuse to follow an order or rule",
+  "taboo": [
+   "no",
+   "rules",
+   "listen",
+   "bad"
+  ],
+  "taboo_he": [
+   "סירוב",
+   "כללים",
+   "להקשיב",
+   "רע"
+  ]
+ },
+ "1567": {
+  "word": "disorder",
+  "synonyms": [
+   "chaos",
+   "mess",
+   "confusion",
+   "illness"
+  ],
+  "en_def": "a lack of order or a medical condition",
+  "taboo": [
+   "mess",
+   "clean",
+   "bad",
+   "sick"
+  ],
+  "taboo_he": [
+   "בלגן",
+   "לנקות",
+   "רע",
+   "חולה"
+  ]
+ },
+ "1568": {
+  "word": "disparage",
+  "synonyms": [
+   "belittle",
+   "criticize",
+   "demean",
+   "undervalue"
+  ],
+  "en_def": "to speak of someone or something in a way that shows low opinion",
+  "taboo": [
+   "bad",
+   "say",
+   "low",
+   "criticize"
+  ],
+  "taboo_he": [
+   "רע",
+   "לומר",
+   "נמוך",
+   "לבקר"
+  ]
+ },
+ "1569": {
+  "word": "disparagement",
+  "synonyms": [
+   "belittlement",
+   "denigration",
+   "criticism",
+   "scorn"
+  ],
+  "en_def": "the act of speaking critically or disrespectfully",
+  "taboo": [
+   "bad",
+   "words",
+   "criticize",
+   "low"
+  ],
+  "taboo_he": [
+   "רע",
+   "מילים",
+   "לבקר",
+   "נמוך"
+  ]
+ },
+ "1570": {
+  "word": "dispatch",
+  "synonyms": [
+   "send",
+   "ship",
+   "forward",
+   "transmit"
+  ],
+  "en_def": "to send someone or something quickly",
+  "taboo": [
+   "send",
+   "fast",
+   "team",
+   "go"
+  ],
+  "taboo_he": [
+   "משלוח",
+   "מהר",
+   "צוות",
+   "ללכת"
+  ]
+ },
+ "1571": {
+  "word": "displacement",
+  "synonyms": [
+   "relocation",
+   "movement",
+   "shift",
+   "removal"
+  ],
+  "en_def": "the forced movement of people from their homes",
+  "taboo": [
+   "move",
+   "people",
+   "war",
+   "home"
+  ],
+  "taboo_he": [
+   "לזוז",
+   "אנשים",
+   "מלחמה",
+   "בית"
+  ]
+ },
+ "1572": {
+  "word": "disposable",
+  "synonyms": [
+   "throwaway",
+   "single-use",
+   "expendable",
+   "temporary"
+  ],
+  "en_def": "intended to be used once and then thrown away",
+  "taboo": [
+   "once",
+   "throw",
+   "use",
+   "plastic"
+  ],
+  "taboo_he": [
+   "פעם",
+   "לזרוק",
+   "שימוש",
+   "פלסטיק"
+  ]
+ },
+ "1573": {
+  "word": "dispose",
+  "synonyms": [
+   "discard",
+   "get rid of",
+   "throw away",
+   "eliminate"
+  ],
+  "en_def": "to get rid of something",
+  "taboo": [
+   "throw",
+   "waste",
+   "away",
+   "trash"
+  ],
+  "taboo_he": [
+   "לזרוק",
+   "פסולת",
+   "החוצה",
+   "אשפה"
+  ]
+ },
+ "1574": {
+  "word": "disprove",
+  "synonyms": [
+   "refute",
+   "discredit",
+   "invalidate",
+   "contradict"
+  ],
+  "en_def": "to prove that something is false",
+  "taboo": [
+   "false",
+   "prove",
+   "wrong",
+   "theory"
+  ],
+  "taboo_he": [
+   "שקרי",
+   "להוכיח",
+   "שגוי",
+   "תיאוריה"
+  ]
+ },
+ "1575": {
+  "word": "disregard",
+  "synonyms": [
+   "ignore",
+   "neglect",
+   "overlook",
+   "dismiss"
+  ],
+  "en_def": "to pay no attention to something",
+  "taboo": [
+   "ignore",
+   "no",
+   "see",
+   "warning"
+  ],
+  "taboo_he": [
+   "התעלמות",
+   "לא",
+   "לראות",
+   "אזהרה"
+  ]
+ },
+ "1576": {
+  "word": "disrupt",
+  "synonyms": [
+   "interrupt",
+   "disturb",
+   "interfere",
+   "upset"
+  ],
+  "en_def": "to interrupt or cause disorder in something",
+  "taboo": [
+   "stop",
+   "noise",
+   "meeting",
+   "break"
+  ],
+  "taboo_he": [
+   "לעצור",
+   "רעש",
+   "פגישה",
+   "לשבור"
+  ]
+ },
+ "1577": {
+  "word": "dissect",
+  "synonyms": [
+   "cut up",
+   "analyze",
+   "examine",
+   "inspect"
+  ],
+  "en_def": "to cut something apart for study or analysis",
+  "taboo": [
+   "cut",
+   "body",
+   "study",
+   "biology"
+  ],
+  "taboo_he": [
+   "לחתוך",
+   "גוף",
+   "ללמוד",
+   "ביולוגיה"
+  ]
+ },
+ "1578": {
+  "word": "dissection",
+  "synonyms": [
+   "analysis",
+   "cutting",
+   "examination",
+   "autopsy"
+  ],
+  "en_def": "the act of cutting something apart for examination",
+  "taboo": [
+   "cut",
+   "body",
+   "study",
+   "science"
+  ],
+  "taboo_he": [
+   "לחתוך",
+   "גוף",
+   "ללמוד",
+   "מדע"
+  ]
+ },
+ "1579": {
+  "word": "dissent",
+  "synonyms": [
+   "disagreement",
+   "opposition",
+   "protest",
+   "discord"
+  ],
+  "en_def": "disagreement with an official or popular opinion",
+  "taboo": [
+   "disagree",
+   "no",
+   "group",
+   "opinion"
+  ],
+  "taboo_he": [
+   "לא להסכים",
+   "לא",
+   "קבוצה",
+   "דעה"
+  ]
+ },
+ "1580": {
+  "word": "dissolve",
+  "synonyms": [
+   "melt",
+   "disintegrate",
+   "liquefy",
+   "end"
+  ],
+  "en_def": "to become liquid or to officially end something",
+  "taboo": [
+   "water",
+   "melt",
+   "sugar",
+   "end"
+  ],
+  "taboo_he": [
+   "מים",
+   "המסה",
+   "סוכר",
+   "לסיים"
+  ]
+ },
+ "1581": {
+  "word": "distance",
+  "synonyms": [
+   "space",
+   "gap",
+   "length",
+   "range"
+  ],
+  "en_def": "the amount of space between two things",
+  "taboo": [
+   "far",
+   "between",
+   "place",
+   "measure"
+  ],
+  "taboo_he": [
+   "רחוק",
+   "בין",
+   "מקום",
+   "למדוד"
+  ]
  }
 }
