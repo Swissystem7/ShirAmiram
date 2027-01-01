@@ -8298,5 +8298,705 @@
       "🔧",
       "⏱️"
     ]
+  },
+  {
+    "id": 701,
+    "word": "compatible",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "תואם; מתאים",
+    "hebrew_definition": "שם תואר: יכול לעבוד יחד עם דבר אחר בלי בעיות",
+    "sample_sentence": "The new printer is compatible with my computer.",
+    "context": "tech",
+    "emoji": [
+      "🖨️",
+      "💻"
+    ]
+  },
+  {
+    "id": 702,
+    "word": "height",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "גובה",
+    "hebrew_definition": "שם עצם: המידה מלמטה למעלה של דבר או אדם",
+    "sample_sentence": "The height of the building is forty meters.",
+    "context": "general",
+    "emoji": [
+      "🏢",
+      "📏"
+    ]
+  },
+  {
+    "id": 703,
+    "word": "speaker",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מרצה; רמקול",
+    "hebrew_definition": "שם עצם: אדם שמדבר מול קהל, או מכשיר שמשמיע קול",
+    "sample_sentence": "The speaker talked about healthy food.",
+    "context": "general",
+    "emoji": [
+      "🎤",
+      "🥗"
+    ]
+  },
+  {
+    "id": 704,
+    "word": "recreation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פנאי; בילוי",
+    "hebrew_definition": "שם עצם: פעילות שעושים בשביל כיף ומנוחה",
+    "sample_sentence": "Reading is her favorite recreation.",
+    "context": "daily",
+    "emoji": [
+      "📖",
+      "😊"
+    ]
+  },
+  {
+    "id": 705,
+    "word": "designer",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מעצב",
+    "hebrew_definition": "שם עצם: אדם שמתכנן איך דברים ייראו",
+    "sample_sentence": "The designer showed us the new logo.",
+    "context": "work",
+    "emoji": [
+      "🎨",
+      "💻"
+    ]
+  },
+  {
+    "id": 706,
+    "word": "marriage",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "נישואין; חתונה",
+    "hebrew_definition": "שם עצם: הקשר הרשמי בין בני זוג",
+    "sample_sentence": "Their marriage lasted fifty years.",
+    "context": "general",
+    "emoji": [
+      "💍",
+      "💑"
+    ]
+  },
+  {
+    "id": 707,
+    "word": "negative",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "שלילי",
+    "hebrew_definition": "שם תואר: רע או מזיק, או מתחת לאפס",
+    "sample_sentence": "He gave a negative answer to the offer.",
+    "context": "general",
+    "emoji": [
+      "🚫",
+      "💬"
+    ]
+  },
+  {
+    "id": 708,
+    "word": "theater",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "תיאטרון",
+    "hebrew_definition": "שם עצם: מקום שבו מציגים מחזות וסרטים",
+    "sample_sentence": "We went to the theater on Friday night.",
+    "context": "general",
+    "emoji": [
+      "🎭",
+      "🌙"
+    ]
+  },
+  {
+    "id": 709,
+    "word": "injury",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פציעה",
+    "hebrew_definition": "שם עצם: נזק לגוף מתאונה או ממכה",
+    "sample_sentence": "The player missed two games because of an injury.",
+    "context": "general",
+    "emoji": [
+      "⚽",
+      "🩹"
+    ]
+  },
+  {
+    "id": 710,
+    "word": "proposal",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "הצעה",
+    "hebrew_definition": "שם עצם: תוכנית או רעיון שמוצעים לבחינה",
+    "sample_sentence": "The committee accepted the proposal.",
+    "context": "work",
+    "emoji": [
+      "📋",
+      "✅"
+    ]
+  },
+  {
+    "id": 711,
+    "word": "assist",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לסייע; לעזור",
+    "hebrew_definition": "פועל: לתת עזרה למישהו בעבודה או במשימה",
+    "sample_sentence": "Volunteers assist the nurses at the hospital.",
+    "context": "doctor",
+    "emoji": [
+      "🏥",
+      "🤝"
+    ]
+  },
+  {
+    "id": 712,
+    "word": "legislation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "חקיקה",
+    "hebrew_definition": "שם עצם: חוקים שמחוקק בית נבחרים",
+    "sample_sentence": "New legislation protects workers' rights.",
+    "context": "academic",
+    "emoji": [
+      "⚖️",
+      "👷"
+    ]
+  },
+  {
+    "id": 713,
+    "word": "ultimate",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "סופי; מוחלט",
+    "hebrew_definition": "שם תואר: האחרון או הגדול ביותר בסדרה",
+    "sample_sentence": "The ultimate goal is a clean city.",
+    "context": "general",
+    "emoji": [
+      "🎯",
+      "🏙️"
+    ]
+  },
+  {
+    "id": 714,
+    "word": "frequency",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תדירות",
+    "hebrew_definition": "שם עצם: כמה פעמים דבר קורה בפרק זמן",
+    "sample_sentence": "The frequency of buses is higher in the morning.",
+    "context": "travel",
+    "emoji": [
+      "🚌",
+      "🌅"
+    ]
+  },
+  {
+    "id": 715,
+    "word": "minor",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "קטן; שולי",
+    "hebrew_definition": "שם תואר: קטן או לא חשוב במיוחד",
+    "sample_sentence": "The car needs a minor repair.",
+    "context": "daily",
+    "emoji": [
+      "🚗",
+      "🔧"
+    ]
+  },
+  {
+    "id": 716,
+    "word": "rare",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "נדיר",
+    "hebrew_definition": "שם תואר: לא קורה הרבה, קשה למצוא",
+    "sample_sentence": "Snow is rare in this part of the country.",
+    "context": "general",
+    "emoji": [
+      "❄️",
+      "🗺️"
+    ]
+  },
+  {
+    "id": 717,
+    "word": "extreme",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "קיצוני",
+    "hebrew_definition": "שם תואר: הגדול ביותר האפשרי, רחוק מהמרכז",
+    "sample_sentence": "Extreme heat is dangerous for old people.",
+    "context": "general",
+    "emoji": [
+      "🌡️",
+      "👴"
+    ]
+  },
+  {
+    "id": 718,
+    "word": "forecast",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תחזית",
+    "hebrew_definition": "שם עצם: ניחוש מבוסס על מה שיקרה בעתיד, בעיקר מזג אוויר",
+    "sample_sentence": "The forecast says rain tomorrow.",
+    "context": "daily",
+    "emoji": [
+      "🌧️",
+      "📺"
+    ]
+  },
+  {
+    "id": 719,
+    "word": "contain",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להכיל",
+    "hebrew_definition": "פועל: להחזיק דבר בתוכו",
+    "sample_sentence": "This box contains old letters.",
+    "context": "daily",
+    "emoji": [
+      "📦",
+      "✉️"
+    ]
+  },
+  {
+    "id": 720,
+    "word": "accuracy",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "דיוק",
+    "hebrew_definition": "שם עצם: המידה שבה דבר נכון ומדויק",
+    "sample_sentence": "The accuracy of the test is very high.",
+    "context": "academic",
+    "emoji": [
+      "🧪",
+      "🎯"
+    ]
+  },
+  {
+    "id": 721,
+    "word": "rise",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לעלות; לקום",
+    "hebrew_definition": "פועל: לעלות למעלה או לגדול במספר",
+    "sample_sentence": "Prices rise every year.",
+    "context": "money",
+    "emoji": [
+      "📈",
+      "📅"
+    ]
+  },
+  {
+    "id": 722,
+    "word": "pharmacy",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "בית מרקחת",
+    "hebrew_definition": "שם עצם: חנות שמוכרת תרופות",
+    "sample_sentence": "The pharmacy near the hospital is open all night.",
+    "context": "doctor",
+    "emoji": [
+      "💊",
+      "🌙"
+    ]
+  },
+  {
+    "id": 723,
+    "word": "scene",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "סצנה; מחזה",
+    "hebrew_definition": "שם עצם: חלק אחד מסרט או ממחזה, או מראה של מקום",
+    "sample_sentence": "The first scene of the film is in Paris.",
+    "context": "general",
+    "emoji": [
+      "🎬",
+      "🗼"
+    ]
+  },
+  {
+    "id": 724,
+    "word": "hunter",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "צייד",
+    "hebrew_definition": "שם עצם: אדם שצד חיות",
+    "sample_sentence": "The hunter waited quietly in the forest.",
+    "context": "general",
+    "emoji": [
+      "🌲",
+      "🦌"
+    ]
+  },
+  {
+    "id": 725,
+    "word": "permanent",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "קבוע; תמידי",
+    "hebrew_definition": "שם תואר: נשאר לתמיד, לא זמני",
+    "sample_sentence": "She is looking for a permanent job.",
+    "context": "work",
+    "emoji": [
+      "💼",
+      "🔍"
+    ]
+  },
+  {
+    "id": 726,
+    "word": "agriculture",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "חקלאות",
+    "hebrew_definition": "שם עצם: גידול צמחים וחיות למזון",
+    "sample_sentence": "Agriculture is important in this region.",
+    "context": "general",
+    "emoji": [
+      "🌾",
+      "🐄"
+    ]
+  },
+  {
+    "id": 727,
+    "word": "practical",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מעשי; שימושי",
+    "hebrew_definition": "שם תואר: שימושי בחיים האמיתיים, לא רק בתיאוריה",
+    "sample_sentence": "This is a practical guide for new drivers.",
+    "context": "daily",
+    "emoji": [
+      "🚗",
+      "📖"
+    ]
+  },
+  {
+    "id": 728,
+    "word": "exclusive",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "בלעדי",
+    "hebrew_definition": "שם תואר: שייך רק לאדם או לקבוצה אחת",
+    "sample_sentence": "Members get exclusive access to the pool.",
+    "context": "general",
+    "emoji": [
+      "🏊",
+      "🔑"
+    ]
+  },
+  {
+    "id": 729,
+    "word": "philosophy",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "פילוסופיה",
+    "hebrew_definition": "שם עצם: חקר שאלות גדולות על החיים והעולם",
+    "sample_sentence": "He studies philosophy at the university.",
+    "context": "academic",
+    "emoji": [
+      "🎓",
+      "📚"
+    ]
+  },
+  {
+    "id": 730,
+    "word": "regulation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תקנה; רגולציה",
+    "hebrew_definition": "שם עצם: כלל רשמי ששולט בהתנהגות או בעסק",
+    "sample_sentence": "A new regulation limits noise at night.",
+    "context": "general",
+    "emoji": [
+      "🌙",
+      "🔇"
+    ]
+  },
+  {
+    "id": 731,
+    "word": "aim",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מטרה",
+    "hebrew_definition": "שם עצם: הדבר שרוצים להשיג",
+    "sample_sentence": "The aim of the course is to improve your English.",
+    "context": "academic",
+    "emoji": [
+      "🎯",
+      "🇬🇧"
+    ]
+  },
+  {
+    "id": 732,
+    "word": "nutrition",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תזונה",
+    "hebrew_definition": "שם עצם: המזון שהגוף צריך כדי להיות בריא",
+    "sample_sentence": "Good nutrition helps children grow strong.",
+    "context": "doctor",
+    "emoji": [
+      "🥦",
+      "💪"
+    ]
+  },
+  {
+    "id": 733,
+    "word": "prevention",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מניעה",
+    "hebrew_definition": "שם עצם: פעולה שעוצרת דבר רע לפני שהוא קורה",
+    "sample_sentence": "Prevention is better than treatment.",
+    "context": "doctor",
+    "emoji": [
+      "🛡️",
+      "💊"
+    ]
+  },
+  {
+    "id": 734,
+    "word": "soccer",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "כדורגל",
+    "hebrew_definition": "שם עצם: משחק שבו שתי קבוצות בועטות כדור לשער",
+    "sample_sentence": "The children play soccer after school.",
+    "context": "general",
+    "emoji": [
+      "⚽",
+      "🏫"
+    ]
+  },
+  {
+    "id": 735,
+    "word": "import",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "ייבוא",
+    "hebrew_definition": "שם עצם: הבאת סחורות ממדינה אחרת",
+    "sample_sentence": "The import of cars grew this year.",
+    "context": "money",
+    "emoji": [
+      "🚗",
+      "📈"
+    ]
+  },
+  {
+    "id": 736,
+    "word": "presence",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "נוכחות",
+    "hebrew_definition": "שם עצם: העובדה שאדם נמצא במקום",
+    "sample_sentence": "Your presence at the meeting is important.",
+    "context": "work",
+    "emoji": [
+      "👥",
+      "📋"
+    ]
+  },
+  {
+    "id": 737,
+    "word": "instant",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מיידי",
+    "hebrew_definition": "שם תואר: קורה מיד, בלי המתנה",
+    "sample_sentence": "The medicine gave instant relief.",
+    "context": "doctor",
+    "emoji": [
+      "💊",
+      "😌"
+    ]
+  },
+  {
+    "id": 738,
+    "word": "majority",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "רוב",
+    "hebrew_definition": "שם עצם: החלק הגדול יותר של קבוצה",
+    "sample_sentence": "The majority of students passed the exam.",
+    "context": "academic",
+    "emoji": [
+      "🎓",
+      "✅"
+    ]
+  },
+  {
+    "id": 739,
+    "word": "despite",
+    "part_of_speech": "preposition",
+    "level": "B_intermediate",
+    "hebrew_translation": "למרות",
+    "hebrew_definition": "מילת יחס: אף על פי ש, בלי להתחשב ב",
+    "sample_sentence": "Despite the rain, the game continued.",
+    "context": "general",
+    "emoji": [
+      "🌧️",
+      "⚽"
+    ]
+  },
+  {
+    "id": 740,
+    "word": "strength",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "כוח; חוזק",
+    "hebrew_definition": "שם עצם: היכולת של הגוף או של חומר להיות חזק",
+    "sample_sentence": "Swimming builds strength in the arms.",
+    "context": "general",
+    "emoji": [
+      "🏊",
+      "💪"
+    ]
+  },
+  {
+    "id": 741,
+    "word": "convention",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "כנס; מוסכמה",
+    "hebrew_definition": "שם עצם: מפגש גדול של אנשים, או דרך מקובלת לעשות דברים",
+    "sample_sentence": "Thousands came to the book convention.",
+    "context": "general",
+    "emoji": [
+      "📚",
+      "👥"
+    ]
+  },
+  {
+    "id": 742,
+    "word": "principal",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "עיקרי",
+    "hebrew_definition": "שם תואר: החשוב ביותר",
+    "sample_sentence": "The principal reason is cost.",
+    "context": "money",
+    "emoji": [
+      "💰",
+      "🎯"
+    ]
+  },
+  {
+    "id": 743,
+    "word": "daughter",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "בת",
+    "hebrew_definition": "שם עצם: ילדה של הורים",
+    "sample_sentence": "Their daughter starts school this year.",
+    "context": "general",
+    "emoji": [
+      "👧",
+      "🏫"
+    ]
+  },
+  {
+    "id": 744,
+    "word": "appeal",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "ערעור; פנייה",
+    "hebrew_definition": "שם עצם: בקשה רשמית לשנות החלטה, או בקשת עזרה",
+    "sample_sentence": "The appeal for food donations reached many people.",
+    "context": "general",
+    "emoji": [
+      "🍞",
+      "🤲"
+    ]
+  },
+  {
+    "id": 745,
+    "word": "previously",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "קודם לכן",
+    "hebrew_definition": "תואר הפועל: לפני הזמן המדובר",
+    "sample_sentence": "He previously worked as a teacher.",
+    "context": "work",
+    "emoji": [
+      "👨‍🏫",
+      "💼"
+    ]
+  },
+  {
+    "id": 746,
+    "word": "beat",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "להכות; לנצח",
+    "hebrew_definition": "פועל: לתת מכות, או לנצח במשחק",
+    "sample_sentence": "Our team beat the champions last week.",
+    "context": "general",
+    "emoji": [
+      "⚽",
+      "🏆"
+    ]
+  },
+  {
+    "id": 747,
+    "word": "contemporary",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "עכשווי; בן זמננו",
+    "hebrew_definition": "שם תואר: שייך לזמן הנוכחי",
+    "sample_sentence": "The museum shows contemporary art.",
+    "context": "general",
+    "emoji": [
+      "🖼️",
+      "🏛️"
+    ]
+  },
+  {
+    "id": 748,
+    "word": "nearby",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "קרוב; סמוך",
+    "hebrew_definition": "שם תואר: לא רחוק מכאן",
+    "sample_sentence": "There is a bakery nearby.",
+    "context": "daily",
+    "emoji": [
+      "🥖",
+      "📍"
+    ]
+  },
+  {
+    "id": 749,
+    "word": "exposure",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "חשיפה",
+    "hebrew_definition": "שם עצם: היות במקום שבו משהו יכול להשפיע עליך, או גילוי לציבור",
+    "sample_sentence": "Exposure to the sun can harm the skin.",
+    "context": "doctor",
+    "emoji": [
+      "☀️",
+      "🧴"
+    ]
+  },
+  {
+    "id": 750,
+    "word": "signature",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "חתימה",
+    "hebrew_definition": "שם עצם: כתיבת השם בכתב יד כהוכחת הסכמה",
+    "sample_sentence": "Put your signature at the bottom of the page.",
+    "context": "work",
+    "emoji": [
+      "✍️",
+      "📄"
+    ]
   }
 ]
