@@ -44,6 +44,8 @@
                  padding:4px 14px; margin:0 4px; font-size:1.05rem; background:#1a241b; }
   .primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent);
              font-weight:800; width:100%; font-size:1.05rem; }
+  input[type="text"] { font:inherit; width:100%; padding:12px; border-radius:12px;
+           border:1px solid var(--line); background:#0e150e; color:var(--ink); margin-bottom:10px; }
   textarea { font:inherit; width:100%; padding:12px; border-radius:12px; min-height:64px;
            border:1px solid var(--line); background:#0e150e; color:var(--ink); margin-bottom:10px; }
   #feedback { min-height:1.6em; text-align:center; font-weight:700; margin:10px 0; }
@@ -69,6 +71,11 @@
   <!-- ===== start / stage select ===== -->
   <section id="scr-start">
     <div id="data-note" class="note hidden"></div>
+    <div id="shared-banner" class="note hidden"></div>
+    <div class="row">
+      <input type="text" id="p1-name" placeholder="שחקן 1" aria-label="שם שחקן 1" autocomplete="off">
+      <input type="text" id="p2-name" placeholder="שחקן 2 (לתחרות)" aria-label="שם שחקן 2" autocomplete="off">
+    </div>
     <button class="stage-btn" id="go-stage0">
       <b>שלב 0 — כרטיסיות סוויפ (החפיסה עצמה)</b>
       <span>ימינה "יודע את המילה", שמאלה "לא יודע" — בדיוק כמו החפיסה: "יודע" נשמר ל־30 יום, "לא יודע" חוזר לסבב.</span>
@@ -145,12 +152,22 @@
     <p class="heard" id="g-last"></p>
   </section>
 
+  <!-- ===== pass the device ===== -->
+  <section id="scr-pass" class="hidden">
+    <div class="card"><div class="body" style="text-align:center;padding:28px 16px">
+      <p style="font-size:1.25rem;margin:0 0 6px">העבירו את המכשיר אל</p>
+      <p id="pass-name" style="font-size:1.7rem;font-weight:800;margin:0 0 18px"></p>
+      <button class="primary" id="btn-pass">זה אני — מתחילים</button>
+    </div></div>
+  </section>
+
   <!-- ===== end ===== -->
   <section id="scr-end" class="hidden">
     <div class="card"><div class="body">
       <h2 id="end-title" style="margin-top:0"></h2>
       <p id="end-text"></p>
       <button class="primary" id="btn-again">שחקו שוב</button>
+      <button id="btn-copy-result" style="width:100%;margin-top:10px">🔗 העתיקו קישור לתוצאה</button>
       <p class="heard" style="margin-top:16px">הזמינו חברים למשחק:</p>
       <div class="row">
         <a id="share-fb" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none"><button style="width:100%">פייסבוק</button></a>
@@ -174,6 +191,7 @@
   var songsById = {}, rows = [], peers = null, families = new Map();
   var state = D.loadState(localStorage);
   var stage = 0, rounds = [], idx = 0, score = 0, streak = 0, best = 0;
+  var players = [], cur = 0;
   var lastAction = null, recognition = null, listening = false, finished = false, attempts = 0;
 
   function coverOf(r) {
@@ -210,18 +228,45 @@
   ]).then(function (res) { boot(res[0], res[1]); })
     .catch(function () { $('pool-note').textContent = 'טעינת הנתונים נכשלה — בדקו את החיבור ורעננו.'; });
 
+  function readPlayers() {
+    var n1 = $('p1-name').value.trim() || 'שחקן 1';
+    var n2 = $('p2-name').value.trim();
+    players = [{ name: n1, score: 0, solved: 0 }];
+    if (n2) players.push({ name: n2, score: 0, solved: 0 });
+    cur = 0;
+  }
   function startStage(s) {
     stage = s; score = 0; streak = 0; best = 0; idx = 0; finished = false;
+    if (s > 0) readPlayers();
     state = D.loadState(localStorage);
     rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, s === 1 ? 'easy' : 'any');
     if (!rounds.length) { alert('אין מילים זמינות כרגע.'); return; }
     lastAction = null;
     $('scr-start').classList.add('hidden');
     $('scr-end').classList.add('hidden');
+    if (s > 0 && players.length > 1) return showPass();
     $('scr-play').classList.remove('hidden');
     $('turn-line').textContent = s === 0 ? 'שלב 0 — החפיסה עצמה' : s === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים';
     render();
   }
+  function bdiName(name) {
+    var b = document.createElement('bdi');
+    b.textContent = name;
+    return b;
+  }
+  function showPass() {
+    $('scr-play').classList.add('hidden');
+    $('scr-pass').classList.remove('hidden');
+    var box = $('pass-name');
+    box.innerHTML = '';
+    box.appendChild(bdiName(players[cur].name));
+  }
+  $('btn-pass').addEventListener('click', function () {
+    $('scr-pass').classList.add('hidden');
+    $('scr-play').classList.remove('hidden');
+    $('turn-line').textContent = (stage === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים');
+    render();
+  });
   function renderCard(r) {
     var url = coverOf(r);
     $('g-cover').style.backgroundImage = url ? 'url("' + url + '")' : 'none';
@@ -239,6 +284,11 @@
     });
   }
   function renderMeta() {
+    if (players.length > 1 && stage > 0) {
+      var tl = $('turn-line');
+      tl.textContent = (stage === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים') + ' · תור ';
+      tl.appendChild(bdiName(players[cur].name));
+    }
     $('g-score').textContent = String(score);
     $('g-streak').textContent = String(streak);
     $('g-count').textContent = stage === 0 ? '' : 'כרטיס ' + (idx + 1) + ' מתוך ' + rounds.length;
@@ -354,6 +404,7 @@
     var r = rounds[idx];
     var pts = stage === 1 ? Math.max(25, 100 - 25 * attempts) : 100;
     score += pts; streak++; best = Math.max(best, streak);
+    if (players.length) { players[cur].score += pts; players[cur].solved++; }
     r.result = 'ok';
     var card = $('g-card');
     card.classList.remove('shake'); card.classList.add('pulse-ok');
@@ -396,6 +447,10 @@
   $('g-next').addEventListener('click', function () {
     idx++;
     if (idx >= rounds.length) return endGame();
+    if (players.length > 1 && stage > 0) {
+      cur = (cur + 1) % players.length;
+      return showPass();
+    }
     render();
   });
   $('btn-typed').addEventListener('click', function () {
@@ -477,12 +532,65 @@
   // ---------- end ----------
   function endGame() {
     $('scr-play').classList.add('hidden');
+    $('scr-pass').classList.add('hidden');
     $('scr-end').classList.remove('hidden');
-    $('end-title').textContent = 'סיימתם!';
+    var title = $('end-title'), text = $('end-text');
     var solved = rounds.filter(function (r) { return r.result === 'ok'; }).length;
-    $('end-text').textContent = 'פתרתם ' + solved + ' מתוך ' + rounds.length + ' כרטיסים, ' +
-      score + ' נקודות, רצף שיא ' + best + '. המילים שפספסתם נשארו ב"עוד לא" של החפיסה.';
+    if (players.length > 1) {
+      var win = players[0].score === players[1].score ? -1
+        : (players[0].score > players[1].score ? 0 : 1);
+      title.innerHTML = '';
+      if (win === -1) title.textContent = 'תיקו!';
+      else {
+        title.appendChild(bdiName(players[win].name));
+        title.appendChild(document.createTextNode(' ניצח/ה!'));
+      }
+      text.innerHTML = '';
+      players.forEach(function (pl, i) {
+        if (i) text.appendChild(document.createTextNode(' · '));
+        text.appendChild(bdiName(pl.name));
+        text.appendChild(document.createTextNode(': ' + pl.solved + ' כרטיסים, ' + pl.score + ' נקודות'));
+      });
+      text.appendChild(document.createTextNode('. המילים שפספסתם נשארו ב"עוד לא" של החפיסה.'));
+      $('btn-copy-result').onclick = function () {
+        var code = A.encodeResult({ p: players.map(function (x) { return x.name; }),
+          s: players.map(function (x) { return x.score; }), w: win, n: rounds.length, st: stage });
+        var url = GAME_URL + '#r=' + code;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+        $('share-note').textContent = 'הקישור לתוצאה הועתק — שלחו אותו למתחרה.';
+      };
+    } else {
+      title.textContent = 'סיימתם!';
+      text.textContent = 'פתרתם ' + solved + ' מתוך ' + rounds.length + ' כרטיסים, ' +
+        score + ' נקודות, רצף שיא ' + best + '. המילים שפספסתם נשארו ב"עוד לא" של החפיסה.';
+      $('btn-copy-result').onclick = function () {
+        var code = A.encodeResult({ p: [players.length ? players[0].name : 'שחקן 1'], s: [score], w: 0, n: rounds.length, st: stage });
+        var url = GAME_URL + '#r=' + code;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+        $('share-note').textContent = 'הקישור לתוצאה הועתק.';
+      };
+    }
   }
+  // a shared result link opens as a banner on the start screen
+  (function () {
+    var m = /#r=([A-Za-z0-9_-]+)/.exec(location.hash || '');
+    if (!m) return;
+    var res = A.decodeResult(m[1]);
+    if (!res) return;
+    var b = $('shared-banner');
+    b.innerHTML = '';
+    b.appendChild(document.createTextNode('תוצאה ששותפה איתכם (שלב ' + res.st + ', ' + res.n + ' כרטיסים): '));
+    res.p.forEach(function (name, i) {
+      if (i) b.appendChild(document.createTextNode(' · '));
+      b.appendChild(bdiName(name));
+      b.appendChild(document.createTextNode(' — ' + res.s[i] + ' נקודות'));
+    });
+    if (res.w >= 0 && res.p.length > 1) {
+      b.appendChild(document.createTextNode('. המנצח/ת: '));
+      b.appendChild(bdiName(res.p[res.w]));
+    }
+    b.classList.remove('hidden');
+  })();
   $('btn-again').addEventListener('click', function () {
     $('scr-end').classList.add('hidden');
     $('scr-start').classList.remove('hidden');
