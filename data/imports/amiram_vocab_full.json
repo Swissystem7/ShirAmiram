@@ -22033,5 +22033,705 @@
       "✏️",
       "🧽"
     ]
+  },
+  {
+    "id": 1682,
+    "word": "recipient",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "נמען; מקבל",
+    "hebrew_definition": "שם עצם: מי שמקבל מכתב או מתנה",
+    "sample_sentence": "The recipient of the prize thanked the judges.",
+    "context": "general",
+    "emoji": [
+      "🎁",
+      "🙏"
+    ]
+  },
+  {
+    "id": 1683,
+    "word": "illness",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מחלה",
+    "hebrew_definition": "שם עצם: מצב של גוף לא בריא",
+    "sample_sentence": "His illness kept him home for a week.",
+    "context": "doctor",
+    "emoji": [
+      "🏠",
+      "📅"
+    ]
+  },
+  {
+    "id": 1684,
+    "word": "triple",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "משולש; פי שלושה",
+    "hebrew_definition": "שם תואר: שיש בו שלושה חלקים או כפול שלוש",
+    "sample_sentence": "The room has a triple window.",
+    "context": "general",
+    "emoji": [
+      "🪟",
+      "🔢"
+    ]
+  },
+  {
+    "id": 1685,
+    "word": "unusual",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "יוצא דופן",
+    "hebrew_definition": "שם תואר: לא רגיל, נדיר",
+    "sample_sentence": "Snow in May is unusual here.",
+    "context": "general",
+    "emoji": [
+      "❄️",
+      "📅"
+    ]
+  },
+  {
+    "id": 1686,
+    "word": "hero",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "גיבור",
+    "hebrew_definition": "שם עצם: אדם אמיץ שמציל אחרים",
+    "sample_sentence": "The firefighter is a real hero.",
+    "context": "general",
+    "emoji": [
+      "🚒",
+      "🦸"
+    ]
+  },
+  {
+    "id": 1687,
+    "word": "pace",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קצב",
+    "hebrew_definition": "שם עצם: מהירות של הליכה או של פעולה",
+    "sample_sentence": "Walk at a slow pace.",
+    "context": "general",
+    "emoji": [
+      "🚶",
+      "🐢"
+    ]
+  },
+  {
+    "id": 1688,
+    "word": "wage",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "שכר",
+    "hebrew_definition": "שם עצם: כסף שמשלמים לעובד לפי שעה או שבוע",
+    "sample_sentence": "The wage for this job is fair.",
+    "context": "work",
+    "emoji": [
+      "💰",
+      "⚖️"
+    ]
+  },
+  {
+    "id": 1689,
+    "word": "observation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תצפית; הערה",
+    "hebrew_definition": "שם עצם: צפייה זהירה, או דבר שאומרים על מה שראו",
+    "sample_sentence": "Her observation of birds took two years.",
+    "context": "academic",
+    "emoji": [
+      "🐦",
+      "🔭"
+    ]
+  },
+  {
+    "id": 1690,
+    "word": "opposition",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "התנגדות; אופוזיציה",
+    "hebrew_definition": "שם עצם: קבוצה או כוח שעומד נגד",
+    "sample_sentence": "The plan met strong opposition in the city.",
+    "context": "general",
+    "emoji": [
+      "🏙️",
+      "✋"
+    ]
+  },
+  {
+    "id": 1691,
+    "word": "liver",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "כבד",
+    "hebrew_definition": "שם עצם: איבר גדול שמנקה את הדם",
+    "sample_sentence": "The liver cleans the blood.",
+    "context": "doctor",
+    "emoji": [
+      "🩸",
+      "🔬"
+    ]
+  },
+  {
+    "id": 1692,
+    "word": "petition",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "עצומה",
+    "hebrew_definition": "שם עצם: מכתב חתום שמבקש שינוי",
+    "sample_sentence": "A thousand people signed the petition.",
+    "context": "general",
+    "emoji": [
+      "✍️",
+      "📜"
+    ]
+  },
+  {
+    "id": 1693,
+    "word": "recall",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להיזכר; להחזיר",
+    "hebrew_definition": "פועל: לזכור דבר מהעבר, או לקרוא בחזרה",
+    "sample_sentence": "I recall his face but not his name.",
+    "context": "general",
+    "emoji": [
+      "🧠",
+      "👤"
+    ]
+  },
+  {
+    "id": 1694,
+    "word": "intervention",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "התערבות",
+    "hebrew_definition": "שם עצם: כניסה של צד שלישי לעצור בעיה",
+    "sample_sentence": "The intervention of the teacher stopped the fight.",
+    "context": "general",
+    "emoji": [
+      "👩‍🏫",
+      "✋"
+    ]
+  },
+  {
+    "id": 1695,
+    "word": "involve",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לערב; לכלול",
+    "hebrew_definition": "פועל: להכניס אדם לעניין, או להכיל",
+    "sample_sentence": "The job will involve travel abroad.",
+    "context": "work",
+    "emoji": [
+      "✈️",
+      "💼"
+    ]
+  },
+  {
+    "id": 1696,
+    "word": "moderate",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מתון; בינוני",
+    "hebrew_definition": "שם תואר: לא קיצוני, באמצע",
+    "sample_sentence": "The weather was moderate all week.",
+    "context": "general",
+    "emoji": [
+      "🌤️",
+      "📅"
+    ]
+  },
+  {
+    "id": 1697,
+    "word": "opposite",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "הפוך; ממול",
+    "hebrew_definition": "שם תואר: בצד השני, או הפוך לגמרי",
+    "sample_sentence": "They live on the opposite side of the street.",
+    "context": "general",
+    "emoji": [
+      "🏠",
+      "↔️"
+    ]
+  },
+  {
+    "id": 1698,
+    "word": "rapidly",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "במהירות",
+    "hebrew_definition": "תואר הפועל: מהר מאוד",
+    "sample_sentence": "The city grew rapidly in ten years.",
+    "context": "general",
+    "emoji": [
+      "🏙️",
+      "📈"
+    ]
+  },
+  {
+    "id": 1699,
+    "word": "vast",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "עצום; רחב",
+    "hebrew_definition": "שם תואר: גדול מאוד בשטח או בכמות",
+    "sample_sentence": "A vast desert lies to the south.",
+    "context": "travel",
+    "emoji": [
+      "🏜️",
+      "🧭"
+    ]
+  },
+  {
+    "id": 1700,
+    "word": "outline",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מתווה; קווי מתאר",
+    "hebrew_definition": "שם עצם: ציור של הקווים החיצוניים, או תקציר",
+    "sample_sentence": "Draw the outline of the map first.",
+    "context": "academic",
+    "emoji": [
+      "🗺️",
+      "✏️"
+    ]
+  },
+  {
+    "id": 1701,
+    "word": "odd",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "מוזר; אי־זוגי",
+    "hebrew_definition": "שם תואר: לא רגיל, או מספר שלא מתחלק בשניים",
+    "sample_sentence": "Seven is an odd number.",
+    "context": "academic",
+    "emoji": [
+      "🔢",
+      "✏️"
+    ]
+  },
+  {
+    "id": 1702,
+    "word": "wrap",
+    "part_of_speech": "verb",
+    "level": "A_foundational",
+    "hebrew_translation": "לעטוף",
+    "hebrew_definition": "פועל: לכסות מתנה בנייר",
+    "sample_sentence": "Wrap the gift in red paper.",
+    "context": "general",
+    "emoji": [
+      "🎁",
+      "📄"
+    ]
+  },
+  {
+    "id": 1703,
+    "word": "mood",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "מצב רוח",
+    "hebrew_definition": "שם עצם: הרגשה של אדם בזמן מסוים",
+    "sample_sentence": "Music puts me in a good mood.",
+    "context": "general",
+    "emoji": [
+      "🎵",
+      "😊"
+    ]
+  },
+  {
+    "id": 1704,
+    "word": "favor",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "טובה; העדפה",
+    "hebrew_definition": "שם עצם: מעשה טוב שעושים למישהו",
+    "sample_sentence": "Do me a favor and close the door.",
+    "context": "general",
+    "emoji": [
+      "🚪",
+      "🙏"
+    ]
+  },
+  {
+    "id": 1705,
+    "word": "occasion",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "אירוע; הזדמנות",
+    "hebrew_definition": "שם עצם: זמן מיוחד או חגיגה",
+    "sample_sentence": "The wedding was a happy occasion.",
+    "context": "general",
+    "emoji": [
+      "💍",
+      "🎉"
+    ]
+  },
+  {
+    "id": 1706,
+    "word": "victim",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "קורבן",
+    "hebrew_definition": "שם עצם: מי שנפגע מפשע או מתאונה",
+    "sample_sentence": "The victim of the theft called the police.",
+    "context": "general",
+    "emoji": [
+      "🚓",
+      "📞"
+    ]
+  },
+  {
+    "id": 1707,
+    "word": "orchestra",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "תזמורת",
+    "hebrew_definition": "שם עצם: קבוצת נגנים גדולה",
+    "sample_sentence": "The orchestra played a symphony last night.",
+    "context": "general",
+    "emoji": [
+      "🎻",
+      "🎺"
+    ]
+  },
+  {
+    "id": 1708,
+    "word": "moreover",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "יתר על כן",
+    "hebrew_definition": "תואר הפועל: ובנוסף לזה",
+    "sample_sentence": "The hotel is cheap; moreover, it is near the sea.",
+    "context": "travel",
+    "emoji": [
+      "🏨",
+      "🌊"
+    ]
+  },
+  {
+    "id": 1709,
+    "word": "trace",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "עקבה; סימן",
+    "hebrew_definition": "שם עצם: סימן קטן שמשהו היה כאן",
+    "sample_sentence": "No trace of the animal was found.",
+    "context": "general",
+    "emoji": [
+      "🐾",
+      "🔍"
+    ]
+  },
+  {
+    "id": 1710,
+    "word": "inform",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "להודיע; ליידע",
+    "hebrew_definition": "פועל: לספר למישהו עובדה",
+    "sample_sentence": "Inform the office about your trip.",
+    "context": "work",
+    "emoji": [
+      "🏢",
+      "✈️"
+    ]
+  },
+  {
+    "id": 1711,
+    "word": "zoo",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "גן חיות",
+    "hebrew_definition": "שם עצם: מקום שמחזיק חיות לצפייה",
+    "sample_sentence": "The children love the zoo in the city.",
+    "context": "general",
+    "emoji": [
+      "🦁",
+      "🐘"
+    ]
+  },
+  {
+    "id": 1712,
+    "word": "rough",
+    "part_of_speech": "adjective",
+    "level": "A_foundational",
+    "hebrew_translation": "מחוספס; קשה",
+    "hebrew_definition": "שם תואר: לא חלק, או קשה ולא נעים",
+    "sample_sentence": "The road was rough and full of holes.",
+    "context": "travel",
+    "emoji": [
+      "🛣️",
+      "🕳️"
+    ]
+  },
+  {
+    "id": 1713,
+    "word": "suddenly",
+    "part_of_speech": "adverb",
+    "level": "A_foundational",
+    "hebrew_translation": "פתאום",
+    "hebrew_definition": "תואר הפועל: בלי אזהרה, בבת אחת",
+    "sample_sentence": "Suddenly the lights went out.",
+    "context": "general",
+    "emoji": [
+      "💡",
+      "🌑"
+    ]
+  },
+  {
+    "id": 1714,
+    "word": "oxygen",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "חמצן",
+    "hebrew_definition": "שם עצם: גז באוויר שצריך לנשימה",
+    "sample_sentence": "Plants give us oxygen.",
+    "context": "general",
+    "emoji": [
+      "🌿",
+      "🌬️"
+    ]
+  },
+  {
+    "id": 1715,
+    "word": "merely",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "רק; בלבד",
+    "hebrew_definition": "תואר הפועל: לא יותר מאשר",
+    "sample_sentence": "He is merely a child.",
+    "context": "general",
+    "emoji": [
+      "🧒",
+      "💬"
+    ]
+  },
+  {
+    "id": 1716,
+    "word": "furthermore",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "יתר על כן; נוסף על כך",
+    "hebrew_definition": "תואר הפועל: וגם, בנוסף",
+    "sample_sentence": "The car is fast; furthermore, it is cheap.",
+    "context": "general",
+    "emoji": [
+      "🚗",
+      "💰"
+    ]
+  },
+  {
+    "id": 1717,
+    "word": "stroke",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "שבץ; מכה",
+    "hebrew_definition": "שם עצם: חסימה בכלי דם במוח, או מכה קלה",
+    "sample_sentence": "A stroke can damage speech.",
+    "context": "doctor",
+    "emoji": [
+      "🧠",
+      "🗣️"
+    ]
+  },
+  {
+    "id": 1718,
+    "word": "personality",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "אישיות",
+    "hebrew_definition": "שם עצם: האופי של אדם",
+    "sample_sentence": "She has a warm personality.",
+    "context": "general",
+    "emoji": [
+      "😊",
+      "❤️"
+    ]
+  },
+  {
+    "id": 1719,
+    "word": "rainbow",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "קשת בענן",
+    "hebrew_definition": "שם עצם: קשת צבעים בשמיים אחרי גשם",
+    "sample_sentence": "A rainbow appeared after the rain.",
+    "context": "general",
+    "emoji": [
+      "🌈",
+      "🌧️"
+    ]
+  },
+  {
+    "id": 1720,
+    "word": "valve",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "שסתום",
+    "hebrew_definition": "שם עצם: חלק ששולט בזרימת נוזל או גז",
+    "sample_sentence": "Close the valve to stop the water.",
+    "context": "tech",
+    "emoji": [
+      "🚰",
+      "🔧"
+    ]
+  },
+  {
+    "id": 1721,
+    "word": "incredible",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מדהים; לא ייאמן",
+    "hebrew_definition": "שם תואר: קשה להאמין, נפלא",
+    "sample_sentence": "The view from the top is incredible.",
+    "context": "travel",
+    "emoji": [
+      "🏔️",
+      "😲"
+    ]
+  },
+  {
+    "id": 1722,
+    "word": "outer",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "חיצוני",
+    "hebrew_definition": "שם תואר: שנמצא בחוץ או על פני השטח",
+    "sample_sentence": "The outer wall is made of stone.",
+    "context": "general",
+    "emoji": [
+      "🧱",
+      "🪨"
+    ]
+  },
+  {
+    "id": 1723,
+    "word": "hazardous",
+    "part_of_speech": "adjective",
+    "level": "B_intermediate",
+    "hebrew_translation": "מסוכן",
+    "hebrew_definition": "שם תואר: שיש בו סכנה לבריאות או לחיים",
+    "sample_sentence": "The chemicals are hazardous to health.",
+    "context": "doctor",
+    "emoji": [
+      "🧪",
+      "⚠️"
+    ]
+  },
+  {
+    "id": 1724,
+    "word": "restore",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לשחזר; להחזיר",
+    "hebrew_definition": "פועל: להחזיר דבר למצבו הקודם",
+    "sample_sentence": "They will restore the old building.",
+    "context": "general",
+    "emoji": [
+      "🏛️",
+      "🔨"
+    ]
+  },
+  {
+    "id": 1725,
+    "word": "stack",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "ערימה",
+    "hebrew_definition": "שם עצם: דברים מונחים זה על זה",
+    "sample_sentence": "A stack of books stood on the desk.",
+    "context": "general",
+    "emoji": [
+      "📚",
+      "🖥️"
+    ]
+  },
+  {
+    "id": 1726,
+    "word": "reputation",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "מוניטין",
+    "hebrew_definition": "שם עצם: מה שאנשים חושבים על אדם או חברה",
+    "sample_sentence": "The hotel has a good reputation.",
+    "context": "travel",
+    "emoji": [
+      "🏨",
+      "⭐"
+    ]
+  },
+  {
+    "id": 1727,
+    "word": "extract",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לחלץ; להפיק",
+    "hebrew_definition": "פועל: להוציא דבר מתוך דבר אחר",
+    "sample_sentence": "Workers extract oil from the ground.",
+    "context": "general",
+    "emoji": [
+      "🛢️",
+      "⛏️"
+    ]
+  },
+  {
+    "id": 1728,
+    "word": "initially",
+    "part_of_speech": "adverb",
+    "level": "B_intermediate",
+    "hebrew_translation": "בתחילה",
+    "hebrew_definition": "תואר הפועל: בהתחלה, לא אחר כך",
+    "sample_sentence": "Initially the plan seemed hard.",
+    "context": "general",
+    "emoji": [
+      "📋",
+      "💡"
+    ]
+  },
+  {
+    "id": 1729,
+    "word": "stadium",
+    "part_of_speech": "noun",
+    "level": "A_foundational",
+    "hebrew_translation": "אצטדיון",
+    "hebrew_definition": "שם עצם: מגרש ספורט גדול עם מושבים",
+    "sample_sentence": "The stadium holds forty thousand fans.",
+    "context": "general",
+    "emoji": [
+      "🏟️",
+      "⚽"
+    ]
+  },
+  {
+    "id": 1730,
+    "word": "stem",
+    "part_of_speech": "noun",
+    "level": "B_intermediate",
+    "hebrew_translation": "גבעול",
+    "hebrew_definition": "שם עצם: החלק הירוק שמחזיק את הפרח",
+    "sample_sentence": "The stem of the rose has thorns.",
+    "context": "general",
+    "emoji": [
+      "🌹",
+      "🌿"
+    ]
+  },
+  {
+    "id": 1731,
+    "word": "translate",
+    "part_of_speech": "verb",
+    "level": "B_intermediate",
+    "hebrew_translation": "לתרגם",
+    "hebrew_definition": "פועל: להעביר מילים משפה לשפה",
+    "sample_sentence": "Translate this letter into Hebrew.",
+    "context": "academic",
+    "emoji": [
+      "✉️",
+      "🔤"
+    ]
   }
 ]
