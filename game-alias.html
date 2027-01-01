@@ -38,6 +38,10 @@
   .note { background:#1a241b; border:1px solid var(--line); border-radius:12px;
           padding:10px 12px; color:var(--mut); font-size:.92rem; margin-bottom:12px; }
   #g-card { touch-action:none; cursor:grab; }
+  .pics { font-size:4.6rem; text-align:center; line-height:1.25; margin:10px 0 2px; letter-spacing:.1em; }
+  .parts { text-align:center; margin:8px 0; }
+  .parts span { display:inline-block; border:1px solid var(--line); border-radius:99px;
+                 padding:4px 14px; margin:0 4px; font-size:1.05rem; background:#1a241b; }
   .primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent);
              font-weight:800; width:100%; font-size:1.05rem; }
   textarea { font:inherit; width:100%; padding:12px; border-radius:12px; min-height:64px;
@@ -68,6 +72,10 @@
     <button class="stage-btn" id="go-stage0">
       <b>שלב 0 — כרטיסיות סוויפ (החפיסה עצמה)</b>
       <span>ימינה "יודע את המילה", שמאלה "לא יודע" — בדיוק כמו החפיסה: "יודע" נשמר ל־30 יום, "לא יודע" חוזר לסבב.</span>
+    </button>
+    <button class="stage-btn" id="go-stage1">
+      <b>שלב 1 — תמונות</b>
+      <span>הכרטיס מציג תמונות שמתארות את המילה — והמילה עצמה נסתרת. מתארים בקול או בכתב עד שהסוכן מנחש.</span>
     </button>
     <button class="stage-btn" id="go-stage2">
       <b>שלב 2 — מילים</b>
@@ -104,10 +112,20 @@
         </div>
         <p class="heard" id="s0-left" aria-live="polite"></p>
         </div>
+        <!-- stage 1 -->
+        <div id="st1" class="hidden">
+          <p class="pics" id="g-pics" aria-label="תמונות שמתארות את המילה"></p>
+          <p class="he" id="h1"></p>
+          <button id="btn-parts" class="hidden" style="width:100%;margin-bottom:8px">פרקו את המילה לחלקים</button>
+          <p class="parts hidden" id="g-parts"></p>
+          <p class="heard" id="g-attempts"></p>
+        </div>
         <!-- stage 2 -->
         <div id="st2" class="hidden">
           <p class="word" id="w2" lang="en" dir="ltr"></p>
           <p class="he" id="h2"></p>
+        </div>
+        <div id="st12" class="hidden">
           <p class="agent" id="agent-line" aria-live="polite">הסוכן מקשיב… תארו את המילה בקול או בכתב.</p>
           <p class="heard" id="heard-line" lang="en"></p>
           <div id="voice-note" class="note hidden"></div>
@@ -117,7 +135,7 @@
           </div>
           <textarea id="typed" lang="en" placeholder="…or type your description here" aria-label="כתבו את התיאור באנגלית"></textarea>
           <button id="btn-typed" style="width:100%">שלחו את התיאור</button>
-        </div>
+        </div><!-- /st12 -->
         <div id="feedback" aria-live="polite" aria-atomic="true"></div>
         <button class="primary hidden" id="g-next">הבא</button>
       </div>
@@ -149,7 +167,7 @@
   var songsById = {}, rows = [], peers = null, families = new Map();
   var state = D.loadState(localStorage);
   var stage = 0, rounds = [], idx = 0, score = 0, streak = 0, best = 0;
-  var lastAction = null, recognition = null, listening = false, finished = false;
+  var lastAction = null, recognition = null, listening = false, finished = false, attempts = 0;
 
   function coverOf(r) {
     return r.youtubeId ? 'https://i.ytimg.com/vi/' + r.youtubeId + '/hqdefault.jpg' : '';
@@ -188,13 +206,13 @@
   function startStage(s) {
     stage = s; score = 0; streak = 0; best = 0; idx = 0; finished = false;
     state = D.loadState(localStorage);
-    rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, 'any');
+    rounds = A.buildRounds(rows, songsById, state, s === 0 ? 30 : ROUNDS, Date.now(), Math.random, s === 1 ? 'easy' : 'any');
     if (!rounds.length) { alert('אין מילים זמינות כרגע.'); return; }
     lastAction = null;
     $('scr-start').classList.add('hidden');
     $('scr-end').classList.add('hidden');
     $('scr-play').classList.remove('hidden');
-    $('turn-line').textContent = s === 0 ? 'שלב 0 — החפיסה עצמה' : 'שלב 2 — מילים';
+    $('turn-line').textContent = s === 0 ? 'שלב 0 — החפיסה עצמה' : s === 1 ? 'שלב 1 — תמונות' : 'שלב 2 — מילים';
     render();
   }
   function renderCard(r) {
@@ -222,8 +240,11 @@
     var r = rounds[idx]; finished = false;
     window.__round = r;
     renderCard(r);
+    attempts = 0;
     $('st0').classList.toggle('hidden', stage !== 0);
+    $('st1').classList.toggle('hidden', stage !== 1);
     $('st2').classList.toggle('hidden', stage !== 2);
+    $('st12').classList.toggle('hidden', stage === 0);
     $('feedback').textContent = '';
     $('g-next').classList.add('hidden');
     if (stage === 0) {
@@ -231,6 +252,16 @@
       $('h0').textContent = r.he;
       $('s0-left').textContent = 'נשארו ' + (rounds.length - idx) + ' בסבב';
       $('s0-undo').disabled = !lastAction;
+    } else if (stage === 1) {
+      $('g-pics').textContent = (r.pictograms || []).join(' ');
+      $('h1').textContent = r.he;
+      $('btn-parts').classList.toggle('hidden', !r.parts);
+      $('g-parts').classList.add('hidden');
+      $('g-parts').innerHTML = '';
+      renderAttempts();
+      $('agent-line').textContent = 'הסוכן מקשיב… תארו את מה שרואים בתמונות, בקול או בכתב.';
+      $('heard-line').textContent = '';
+      $('typed').value = '';
     } else {
       $('w2').textContent = r.word;
       $('h2').textContent = r.he;
@@ -275,9 +306,28 @@
     });
   })();
 
-  // ---------- stage 2: describe, the agent guesses ----------
+  function renderAttempts() {
+    $('g-attempts').textContent = stage === 1
+      ? 'ניסיון ' + (attempts + 1) + ' — מתארים עד שהסוכן מנחש.'
+      : '';
+  }
+  $('btn-parts').addEventListener('click', function () {
+    var r = rounds[idx];
+    if (!r.parts) return;
+    var box = $('g-parts');
+    box.innerHTML = '';
+    r.parts.forEach(function (part) {
+      var s = document.createElement('span');
+      s.lang = 'en'; s.textContent = part;
+      box.appendChild(s);
+    });
+    box.classList.remove('hidden');
+    $('btn-parts').classList.add('hidden');
+  });
+
+  // ---------- stages 1-2: describe, the agent guesses ----------
   function processTranscript(text) {
-    if (finished || stage !== 2) return;
+    if (finished || stage === 0) return;
     var r = rounds[idx];
     $('heard-line').textContent = text;
     var fam = families.get(A.normalize(r.word)) || A.familyFor(r.word, r.forms, peers);
@@ -295,7 +345,8 @@
   function succeed() {
     finished = true; stopListening();
     var r = rounds[idx];
-    score += 100; streak++; best = Math.max(best, streak);
+    var pts = stage === 1 ? Math.max(25, 100 - 25 * attempts) : 100;
+    score += pts; streak++; best = Math.max(best, streak);
     r.result = 'ok';
     var card = $('g-card');
     card.classList.remove('shake'); card.classList.add('pulse-ok');
@@ -305,7 +356,7 @@
     var s = document.createElement('span'); s.className = 'ok';
     s.appendChild(document.createTextNode('הסוכן ניחש נכון: '));
     var b = document.createElement('b'); b.lang = 'en'; b.textContent = r.word;
-    s.appendChild(b); s.appendChild(document.createTextNode(' (+100)'));
+    s.appendChild(b); s.appendChild(document.createTextNode(' (+' + pts + ')'));
     fb.appendChild(s);
     $('g-last').textContent = r.word + ' — ' + r.he + (r.example ? ' · ' + r.example : '');
     pronounce(r.word);
@@ -348,6 +399,7 @@
       var card = $('g-card');
       card.classList.add('shake'); setTimeout(function () { card.classList.remove('shake'); }, 450);
       $('agent-line').textContent = 'הסוכן לא ניחש עדיין — נסו לתאר אחרת.';
+      if (stage === 1) { attempts++; renderAttempts(); }
     }
   });
   $('btn-giveup').addEventListener('click', giveUp);
@@ -450,6 +502,7 @@
   }
   $('go-stage0').addEventListener('click', function () { startStage(0); });
   $('go-stage2').addEventListener('click', function () { startStage(2); });
+  $('go-stage1').addEventListener('click', function () { startStage(1); });
 
   window.__alias = { processTranscript: processTranscript, state: function () { return state; } };
 })();
