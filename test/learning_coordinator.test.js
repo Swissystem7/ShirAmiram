@@ -91,12 +91,13 @@ test('3. perfect 150 via actual submitSimulation yields LevelC enrichment, no fa
   assertTimestamp(r);
 });
 
-test('4. real content/vocab files (read-only): song 8 resolves to an honest A fallback', () => {
-  // Grounded check, updated as the vocab pool grew: batches 11-13 added
-  // level-linked entries for song 8's highlight words (faith B, praise A,
-  // emotion A), so song 8 (Hallelujah) now holds the richest linked set and
-  // the coordinator resolves it to tierResolved 'A_foundational' with
-  // fallbackApplied — it still never claims the requested C tier.
+test('4. real content/vocab files (read-only): richest linked song resolves to an honest A fallback', () => {
+  // Grounded check, updated as the vocab pool grew: batches 11-15 added
+  // level-linked entries for song 26's highlight words (struggle B,
+  // overcome B, inner A), so song 26 (Demons) now holds the richest linked
+  // set and the coordinator resolves it to tierResolved 'A_foundational'
+  // with fallbackApplied — it still never claims the requested C tier.
+  // Song 26 supplies no questions in content_v2, so no question ids.
   const raw = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/imports/content_v2.json'), 'utf8'));
   const vocabRaw = fs.readFileSync(path.join(__dirname, '..', 'src/amiram_vocab_data.js'), 'utf8');
   const vocab = JSON.parse(vocabRaw.slice(vocabRaw.indexOf('['), vocabRaw.lastIndexOf(']') + 1));
@@ -104,13 +105,12 @@ test('4. real content/vocab files (read-only): song 8 resolves to an honest A fa
   const r = C.coordinateSessionFromSimulation(simResult, raw, vocab);
   assert.equal(r.simulationScore, 150);
   assert.deepEqual(r.weakCategories, ['C']);
-  assert.equal(r.recommendedSong.songId, 8);
-  assert.equal(r.recommendedSong.title, 'Hallelujah');
-  assert.deepEqual(r.targetWords.map((t) => t.word), ['faith', 'praise', 'emotion']);
-  assert.deepEqual(r.targetWords.map((t) => t.difficulty), ['B', 'A', 'A']);
+  assert.equal(r.recommendedSong.songId, 26);
+  assert.equal(r.recommendedSong.title, 'Demons');
+  assert.deepEqual(r.targetWords.map((t) => t.word), ['struggle', 'overcome', 'inner']);
+  assert.deepEqual(r.targetWords.map((t) => t.difficulty), ['B', 'B', 'A']);
   assert.deepEqual(r.enrichmentInfo, { tierRequested: 'C_advanced', tierResolved: 'A_foundational', fallbackApplied: true });
-  assert.deepEqual(r.targetQuestionIds, [28, 30, 27, 31, 29]);
-  assert.ok(r.targetQuestionIds.every((id) => raw.questions.some((q) => q.id === id)));
+  assert.deepEqual(r.targetQuestionIds, []);
   assertTimestamp(r);
 });
 
