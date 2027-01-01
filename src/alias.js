@@ -246,14 +246,13 @@
 
   // Which stage fits this player right now:
   //  - unrated words remain -> stage 0 (sort the deck first)
-  //  - words are marked learning -> stage 2 (strengthen them by describing)
+  //  - words are marked learning -> stage 1 (the gentle picture round)
   //  - everything is known -> stage 2 (the real challenge)
-  // When stage 1 (pictures) lands it takes over the learning case.
   function recommendStage(rows, state) {
     const p = poolProgress(rows, state);
     if (p.total === 0) return { stage: 0, reason: 'empty' };
     if (p.fresh > 0) return { stage: 0, reason: 'fresh', count: p.fresh };
-    if (p.learning > 0) return { stage: 2, reason: 'learning', count: p.learning };
+    if (p.learning > 0) return { stage: 1, reason: 'learning', count: p.learning };
     return { stage: 2, reason: 'known', count: p.known };
   }
 

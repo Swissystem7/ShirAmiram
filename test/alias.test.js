@@ -141,11 +141,26 @@ test('alias: start-screen progress, last word and stage recommendation', () => {
   assert.equal(last.word, 'support', 'the newest state entry names the last touched word');
   assert.equal(A.recommendStage(rows, st).stage, 0, 'fresh words remain — sort the deck first');
   const st2 = { 1: { s: 'known', at: 10 }, 2: { s: 'learning', at: 20 }, 3: { s: 'known', at: 30 } };
-  assert.equal(A.recommendStage(rows, st2).stage, 2, 'nothing fresh — strengthen the learning words');
+  assert.equal(A.recommendStage(rows, st2).stage, 1, 'nothing fresh — the picture round strengthens learning words');
   const st3 = { 1: { s: 'known', at: 10 }, 2: { s: 'known', at: 20 }, 3: { s: 'known', at: 30 } };
   assert.equal(A.recommendStage(rows, st3).reason, 'known');
   const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
   for (const id of ['prog-bar', 'prog-line', 'last-line', 'go-smart']) {
     assert.ok(page.includes('id="' + id + '"'), id + ' fills the start screen bottom half');
   }
+});
+
+test('alias: stage 1 page wiring — pictures, parts, attempts (slice 3)', () => {
+  const page = fs.readFileSync(path.join(root, 'game-alias.html'), 'utf8');
+  for (const id of ['go-stage1', 'st1', 'g-pics', 'h1', 'btn-parts', 'g-parts', 'g-attempts', 'st12']) {
+    assert.ok(page.includes('id="' + id + '"'), id);
+  }
+  assert.ok(page.includes("'easy'"), 'stage 1 deals pictogram rows only');
+  assert.ok(page.includes('100 - 25 * attempts'), 'stage 1 score decays per attempt, floored by Math.max(25, ...)');
+  const rows = [
+    { word: 'peace', he: 'שלום', songId: 1 }, { word: 'dream', he: 'חלום', songId: 1 },
+    { word: 'support', he: 'תמיכה', songId: 2 }, { word: 'hope', he: 'תקווה', songId: 3 },
+  ];
+  const st = { 1: { s: 'known', at: 10 }, 2: { s: 'learning', at: 20 }, 3: { s: 'known', at: 30 } };
+  assert.equal(A.recommendStage(rows, st).stage, 1, 'with stage 1 live, learning words route to pictures');
 });
