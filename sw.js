@@ -1,11 +1,11 @@
-// ShirAmiram — Offline Service Worker (network-first pages, scripts and styles; stale-while-revalidate fonts and images)
-const CACHE_NAME = 'shiramiram-cache-v62';
+// ShirAmiram — Offline Service Worker (network-first pages, scripts, styles; stale-while-revalidate fonts, images)
+const CACHE_NAME = 'shiramiram-cache-v63';
 
 const STATIC_ASSETS = [
   './',
   './data/exam/practice_bank.json',
   './index.html',
-  './manifest.json',
+  './manifest.webmanifest',
   './css/style.css',
   './css/tailwind.css',
   './fonts/fonts.css',

@@ -7,7 +7,7 @@ const path = require('node:path');
 const Speech = require('../src/speech.js');
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const manifestRaw = fs.readFileSync(path.join(root, 'manifest.json'), 'utf8');
+const manifestRaw = fs.readFileSync(path.join(root, 'manifest.webmanifest'), 'utf8');
 const manifest = JSON.parse(manifestRaw);
 const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 
@@ -35,7 +35,7 @@ test('2. Speech settings can be stored and retrieved with defaults', () => {
   assert.equal(updated.lang, 'en-GB');
 });
 
-test('3. manifest.json complies with PWA installability requirements', () => {
+test('3. manifest.webmanifest complies with PWA installability requirements', () => {
   assert.ok(manifest.name && manifest.name.includes('ShirAmiram'));
   assert.ok(manifest.short_name);
   assert.equal(manifest.display, 'standalone');
@@ -58,7 +58,7 @@ test('4. sw.js defines static asset precache including all 300 words data and sc
   assert.match(sw, /caches\.match/);
 });
 
-test('5. index.html links manifest.json and loads speech.js', () => {
-  assert.match(html, /<link rel="manifest" href="manifest\.json">/);
+test('5. index.html links manifest.webmanifest and loads speech.js', () => {
+  assert.match(html, /<link rel="manifest" href="manifest\.webmanifest">/);
   assert.match(html, /<script (?:defer )?src="src\/speech\.js"><\/script>/);
 });
