@@ -28,5 +28,5 @@ compare(
 	"as the file was made",
 	suno.generateFullSuite(amiram, content.songs),
 );
-// index.html passes the vocabulary only.
-compare("as the site calls it", suno.generateFullSuite(amiram));
+// suno-studio.html passes the vocabulary only.
+compare("as suno-studio.html calls it", suno.generateFullSuite(amiram));

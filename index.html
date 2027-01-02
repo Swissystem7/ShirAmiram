@@ -61,7 +61,7 @@
   <link rel="stylesheet" href="css/shir.css">
   <link rel="stylesheet" href="css/exam.css">
   <script>try{const t=localStorage.getItem('shiramiram-theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
-  <link rel="manifest" href="manifest.json">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0B0C10">
   <script defer src="src/vercel_analytics.js"></script>
@@ -1840,6 +1840,15 @@
       startRound();
     }
 
+    function safeUrl(u) {
+      try {
+        const x = new URL(String(u), location.href);
+        if (x.protocol !== 'https:' && x.protocol !== 'blob:') return '';
+        if (x.protocol === 'https:' && !/(^|\.)(youtube\.com|youtube-nocookie\.com|spotify\.com|music\.apple\.com)$/.test(x.hostname)) return '';
+        return x.href;
+      } catch (e) { return ''; }
+    }
+
     // Paste a YouTube, Spotify or Apple Music link (or ID) and play it in the player above. src/media_links.js validates
     // the ID; the URLs below are built from fixed origins, an allow-listed kind and the encoded ID, so the
     // pasted text never reaches the DOM as a URL or as HTML.
@@ -1894,7 +1903,8 @@
       }
       function frame(info, src) {
         const f = document.createElement('iframe');
-        f.src = src;
+        const s = safeUrl(src);
+        if (s) f.src = s;
         f.loading = 'lazy';
         f.width = '100%';
         if (info.provider === 'apple') {
@@ -1939,7 +1949,8 @@
         status.append(offline ? 'אין חיבור לרשת. אפשר לפתוח את השיר אחר כך: ' : 'מנגן למטה. ');
         const a = document.createElement('a');
         a.className = 'song-link bg-stage-900 rounded';
-        a.href = urls.open;
+        const o = safeUrl(urls.open);
+        if (o) a.href = o;
         a.target = '_blank';
         a.rel = 'noopener';
         a.textContent = 'פתיחה ב-' + name;
@@ -2076,7 +2087,13 @@
     }
     if (window.fetch) A.loadContent(fetch.bind(window)).then(c=>{ CONTENT=c; if (EB.adoptOldQuiz(c.questions) && quizOpened && !quizResults.length) { openRound('cloze:full'); renderQuiz(); } window.ShirAmiramContent=c; document.dispatchEvent(new CustomEvent('shiramiram:content')); $('content-status').textContent='נטענו '+c.songs.length+' שירים, '+c.questions.length+' שאלות, '+c.words.length+' מילים. שגיאות אימות: '+c.errors.length; setTimeout(() => fillFromContent([renderSongs, () => initSongDeck(c.songs), () => init30SongKaraoke(c.songs), () => refreshQuiz(examType === 'cloze' && quizMode === 'full')], 0), 0); }).catch(contentFailed);
     $('btn-recommend').addEventListener('click', renderSongs);
-    $('audio-file').addEventListener('change', e=>{ const f=e.target.files[0]; const v=A.validateAudioFile(f||{}); if(v.ok) $('local-audio').src=URL.createObjectURL(f); else alert(v.reason); });
+    $('audio-file').addEventListener('change', e => {
+      const f = e.target.files[0];
+      const v = A.validateAudioFile(f || {});
+      if (!v.ok) return alert(v.reason);
+      const b = safeUrl(URL.createObjectURL(f));
+      if (b) $('local-audio').src = b;
+    });
     $('timing-file').addEventListener('change', async e=>{ const f=e.target.files[0]; if(!f) return; timed=A.parseTimingData(await f.text()); renderTimed(); });
     function renderTimed(){ const idx=A.activeTimedLine(timed, $('local-audio').currentTime||0); $('timed-lines').innerHTML=timed.map((l,i)=>'<button type="button" class="quiz-opt '+(i===idx?'bg-neon-purple':'bg-stage-800')+' rounded" data-t="'+l.time+'">'+esc(l.text)+'</button>').join(''); document.querySelectorAll('#timed-lines [data-t]').forEach(b=>{ b.addEventListener('click',()=>{ $('local-audio').currentTime=Number(b.dataset.t); renderTimed(); }); }); }
     $('local-audio').addEventListener('timeupdate', renderTimed);

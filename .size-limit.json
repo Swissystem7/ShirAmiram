@@ -26,7 +26,7 @@
       "src/alias_clues_data.js",
       "src/word_practice.js"
     ],
-    "limit": "350 kB"
+    "limit": "300 kB"
   },
   {
     "name": "css/* (hand-written; the generated css/tailwind.css has its own entry)",

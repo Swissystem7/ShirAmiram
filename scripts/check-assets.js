@@ -1,6 +1,6 @@
 'use strict';
 // check:assets - every audio/image file the app refers to must exist on disk.
-// Scans src/**/*.js (as asked), plus the shipped entry files (index.html, app.js, manifest.json,
+// Scans src/**/*.js (as asked), plus the shipped entry files (index.html, app.js, manifest.webmanifest,
 // sw.js), css/**/*.css and data/**/*.json, for quoted paths and CSS url()s that end in an audio or
 // image extension (.lrc timing files included). Comments are ignored. A template path such as
 // `assets/audio/suno_${n}.mp3` is checked for its folder only.
@@ -29,7 +29,7 @@ function walk(dir, re) {
 }
 
 function sources() {
-  const entry = ['index.html', 'app.js', 'manifest.json', 'sw.js'].filter((f) => fs.existsSync(path.join(ROOT, f)));
+  const entry = ['index.html', 'app.js', 'manifest.webmanifest', 'sw.js'].filter((f) => fs.existsSync(path.join(ROOT, f)));
   return [...walk('src', /\.js$/), ...entry, ...walk('css', /\.css$/), ...walk('data', /\.json$/)];
 }
 

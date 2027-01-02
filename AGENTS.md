@@ -63,7 +63,7 @@ Before opening a PR, run every lint, build, and test command that exists in the 
 
 ## Folder structure
 
-- `index.html`, `app.js`, `sw.js`, `manifest.json` — app entry points at the repo root.
+- `index.html`, `app.js`, `sw.js`, `manifest.webmanifest` — app entry points at the repo root.
 - `src/` — feature modules (vocab, quiz, SRS, karaoke, speech, analytics, and related files), as loose files directly under `src/`.
 - `css/` — `shir.css`, `volt.css`, `style.css`, `tailwind.src.css`, and the generated `css/tailwind.css`.
 - `fonts/`, `assets/`, `data/`, `design/`.
