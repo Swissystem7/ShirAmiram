@@ -7,7 +7,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const twa = JSON.parse(fs.readFileSync(path.join(root, 'twa-manifest.json'), 'utf8'));
-const web = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8'));
+const web = JSON.parse(fs.readFileSync(path.join(root, 'manifest.webmanifest'), 'utf8'));
 
 test('twa-manifest identity: approved package, real host and start path', () => {
   // APPROVED: the owner approved com.swissystem.shiramiram on
@@ -17,7 +17,7 @@ test('twa-manifest identity: approved package, real host and start path', () => 
   assert.equal(twa.host, 'swissystem7.github.io');
   assert.equal(twa.startUrl, '/ShirAmiram/');
   assert.equal(twa.display, 'standalone');
-  assert.equal(twa.webManifestUrl, 'https://swissystem7.github.io/ShirAmiram/manifest.json');
+  assert.equal(twa.webManifestUrl, 'https://swissystem7.github.io/ShirAmiram/manifest.webmanifest');
 });
 
 test('twa-manifest branding is derived from the web manifest, not invented', () => {
